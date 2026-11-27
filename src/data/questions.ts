@@ -39,6 +39,7 @@ import { VIV_2026_QUESTIONS } from './viv2026';
 import { FMJ_2026_QUESTIONS } from './fmj2026';
 import { HCPA_2025_QUESTIONS } from './hcpa2025';
 import { HCPA_2026_QUESTIONS } from './hcpa2026';
+import { HECIHIFA_2026_QUESTIONS } from './hecihifa2026';
 
 export const QUESTIONS: Question[] = [
   ...PEDIATRIA_QUESTIONS,
@@ -80,5 +81,6 @@ export const QUESTIONS: Question[] = [
   ...VIV_2026_QUESTIONS,
   ...FMJ_2026_QUESTIONS,
   ...HCPA_2025_QUESTIONS,
-  ...HCPA_2026_QUESTIONS
+  ...HCPA_2026_QUESTIONS,
+  ...HECIHIFA_2026_QUESTIONS
 ];

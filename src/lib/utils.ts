@@ -13,6 +13,7 @@ const EXAM_NAMES: Record<string, string> = {
   SUSBA: 'SUS-BA',
   UNIMEDPB: 'UNIMED-PB',
   SESPE: 'SES-PE',
+  HECIHIFA: 'HECI-HIFA',
 };
 
 /** Nome da prova a partir do ID: "tp2024-21" → "TP 2024"; "unifesp2025-4" → "UNIFESP 2025"; "enamed-2026-3" → "ENAMED 2026"; "revalida-2025-1-7" → "REVALIDA 2025/1"; "sug-enamed1-5" → "ENAMED 1" (simulado sugerido). */
