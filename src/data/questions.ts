@@ -42,6 +42,8 @@ import { HCPA_2026_QUESTIONS } from './hcpa2026';
 import { HECIHIFA_2026_QUESTIONS } from './hecihifa2026';
 import { HEVV_2026_QUESTIONS } from './hevv2026';
 import { HIAE_2026_QUESTIONS } from './hiae2026';
+import { HNMD_2025_QUESTIONS } from './hnmd2025';
+import { HNMD_2026_QUESTIONS } from './hnmd2026';
 
 export const QUESTIONS: Question[] = [
   ...PEDIATRIA_QUESTIONS,
@@ -86,5 +88,7 @@ export const QUESTIONS: Question[] = [
   ...HCPA_2026_QUESTIONS,
   ...HECIHIFA_2026_QUESTIONS,
   ...HEVV_2026_QUESTIONS,
-  ...HIAE_2026_QUESTIONS
+  ...HIAE_2026_QUESTIONS,
+  ...HNMD_2025_QUESTIONS,
+  ...HNMD_2026_QUESTIONS
 ];
