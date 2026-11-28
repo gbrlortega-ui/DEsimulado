@@ -2,14 +2,14 @@
 // O build e o servidor local regeneram este arquivo sozinhos; o `npm run validate` acusa se ficar desatualizado.
 import type { Question } from '../types';
 
-export const TOTAL_QUESTIONS = 4254;
+export const TOTAL_QUESTIONS = 4454;
 
 export const COUNT_BY_AREA: Record<string, number> = {
-  "Pediatria": 813,
-  "Clínica Médica": 890,
-  "Cirurgia": 790,
-  "Ginecologia e Obstetrícia": 819,
-  "Saúde Coletiva": 781,
+  "Pediatria": 853,
+  "Clínica Médica": 929,
+  "Cirurgia": 831,
+  "Ginecologia e Obstetrícia": 860,
+  "Saúde Coletiva": 820,
   "Ciências Básicas": 161
 };
 
@@ -143,6 +143,12 @@ export const EDITIONS: ExamEdition[] = [
     "count": 50
   },
   {
+    "label": "HOB 2025",
+    "kind": "Residência",
+    "year": 2025,
+    "count": 100
+  },
+  {
     "label": "HOS-BOS 2025",
     "kind": "Residência",
     "year": 2025,
@@ -243,6 +249,12 @@ export const EDITIONS: ExamEdition[] = [
     "kind": "Residência",
     "year": 2026,
     "count": 50
+  },
+  {
+    "label": "HOS-BOS 2026",
+    "kind": "Residência",
+    "year": 2026,
+    "count": 100
   },
   {
     "label": "HPP 2026",
@@ -401,11 +413,18 @@ export const SOURCES: ExamSource[] = [
     "count": 100
   },
   {
+    "key": "HOB",
+    "label": "HOB",
+    "kind": "Residência",
+    "years": "2025",
+    "count": 100
+  },
+  {
     "key": "HOS-BOS",
     "label": "HOS-BOS",
     "kind": "Residência",
     "years": "2025–2027",
-    "count": 200
+    "count": 300
   },
   {
     "key": "REVALIDA",
@@ -546,11 +565,11 @@ export const COUNT_BY_AREA_SOURCE: Record<string, number> = {
   "Clínica Médica|UNIFESP": 26,
   "Ginecologia e Obstetrícia|UNIFESP": 17,
   "Pediatria|UNIFESP": 19,
-  "Cirurgia|HOS-BOS": 40,
-  "Clínica Médica|HOS-BOS": 40,
-  "Ginecologia e Obstetrícia|HOS-BOS": 40,
-  "Pediatria|HOS-BOS": 41,
-  "Saúde Coletiva|HOS-BOS": 39,
+  "Cirurgia|HOS-BOS": 61,
+  "Clínica Médica|HOS-BOS": 59,
+  "Ginecologia e Obstetrícia|HOS-BOS": 60,
+  "Pediatria|HOS-BOS": 61,
+  "Saúde Coletiva|HOS-BOS": 59,
   "Pediatria|USP-RP": 21,
   "Saúde Coletiva|USP-RP": 13,
   "Clínica Médica|USP-RP": 25,
@@ -681,7 +700,12 @@ export const COUNT_BY_AREA_SOURCE: Record<string, number> = {
   "Saúde Coletiva|HNMD": 16,
   "Pediatria|HNMD": 18,
   "Clínica Médica|HNMD": 27,
-  "Ginecologia e Obstetrícia|HNMD": 20
+  "Ginecologia e Obstetrícia|HNMD": 20,
+  "Clínica Médica|HOB": 20,
+  "Pediatria|HOB": 20,
+  "Cirurgia|HOB": 20,
+  "Ginecologia e Obstetrícia|HOB": 21,
+  "Saúde Coletiva|HOB": 19
 };
 
 /** Questões por especialidade ou região da topografia ("1.1", "8"). */
@@ -1082,409 +1106,386 @@ export const SAMPLE_QUESTIONS: Question[] = [
     ]
   },
   {
-    "id": "tp2026-42",
-    "topography": "3.1",
-    "topic": "Constipação intestinal",
+    "id": "tp2026-55",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
-    "text": "Criança de 8 anos dá entrada no hospital com queixa de evacuações dolorosas há 4 meses. A mãe relata que a criança evacua cerca de duas vezes por semana, fezes endurecidas e de grande volume, além de apresentar episódios ocasionais de escape fecal. Refere dor abdominal associada à evacuação, que se intensificou nas últimas 24 horas. Considerando esse quadro clínico, o diagnóstico mais provável é:",
+    "text": "Criança de 2 anos e 4 meses, com tetralogia de Fallot, dá entrada na UBS com \"crise de hipoxemia\". Considerando a fisiopatologia da doença em questão, qual a melhor posição para acomodar a criança na maca de exame físico visando melhorar a hipoxemia?",
     "options": [
-      "(A) Doença orgânica intestinal",
-      "(B) Síndrome do intestino irritável",
-      "(C) Constipação funcional",
-      "(D) Adenite mesentérica"
+      "(A) Posição de Trendelemburg.",
+      "(B) Posição genupeitoral.",
+      "(C) Decúbito dorsal com as pernas esticadas.",
+      "(D) Decúbito ventral com as pernas esticadas."
     ],
-    "correctAnswer": 2,
-    "explanation": "O quadro é compatível com constipação funcional segundo os critérios de Roma IV (frequência evacuatória reduzida, fezes endurecidas, dor e escape fecal na ausência de sinais de doença orgânica).",
-    "commentary": "Comentários sobre a resposta correta:\n(C) A constipação funcional é diagnosticada clinicamente pelos critérios de Roma IV. A paciente apresenta frequência de evacuações ≤ 2 vezes por semana, fezes endurecidas e volumosas, dor à evacuação e episódios de escape fecal (incontinência fecal por transbordamento), sem sinais de alerta que sugiram causas orgânicas.\n\nComentários sobre os distratores:\n(A) Não há sinais de alerta (perda de peso, febre, sangramento retal macroscópico ativo, atraso no desenvolvimento pôndero-estatural) que justifiquem suspeitar de causa orgânica intestinal primária.\n(B) A Síndrome do Intestino Irritável (SII) exige dor abdominal recorrente relacionada à alteração do hábito intestinal por pelo menos 2 meses, o que não descreve o padrão clínico de retenção voluntária e escape fecal apresentados.\n(D) A adenite mesentérica cursa tipicamente com dor abdominal aguda, frequentemente associada a infecção de vias aéreas superiores recente, não se relacionando à queixa crônica de constipação e escape fecal.",
-    "reference": "PEDIATRIA, Sociedade Brasileira de. Tratado de pediatria. 6. ed. Barueri: Manole, 2024.",
-    "tags": [
-      "gastroenterologia"
-    ]
-  },
-  {
-    "id": "tp2021-29",
-    "topography": "2.2",
-    "topic": "Hipertensão arterial sistêmica",
-    "module": "Clínica Médica",
-    "text": "Homem, 60 anos, diabético e dislipidêmico foi atendido na Unidade Básica de Saúde com PA = 170 x 110 mmHg, aferidas em três medidas em dias e horários distintos. Após uma semana, o paciente é reavaliado e apresenta os mesmos níveis pressóricos. Além de mudanças no estilo de vida, o tratamento mais apropriado consiste em iniciar de imediato:",
-    "options": [
-      "(A) Hidroclorotiazida em monoterapia.",
-      "(B) Metoprolol em monoterapia.",
-      "(C) Enalapril + espironolactona.",
-      "(D) Losartana + anlodipino."
-    ],
-    "correctAnswer": 3,
-    "explanation": "O paciente apresenta hipertensão estágio 2 (PA diastólica ≥ 110 mmHg) em meio a perfil de risco cardiovascular muito alto (diabético, idoso e obeso/dislipidêmico). O tratamento de escolha envolve combinação precoce de fármacos de classes sinérgicas. Pelo diabetes, a preferência recai sobre a associação de um BRA (Losartana) com antagonista de canal de cálcio (Anlodipino).",
-    "commentary": "Diante de hipertensão estágio 2 de alto risco, a diretriz consolidada recomenda o início direto de terapia farmacológica combinada. Diuréticos tiazídicos de forma isolada ou betabloqueadores em monoterapia devem ser preteridos em diabéticos em favor de agentes bloqueadores do sistema renina-angiotensina aliados a bloqueadores de canais de cálcio, oferecendo melhor sensibilidade insulínica, excelente poder de controle tensional e nefroproteção prolongada.",
-    "reference": "Barroso WKS, Rodrigues CIS, Bortolotto LA, Mota-Gomes MA, Brandão AA, Feitosa ADM, et al. Diretrizes Brasileiras de Hipertensão Arterial – 2020. Arq Bras Cardiol. 2021;116(3):516-658.",
+    "correctAnswer": 1,
+    "explanation": "A posição genupeitoral eleva a resistência vascular sistêmica, reduzindo o shunt direita-esquerda no ventrículo e otimizando o fluxo sanguíneo pulmonar durante crises hipercianóticas.",
+    "commentary": "Comentários sobre a resposta correta:\n(B) A crise de hipoxemia (ou crise hipercianótica) na Tetralogia de Fallot ocorre devido a um espasmo do infundíbulo pulmonar ou queda na resistência vascular sistêmica (RVS), o que desvia massivamente o sangue desoxigenado do ventrículo direito para a aorta através da ampla CIV (shunt direita-esquerda). A posição genupeitoral (knee-chest) ou o agachamento provoca a flexão dos membros inferiores sobre o tronco, o que acarreta a compressão mecânica das artérias femorais, elevando agudamente a RVS. Esse aumento de resistência dificulta a saída do sangue pela aorta, forçando um maior fluxo em direção à artéria pulmonar, reduzindo o shunt D-E e atenuando rapidamente a hipoxemia sistêmica.\n\nComentários sobre os distratores:\n(A) A posição de Trendelenburg melhora o retorno venoso, mas não atua aumentando a resistência vascular sistêmica para mitigar o shunt cardíaco primário.\n(C, D) Manter os membros inferiores estendidos reduz a resistência vascular sistêmica periférica, o que agrava o fluxo de shunt direita-esquerda e piora a hipoxemia.",
+    "reference": "SOCIEDADE BRASILEIRA DE PEDIATRIA. Diretrizes em Cardiopatias Congênitas. | Kliegman, R. M. et al. Nelson Textbook of Pediatrics.",
     "tags": [
       "cardiologia",
-      "endocrinologia"
+      "emergência"
     ]
   },
   {
-    "id": "tp2022-63",
-    "topography": "3.3",
-    "topic": "Colecistite aguda",
-    "module": "Cirurgia",
-    "text": "Paciente de 45 anos, obesa, com dor em hipocôndrio direito, Murphy positivo e febre (38,2ºC). Qual a conduta recomendada?",
+    "id": "tp2021-38",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
+    "module": "Clínica Médica",
+    "text": "Homem, 58 anos, com antecedente de dislipidemia e tabagismo, apresenta dor epigástrica em queimação irradiada para região precordial, associada à náusea e sudorese há 7 horas. ECG: supradesnivelamento de ST em DII, DIII e AVF e infradesnivelamento em V1-V2. Evoluiu com hipotensão, dispneia intensa, sopro sistólico em foco mitral e crepitações pulmonares. A localização do IAM e possível complicação são:",
     "options": [
-      "(A) Tomografia com contraste e tratamento clínico apenas.",
-      "(B) Exames laboratoriais, ultrassom para confirmação e indicação cirúrgica laparoscópica.",
-      "(C) Laparotomia exploradora urgente imediata.",
-      "(D) Colangiorressonância e CPRE conservadora."
+      "(A) Parede lateral; ruptura de septo interventricular.",
+      "(B) Parede ínfero-dorsal; ruptura de músculo papilar.",
+      "(C) Parede anterior; ruptura de músculo papilar.",
+      "(D) Parede inferior; ruptura de septo interventricular."
     ],
     "correctAnswer": 1,
-    "explanation": "Mulher de 45 anos, obesa, com dor em hipocôndrio direito há 2 dias, náuseas, vômitos, febre, taquicardia e sinal de Murphy positivo: a principal hipótese é colecistite aguda, inflamação da vesícula geralmente por cálculo impactado no infundíbulo.\n\nA investigação inclui exames laboratoriais (leucograma, PCR, bilirrubinas, enzimas hepáticas, amilase ou lipase) e ultrassonografia de abdome, exame de escolha para confirmar (cálculos, parede espessada, líquido perivesicular, Murphy ultrassonográfico). Confirmado o diagnóstico, o tratamento definitivo é a colecistectomia videolaparoscópica, de preferência precoce, junto com hidratação, analgesia e antibiótico.",
-    "commentary": "Tomografia e só tratamento clínico (A): a TC não é o exame inicial para doença da vesícula (o ultrassom é mais sensível para cálculos), e manter apenas suporte adia a cirurgia, que é o tratamento.\n\nLaparotomia exploradora urgente (C): não há peritonite difusa nem instabilidade que justifiquem cirurgia aberta sem diagnóstico; a via de escolha é a laparoscópica, após confirmação.\n\nColangiorressonância e CPRE (D): servem para suspeita de cálculo no colédoco (icterícia, colangite, dilatação da via biliar), o que não é descrito; e obesidade não contraindica a laparoscopia.",
-    "tip": "Febre + dor em hipocôndrio direito + Murphy: ultrassom confirma colecistite; trate com colecistectomia laparoscópica precoce.",
-    "reference": "Coelho, Júlio Cezar - Aparelho Digestivo - 4ª Ed.",
+    "explanation": "O supradesnivelamento em DII, DIII e aVF representa infarto inferior do miocárdio, e o infradesnivelamento em espelho nas precordiais V1-V2 traduz acometimento dorsal concomitante (infarto ínfero-dorsal). A congestão súbita com hipotensão e o aparecimento de sopro de regurgitação mitral sela a complicação mecânica de insuficiência mitral aguda por isquemia/ruptura do músculo papilar.",
+    "commentary": "A parede inferior e dorsal recebe irrigação habitual pela coronária direita ou pela artéria circunflexa, as quais são também as exclusivas condutoras de fluxo do músculo papilar posteromedial. Sendo assim, o infarto ínfero-dorsal predispõe fortemente a lesões agudas desse músculo papilar, induzindo insuficiência mitral aguda com congestão retrógrada catastrófica na monta descrita.",
+    "reference": "ZIPES, MDP et al. Braunwald – Tratado de Doenças Cardiovasculares. 9ª ed. Rio de Janeiro: Elsevier, 2013",
+    "tags": [
+      "cardiologia",
+      "emergência"
+    ]
+  },
+  {
+    "id": "tp2022-75",
+    "topography": "16",
+    "topic": "Apendicite aguda",
+    "module": "Cirurgia",
+    "text": "Homem de 18 anos com dor no epigástrio que migrou para FID, defesa abdominal e descompressão brusca positiva. Leucocitose 17.000. Próximo passo?",
+    "options": [
+      "(A) Tomografia de abdome.",
+      "(B) Indicar apendicectomia.",
+      "(C) Ultrassonografia de abdome.",
+      "(D) Antibiótico e observação."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Homem jovem com dor que começou no epigástrio e migrou para a fossa ilíaca direita, náuseas, hiporexia, febre, defesa e descompressão brusca dolorosa na FID, leucocitose de 17.000 com desvio: é apendicite aguda clássica.\n\nPelo escore de Alvarado, ele soma pelo menos 8 pontos (migração da dor, anorexia, náuseas, dor em FID, descompressão, febre e leucocitose), o que torna o diagnóstico clínico muito provável. Em homem jovem com quadro típico, exames de imagem não acrescentam e só atrasam a cirurgia; a conduta é apendicectomia, com antibiótico profilático.\n\nA imagem fica para os casos duvidosos (escore intermediário), mulheres em idade fértil, idosos, crianças e suspeita de complicação.",
+    "commentary": "Tomografia de abdome (A): tem ótima acurácia, mas é desnecessária quando a clínica já confirma o diagnóstico; atrasa a cirurgia e irradia o paciente.\n\nUltrassonografia (C): útil em crianças, gestantes e casos duvidosos; aqui não muda a conduta.\n\nAntibiótico e observação (D): o tratamento só com antibiótico é opção estudada para apendicite não complicada confirmada por imagem, com maior recorrência; com peritonismo e sem imagem, não é a conduta indicada.",
+    "tip": "Homem jovem, dor migratória para FID, peritonismo e leucocitose (Alvarado alto): cirurgia, sem precisar de imagem.",
+    "reference": "JAMA 2021 - Acute Appendicitis Review.",
     "tags": [
       "gastroenterologia",
-      "cirurgia biliar"
+      "emergência"
     ]
   },
   {
-    "id": "tp2020-116",
-    "topography": "16",
-    "topic": "Hérnias",
-    "module": "Cirurgia",
-    "text": "Paciente de 15 anos de idade apresenta quadro de dor inguinal direita há 3 dias, com piora do quadro nas últimas 24 horas. Apresenta parada de eliminação de gases e fezes há um dia e febre. Ao exame físico apresenta tumoração inguinal com dor à palpação e eritema importante da pele.\n\nQual o diagnóstico mais provável e a conduta?",
-    "options": [
-      "(A) Hérnia inguinal estrangulada. Tentar reduzir manualmente.",
-      "(B) Hérnia inguinal encarcerada. Tentar reduzir manualmente.",
-      "(C) Hérnia inguinal estrangulada. Antibioticoterapia e cirurgia imediata.",
-      "(D) Hérnia inguinal encarcerada. Observação e analgesia."
-    ],
-    "correctAnswer": 2,
-    "explanation": "Hérnia inguinal com dor, obstrução intestinal, febre e eritema da pele: hérnia estrangulada, com sofrimento isquêmico da alça. A conduta é antibioticoterapia e cirurgia de urgência.",
-    "commentary": "A redução manual é contraindicada na suspeita de estrangulamento (risco de reduzir alça necrótica). Observação e analgesia são inadequadas.",
-    "reference": "Sabiston, Tratado de cirurgia, 17ª edição. Hérnias, pag. 1199-1217. Editora Elsevier. / Schwartz’s, Manual of Surgery, eighth edition, Inguinal hernias, pag. 920-942. Editora McGRAW-HILL.",
-    "tags": [
-      "cirurgia",
-      "hérnias",
-      "abdome agudo"
-    ]
-  },
-  {
-    "id": "tp2025-95",
+    "id": "tp2024-91",
     "topography": "5.2",
-    "topic": "Abortamento",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
-    "text": "Primigesta, com última menstruação há oito semanas, procura o pronto atendimento com queixa de cólicas hipogástricas e relato de sangramento vaginal há dois dias. Ao exame físico, foi evidenciada consistência uterina amolecida e volume aumentado, compatível com o tempo de amenorreia, além de colo uterino fechado. Identifique a hipótese diagnóstica e o método propedêutico indicado para o esclarecimento do caso:",
+    "text": "Puérpera (45 dias) com COVID-19 leve. Preocupada com a amamentação exclusiva. Qual a orientação?",
     "options": [
-      "(A) Abortamento completo – Dosagem de beta HCG",
-      "(B) Gestação ectópica – Dosagem de beta HCG",
-      "(C) Aborto incompleto – Ultrassom pélvico transvaginal",
-      "(D) Ameaça de aborto – Ultrassom pélvico transvaginal"
+      "(A) Interromper amamentação; usar fórmula.",
+      "(B) Continuar amamentando com precauções de higiene (máscara e lavagem das mãos).",
+      "(C) Amamentar apenas se estiver vacinada.",
+      "(D) Amamentar apenas se o bebê já tiver sido exposto."
     ],
-    "correctAnswer": 3,
-    "explanation": "Gestante de primeiro trimestre com queixa álgica tipo cólica abdominal baixa associada a hemorragias autolimitadas locais que preserva útero volumoso gravídico e colo impérvio fechado ao toque define a ameaça de aborto.",
-    "commentary": "A ameaça de abortamento caracteriza-se classicamente por sangramento uterino discreto, dores pélvicas mecânicas, altura uterina em conformidade ao tempo provável de amenorreia e óstio cervical impérvio ao toque ginecológico. O pilar propedêutico ouro indispensável para assegurar e confirmar a vitalidade embriofetal e descartar desprendimentos ou perdas irreparáveis (como o abortamento consumado ou incompleto) consiste na realização do ultrassom pélvico transvaginal, identificando batimentos cardíacos fetais ativos.",
-    "reference": "Tratado de Obstetrícia FEBRASGO, Elsevier, 2019.",
+    "correctAnswer": 1,
+    "explanation": "O leite materno não é considerado meio de passagem do SARS-CoV-2 para o bebê, e amamentar continua trazendo benefícios ao bebê, inclusive anticorpos. Por isso Ministério da Saúde, OMS e sociedades de pediatria recomendam que a mãe com COVID-19, suspeita ou confirmada, continue amamentando.\n\nO cuidado é evitar a transmissão por gotículas: usar máscara durante as mamadas, higienizar as mãos antes de pegar a criança e higienizar superfícies. Essa orientação vale independentemente de a mãe estar vacinada.",
+    "commentary": "Interromper e usar fórmula (A): suspender o aleitamento não protege o bebê, já que o leite não transmite o vírus, e o priva dos benefícios da amamentação.\n\nAmamentar só se vacinada (C): a recomendação de manter o aleitamento não depende do estado vacinal da mãe.\n\nAmamentar só se o bebê já foi exposto (D): não há base para essa restrição; com as medidas de higiene, a amamentação deve continuar em qualquer caso.",
+    "tip": "Mãe com COVID-19: continua amamentando, com máscara e mãos lavadas.",
+    "reference": "Centers for Disease Control and Prevention. (2021). Care for Breastfeeding People: Interim Guidance on Breastfeeding and Breast Milk Feeds in the Context of COVID-19. CDC. World Health Organization. (2020). Breastfeeding and COVID19: Scientific Brief. WHO. American Academy of Pediatrics. (2021). Breastfeeding During the COVID-19 Pandemic. AAP. Ministério da Saúde do Brasil (2021) Campanha incentiva o aleitamento materno no Brasil",
     "tags": [
-      "obstetrícia",
-      "sangramento 1º trimestre"
+      "puerpério",
+      "aleitamento"
     ]
   },
   {
-    "id": "tp2024-120",
+    "id": "tp2021-93",
     "topography": "15",
     "topic": "Rastreamento",
-    "module": "Saúde Coletiva",
-    "text": "Homem, 52 anos, hipertenso e tabagista assintomático. Quais exames de rastreio são adequados?",
-    "options": [
-      "PSA e Creatinina isolados.",
-      "PA, Glicemia, Colesterol e abordagem de álcool/drogas.",
-      "Hemograma completo e TGO/TGP.",
-      "PSA, Urina tipo I e Potássio."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Rastreamento é procurar doença em quem não tem sintomas, e só faz sentido para condições em que há benefício comprovado. Para um homem de 52 anos, hipertenso e tabagista, o Caderno de Atenção Primária nº 29 (Rastreamento) apoia: aferição da pressão arterial, dosagem de colesterol (dislipidemia), glicemia (diabetes, indicada de forma especial em hipertensos) e abordagem do uso de álcool, tabaco e outras drogas.\n\nNessa idade também se inclui o rastreamento do câncer colorretal. Já o PSA não é recomendado pelo Ministério da Saúde para rastreio populacional, e exames como hemograma e transaminases não rastreiam nenhuma condição com benefício estabelecido. Creatinina, potássio e urina tipo I fazem parte do acompanhamento da hipertensão já diagnosticada, e não do rastreamento.",
-    "commentary": "PSA e creatinina (A): o PSA não é recomendado para rastreamento populacional do câncer de próstata pelo Ministério da Saúde, e a creatinina é exame de avaliação do hipertenso, não de rastreio.\n\nHemograma e TGO/TGP (C): não há evidência de benefício em pedi-los de rotina em pessoa assintomática.\n\nPSA, urina tipo I e potássio (D): o PSA não é indicado para rastrear, e urina e potássio servem para acompanhar a hipertensão, não para rastrear doenças.",
-    "tip": "Rastreio no adulto: PA, colesterol, glicemia, álcool/tabaco e câncer colorretal a partir dos 50. PSA de rotina, não.",
-    "reference": "https://bvsms.saude.gov.br/bvs/publicacoes/caderno_atencao_primaria_29_rastreamento.pdf",
-    "tags": [
-      "rastreamento",
-      "saúde do homem",
-      "prevenção"
-    ]
-  },
-  {
-    "id": "tp2019-103",
-    "topography": "15",
-    "topic": "Epidemiologia",
-    "module": "Saúde Coletiva",
-    "text": "No Brasil, o perfil de morbimortalidade passou do predomínio de doenças infectocontagiosas para o predomínio de doenças crônicas não transmissíveis.\n\nEsse fenômeno é denominado:",
-    "options": [
-      "(A) Falácia ecológica",
-      "(B) Perfil de morbimortalidade da população",
-      "(C) Transição epidemiológica",
-      "(D) Evolução natural das doenças"
-    ],
-    "correctAnswer": 2,
-    "explanation": "A transição epidemiológica é a mudança, a longo prazo, dos padrões de morbimortalidade de uma população — no Brasil, o predomínio passou das doenças infecciosas para as doenças crônicas não transmissíveis, acompanhando a transição demográfica.",
-    "commentary": "A falácia ecológica é um erro de inferência em estudos ecológicos. 'Perfil de morbimortalidade' e 'evolução natural das doenças' não nomeiam o fenômeno.",
-    "reference": "Medronho RA, Carvalho DM, Bloch KV, Luiz RR, Werneck GL. Epidemiologia. São Paulo: Atheneu, 2006. / Rouquayrol MZ, Gurgel M. Epidemiologia e saúde. 8ª Ed. Rio de Janeiro: MedBook, 2018.",
-    "tags": [
-      "saúde coletiva",
-      "epidemiologia",
-      "transição epidemiológica"
-    ]
-  },
-  {
-    "id": "tp2019-1",
-    "module": "Ciências Básicas",
-    "text": "Paciente alcoolista e sem-teto queixa-se que seus dentes estão soltos e as gengivas sangram com facilidade. Suspeita-se que ele tenha uma dieta pobre e que pode ter escorbuto (deficiência de vitamina C). O escorbuto é caracterizado por um defeito na hidroxilação de prolina.\n\nDos componentes químicos abaixo, o relacionado com esta condição é:",
-    "options": [
-      "(A) Fibronectina",
-      "(B) Elastina",
-      "(C) Ácido hialurônico",
-      "(D) Colágeno"
-    ],
-    "correctAnswer": 3,
-    "explanation": "A vitamina C é cofator das enzimas prolil e lisil-hidroxilases, essenciais para a hidroxilação dos resíduos de prolina e lisina do colágeno. Sem ela, a tripla hélice fica instável e o colágeno, frágil.\n\nIsso explica os sinais do escorbuto: sangramento gengival, perda dentária, hemorragias perifoliculares e má cicatrização.",
-    "commentary": "Fibronectina, elastina e ácido hialurônico são componentes da matriz extracelular, mas não dependem da hidroxilação de prolina mediada pela vitamina C.",
-    "reference": "Junqueira LC & Carneiro J. Biologia Celular e Molecular - Biologia da Interação Célula-Matriz Extracelular. 8 ed. Guanabara Koogan, 2005, pag. 229-238.",
-    "tags": [
-      "bioquímica",
-      "vitaminas",
-      "colágeno"
-    ]
-  },
-  {
-    "id": "enamed-2026-42",
-    "topography": "11",
-    "topic": "Bronquiolite",
-    "module": "Pediatria",
-    "text": "Lactente de 5 meses, prematuro de 32 semanas, com antecedente de displasia broncopulmonar, é levado pela mãe a uma Unidade de Pronto Atendimento, com relato de que, há 3 dias, iniciou quadro de coriza e tosse, com piora progressiva do estado geral e dificuldade para mamar nas últimas 24 horas. O exame físico mostra: FR 65 irpm; tiragem subcostal, sibilos e roncos à ausculta; SpO₂ 90% em ar ambiente.\n\nA conduta inicial nesse caso consiste em",
-    "options": [
-      "(A) oxigenoterapia e amoxicilina oral.",
-      "(B) hidratação endovenosa e suporte ventilatório.",
-      "(C) salbutamol inalatório e corticoide sistêmico.",
-      "(D) fisioterapia respiratória e dexametasona intramuscular."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Bronquiolite viral aguda grave em lactente de alto risco (prematuro com displasia broncopulmonar): taquipneia importante, tiragem, SatO₂ 90% e dificuldade para mamar.\n\nO tratamento é de suporte: oxigenoterapia/suporte ventilatório conforme a gravidade e hidratação adequada (endovenosa ou por sonda quando a alimentação oral não é possível).",
-    "commentary": "Antibióticos não tratam infecção viral sem sinais de bacteriana. Broncodilatadores e corticoides não são recomendados de rotina na bronquiolite. A fisioterapia respiratória não tem benefício comprovado. (Gabarito preliminar do INEP.)",
-    "reference": "Sociedade Brasileira de Pediatria. Diretrizes para o manejo da bronquiolite viral aguda / AAP 2014",
-    "tags": [
-      "pediatria",
-      "bronquiolite",
-      "pneumologia"
-    ]
-  },
-  {
-    "id": "unifesp2025-67",
     "module": "Ginecologia e Obstetrícia",
-    "text": "Mulher, 44 anos de idade, multípara, realizou a primeira mamografia da vida (quatro incidências básicas) que mostrou mamas lipossubstituídas com presença de calcificações heterogêneas localizadas na região retroareolar da mama esquerda, BI-RADS 0.\n\nQual é o complemento mamográfico adicional necessário para a classificação adequada?",
+    "text": "Mulher, 34 anos, veio à consulta médica de rotina. Na anamnese, referiu que seu pai havia apresentado câncer de mama aos 40 anos de idade. O exame das mamas foi normal. A conduta é indicar:",
     "options": [
-      "(A) Compressão localizada",
-      "(B) Incidência craniocaudal exagerada",
-      "(C) Ampliação",
-      "(D) Incidência em perfil absoluto"
+      "(A) Mamografia imediatamente e controle anual.",
+      "(B) Mamografia anual a partir de 40 anos.",
+      "(C) Mamografia bianual a partir dos 40 anos.",
+      "(D) Ultrassom de mamas imediatamente."
     ],
-    "correctAnswer": 2,
-    "explanation": "Calcificações classificadas como BI-RADS 0 precisam de avaliação adicional da morfologia e da distribuição para serem categorizadas (benignas, suspeitas ou altamente suspeitas).\n\nO complemento específico para calcificações é a magnificação (ampliação), em geral associada a compressão localizada, que mostra o formato, o número e a distribuição das partículas.",
-    "commentary": "Compressão localizada (A): indicada principalmente para assimetrias e nódulos, para diferenciar sobreposição de tecido de lesão real.\n\nCraniocaudal exagerada (B): usada para lesões nas porções lateral ou medial posteriores não incluídas na CC padrão.\n\nPerfil absoluto (D): ajuda a localizar a lesão e a identificar calcificações em 'leite de cálcio', mas não substitui a ampliação para estudar a morfologia.",
-    "reference": "ACR BI-RADS Atlas, 5ª ed. / Colégio Brasileiro de Radiologia",
+    "correctAnswer": 0,
+    "explanation": "A presença de câncer de mama em parente masculino de primeiro grau, independentemente da idade do diagnóstico de parentesco, eleva de maneira acentuada a susceptibilidade familiar a mutações hereditárias (ex: genes BRCA1/2), enquadrando a paciente no grupo de alto risco. O rastreamento de alto risco com mamografia deve iniciar aos 30 anos de idade, ou 10 anos antes do tumor do parente jovem mais próximo (nunca antes dos 25 anos). Como a paciente tem 34 anos, deve iniciar mamografia anual imediatamente.",
+    "commentary": "Grupos populacionais de alto risco para neoplasia de mama devem receber rastreamento anual individualizado antecipado e diferenciado. O câncer de mama no pai (masculino) confere alto risco hereditário para a prole. Recomenda-se iniciar a mamografia anual retrospectivamente aos 30 anos ou estimando dez anos antes do aparecimento do câncer familiar primário de maior juventude relevante. Tendo o pai recebido o diagnóstico aos 40 anos, a paciente deve iniciar sua mamografia agora (imediatamente), aos 34 anos, de forma anual.",
+    "reference": "Diretrizes para a detecção precoce do câncer de mama no Brasil, INCA, 2015; Cadernos de Atenção Básica de Controle dos Cânceres nº 13, Ministério da Saúde.",
     "tags": [
       "mastologia",
-      "mamografia",
-      "BI-RADS",
-      "microcalcificações"
+      "rastreamento",
+      "câncer de mama"
     ]
   },
   {
-    "id": "hosbos2025-21",
-    "topography": "2.2",
-    "topic": "Hipertensão arterial sistêmica",
-    "module": "Clínica Médica",
-    "text": "Principais efeitos colaterais em relação ao uso de nitroprussiato de sódio são:",
-    "options": [
-      "(A) náusea e vômitos.",
-      "(B) fraqueza e cefaleia.",
-      "(C) tosse e rouquidão.",
-      "(D) aumento da pressão intraocular e zumbido.",
-      "(E) bradicardia e taquicardia."
-    ],
-    "correctAnswer": 4,
-    "explanation": "O nitroprussiato é um vasodilatador arterial e venoso direto, de ação imediata, usado em emergências hipertensivas. A queda brusca da resistência vascular dispara taquicardia reflexa; em pacientes com pouca pré-carga, a queda abrupta do retorno venoso pode provocar bradicardia paradoxal (reflexo de Bezold-Jarisch). A banca escolheu essas alterações de frequência cardíaca como resposta.\n\nOs efeitos mais temidos, porém, são hipotensão excessiva e intoxicação por cianeto/tiocianato em infusões prolongadas, doses altas ou insuficiência renal/hepática.",
-    "commentary": "Náusea e vômitos (A): constam nas bulas e nos manuais como efeitos adversos frequentes, em geral ligados à queda rápida da pressão. Por isso a questão é discutível.\n\nFraqueza e cefaleia (B): podem ocorrer com vasodilatadores, mas são inespecíficas.\n\nTosse e rouquidão (C): tosse é efeito típico dos IECA.\n\nPressão intraocular e zumbido (D): o nitroprussiato pode aumentar a pressão INTRACRANIANA; pressão intraocular e zumbido não fazem parte do seu perfil.",
-    "reference": "Diretrizes Brasileiras de Hipertensão Arterial (SBC, 2020) — Emergências hipertensivas",
-    "tags": [
-      "nitroprussiato de sódio",
-      "emergência hipertensiva",
-      "farmacologia",
-      "efeitos adversos"
-    ],
-    "alert": "Gabarito oficial discutível: náuseas e vômitos (A) também são efeitos adversos descritos do nitroprussiato; a alternativa A também foi aceita aqui.",
-    "alsoAccepted": [
-      0
-    ]
-  },
-  {
-    "id": "usprp2025-88",
-    "topography": "7.2",
-    "topic": "Carcinoma basocelular",
-    "module": "Cirurgia",
-    "text": "Mulher de 85 anos apresenta tumoração eritematosa de cerca de 1 cm de diâmetro, bordos perolados e presença de teleangiectasias há 1 ano na ponta nasal.\n\nQual o diagnóstico mais provável e a conduta mais adequada?",
-    "options": [
-      "(A) Melanoma amelanótico; biópsia excisional com margem de 2 mm.",
-      "(B) Carcinoma espinocelular; crioterapia.",
-      "(C) Ceratoacantoma; biópsia incisional.",
-      "(D) Carcinoma basocelular; biópsia excisional com margem de 4 mm."
-    ],
-    "correctAnswer": 3,
-    "explanation": "Lesão nodular de 1 cm em área fotoexposta de idosa, com bordos perolados, telangiectasias e crescimento lento: carcinoma basocelular nodular, o câncer de pele mais comum.\n\nPara lesões pequenas e bem delimitadas, a excisão com margem de 4 mm é adequada e já serve como diagnóstico e tratamento. Em áreas de alto risco (nariz) pode-se considerar a cirurgia micrográfica de Mohs.",
-    "commentary": "Melanoma amelanótico com margem de 2 mm (A): o quadro clássico é de CBC, e a biópsia excisional de melanoma usa margem de 1–3 mm apenas para diagnóstico.\n\nCEC com crioterapia (B): o CEC tem lesão queratósica ou ulcerada, sem bordos perolados, e a crioterapia não permite avaliar margens.\n\nCeratoacantoma (C): lesão de crescimento rápido em semanas, com cratera central queratótica.",
-    "reference": "NCCN Guidelines — Basal Cell Skin Cancer / Consenso da SBD",
-    "tags": [
-      "dermatologia",
-      "carcinoma basocelular",
-      "câncer de pele"
-    ]
-  },
-  {
-    "id": "revalida-2025-1-63",
-    "topography": "3.1",
-    "topic": "Constipação intestinal",
-    "module": "Pediatria",
-    "text": "Menino de 4 anos é levado a uma unidade de pronto atendimento (UPA) devido a dor abdominal e constipação. A mãe relata que a criança vem apresentando constipação importante desde o desfralde, que foi realizado antes dos dois anos de idade, com evacuações a cada 4 dias, fezes em cíbalos, esforço evacuatório e dor. O exame físico revela massa palpável em fossa ilíaca esquerda e dor abdominal difusa.\n\nNesse caso, a conduta inicial adequada é",
-    "options": [
-      "(A) solicitar radiografia de abdome e coprológico funcional.",
-      "(B) indicar desimpactação retal com lactulose e óleo mineral.",
-      "(C) orientar sobre alimentação, ingesta hídrica e treinamento de toalete.",
-      "(D) indicar desimpactação fecal com enema retal ou polietilenoglicol por via oral."
-    ],
-    "correctAnswer": 3,
-    "explanation": "Constipação funcional com fecaloma (massa em fossa ilíaca esquerda). Antes da manutenção, é preciso desimpactar: polietilenoglicol oral em dose alta (1–1,5 g/kg/dia por 3–6 dias) ou enema retal. Depois vem a manutenção com PEG, dieta, água e treinamento de toalete.",
-    "commentary": "Radiografia e coprológico (A): o diagnóstico é clínico; não são necessários.\n\nLactulose e óleo mineral para desimpactar (B): são laxativos de manutenção, não de desimpactação.\n\nSó orientação (C): é parte da manutenção, mas não resolve o fecaloma.",
-    "reference": "NASPGHAN/ESPGHAN — Constipação funcional na criança (2014) / SBP",
-    "tags": [
-      "gastroenterologia pediátrica",
-      "constipação funcional",
-      "fecaloma",
-      "polietilenoglicol"
-    ],
-    "tip": "Fecaloma: primeiro desimpacta (PEG em dose alta ou enema), depois mantém."
-  },
-  {
-    "id": "sespe2026-47",
-    "topography": "5.2",
-    "topic": "Rotura prematura de membranas",
-    "module": "Ginecologia e Obstetrícia",
-    "text": "Qual dos testes abaixo NÃO pode ser utilizado no diagnóstico diferencial da rotura prematura das membranas?",
-    "options": [
-      "Fern test",
-      "Alfa-1 microglobulina placentária",
-      "Fibronectina fetal",
-      "Manobra de Turnier",
-      "Fator de crescimento placentário"
-    ],
-    "correctAnswer": 4,
-    "explanation": "O diagnóstico de rotura de membranas é clínico (saída de líquido pelo colo ao exame especular, eventualmente com manobra de Tarnier) e pode ser apoiado por testes: cristalização em samambaia (Fern test), PAMG-1 (alfa-1 microglobulina placentária, AmniSure) e fibronectina fetal no conteúdo vaginal. O PlGF (fator de crescimento placentário) é um marcador angiogênico usado no rastreio e diagnóstico de pré-eclâmpsia, não de rotura de membranas.",
-    "commentary": "Teste da samambaia (A): o líquido amniótico cristaliza em folhas de samambaia ao secar.\n\nPAMG-1 (B): proteína abundante no líquido amniótico; teste rápido de alta acurácia.\n\nFibronectina fetal (C): presente no líquido amniótico; tem alta sensibilidade (o negativo afasta a rotura), embora seja mais usada para predizer parto prematuro.\n\nManobra de Tarnier (D): pressão no fundo uterino ou elevação da apresentação durante o exame especular para ver a saída de líquido.",
-    "reference": "FEBRASGO — Rotura prematura das membranas ovulares / ACOG Practice Bulletin 217",
-    "tags": [
-      "obstetrícia",
-      "rotura prematura de membranas",
-      "diagnóstico",
-      "PlGF"
-    ],
-    "tip": "PlGF é marcador de pré-eclâmpsia, não de rotura de membranas."
-  },
-  {
-    "id": "hpp2026-59",
-    "topography": "11",
-    "topic": "Bronquiolite",
-    "module": "Pediatria",
-    "text": "Um lactente de 6 meses é levado ao pronto-socorro devido a um quadro de tosse persistente, sibilância e dificuldade respiratória que se iniciou há três dias. Os pais relatam que a criança teve febre baixa e secreção nasal antes do início dos sintomas respiratórios. Ao exame físico, nota-se taquipneia, uso de músculos acessórios da respiração e estertores e sibilos difusos à ausculta pulmonar. Qual é o diagnóstico mais provável para essa criança?",
-    "options": [
-      "Pneumonia Viral",
-      "Asma",
-      "Bronquiolite viral aguda",
-      "Laringite"
-    ],
-    "correctAnswer": 2,
-    "explanation": "Lactente de 6 meses (menor de 2 anos) com pródromo viral (febre baixa e coriza) seguido de tosse, sibilância, taquipneia, tiragem e estertores e sibilos difusos: bronquiolite viral aguda, primeiro episódio de sibilância, causada principalmente pelo vírus sincicial respiratório.\n\nO tratamento é de suporte (oxigênio se SpO₂ < 90–92%, hidratação, lavagem nasal); broncodilatadores e corticoides não estão indicados de rotina.",
-    "commentary": "Pneumonia viral (A): pode ter estertores, mas o padrão de sibilância difusa após coriza em lactente define bronquiolite.\n\nAsma (B): o diagnóstico exige episódios recorrentes de sibilância; um primeiro episódio viral em lactente de 6 meses é bronquiolite.\n\nLaringite (D): estridor inspiratório, tosse ladrante e rouquidão, sem sibilos difusos.",
-    "reference": "SBP — Diretrizes para o manejo da infecção causada pelo VSR / AAP 2014 — Bronchiolitis",
-    "tags": [
-      "bronquiolite viral aguda",
-      "vírus sincicial respiratório",
-      "sibilância"
-    ],
-    "tip": "Menor de 2 anos + coriza → primeira sibilância = bronquiolite. Tratamento é suporte."
-  },
-  {
-    "id": "famema2025-21",
-    "topography": "3.1",
-    "topic": "Constipação intestinal",
-    "module": "Clínica Médica",
-    "text": "Uma mulher de 60 anos com histórico de diabetes mellitus apresenta obstipação grave. Ao realizar manometria anorretal, foi identificado um padrão de dissinergia do assoalho pélvico. A melhor opção de tratamento a ser considerada é:",
-    "options": [
-      "início de metformina.",
-      "biofeedback.",
-      "cirurgia para ressecção intestinal.",
-      "suplementação de fibras."
-    ],
-    "correctAnswer": 1,
-    "explanation": "Constipação por dissinergia do assoalho pélvico (defecação dissinérgica) é um distúrbio funcional: ao fazer força para evacuar, o paciente contrai paradoxalmente, ou não relaxa, o esfíncter anal e o puborretal. A manometria anorretal confirma o diagnóstico.\n\nO tratamento de escolha é o biofeedback, um treinamento com fisioterapeuta que ensina a coordenar a prensa abdominal com o relaxamento do assoalho pélvico. É superior a laxantes e tem eficácia em torno de 70%.",
-    "commentary": "Metformina (A): não tem papel; o diabetes pode alterar a motilidade, mas o problema identificado é funcional do assoalho.\n\nRessecção intestinal (C): colectomia é exceção para inércia colônica grave refratária e não trata dissinergia, que persistiria.\n\nFibras (D): aumentam o volume fecal, mas não corrigem a falta de coordenação; podem até piorar o esforço.",
-    "tip": "Constipação + manometria com dissinergia do assoalho pélvico = biofeedback.",
-    "reference": "Rao SSC et al. ACG Clinical Guideline: Management of Benign Anorectal Disorders. Am J Gastroenterol, 2021.",
-    "tags": [
-      "constipação",
-      "dissinergia do assoalho pélvico",
-      "biofeedback"
-    ]
-  },
-  {
-    "id": "famema2026-71",
-    "topography": "15",
-    "topic": "Saúde do trabalhador",
-    "module": "Saúde Coletiva",
-    "text": "Uma explosão em um restaurante matou duas pessoas que trabalhavam na cozinha, feriu uma pessoa, que fazia uma entrega de alimento, e uma criança de 5 anos que passava na rua com sua mãe. Quais desses casos devem ser notificados no SINAN como acidentes de trabalho?",
-    "options": [
-      "Todos os casos devem ser notificados como acidentes de trabalho no SINAN.",
-      "Os casos devem ser notificados como acidentes de trabalho se a explosão for decorrente de negligência dos proprietários.",
-      "Todos, com exceção da criança, devem ser notificados como acidentes de trabalho no SINAN.",
-      "Com exceção da criança, devem ser notificados os casos em que houver vínculo empregatício formal."
-    ],
-    "correctAnswer": 2,
-    "explanation": "Os dois trabalhadores da cozinha (mortos) e o entregador (ferido durante uma entrega) sofreram acidentes no exercício do trabalho, e acidentes de trabalho graves ou fatais são de notificação compulsória no SINAN para qualquer trabalhador, com vínculo formal ou não (o entregador pode ser autônomo ou de aplicativo). A criança, que passava na rua com a mãe, não estava trabalhando: é vítima de acidente, mas não de acidente de trabalho.",
-    "commentary": "Todos, inclusive a criança (A): a criança não estava em atividade de trabalho.\n\nSó se houver negligência (B): a notificação independe de culpa; basta a relação com o trabalho.\n\nSó com vínculo formal (D): o SINAN notifica acidentes de trabalho de todos os trabalhadores, formais e informais.",
-    "tip": "Acidente de trabalho grave/fatal: notificação no SINAN para todo trabalhador, formal ou informal, independente de culpa.",
-    "reference": "Ministério da Saúde. Portaria de Consolidação nº 4/2017 – Lista Nacional de Notificação Compulsória. Ficha de notificação de acidente de trabalho – SINAN.",
-    "tags": [
-      "acidente de trabalho",
-      "SINAN",
-      "saúde do trabalhador"
-    ]
-  },
-  {
-    "id": "famerp2026-31",
+    "id": "tp2022-109",
     "topography": "5.2",
     "topic": "Infecções na gestação",
-    "module": "Ginecologia e Obstetrícia",
-    "text": "Primigesta, 18 anos, gestação de 24 semanas, em consulta na UBS devido lesões na região vulvar. Feito diagnóstico de herpes genital, sendo tratada com Aciclovir por via oral. A paciente deseja realizar parto por via vaginal.\n\nPara evitar a transmissão vertical, em qual fase da gestação deve ser realizada a terapia supressiva com aciclovir?",
+    "module": "Saúde Coletiva",
+    "text": "Gestante de 32 semanas com HIV positivo recém-descoberto. CV desconhecida. Sobre as recomendações do Ministério da Saúde para o parto:",
     "options": [
-      "Da 20ª semana até a 36ª semana.",
-      "Da 28ª semana até a 36ª semana.",
-      "Da 28ª semana até o momento do parto.",
-      "Da 36ª semana até o momento do parto."
+      "(A) Parto natural induzido na 34ª semana.",
+      "(B) Cesárea eletiva após a 38ª semana e AZT injetável 3h antes.",
+      "(C) Parto induzido apenas se ultrapassar a 40ª semana com AZT injetável.",
+      "(D) Cesárea eletiva após 34 semanas."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Gestante com HIV descoberto com 32 semanas e sem carga viral: a via de parto é decidida pela carga viral a partir de 34 semanas. Se nesse momento ela não é conhecida, ou passa de 1.000 cópias/mL, o Ministério da Saúde indica cesárea eletiva a partir de 38 semanas, antes do início do trabalho de parto e com bolsa íntegra, porque isso reduz a transmissão vertical.\n\nNessas gestantes, o AZT (zidovudina) intravenoso é iniciado pelo menos 3 horas antes da cesárea (ou no início do trabalho de parto) e mantido até o clampeamento do cordão. Ao mesmo tempo, ela deve começar já a terapia antirretroviral e colher a carga viral, que pode mudar o planejamento se vier baixa a tempo.",
+    "commentary": "Parto natural induzido com 34 semanas (A): indução prematura não tem indicação, e o parto vaginal só é opção com carga viral abaixo de 1.000 cópias/mL; o dolutegravir oral não substitui o AZT intravenoso no parto.\n\nIndução só após 40 semanas (C): com carga viral desconhecida, a via indicada é a cesárea eletiva, não a espera pelo trabalho de parto.\n\nCesárea eletiva após 34 semanas (D): antecipar a cesárea traria riscos de prematuridade; ela é programada a partir de 38 semanas.",
+    "tip": "HIV na gestação com carga viral desconhecida ou acima de 1.000 após 34 semanas: cesárea eletiva com 38 semanas + AZT IV 3 h antes.",
+    "reference": "Protocolo Transmissão Vertical HIV/Sífilis/Hepatites, 2022.",
+    "tags": [
+      "obstetrícia",
+      "infectologia"
+    ]
+  },
+  {
+    "id": "tp2022-18",
+    "topography": "1.1",
+    "topic": "Meningite",
+    "module": "Ciências Básicas",
+    "text": "Criança de 4 anos é atendida no pronto-socorro com história de um dia de febre alta e cefaleia intensa. Ao exame, nota-se rigidez de nuca. A amostra colhida do líquor apresenta conteúdo turvo e na bacterioscopia visualizam-se diplococos Gram-negativos. O provável patógeno é:",
+    "options": [
+      "(A) Streptococcus pneumoniae",
+      "(B) Staphylococcus aureus",
+      "(C) Neisseria meningitidis",
+      "(D) Haemophilus influenzae"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Febre alta, cefaleia intensa e rigidez de nuca com líquor turvo indicam meningite bacteriana. A bacterioscopia com diplococos Gram-negativos aponta para Neisseria meningitidis, o meningococo, que também pode causar meningococcemia com petéquias e choque.\n\nNa prática: iniciar ceftriaxona sem atraso, notificar imediatamente e fazer quimioprofilaxia dos contatos próximos (rifampicina é a opção mais usada).",
+    "commentary": "Streptococcus pneumoniae (A): também causa meningite, mas aparece como diplococo Gram-positivo (lanceolado).\n\nStaphylococcus aureus (B): é coco Gram-positivo em cachos e é causa rara de meningite fora de contexto de neurocirurgia, trauma ou derivação.\n\nHaemophilus influenzae (D): causa meningite em crianças pequenas (hoje rara com a vacina), mas é cocobacilo Gram-negativo, não diplococo.",
+    "tip": "Líquor com diplococo Gram-negativo = meningococo; Gram-positivo = pneumococo; cocobacilo Gram-negativo = Haemophilus.",
+    "reference": "JAWETZ, E. et al. Microbiologia médica. 21. ed. Rio de Janeiro: Guanabara Koogan, 2000.",
+    "tags": [
+      "microbiologia",
+      "pediatria",
+      "infectologia"
+    ]
+  },
+  {
+    "id": "enamed-2025-52",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
+    "module": "Pediatria",
+    "text": "Mãe de menina de 11 meses, em consulta de puericultura, relata que não há queixas específicas no momento e refere que a criança está começando a trocar passos de maneira independente. Apresenta marcos do desenvolvimento anteriores a 11 meses dentro da normalidade e bom ganho pôndero-estatural. Gestação e parto sem intercorrências.\n\nO reflexo primitivo usualmente presente nessa faixa etária é o",
+    "options": [
+      "(A) reflexo plantar.",
+      "(B) reflexo de Moro.",
+      "(C) reflexo de procura.",
+      "(D) reflexo tônico cervical."
+    ],
+    "correctAnswer": 0,
+    "explanation": "O reflexo plantar (Babinski fisiológico) é um reflexo primitivo que normalmente permanece presente em lactentes e crianças pequenas, podendo persistir de forma fisiológica até aproximadamente 12 a 24 meses de idade devido à incompleta mielinização do trato corticoespinal (via piramidal).",
+    "commentary": "Os demais reflexos primitivos desaparecem bem mais cedo no desenvolvimento do lactente normal: o reflexo de procura (C) some com 3 a 4 meses; o reflexo de Moro (B) desaparece entre 4 e 6 meses; e o reflexo tônico-cervical assimétrico (D) desaparece por volta dos 6 meses de idade.",
+    "reference": "Nelson Tratado de Pediatria / Sociedade Brasileira de Pediatria (SBP)",
+    "tags": [
+      "pediatria",
+      "puericultura",
+      "desenvolvimento infantil",
+      "reflexos primitivos"
+    ]
+  },
+  {
+    "id": "unifesp2025-14",
+    "module": "Cirurgia",
+    "text": "Mulher, 32 anos, vem ao ambulatório com tubo T devido estenose traqueal. Refere que está com esta órtese há 7 meses. Durante investigação complementar é realizada uma broncoscopia que evidencia estenose fixa, compreendendo 1º e 2º anéis traqueais sem processo inflamatório local.\n\nQual a conduta mais adequada?",
+    "options": [
+      "(A) Realizar a troca do tubo T.",
+      "(B) Programar traqueoplastia.",
+      "(C) Corticoterapia.",
+      "(D) Cânula metálica."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Estenose traqueal fixa, curta (1º e 2º anéis), sem atividade inflamatória e já tratada com órtese (tubo T) por 7 meses: lesão cicatricial madura.\n\nSem inflamação e com segmento curto, a paciente é candidata ao tratamento definitivo com ressecção do segmento estenótico e anastomose término-terminal (traqueoplastia), que tem altas taxas de cura. O tubo T é uma medida temporária enquanto a lesão amadurece ou quando o paciente não pode ser operado.",
+    "commentary": "Troca do tubo T (A): perpetua o tratamento paliativo em uma paciente candidata à correção definitiva.\n\nCorticoterapia (C): útil na fase inflamatória; não age sobre estenose fibrótica madura.\n\nCânula metálica (D): é uma traqueostomia definitiva, que não trata a estenose e compromete a fonação.",
+    "reference": "Grillo HC — Surgery of the Trachea and Bronchi / Diretrizes da SBCT",
+    "tags": [
+      "cirurgia torácica",
+      "estenose traqueal"
+    ]
+  },
+  {
+    "id": "hosbos2027-49",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
+    "module": "Ginecologia e Obstetrícia",
+    "text": "G.B.V., 18 anos, com queixa de amenorreia primária. Ao exame físico: estatura 1,75m, IMC 21 kg/m², mamas desenvolvidas (Tanner M4), pelos pubianos e axilares escassos (Tanner P1) e abaulamento sugestivo de hérnia inguinal bilateral. Paciente nega atividade sexual. Ultrassom pélvico revela: ausência de útero e ovários.\n\nDe acordo com o caso acima, assinale a alternativa que representa o diagnóstico mais provável.",
+    "options": [
+      "(A) Síndrome de Mayer-Rokitansky-Kuster-Hauser (Agenesia mulleriana).",
+      "(B) Disgenesia gonadal pura (Síndrome de Swyer).",
+      "(C) Síndrome da insensibilidade completa aos androgênios.",
+      "(D) Hiperplasia adrenal congênita forma não-clássica.",
+      "(E) Síndrome de Turner."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Amenorreia primária em fenótipo feminino alto, com mamas bem desenvolvidas, pelos pubianos e axilares ausentes ou escassos, hérnias inguinais bilaterais (testículos) e ausência de útero e ovários: síndrome de insensibilidade completa aos androgênios (cariótipo 46,XY).\n\nOs testículos produzem testosterona, que é aromatizada em estrogênio (por isso as mamas), mas os receptores androgênicos não funcionam (por isso não há pelos). O hormônio antimülleriano impede a formação de útero e trompas.",
+    "commentary": "MRKH (A): agenesia mülleriana em 46,XX, com ovários normais e pelos normais.\n\nDisgenesia gonadal pura (B): gônadas em fita sem estrogênio, logo sem desenvolvimento mamário, e com útero presente.\n\nHAC não clássica (D): causa hiperandrogenismo, com útero e ovários presentes.\n\nTurner (E): baixa estatura, sem mamas (falência ovariana) e com útero presente.",
+    "reference": "Speroff — Endocrinologia Ginecológica Clínica / Febrasgo — Amenorreia",
+    "tags": [
+      "ginecologia",
+      "amenorreia primária",
+      "insensibilidade androgênica",
+      "distúrbios da diferenciação sexual"
+    ]
+  },
+  {
+    "id": "hosbos2025-92",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
+    "module": "Saúde Coletiva",
+    "text": "O conjunto de ações que proporcionam o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar as medidas de prevenção e controle das doenças ou agravos, refere-se ao conceito de",
+    "options": [
+      "(A) Vigilância Epidemiológica.",
+      "(B) Promoção da Saúde.",
+      "(C) Educação em Saúde.",
+      "(D) Planejamento Sanitário.",
+      "(E) Atenção Primária à Saúde."
+    ],
+    "correctAnswer": 0,
+    "explanation": "A definição transcrita é a de vigilância epidemiológica pela Lei nº 8.080/1990 (art. 6º, § 2º): conjunto de ações que proporciona o conhecimento, a detecção ou a prevenção de qualquer mudança nos fatores determinantes e condicionantes da saúde individual ou coletiva, para recomendar e adotar medidas de prevenção e controle.",
+    "commentary": "Promoção da saúde (B): ações para melhorar as condições de vida e capacitar a comunidade.\n\nEducação em saúde (C): processo pedagógico de construção de conhecimentos.\n\nPlanejamento sanitário (D): processo de gestão para definir prioridades e ações.\n\nAtenção primária (E): nível de atenção, porta de entrada do sistema.",
+    "reference": "Lei nº 8.080/1990, art. 6º, § 2º",
+    "tags": [
+      "vigilância epidemiológica",
+      "lei 8.080",
+      "conceitos"
+    ]
+  },
+  {
+    "id": "hiae2025-25",
+    "topography": "3.3",
+    "topic": "Colelitíase",
+    "module": "Cirurgia",
+    "text": "Paciente do sexo feminino, 12 anos, com quadro de dor em cólica intermitente em hipocôndrio direito há 2 meses. Realizou ultrassom de abdome, que revelou vesícula biliar normodistendida, paredes com diâmetro normal, contendo múltiplos cálculos em seu interior. Dentre as condições listadas a seguir, aquela que mais provavelmente se relaciona com o diagnóstico de colelitíase nessa paciente é:",
+    "options": [
+      "(A) puberdade precoce.",
+      "(B) história familiar de colelitíase.",
+      "(C) hipercolesterolemia familiar.",
+      "(D) anemia falciforme."
     ],
     "correctAnswer": 3,
-    "explanation": "Primeiro episódio de herpes genital na gestação. Para reduzir a recorrência no termo, a excreção viral assintomática e a necessidade de cesárea, recomenda-se terapia supressiva com aciclovir (400 mg 3x/dia) ou valaciclovir a partir de 36 semanas até o parto. No trabalho de parto, se houver lesões ativas ou pródromos, a cesárea está indicada.",
-    "commentary": "Da 20ª à 36ª semana (A), da 28ª à 36ª (B) e da 28ª até o parto (C): a supressão é feita a partir de 36 semanas, período que importa para a transmissão no parto; começar antes não traz benefício comprovado.",
-    "tip": "Herpes genital na gestação: aciclovir supressivo de 36 semanas até o parto; lesão ativa no parto = cesárea.",
-    "reference": "Ministério da Saúde. PCDT para Atenção Integral às Pessoas com Infecções Sexualmente Transmissíveis, 2022. ACOG Practice Bulletin nº 220 — Management of genital herpes in pregnancy, 2020.",
+    "explanation": "Colelitíase em criança deve levantar suspeita de doença hemolítica crônica (cálculos de bilirrubinato de cálcio, pigmentares). A anemia falciforme é a principal causa no Brasil; esferocitose e talassemias também.",
+    "commentary": "Puberdade precoce (A) e hipercolesterolemia familiar (C): não se associam de forma importante a cálculos na infância.\n\nHistória familiar (B): pesa pouco na criança.",
+    "reference": "SBP — Colelitíase na infância / Sabiston Tratado de Cirurgia",
     "tags": [
-      "herpes genital",
-      "aciclovir",
-      "terapia supressiva",
-      "transmissão vertical"
+      "cirurgia pediátrica",
+      "colelitíase",
+      "anemia falciforme",
+      "doença hemolítica"
+    ],
+    "tip": "Cálculo biliar em criança: pense em hemólise (falciforme, esferocitose)."
+  },
+  {
+    "id": "iog2026-47",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
+    "module": "Saúde Coletiva",
+    "text": "Qual instrumento metodológico é utilizado em vigilância epidemiológica para definir a existência ou não de uma epidemia?",
+    "options": [
+      "Comparação da prevalência com municípios vizinhos.",
+      "Comparação da incidência com municípios vizinhos.",
+      "Busca ativa de casos utilizando visitas domiciliares.",
+      "Construção de um diagrama de controle."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Para saber se há epidemia, compara-se a incidência atual com a incidência esperada para o mesmo local e período, com base na série histórica. O instrumento é o diagrama de controle: calcula-se a média histórica (por mês ou semana) e um limite superior (média + 1,96 desvio-padrão, por exemplo); incidências acima desse limite caracterizam epidemia.",
+    "commentary": "Comparar prevalência com municípios vizinhos (A): epidemia se avalia por casos novos (incidência), no próprio local, contra seu histórico.\n\nComparar incidência com vizinhos (B): realidades diferentes; a referência é a série histórica do próprio local.\n\nBusca ativa (C): é estratégia de investigação de casos, não método para definir epidemia.",
+    "reference": "Ministério da Saúde — Guia de Vigilância em Saúde / Rouquayrol — Epidemiologia & Saúde",
+    "tags": [
+      "vigilância epidemiológica",
+      "diagrama de controle",
+      "epidemia",
+      "incidência"
+    ],
+    "tip": "Epidemia: incidência acima do limite superior do diagrama de controle."
+  },
+  {
+    "id": "hpp2026-32",
+    "topography": "16",
+    "topic": "Abdome agudo",
+    "module": "Cirurgia",
+    "text": "Menino com 2 anos de idade iniciou há 4 horas com episódios intermitentes de choro intenso, vômitos e evacuação com muco e sangue. No exame físico apresenta abdome distendido, doloroso à palpação e massa palpável em abdome à direita. O diagnóstico mais provável é:",
+    "options": [
+      "Doença de Hirschsprung.",
+      "Diverticulite de Meckel.",
+      "Apendicite aguda.",
+      "Intussuscepção intestinal."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lactente de 2 anos com crises de choro intenso e intermitente (cólica), vômitos, fezes com muco e sangue (\"geleia de framboesa\") e massa palpável em abdome direito (\"em salsicha\"): intussuscepção intestinal, geralmente ileocólica.\n\nO ultrassom mostra o sinal do alvo; sem sinais de peritonite, o tratamento é a redução hidrostática ou pneumática guiada por imagem.",
+    "commentary": "Doença de Hirschsprung (A): constipação crônica desde o período neonatal (atraso na eliminação de mecônio), distensão; não cursa com crises de cólica e fezes em geleia.\n\nDiverticulite de Meckel (B): pode simular apendicite; o divertículo sangra de forma indolor (por mucosa gástrica ectópica), sem massa palpável.\n\nApendicite (C): dor contínua migratória para fossa ilíaca direita, febre; fezes com sangue e massa em salsicha não são típicas.",
+    "reference": "Nelson Textbook of Pediatrics — Intussuscepção / SBP",
+    "tags": [
+      "intussuscepção intestinal",
+      "abdome agudo pediátrico",
+      "fezes em geleia de framboesa"
+    ],
+    "tip": "Cólica + geleia de framboesa + massa em salsicha = intussuscepção."
+  },
+  {
+    "id": "famema2025-7",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
+    "module": "Clínica Médica",
+    "text": "Paciente de 64 anos, hipertenso controlado há vários anos, fez uso recente de anti-inflamatório para um quadro de dor lombar e está apresentando há 7 dias declínio na taxa de filtração glomerular. É considerado critério KDIGO:",
+    "options": [
+      "elevação absoluta na creatinina ≥ 0,3 mg/dL dentro de 48 horas.",
+      "redução do débito urinário < 0,3 mL/kg/hora por um período maior que 6 horas.",
+      "aumento relativo ≥ 1,0 vez a creatinina basal sabida na última semana.",
+      "aumento relativo ≥ 1,0 vez a creatinina basal presumida na última semana."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pelo KDIGO, lesão renal aguda é definida por qualquer um dos critérios: aumento da creatinina ≥ 0,3 mg/dL em 48 horas; aumento ≥ 1,5 vez a basal conhecida ou presumida nos últimos 7 dias; ou débito urinário < 0,5 mL/kg/h por 6 horas.\n\nO caso (AINE em idoso hipertenso, provavelmente usando IECA/BRA) é típico de LRA pré-renal hemodinâmica, e a alternativa A traz o critério absoluto exatamente como o KDIGO define.",
+    "commentary": "Débito urinário < 0,3 mL/kg/h por > 6 h (B): o corte do KDIGO é < 0,5 mL/kg/h por 6 h; < 0,3 mL/kg/h por 24 h já é estágio 3.\n\nAumento ≥ 1,0 vez a basal sabida (C) e presumida (D): o critério relativo é aumento de 1,5 vez (50%) a basal; 1,0 vez significa creatinina igual à basal.",
+    "tip": "KDIGO: +0,3 mg/dL em 48 h, ou 1,5× a basal em 7 dias, ou diurese < 0,5 mL/kg/h por 6 h.",
+    "reference": "KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl, 2012.",
+    "tags": [
+      "lesão renal aguda",
+      "KDIGO",
+      "AINE"
+    ]
+  },
+  {
+    "id": "famema2026-55",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
+    "module": "Ginecologia e Obstetrícia",
+    "text": "Um fator de risco para incontinência urinária e prolapso de órgãos pélvicos é",
+    "options": [
+      "a síndrome de Marfan.",
+      "o índice de massa corpórea (IMC) abaixo de 15.",
+      "o parto cesáreo.",
+      "a cor preta."
+    ],
+    "correctAnswer": 0,
+    "explanation": "A síndrome de Marfan é uma doença do tecido conjuntivo (alteração da fibrilina) que deixa fáscias e ligamentos do assoalho pélvico mais frágeis; por isso aumenta o risco de prolapso de órgãos pélvicos e de incontinência urinária, como outras colagenopatias (Ehlers-Danlos). Os demais fatores de risco principais são parto vaginal (sobretudo múltiplo, com fórceps ou fetos grandes), idade, menopausa, obesidade e aumento crônico da pressão abdominal.",
+    "commentary": "IMC abaixo de 15 (B): o fator de risco é o excesso de peso (obesidade), que aumenta a pressão abdominal.\n\nParto cesáreo (C): a cesárea tem menor risco de lesão do assoalho que o parto vaginal; o fator de risco é o parto vaginal.\n\nCor preta (D): mulheres negras têm menor prevalência de prolapso; mulheres brancas e hispânicas têm maior risco.",
+    "tip": "Prolapso e incontinência: parto vaginal, idade, menopausa, obesidade, tosse/constipação crônicas e colagenopatias (Marfan, Ehlers-Danlos).",
+    "reference": "FEBRASGO. Prolapso genital – Protocolo, 2021. Jelovsek JE et al. Pelvic organ prolapse. Lancet, 2007.",
+    "tags": [
+      "prolapso genital",
+      "incontinência urinária",
+      "síndrome de Marfan"
+    ]
+  },
+  {
+    "id": "famerp2026-22",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
+    "module": "Ginecologia e Obstetrícia",
+    "text": "Paciente de 30 anos, G2 P2 (2 partos vaginais), procura Unidade Básica de Saúde por queixa de dor abdominal em baixo ventre há um mês e foi colhido seu primeiro exame de citologia cervical convencional. O resultado da citologia oncótica revelou uma lesão intra-epitelial de alto grau de colo de útero (NIC 3).\n\nO próximo passo para o diagnóstico é:",
+    "options": [
+      "Colher PCR para HPV com genotipagem",
+      "Encaminhar para colposcopia e provável biopsia",
+      "Conização de colo de útero por cirurgia de alta frequência (CAF)",
+      "Aguardar 6 meses e realizar nova coleta de citologia oncótica"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Citologia com lesão intraepitelial de alto grau (HSIL) — a citologia não dá \"NIC 3\", que é diagnóstico histológico, mas o enunciado indica lesão de alto grau. Pelas Diretrizes Brasileiras, toda mulher com HSIL na citologia deve ser encaminhada à colposcopia; se a colposcopia for satisfatória com achados maiores e JEC visível, pode-se fazer biópsia ou, em mulheres ≥ 25 anos, até \"ver e tratar\" (EZT).",
+    "commentary": "Teste de HPV com genotipagem (A): não muda a conduta na HSIL; a colposcopia é obrigatória.\n\nConização direta (C): o tratamento é decidido após a colposcopia (\"ver e tratar\" exige achados colposcópicos compatíveis).\n\nRepetir citologia em 6 meses (D): é a conduta para LSIL, não para lesão de alto grau.",
+    "tip": "HSIL na citologia = colposcopia sempre.",
+    "reference": "INCA. Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero, 2ª ed., 2016.",
+    "tags": [
+      "HSIL",
+      "colposcopia",
+      "rastreamento de câncer do colo",
+      "NIC 3"
     ]
   },
   {
@@ -1512,228 +1513,242 @@ export const SAMPLE_QUESTIONS: Question[] = [
     "tip": "IgG + IgM no 1º trimestre: avidez de IgG e espiramicina enquanto espera."
   },
   {
-    "id": "amrigs2025-74",
-    "module": "Pediatria",
-    "text": "Escolar, 6 anos, há 2 dias com dor abdominal difusa, há 1 dia com náuseas e vômitos e há 12h com febre e piora da dor, associadas à diarreia aguda, sem restos patológicos. Após ultrassonografia (US) abdominal, é encaminhado para apendicectomia de urgência. No transoperatório, evidencia-se secreção purulenta em cavidade abdominal. Considerando a situação clínica apresentada, é correto afirmar que:",
+    "id": "amrigs2025-85",
+    "module": "Clínica Médica",
+    "text": "Vilmar, 62 anos, com hipertensão arterial sistêmica, diabético e com história de depressão, vem à consulta na Unidade de Saúde queixando-se de edema em ambos os tornozelos. Qual das medicações de uso contínuo utilizada pelo paciente é a causa mais provável do edema perimaleolar?",
     "options": [
-      "A clínica é mais sugestiva de diarreia viral com adenite mesentérica.",
-      "A US abdominal é o exame de escolha para diagnosticar apendicite.",
-      "Trata-se de um caso de apendicite aguda complicada.",
-      "O início dos sintomas com dor abdominal é uma manifestação infrequente na apendicite."
+      "Losartana.",
+      "Fluoxetina.",
+      "Anlodipino.",
+      "Metformina."
     ],
     "correctAnswer": 2,
-    "explanation": "Dor abdominal seguida de náuseas e vômitos e, depois, febre, com evolução de 2 dias e secreção purulenta na cavidade, caracteriza apendicite aguda complicada (perfurada, com peritonite). Em crianças, o diagnóstico costuma ser mais tardio, e a perfuração, mais frequente.",
-    "commentary": "Diarreia viral com adenite mesentérica (A): o achado de pus na cirurgia confirma processo bacteriano complicado.\n\nUltrassom como exame de escolha (B): o diagnóstico é essencialmente clínico; o ultrassom é o exame de imagem preferido em crianças quando há dúvida, mas não é o \"exame de escolha para diagnosticar\" em todos os casos — e ele não confirma a complicação.\n\nDor como manifestação infrequente (D): a dor abdominal é o primeiro sintoma da apendicite na grande maioria dos casos.",
-    "reference": "SBP — Abdome agudo na criança / WSES Jerusalem guidelines (2020)",
+    "explanation": "Edema maleolar bilateral é o efeito adverso mais característico dos bloqueadores dos canais de cálcio di-hidropiridínicos, como o anlodipino. Ocorre por vasodilatação arteriolar pré-capilar, que aumenta a pressão hidrostática capilar — por isso não melhora com diurético. Reduzir a dose, trocar o fármaco ou associar IECA/BRA (que dilata o lado venoso) ajuda.",
+    "commentary": "Losartana (A): BRA não causa edema; pelo contrário, reduz o edema do anlodipino.\n\nFluoxetina (B): não tem edema periférico como efeito típico.\n\nMetformina (D): não causa edema (diferente da pioglitazona).",
+    "reference": "Diretrizes Brasileiras de Hipertensão Arterial — SBC 2020",
     "tags": [
-      "apendicite aguda",
-      "apendicite complicada",
-      "abdome agudo",
-      "pediatria"
+      "anlodipino",
+      "bloqueadores dos canais de cálcio",
+      "edema maleolar",
+      "efeitos adversos"
     ],
-    "tip": "Na apendicite, a dor vem antes dos vômitos e da febre."
+    "tip": "Edema de tornozelo em hipertenso: pense em anlodipino."
   },
   {
-    "id": "cerman2025-18",
-    "topography": "10",
-    "topic": "Tuberculose",
-    "module": "Clínica Médica",
-    "text": "Em um paciente com tuberculose pulmonar e hepatotoxicidade ao esquema básico sem hepatopatia prévia, a reintrodução dos fármacos após a normalização da função hepática deve ser iniciada com a seguinte associação:",
+    "id": "cerman2025-48",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
+    "module": "Ginecologia e Obstetrícia",
+    "text": "Assinale a alternativa que corresponde a complicação mais frequente das gestações dicoriônicas:",
     "options": [
-      "(A) Rifampicina e etambutol.",
-      "(B) Rifampicina e isoniazida.",
-      "(C) Rifampicina e pirazinamida.",
-      "(D) Isoniazida e pirazinamida."
+      "(A) Sequência anemia-policitemia",
+      "(B) Síndrome da transfusão feto-fetal",
+      "(C) Restrição de crescimento fetal seletiva",
+      "(D) Sequência de perfusão arterial reversa"
     ],
-    "correctAnswer": 0,
-    "explanation": "Na hepatotoxicidade pelo esquema básico (RHZE), suspendem-se os fármacos até as transaminases caírem abaixo de 2 vezes o limite superior e os sintomas melhorarem. A reintrodução é sequencial: começa com rifampicina + etambutol, depois isoniazida e, por último, pirazinamida (a mais hepatotóxica), com controle das enzimas a cada etapa.",
-    "commentary": "Rifampicina e isoniazida (B): a isoniazida entra depois, para identificar o fármaco responsável.\n\nRifampicina e pirazinamida (C): a pirazinamida é a última a ser reintroduzida.\n\nIsoniazida e pirazinamida (D): são duas das drogas mais hepatotóxicas; não se reintroduzem juntas.",
-    "reference": "Ministério da Saúde — Manual de Recomendações para o Controle da Tuberculose no Brasil, 2ª ed. (2019)",
+    "correctAnswer": 2,
+    "explanation": "Nas gestações dicoriônicas, cada feto tem sua placenta e não há anastomoses vasculares. As complicações são as de qualquer gemelar: prematuridade, pré-eclâmpsia e restrição de crescimento seletiva (discordância de crescimento), esta a mais citada entre as opções.",
+    "commentary": "Sequência anemia-policitemia (A): exclusiva das monocoriônicas (anastomoses pequenas).\n\nTransfusão feto-fetal (B): exclusiva das monocoriônicas diamnióticas.\n\nPerfusão arterial reversa (D): gemelar acárdico, só em monocoriônicas.",
+    "reference": "ISUOG Practice Guidelines: role of ultrasound in twin pregnancy (2016/2025)",
     "tags": [
-      "tuberculose",
-      "hepatotoxicidade",
-      "esquema básico",
-      "reintrodução"
+      "gestação gemelar",
+      "dicoriônica",
+      "restrição de crescimento seletiva"
     ]
   },
   {
-    "id": "cerman2026-41",
-    "topography": "5.1",
-    "topic": "Contracepção",
+    "id": "cerman2026-58",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
-    "text": "De acordo com os critérios de elegibilidade da OMS (2015), o uso de métodos contraceptivos injetáveis mensais NÃO deve ser indicado em mulheres que fazem uso de:",
+    "text": "De acordo com o Manual de Gestação de Alto Risco do Ministério da Saúde, qual das condições a seguir é considerada fator de alto risco para hemorragia pós-parto imediata?",
     "options": [
-      "(A) rifampicina.",
-      "(B) lamotrigina.",
-      "(C) cetoconazol.",
-      "(D) zidovudina."
+      "(A) Cesariana prévia.",
+      "(B) Corioamnionite.",
+      "(C) Placenta prévia.",
+      "(D) Macrossomia fetal."
     ],
-    "correctAnswer": 0,
-    "explanation": "A rifampicina é um potente indutor enzimático hepático e acelera o metabolismo dos estrogênios e progestagênios, reduzindo a eficácia de métodos hormonais combinados. Pelos critérios da OMS (2015), seu uso classifica o injetável mensal (combinado) como categoria 3 — o método não deve ser indicado. Prefere-se DIU de cobre, DIU hormonal ou acetato de medroxiprogesterona trimestral.",
-    "commentary": "Lamotrigina (B): os combinados reduzem o nível da lamotrigina, mas o anticonvulsivante não reduz a eficácia do contraceptivo; para o injetável mensal é categoria 2/3 conforme a fonte, menos restritivo que a rifampicina.\n\nCetoconazol (C): antifúngicos não reduzem a eficácia dos contraceptivos (categoria 1).\n\nZidovudina (D): os ITRN não interagem de forma relevante (categoria 1).",
-    "reference": "OMS — Critérios Médicos de Elegibilidade para Uso de Métodos Anticoncepcionais, 5ª ed. (2015)",
+    "correctAnswer": 2,
+    "explanation": "Na estratificação de risco para hemorragia pós-parto do MS/OPAS, placenta prévia ou acretismo é fator de alto risco (junto com sangramento ativo à admissão, hematócrito < 30%, plaquetas < 100.000, coagulopatia e dois ou mais fatores de médio risco).",
+    "commentary": "Cesárea prévia (A): é fator de médio risco (ou baixo, conforme número).\n\nCorioamnionite (B): é fator de médio risco.\n\nMacrossomia (D): é fator de médio risco.",
+    "reference": "OPAS/Ministério da Saúde — Recomendações assistenciais para prevenção, diagnóstico e tratamento da hemorragia obstétrica (2018)",
     "tags": [
-      "contracepção",
-      "critérios de elegibilidade da OMS",
-      "rifampicina",
-      "interação medicamentosa"
+      "hemorragia pós-parto",
+      "estratificação de risco",
+      "placenta prévia"
     ]
   },
   {
-    "id": "enare2025-55",
-    "module": "Clínica Médica",
-    "text": "Um jovem de 18 anos foi atendido em uma unidade básica de saúde com um quadro de segundo episódio de uretrite gonocócica em 3 meses.\n\nApós aconselhamento pela equipe, o tratamento instituído foi:",
-    "options": [
-      "doxiciclina 100 mg, 1 comprimido via oral, 12/12h por 30 dias",
-      "ceftriaxona 1g, intramuscular, dose única",
-      "ceftriaxona 500 mg, intramuscular, dose única + azitromicina 500 mg, 4 comprimidos via oral, dose única",
-      "ciprofloxacino 500 mg, via oral, 12/12h por 7 dias",
-      "azitromicina 500 mg, via oral, por 10 dias"
-    ],
-    "correctAnswer": 2,
-    "explanation": "O tratamento da uretrite gonocócica pelo PCDT-IST do Ministério da Saúde é ceftriaxona 500 mg IM em dose única associada a azitromicina via oral em dose única (para cobrir clamídia coinfectante e reduzir a seleção de resistência do gonococo). O gabarito oficial é a alternativa C, que traz a ceftriaxona correta associada à azitromicina.\n\nNote que o PCDT usa azitromicina 1 g (2 comprimidos de 500 mg); a dose de 2 g citada na alternativa corresponde a esquemas alternativos. Mesmo assim, é a única opção que contempla a terapia dupla recomendada. Em episódio recorrente, investigar reinfecção (tratar parcerias), adesão e, se possível, colher cultura com antibiograma.",
-    "commentary": "Doxiciclina por 30 dias (A): doxiciclina trata clamídia (7 dias), não gonorreia, e a duração é excessiva.\n\nCeftriaxona 1 g isolada (B): a recomendação brasileira é a terapia dupla, cobrindo clamídia.\n\nCiprofloxacino (D): não é mais recomendado pela alta resistência do gonococo às quinolonas no Brasil.\n\nAzitromicina por 10 dias (E): esquema inexistente; azitromicina isolada favorece resistência.\n\nGabarito oficial do ENARE 2025.",
-    "reference": "Ministério da Saúde – PCDT para Atenção Integral às Pessoas com IST (2022)",
-    "tags": [
-      "gonorreia",
-      "uretrite",
-      "infecções sexualmente transmissíveis",
-      "ceftriaxona",
-      "azitromicina"
-    ],
-    "alert": "O PCDT-IST recomenda azitromicina 1 g (2 comprimidos de 500 mg); a alternativa oficial traz 2 g (4 comprimidos). Ainda assim, é a única que contempla a terapia dupla com ceftriaxona 500 mg.",
-    "tip": "Uretrite gonocócica: ceftriaxona 500 mg IM + azitromicina VO, dose única, e tratar parcerias."
-  },
-  {
-    "id": "fubog2025-49",
-    "module": "Cirurgia",
-    "text": "Sobre o esôfago de Barrett, é CORRETO afirmar que:",
-    "options": [
-      "Ocorre devido à infecção por Helicobacter pylori no esôfago",
-      "É uma condição benigna sem risco de malignidade",
-      "É caracterizado pela presença de epitélio colunar especializado no esôfago",
-      "É mais comum em mulheres jovens"
-    ],
-    "correctAnswer": 2,
-    "explanation": "O esôfago de Barrett é a substituição do epitélio escamoso do esôfago distal por epitélio colunar com metaplasia intestinal especializada (células caliciformes), consequência do refluxo gastroesofágico crônico. É lesão pré-maligna do adenocarcinoma de esôfago e é mais comum em homens brancos acima de 50 anos, obesos e tabagistas.",
-    "commentary": "Infecção pelo H. pylori (A): a causa é o refluxo crônico; o H. pylori não está implicado (pode até ter associação inversa).\n\nSem risco de malignidade (B): é precursor do adenocarcinoma (risco de cerca de 0,1–0,3% ao ano sem displasia).\n\nMais comum em mulheres jovens (D): predomina em homens de meia-idade e idosos.",
-    "reference": "ACG Clinical Guideline: Diagnosis and Management of Barrett's Esophagus (2022)",
-    "tags": [
-      "esôfago de Barrett",
-      "doença do refluxo gastroesofágico",
-      "metaplasia intestinal",
-      "adenocarcinoma de esôfago"
-    ],
-    "tip": "Barrett: metaplasia intestinal no esôfago distal → risco de adenocarcinoma."
-  },
-  {
-    "id": "viv2026-14",
-    "module": "Clínica Médica",
-    "text": "Paciente com insuficiência renal crônica em hemodiálise apresenta parada cardiorrespiratória. O monitor mostra ritmo de assistolia. A gasometria revela potássio de 8,5 mEq/L. Além das manobras de reanimação cardiopulmonar, a medida medicamentosa prioritária para estabilização de membrana é:",
-    "options": [
-      "Gluconato de cálcio intravenoso",
-      "Bicarbonato de sódio",
-      "Insulina regular com glicose",
-      "Poliestireno sulfonato de cálcio (Sorcal)"
-    ],
-    "correctAnswer": 0,
-    "explanation": "Parada cardiorrespiratória em paciente dialítico com potássio de 8,5 mEq/L: a hipercalemia é causa reversível (um dos “Hs”). Além da RCP, administra-se gluconato de cálcio (ou cloreto de cálcio) IV para estabilizar a membrana do miocárdio, seguido de medidas que deslocam o potássio para as células (insulina com glicose, bicarbonato na acidose) e de sua remoção (diálise).",
-    "commentary": "Bicarbonato de sódio (B): ajuda a deslocar potássio, especialmente com acidose, mas não estabiliza a membrana.\n\nInsulina com glicose (C): desloca o potássio para dentro das células, em 15–30 minutos; não estabiliza a membrana.\n\nPoliestireno sulfonato de cálcio (D): remove potássio lentamente, em horas; não tem papel na parada.",
-    "reference": "American Heart Association – ACLS (2020); UK Kidney Association – Hyperkalaemia guideline",
-    "tags": [
-      "hipercalemia",
-      "parada cardiorrespiratória",
-      "gluconato de cálcio",
-      "nefrologia"
-    ],
-    "tip": "Hipercalemia: cálcio estabiliza; insulina, β2 e bicarbonato deslocam; resina e diálise removem."
-  },
-  {
-    "id": "viv2026-74",
-    "module": "Ginecologia e Obstetrícia",
-    "text": "Paciente, sexo feminino, 22 anos, refere dor pélvica crônica, dispareunia de profundidade e dismenorreia progressiva. Ao exame, nota-se nodularidade no ligamento uterossacro e útero com mobilidade reduzida. A principal hipótese diagnóstica é:",
-    "options": [
-      "Doença Inflamatória Pélvica crônica",
-      "Endometriose",
-      "Síndrome dos Ovários Policísticos",
-      "Leiomiomatose uterina"
-    ],
-    "correctAnswer": 1,
-    "explanation": "Mulher jovem com dor pélvica crônica, dispareunia de profundidade, dismenorreia progressiva, nodularidade em ligamento uterossacro e útero com mobilidade reduzida: endometriose (provavelmente profunda). A investigação é com ultrassom transvaginal com preparo intestinal ou ressonância, e o tratamento inicial pode ser clínico (progestagênios, contraceptivos).",
-    "commentary": "DIP crônica (A): história de infecção, corrimento e febre; não costuma causar dismenorreia progressiva e nódulos uterossacros.\n\nSOP (C): irregularidade menstrual e hiperandrogenismo, sem dor pélvica.\n\nLeiomiomatose (D): útero aumentado e irregular com sangramento aumentado; não explica nódulos em uterossacros.",
-    "reference": "ESHRE Guideline: Endometriosis (2022); Febrasgo – Endometriose",
-    "tags": [
-      "endometriose",
-      "dor pélvica crônica",
-      "dispareunia",
-      "ginecologia"
-    ],
-    "tip": "Dismenorreia progressiva + dispareunia profunda + nódulo uterossacro = endometriose."
-  },
-  {
-    "id": "fmj2026-85",
+    "id": "enare2025-85",
     "module": "Saúde Coletiva",
-    "text": "Uma mulher de 77 anos de idade, acometida por diabetes mellitus tipo 2 há 8 anos, buscou atendimento na unidade básica de saúde (UBS) por demanda espontânea referindo tosse há 2 meses e perda ponderal não intencional de 7 kg.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada para a situação.",
+    "text": "Milton teve o diagnóstico de monkeypox confirmado por meio de PCR positivo. Ele se enquadra no grupo de indivíduos com alto risco de desenvolver formas graves.\n\nSeu monitoramento deve acontecer:",
     "options": [
-      "avaliação médica imediata para a solicitação de radiografia de tórax e prescrição de três dias de azitromicina 500 mg",
-      "referenciar para a especialidade pneumologia",
-      "agendamento de consulta médica na UBS para investigação da perda de peso não intencional",
-      "avaliação médica imediata para solicitação de broncoscopia e exame de escarro tipo baciloscopia",
-      "avaliação médica imediata para solicitação de exame de escarro tipo teste rápido molecular – PCR"
+      "a cada 2 dias",
+      "a cada 3 dias",
+      "a cada 7 dias",
+      "a cada 15 dias",
+      "diariamente"
     ],
     "correctAnswer": 4,
-    "explanation": "Tosse por mais de 3 semanas com emagrecimento em pessoa com diabetes (grupo com maior risco de tuberculose): sintomática respiratória com forte suspeita de TB. A conduta é avaliação imediata e coleta de escarro para teste rápido molecular (TRM-TB, GeneXpert), exame de escolha para o diagnóstico na rede pública, que também detecta resistência à rifampicina; associam-se cultura e radiografia de tórax.",
-    "commentary": "Radiografia e azitromicina (A): antibiótico empírico mascararia o quadro e não trata TB.\n\nEncaminhar ao pneumologista (B): o diagnóstico de TB é feito na atenção primária.\n\nAgendar consulta futura (C): sintomático respiratório deve ser avaliado de imediato, pelo risco de transmissão.\n\nBroncoscopia e baciloscopia (D): a broncoscopia não é exame inicial; o TRM é preferível à baciloscopia onde disponível.",
-    "reference": "Ministério da Saúde – Manual de Recomendações para o Controle da Tuberculose no Brasil, 2ª ed. atualizada (2024)",
+    "explanation": "Pelas orientações do Ministério da Saúde para mpox, os casos confirmados em isolamento devem ser monitorados até a resolução das lesões. Pacientes com fatores de risco para formas graves (imunossuprimidos, PVHIV com CD4 baixo, gestantes, crianças) devem ter monitoramento diário, pela possibilidade de evolução rápida, complicações e necessidade de antiviral ou internação. Nos demais, o monitoramento pode ser a cada 48 horas.",
+    "commentary": "A cada 2 dias (A): é a periodicidade para casos sem risco de gravidade.\n\nA cada 3 (B), 7 (C) e 15 dias (D): intervalos longos demais para quem tem risco de evolução grave.\n\nGabarito oficial do ENARE 2025.",
+    "reference": "Ministério da Saúde – Nota técnica e Plano de Contingência para Mpox; Guia de Vigilância em Saúde",
     "tags": [
-      "tuberculose",
-      "teste rápido molecular",
-      "diabetes mellitus",
-      "atenção primária à saúde"
+      "mpox",
+      "monkeypox",
+      "vigilância epidemiológica",
+      "monitoramento de casos"
     ],
-    "tip": "Tosse ≥ 3 semanas: escarro para TRM-TB no mesmo dia."
+    "tip": "Mpox com risco de gravidade: monitoramento diário."
   },
   {
-    "id": "hecihifa2026-11",
-    "module": "Clínica Médica",
-    "text": "Uma mulher de 45 anos de idade procura atendimento por palpitações, intolerância ao calor e perda de 5 kg nos últimos 2 meses, apesar de apetite aumentado. Ao exame físico: frequência cardíaca de 116 bpm, tremor fino de extremidades, bócio difuso e exoftalmia discreta. Os exames laboratoriais mostram TSH suprimido e T4 livre elevado.\n\nNesse caso, o diagnóstico MAIS provável é de:",
+    "id": "fubog2025-69",
+    "module": "Ginecologia e Obstetrícia",
+    "text": "A abordagem cirúrgica recomendada para casos de Sangramento Uterino Anormal (SUA)\n\ncausado por miomas submucosos é:",
     "options": [
-      "(A) Tireoidite de Hashimoto em fase inicial.",
-      "(B) Doença de Graves.",
-      "(C) Adenoma tóxico solitário.",
-      "(D) Carcinoma papilífero da tireoide."
+      "Miomectomia histeroscópica",
+      "Miomectomia laparotômica",
+      "Histerectomia",
+      "Embolização da artéria uterina"
     ],
-    "correctAnswer": 1,
-    "explanation": "Hipertireoidismo primário (TSH suprimido, T4 livre elevado) com bócio difuso e oftalmopatia (exoftalmia) é a apresentação clássica da doença de Graves, causada por anticorpos estimuladores do receptor de TSH (TRAb). A oftalmopatia — assim como o mixedema pré-tibial — é específica de Graves entre as causas de tireotoxicose.",
-    "commentary": "Hashimoto em fase inicial (A): pode haver tireotoxicose transitória (hashitoxicose), mas sem exoftalmia; o curso típico é de hipotireoidismo.\n\nAdenoma tóxico (C): produz nódulo único palpável, não bócio difuso, e não causa oftalmopatia.\n\nCarcinoma papilífero (D): apresenta-se como nódulo, quase sempre com função tireoidiana normal.",
-    "reference": "Consenso Brasileiro para o Diagnóstico e Tratamento do Hipertireoidismo (SBEM, 2013); Diretriz da ATA para hipertireoidismo (2016)",
+    "correctAnswer": 0,
+    "explanation": "Miomas submucosos (FIGO 0, 1 e muitos do tipo 2) que causam sangramento uterino anormal são tratados preferencialmente por miomectomia histeroscópica: é minimamente invasiva, preserva o útero e a fertilidade e resolve o sangramento.",
+    "commentary": "Miomectomia laparotômica (B): indicada para miomas intramurais ou subserosos grandes, não submucosos.\n\nHisterectomia (C): tratamento definitivo para quem não deseja preservar o útero ou tem miomatose extensa, não a primeira escolha para mioma submucoso.\n\nEmbolização (D): alternativa para miomatose em quem quer evitar cirurgia; pouco indicada para submucosos pediculados.",
+    "reference": "Febrasgo – Miomatose uterina; FIGO classification system (PALM-COEIN)",
     "tags": [
-      "hipertireoidismo",
-      "doença de Graves",
-      "oftalmopatia",
-      "tireoide"
+      "mioma uterino",
+      "sangramento uterino anormal",
+      "histeroscopia",
+      "ginecologia"
     ],
-    "tip": "Tireotoxicose + bócio difuso + exoftalmia = Graves."
+    "tip": "Mioma submucoso: histeroscopia."
   },
   {
-    "id": "hiae2026-44",
+    "id": "viv2026-34",
     "module": "Pediatria",
-    "text": "Um bebê de 1 mês está mamando no seio materno quando, de repente, apresenta engasgo com tosse e cianose perioral, mantendo-se consciente. A mãe chama ajuda.\n\nQual conduta imediata está indicada?",
+    "text": "Adolescente de 14 anos é avaliado por hipertensão arterial sistêmica. O exame físico revela pulsos femorais diminuídos e atrasados em relação aos radiais. O diagnóstico correto é:",
     "options": [
-      "(A) Fazer manobra de Heimlich comprimindo a região superior do abdome.",
-      "(B) Levantar o bebê, remover o excesso de leite visível e fazer estímulo tátil nas costas.",
-      "(C) Fazer a manobra dos cinco golpes entre as escápulas e cinco compressões torácicas.",
-      "(D) Iniciar manobras de ressuscitação cardiopulmonar (RCP)."
+      "Feocromocitoma",
+      "Estenose Aórtica",
+      "Coarctação da Aorta",
+      "Hipertensão Renovascular"
     ],
     "correctAnswer": 2,
-    "explanation": "Lactente consciente com obstrução de via aérea por corpo estranho com sinais de ineficácia (cianose): a manobra indicada é a desobstrução do lactente — bebê apoiado no antebraço com a cabeça mais baixa, 5 golpes firmes no dorso entre as escápulas, seguidos de 5 compressões torácicas no terço inferior do esterno, repetindo até desobstruir ou o bebê perder a consciência (quando se inicia a RCP).",
-    "commentary": "Heimlich (A): compressões abdominais são contraindicadas em menores de 1 ano, pelo risco de lesão de vísceras (fígado e baço desprotegidos).\n\nEstímulo tátil e limpar o leite (B): servem para tosse eficaz sem sinais de gravidade; com cianose, a obstrução é significativa e exige manobras de desobstrução.\n\nRCP imediata (D): só quando o lactente fica inconsciente/irresponsivo.",
-    "reference": "AHA — Pediatric Basic Life Support (2020); SBP — Manobras de desobstrução de vias aéreas em lactentes",
+    "explanation": "Adolescente hipertenso com pulsos femorais diminuídos e atrasados em relação aos radiais (atraso radiofemoral): coarctação da aorta. A pressão nos membros superiores é maior que nos inferiores, e podem surgir sopro interescapular e, na radiografia, erosões costais (sinal de Roesler) e sinal do “3”. O tratamento é angioplastia com stent ou cirurgia.",
+    "commentary": "Feocromocitoma (A): hipertensão paroxística com cefaleia, sudorese e palpitações; pulsos femorais normais.\n\nEstenose aórtica (B): sopro sistólico ejetivo e pulso parvus et tardus difuso, não restrito aos membros inferiores.\n\nHipertensão renovascular (D): causa frequente de hipertensão secundária na criança, mas não explica a diferença de pulsos.",
+    "reference": "Sociedade Brasileira de Cardiologia; ESC Guidelines for adult congenital heart disease (2020)",
     "tags": [
-      "obstrução de via aérea por corpo estranho",
-      "engasgo",
-      "suporte básico de vida",
-      "emergência pediátrica"
+      "coarctação da aorta",
+      "hipertensão secundária",
+      "cardiologia pediátrica"
+    ],
+    "tip": "Hipertensão com pulso femoral fraco e atrasado: coarctação."
+  },
+  {
+    "id": "viv2026-100",
+    "module": "Saúde Coletiva",
+    "text": "Paciente, 40 anos, realiza mamografia que é classificada como BI-RADS 0. O significado e a conduta são:",
+    "options": [
+      "Achado suspeito; necessária biópsia percutânea",
+      "Achado benigno; repetir o rastreamento de acordo com a idade",
+      "Achado provavelmente benigno; controle radiológico em 6 meses",
+      "Exame incompleto; necessita de avaliação adicional com incidências mamográficas extras ou ultrassonografia"
+    ],
+    "correctAnswer": 3,
+    "explanation": "BI-RADS 0 significa avaliação incompleta: a mamografia não permite conclusão e é necessária avaliação adicional — incidências complementares (compressão localizada, magnificação), ultrassonografia ou comparação com exames anteriores — antes de classificar o achado.",
+    "commentary": "Achado suspeito com biópsia (A): corresponde a BI-RADS 4 (ou 5, altamente sugestivo).\n\nAchado benigno com rastreamento habitual (B): corresponde a BI-RADS 2.\n\nProvavelmente benigno com controle em 6 meses (C): corresponde a BI-RADS 3.",
+    "reference": "American College of Radiology – BI-RADS Atlas, 5ª ed.; Colégio Brasileiro de Radiologia",
+    "tags": [
+      "BI-RADS",
+      "mamografia",
+      "câncer de mama",
+      "rastreamento"
+    ],
+    "tip": "BI-RADS 0 incompleto; 1 negativo; 2 benigno; 3 controle em 6 meses; 4 e 5 biópsia; 6 câncer comprovado."
+  },
+  {
+    "id": "hcpa2026-17",
+    "module": "Pediatria",
+    "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do parágrafo abaixo.\n\nInfecção do trato urinário (ITU) é a.......... infecção bacteriana mais prevalente em Pediatria. Entre as crianças com menos de 7 anos, acomete proporcionalmente mais........... Das manifestações clínicas relatadas, a piúria apresenta maior probabilidade de ocorrência quando a ITU tem como agente etiológico............",
+    "options": [
+      "primeira - meninas - Klebsiella sp",
+      "primeira - meninos - Escherichia coli",
+      "segunda - meninas - Escherichia coli",
+      "segunda - meninos - Klebsiella sp"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A infecção do trato urinário é a segunda infecção bacteriana mais frequente em pediatria (após a otite média aguda). Após o primeiro ano de vida e em menores de 7 anos, acomete mais meninas. A Escherichia coli é o principal agente (80–90%), e a piúria é mais frequente nas infecções por E. coli do que por outros agentes (como Klebsiella, Enterococcus, Pseudomonas).",
+    "commentary": "Primeira (A e B): a OMA é mais frequente.\n\nMeninos (B e D): meninos predominam apenas nos primeiros meses de vida.\n\nKlebsiella (A e D): a piúria é mais associada à E. coli.",
+    "reference": "Sociedade Brasileira de Pediatria – Infecção do trato urinário (2021)",
+    "tags": [
+      "infecção do trato urinário",
+      "E. coli",
+      "nefrologia pediátrica"
+    ],
+    "tip": "ITU: segunda infecção bacteriana da infância; E. coli; mais em meninas após 1 ano."
+  },
+  {
+    "id": "hevv2026-10",
+    "module": "Cirurgia",
+    "text": "Paciente do sexo masculino, melanodérmico, de 74 anos, portador de diabetes melito e hipertensão arterial em controle clínico, realizou colonoscopia de controle, que encontrou cinco pólipos no sigmoide, todos retirados e diagnosticados como adenomas tubulares de baixo grau.\n\nQual é a conduta CORRETA nesse caso?",
+    "options": [
+      "(A) Retirada endoscópica da mucosa nos locais de onde foram retirados os pólipos.",
+      "(B) Sigmoidectomia por videocirurgia restrita ao segmento onde havia pólipos.",
+      "(C) Repetir a colonoscopia após três anos para avaliação de todo o cólon.",
+      "(D) Realizar retossigmoidoscopia anual para controle de novos pólipos."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Adenomas tubulares de baixo grau completamente ressecados são tratados pela própria polipectomia. Pelo número (5 a 10 adenomas, de alto risco pela contagem), a vigilância recomendada é colonoscopia completa em 3 anos (US Multi-Society Task Force 2020: 3–5 anos para 5–10 adenomas; a banca seguiu 3 anos). Deve-se ponderar a idade e as comorbidades para decidir manter a vigilância após os 75 anos.",
+    "commentary": "Ressecção da mucosa no local (A): os pólipos já foram removidos e o laudo é de baixo grau; não há indicação de nova ressecção sem lesão residual.\n\nSigmoidectomia (B): cirurgia só se indica para pólipo maligno com critérios de risco ou lesão não ressecável endoscopicamente.\n\nRetossigmoidoscopia anual (D): avalia só o cólon distal e o intervalo anual é excessivo; a vigilância deve ser do cólon inteiro.",
+    "reference": "US Multi-Society Task Force on Colorectal Cancer — Recommendations for Follow-up After Colonoscopy and Polypectomy (2020); ESGE Post-polypectomy surveillance (2020)",
+    "tags": [
+      "pólipos colorretais",
+      "adenoma tubular",
+      "colonoscopia",
+      "vigilância pós-polipectomia"
+    ]
+  },
+  {
+    "id": "hnmd2025-42",
+    "module": "Clínica Médica",
+    "text": "Uma paciente com 48 anos de idade, diagnosticada com esquizofrenia há 20 anos, faz uso de haloperidol 15 mg/dia desde o diagnóstico. Há cerca de 1 ano, iniciou movimentos repetitivos involuntários em lábios, língua e membros superiores. Sobre esse caso clínico, é correto afirmar que provavelmente trata-se de:",
+    "options": [
+      "(A) acatisia.",
+      "(B) distonia aguda.",
+      "(C) Síndrome Neuroléptica Maligna.",
+      "(D) discinesia tardia.",
+      "(E) necessário aumento da dose do Haloperidol."
+    ],
+    "correctAnswer": 3,
+    "explanation": "Movimentos involuntários, repetitivos e estereotipados de boca, língua e membros após anos de uso de antipsicótico típico (haloperidol): discinesia tardia. A conduta é reduzir ou trocar o antipsicótico (clozapina, quetiapina) e considerar inibidores do VMAT2.",
+    "commentary": "Acatisia (A): é inquietação motora com necessidade subjetiva de se mexer.\n\nDistonia aguda (B): contrações musculares sustentadas nos primeiros dias de uso.\n\nSíndrome neuroléptica maligna (C): febre, rigidez, alteração da consciência e instabilidade autonômica.\n\nAumentar o haloperidol (E): mascara temporariamente os movimentos, mas piora a discinesia a longo prazo.",
+    "reference": "APA Practice Guideline for the Treatment of Patients With Schizophrenia (2020)",
+    "tags": [
+      "psiquiatria",
+      "discinesia tardia",
+      "antipsicóticos",
+      "efeitos extrapiramidais"
+    ]
+  },
+  {
+    "id": "hosbos2026-20",
+    "module": "Cirurgia",
+    "text": "Sobre as afecções cirúrgicas do tórax, assinale a alternativa correta.",
+    "options": [
+      "(A) O derrame pleural, via de regra, deve ser drenado cirurgicamente.",
+      "(B) O hemotórax maciço é definido pela drenagem de 1.000 mL de sangue em 24 horas.",
+      "(C) O pneumotórax hipertensivo deve ser confirmado por radiografia antes da drenagem.",
+      "(D) O empiema pleural em fase fibrinopurulenta pode necessitar de decorticação cirúrgica.",
+      "(E) O tratamento do quilotórax é exclusivamente cirúrgico desde o início."
+    ],
+    "correctAnswer": 3,
+    "explanation": "O empiema evolui em três fases: exsudativa, fibrinopurulenta e organizada. Na fase fibrinopurulenta formam-se loculações e a drenagem simples pode falhar; nesse caso indicam-se fibrinolíticos intrapleurais ou abordagem cirúrgica (videotoracoscopia com desbridamento e decorticação).",
+    "commentary": "Todo derrame drenado (A): muitos derrames (transudatos, parapneumônicos simples) não precisam de drenagem.\n\nHemotórax maciço com 1.000 mL em 24 h (B): é definido por ≥ 1.500 mL na drenagem inicial ou > 200 mL/h por 2–4 horas.\n\nConfirmar pneumotórax hipertensivo por radiografia (C): o diagnóstico é clínico, e a descompressão não espera imagem.\n\nQuilotórax só cirúrgico (E): o tratamento inicial é conservador (drenagem, dieta com triglicerídeos de cadeia média ou jejum com nutrição parenteral, octreotide).",
+    "reference": "BTS Guideline for pleural disease (2023) / ATLS 10ª ed.",
+    "tags": [
+      "cirurgia torácica",
+      "empiema pleural",
+      "derrame pleural"
     ]
   }
 ];
