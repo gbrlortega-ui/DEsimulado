@@ -49,6 +49,7 @@ import { HOB_2025_QUESTIONS } from './hob2025';
 import { SILVESTRE_2026_QUESTIONS } from './silvestre2026';
 import { VIDA_2026_QUESTIONS } from './vida2026';
 import { HABM_2026_QUESTIONS } from './habm2026';
+import { HUSE_2026_QUESTIONS } from './huse2026';
 
 export const QUESTIONS: Question[] = [
   ...PEDIATRIA_QUESTIONS,
@@ -100,5 +101,6 @@ export const QUESTIONS: Question[] = [
   ...HOB_2025_QUESTIONS,
   ...SILVESTRE_2026_QUESTIONS,
   ...VIDA_2026_QUESTIONS,
-  ...HABM_2026_QUESTIONS
+  ...HABM_2026_QUESTIONS,
+  ...HUSE_2026_QUESTIONS
 ];
