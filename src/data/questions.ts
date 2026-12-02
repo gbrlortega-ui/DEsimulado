@@ -52,6 +52,8 @@ import { HABM_2026_QUESTIONS } from './habm2026';
 import { HUSE_2026_QUESTIONS } from './huse2026';
 import { IAMSPE_2025_QUESTIONS } from './iamspe2025';
 import { IAMSPE_2026_QUESTIONS } from './iamspe2026';
+import { ICCI_2026_QUESTIONS } from './icci2026';
+import { ICCII_2026_QUESTIONS } from './iccii2026';
 
 export const QUESTIONS: Question[] = [
   ...PEDIATRIA_QUESTIONS,
@@ -106,5 +108,7 @@ export const QUESTIONS: Question[] = [
   ...HABM_2026_QUESTIONS,
   ...HUSE_2026_QUESTIONS,
   ...IAMSPE_2025_QUESTIONS,
-  ...IAMSPE_2026_QUESTIONS
+  ...IAMSPE_2026_QUESTIONS,
+  ...ICCI_2026_QUESTIONS,
+  ...ICCII_2026_QUESTIONS
 ];
