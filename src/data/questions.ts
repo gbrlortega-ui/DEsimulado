@@ -50,6 +50,8 @@ import { SILVESTRE_2026_QUESTIONS } from './silvestre2026';
 import { VIDA_2026_QUESTIONS } from './vida2026';
 import { HABM_2026_QUESTIONS } from './habm2026';
 import { HUSE_2026_QUESTIONS } from './huse2026';
+import { IAMSPE_2025_QUESTIONS } from './iamspe2025';
+import { IAMSPE_2026_QUESTIONS } from './iamspe2026';
 
 export const QUESTIONS: Question[] = [
   ...PEDIATRIA_QUESTIONS,
@@ -102,5 +104,7 @@ export const QUESTIONS: Question[] = [
   ...SILVESTRE_2026_QUESTIONS,
   ...VIDA_2026_QUESTIONS,
   ...HABM_2026_QUESTIONS,
-  ...HUSE_2026_QUESTIONS
+  ...HUSE_2026_QUESTIONS,
+  ...IAMSPE_2025_QUESTIONS,
+  ...IAMSPE_2026_QUESTIONS
 ];
