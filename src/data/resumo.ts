@@ -2,14 +2,14 @@
 // O build e o servidor local regeneram este arquivo sozinhos; o `npm run validate` acusa se ficar desatualizado.
 import type { Question } from '../types';
 
-export const TOTAL_QUESTIONS = 5294;
+export const TOTAL_QUESTIONS = 5394;
 
 export const COUNT_BY_AREA: Record<string, number> = {
-  "Pediatria": 1023,
-  "Clínica Médica": 1118,
-  "Cirurgia": 991,
-  "Ginecologia e Obstetrícia": 1033,
-  "Saúde Coletiva": 961,
+  "Pediatria": 1043,
+  "Clínica Médica": 1138,
+  "Cirurgia": 1011,
+  "Ginecologia e Obstetrícia": 1053,
+  "Saúde Coletiva": 981,
   "Ciências Básicas": 168
 };
 
@@ -329,6 +329,12 @@ export const EDITIONS: ExamEdition[] = [
     "count": 50
   },
   {
+    "label": "IPSEMG 2026",
+    "kind": "Residência",
+    "year": 2026,
+    "count": 100
+  },
+  {
     "label": "SCM-BH 2026",
     "kind": "Residência",
     "year": 2026,
@@ -503,8 +509,8 @@ export const SOURCES: ExamSource[] = [
     "key": "IPSEMG",
     "label": "IPSEMG",
     "kind": "Residência",
-    "years": "2025",
-    "count": 100
+    "years": "2025–2026",
+    "count": 200
   },
   {
     "key": "REVALIDA",
@@ -888,12 +894,12 @@ export const COUNT_BY_AREA_SOURCE: Record<string, number> = {
   "Pediatria|INTO": 10,
   "Ginecologia e Obstetrícia|INTO": 10,
   "Saúde Coletiva|INTO": 7,
-  "Cirurgia|IPSEMG": 18,
+  "Cirurgia|IPSEMG": 38,
   "Ciências Básicas|IPSEMG": 1,
-  "Clínica Médica|IPSEMG": 21,
-  "Ginecologia e Obstetrícia|IPSEMG": 20,
-  "Saúde Coletiva|IPSEMG": 20,
-  "Pediatria|IPSEMG": 20
+  "Clínica Médica|IPSEMG": 41,
+  "Ginecologia e Obstetrícia|IPSEMG": 40,
+  "Saúde Coletiva|IPSEMG": 40,
+  "Pediatria|IPSEMG": 40
 };
 
 /** Questões por especialidade ou região da topografia ("1.1", "8"). */
