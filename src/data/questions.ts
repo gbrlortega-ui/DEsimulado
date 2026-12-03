@@ -55,6 +55,7 @@ import { IAMSPE_2026_QUESTIONS } from './iamspe2026';
 import { ICCI_2026_QUESTIONS } from './icci2026';
 import { ICCII_2026_QUESTIONS } from './iccii2026';
 import { IDOR_2026_QUESTIONS } from './idor2026';
+import { INTO_2026_QUESTIONS } from './into2026';
 
 export const QUESTIONS: Question[] = [
   ...PEDIATRIA_QUESTIONS,
@@ -113,4 +114,5 @@ export const QUESTIONS: Question[] = [
   ...ICCI_2026_QUESTIONS,
   ...ICCII_2026_QUESTIONS,
   ...IDOR_2026_QUESTIONS,
+  ...INTO_2026_QUESTIONS,
 ];
