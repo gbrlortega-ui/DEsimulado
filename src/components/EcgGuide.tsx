@@ -541,7 +541,7 @@ export const EcgGuide: React.FC<EcgGuideProps> = ({ onHome }) => {
                     <div className="rounded-[1.1rem] bg-bg-2 p-3 space-y-2">
                       <MiniStrip d={normalStrip} label="Normal" tone="normal" />
                       {alt && <MiniStrip d={altStrip} label="Alteração" tone="alt" />}
-                      {alt?.o.trio && <p className="pl-[5.75rem] text-xs text-muted">Na alteração: D1 · aVF · D2, da esquerda para a direita</p>}
+                      {alt?.o.trio && <p className="pl-[5.75rem] text-xs text-muted">Na alteração: {alt.o.trioLabels ?? 'D1 · aVF · D2'}, da esquerda para a direita</p>}
                     </div>
                     {alt ? (
                       <div className="space-y-2.5 text-sm leading-relaxed text-ink-2">
