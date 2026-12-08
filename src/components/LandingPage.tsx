@@ -9,6 +9,7 @@ import {
   ChevronRight,
   Cloud,
   GraduationCap,
+  HeartPulse,
   Map,
   Microscope,
   PlayCircle,
@@ -43,6 +44,8 @@ interface ResumeInfo {
 
 interface LandingPageProps {
   onSetup: (module?: Module) => void;
+  /** Abre o guia de ECG (aba "ECG"). */
+  onEcg: () => void;
   onQuickStart: () => void;
   /** Abre "Minhas estatísticas". */
   onStats: () => void;
@@ -248,7 +251,7 @@ const SectionTitle: React.FC<{ eyebrow: string; title: string; text?: string; ce
 );
 
 /* ---------- Página ---------- */
-export const LandingPage: React.FC<LandingPageProps> = ({ onSetup, onQuickStart, onStats, resume, history, onClearHistory, account, onPrivacy }) => {
+export const LandingPage: React.FC<LandingPageProps> = ({ onSetup, onEcg, onQuickStart, onStats, resume, history, onClearHistory, account, onPrivacy }) => {
   const tp = EDITIONS.filter((e) => e.kind === 'TP');
   const enamed = EDITIONS.filter((e) => e.kind === 'ENAMED');
   const years = (list: typeof EDITIONS) => (list.length ? `${list[0].year}–${list[list.length - 1].year}` : '');
@@ -273,6 +276,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSetup, onQuickStart,
           </nav>
           <div className="flex items-center gap-1.5 sm:gap-2">
             <AccountMenu account={account} onPrivacy={onPrivacy} onStats={onStats} />
+            <button onClick={onEcg} className="hidden sm:flex text-sm font-semibold px-4 py-2.5 rounded-full bg-white text-ink border border-line-2 hover:border-ink/40 hover:-translate-y-0.5 active:scale-95 transition-all whitespace-nowrap items-center gap-1.5 shrink-0">
+              <HeartPulse size={16} className="text-accent-coral" aria-hidden />
+              ECG
+            </button>
             <button onClick={() => onSetup()} className="text-[13px] sm:text-sm font-semibold px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-ink text-white hover:bg-ink-2 hover:-translate-y-0.5 active:scale-95 transition-all whitespace-nowrap">
               <span className="hidden sm:inline">Montar simulado</span>
               <span className="sm:hidden">Simulado</span>
@@ -283,6 +290,20 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSetup, onQuickStart,
 
       <main className="flex-1">
         {resume && <ResumeBanner resume={resume} />}
+
+        {/* No celular o botão ECG não cabe no topo: atalho logo abaixo dele. */}
+        <div className="sm:hidden container-custom pt-3">
+          <button
+            type="button"
+            onClick={onEcg}
+            className="w-full flex items-center gap-2.5 rounded-full bg-white border border-line-2 pl-2 pr-4 py-2 text-sm font-semibold text-ink shadow-[0_6px_20px_-12px_oklch(30%_0.06_200/0.5)] active:scale-[0.98] transition-transform"
+          >
+            <span className="rounded-full bg-lime px-2 py-0.5 text-[11px] font-bold">NOVO</span>
+            <HeartPulse size={16} className="text-accent-coral" aria-hidden />
+            Guia de ECG passo a passo
+            <ArrowRight size={15} className="ml-auto text-muted" aria-hidden />
+          </button>
+        </div>
 
         {/* Abertura */}
         <section className="relative">

@@ -130,3 +130,14 @@
   from { opacity: 0; }
   to { opacity: 1; }
 }
+
+/* Papel milimetrado do ECG (aba ECG): quadradinho de 1 mm e quadrado grande de 5 mm */
+.ecg-paper {
+  background-color: #fff8f9;
+  background-image:
+    linear-gradient(#f3c9d1 1px, transparent 1px),
+    linear-gradient(90deg, #f3c9d1 1px, transparent 1px),
+    linear-gradient(#fbe6ea 1px, transparent 1px),
+    linear-gradient(90deg, #fbe6ea 1px, transparent 1px);
+  background-size: 25px 25px, 25px 25px, 5px 5px, 5px 5px;
+}

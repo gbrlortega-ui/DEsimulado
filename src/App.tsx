@@ -26,6 +26,8 @@ const TopographySetup = lazy(() => loadTopography().then((m) => ({ default: m.To
 const QuizSession = lazy(() => loadSession().then((m) => ({ default: m.QuizSession })));
 const ResultsView = lazy(() => loadResults().then((m) => ({ default: m.ResultsView })));
 const MinhasEstatisticas = lazy(() => loadStats().then((m) => ({ default: m.MinhasEstatisticas })));
+const loadEcg = () => import('./components/EcgGuide');
+const EcgGuide = lazy(() => loadEcg().then((m) => ({ default: m.EcgGuide })));
 const PrivacyPolicy = lazy(() => import('./components/PrivacyPolicy').then((m) => ({ default: m.PrivacyPolicy })));
 
 /** Se uma tela não carregar (sem internet ou depois de um deploy novo), oferece recarregar. */
@@ -39,7 +41,7 @@ class LoadBoundary extends Component<{ children: ReactNode }, { failed: boolean 
   }
 }
 
-type AppState = 'landing' | 'setup' | 'topography' | 'quiz' | 'results' | 'privacy' | 'stats';
+type AppState = 'landing' | 'setup' | 'topography' | 'quiz' | 'results' | 'privacy' | 'stats' | 'ecg';
 
 const reload = () => window.location.reload();
 
@@ -129,7 +131,7 @@ export default function App() {
     const preload = () => {
       loadBank().catch(() => {});
       account.prefetch(); // Firebase pronto para o login abrir a janela na hora do toque
-      [loadSetup, loadTopography, loadSession, loadResults, loadStats].forEach((load) => load().catch(() => {}));
+      [loadSetup, loadTopography, loadSession, loadResults, loadStats, loadEcg].forEach((load) => load().catch(() => {}));
     };
     if ('requestIdleCallback' in window) {
       const id = window.requestIdleCallback(preload, { timeout: 3000 });
@@ -299,6 +301,7 @@ export default function App() {
           account={account}
           onPrivacy={() => go('privacy')}
           onStats={() => go('stats')}
+          onEcg={() => go('ecg')}
           onClearHistory={() => {
             clearHistory();
             setHistory([]);
@@ -357,6 +360,7 @@ export default function App() {
         />
       )}
       {screen === 'privacy' && <PrivacyPolicy onHome={handleGoHome} />}
+      {screen === 'ecg' && <EcgGuide onHome={handleGoHome} />}
       {screen === 'stats' && (
         <MinhasEstatisticas
           respostas={detalhe.respostas}
