@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { AlertTriangle, ArrowRight, Check, ChevronLeft, Compass, Eye, EyeOff, RotateCcw } from 'lucide-react';
+import React, { Suspense, lazy, useMemo, useState } from 'react';
+import { Activity, AlertTriangle, ArrowRight, Check, ChevronLeft, Compass, Eye, EyeOff, RotateCcw } from 'lucide-react';
 import { Brand } from './Brand';
 import { FloatingHeader, PageGlow, headerLink } from './PageChrome';
 import {
@@ -7,6 +7,9 @@ import {
   patientStrip, synth, trace, type Spot, type TracePaths, type Wave, type Waves,
 } from '../data/ecg';
 import { cn } from '../lib/utils';
+
+// Casos com traçados reais: carregados só quando o aluno abre.
+const EcgCasos = lazy(() => import('./EcgCasos'));
 
 interface EcgGuideProps {
   onHome: () => void;
@@ -48,6 +51,7 @@ const MiniStrip: React.FC<{ d: string; label: string; tone: 'normal' | 'alt' }> 
 
 export const EcgGuide: React.FC<EcgGuideProps> = ({ onHome }) => {
   const [started, setStarted] = useState(false);
+  const [casos, setCasos] = useState(false);
   const [guided, setGuided] = useState(true);
   const [step, setStep] = useState(1);
   const [focus, setFocus] = useState<number | null>(null);
@@ -145,6 +149,20 @@ export const EcgGuide: React.FC<EcgGuideProps> = ({ onHome }) => {
     window.scrollTo(0, 0);
   };
 
+  if (casos) {
+    return (
+      <Suspense fallback={<div className="min-h-screen bg-bg" />}>
+        <EcgCasos
+          onBack={() => {
+            setCasos(false);
+            window.scrollTo(0, 0);
+          }}
+          onHome={onHome}
+        />
+      </Suspense>
+    );
+  }
+
   return (
     <div className="relative min-h-screen bg-bg overflow-x-clip">
       <PageGlow />
@@ -234,6 +252,34 @@ export const EcgGuide: React.FC<EcgGuideProps> = ({ onHome }) => {
                 para comparar o normal com cada alteração.
               </p>
             </aside>
+
+            <button
+              type="button"
+              onClick={() => {
+                setCasos(true);
+                window.scrollTo(0, 0);
+              }}
+              className="lg:col-span-12 group text-left rounded-[1.75rem] bg-white border border-line p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-5 hover:border-primary/40 hover:shadow-[0_20px_50px_-36px_oklch(30%_0.08_200/0.5)] transition-all"
+            >
+              <span className="shrink-0 grid place-items-center w-14 h-14 rounded-2xl bg-coral-soft text-accent-coral">
+                <Activity size={28} />
+              </span>
+              <span className="grow">
+                <span className="flex flex-wrap items-center gap-2">
+                  <span className="font-heading text-2xl font-extrabold">Casos reais</span>
+                  <span className="rounded-full bg-lime px-2.5 py-1 text-xs font-semibold text-ink">NOVO</span>
+                </span>
+                <span className="block mt-1 text-ink-2 leading-relaxed">
+                  ECGs de pacientes de verdade, em tela cheia: arritmias, bloqueios, sobrecargas e infartos com supra (qual
+                  parede?). Você avalia etapa por etapa, escreve o laudo e compara com o laudo verdadeiro. Com ou sem os
+                  balões de dica.
+                </span>
+              </span>
+              <span className="btn btn-primary shrink-0">
+                Ver casos
+                <ArrowRight size={18} />
+              </span>
+            </button>
           </div>
         ) : (
           <>
