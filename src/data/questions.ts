@@ -60,6 +60,7 @@ import { IPSEMG_2025_QUESTIONS } from './ipsemg2025';
 import { IPSEMG_2026_QUESTIONS } from './ipsemg2026';
 import { ISCMSP_2025_QUESTIONS } from './iscmsp2025';
 import { ISCMSP_2026_QUESTIONS } from './iscmsp2026';
+import { MACKENZIE_2026_QUESTIONS } from './mackenzie2026';
 
 export const QUESTIONS: Question[] = [
   ...PEDIATRIA_QUESTIONS,
@@ -123,4 +124,5 @@ export const QUESTIONS: Question[] = [
   ...IPSEMG_2026_QUESTIONS,
   ...ISCMSP_2025_QUESTIONS,
   ...ISCMSP_2026_QUESTIONS,
+  ...MACKENZIE_2026_QUESTIONS,
 ];
