@@ -863,6 +863,7 @@ export const CERMAN_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2026-39",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Um homem de 62 anos, tabagista há 40 anos e etilista inveterado, procura atendimento por disfagia progressiva para sólidos há 2 meses, acompanhada de perda ponderal de 6 kg. Nega dor torácica, hematêmese ou febre. Ao exame físico, o paciente se apresenta emagrecido, hidratado, sem linfonodos cervicais palpáveis, ausculta pulmonar normal, abdome sem ascite, massas ou visceromegalias. Diante do quadro clínico, o médico solicita endoscopia digestiva alta (EDA) e exames laboratoriais iniciais. A equipe discute quais exames adicionais seriam necessários, caso a endoscopia confirme lesão suspeita de neoplasia. Sobre o caso acima, é INCORRETO afirmar que:",
     "options": [
@@ -1112,6 +1113,7 @@ export const CERMAN_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2026-50",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 26 anos apresenta nódulo mamário único, móvel, fibroelástico, medindo 1,82 cm. A ultrassonografia evidencia lesão oval, paralela à pele, circunscrita e hipoecogênica, compatível com BI-RADS 3. Qual é a conduta mais adequada?",
     "options": [
@@ -1179,6 +1181,7 @@ export const CERMAN_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2026-53",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante na 20ª semana, foi diagnosticada com oligodrâmnio acentuado na ultrassonografia obstétrica. Nesse caso, qual a causa provável para esse diagnóstico?",
     "options": [
@@ -1360,6 +1363,7 @@ export const CERMAN_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2026-61",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Você é o pediatra da rotina na UTI e a enfermeira vem avisar sobre recém-nascido de 30 horas de vida que nasceu prematuro de 36 semanas, AIG, portador de Síndrome de Down. No pré-natal, mãe teve história de polidrâmnio. RN ainda não evacuou e somente eliminou pouca quantidade de mecônio ao toque retal. Vômitos biliosos e desidratado. Exame físico sem outras alterações. RX simples de abdome evidencia o sinal da dupla bolha. Este quadro indica:",
     "options": [
@@ -1450,6 +1454,7 @@ export const CERMAN_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2026-65",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Pré-escolar, 3 anos, que com 11 meses iniciou tratamento para Leucemia Linfoide aguda, iniciou há quatro dias quadro de febre alta (39,5 ºC), tosse seca, coriza intensa e conjuntivite. No segundo dia de febre surgiram pequenas manchas esbranquiçadas com halo avermelhado em mucosa jugal, na altura dos molares. No terceiro dia, aparece exantema maculopapular eritematoso, inicialmente em face e atrás das orelhas, com progressão em 24 horas para tronco e membros, tornando-se confluente. O rash evolui com descamação fina. Em relação ao quadro descrito, o agente etiológico mais provável é:",
     "options": [
@@ -1538,6 +1543,7 @@ export const CERMAN_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2026-69",
+    "topography": "6.1",
     "module": "Pediatria",
     "text": "Durante atendimento no CAIC, um menino de 8 anos, branco é trazido pelos pais com queixa de inchaço no joelho esquerdo há quase dois meses. A mãe relata que o menino acorda com rigidez e dificuldade para andar pela manhã, mas melhora ao longo do dia. Ao exame físico, o paciente apresenta marcha claudicante, edema e limitação de movimentos no joelho direito, sem sinais de infecção ou outras alterações sistêmicas. Os exames laboratoriais mostram: FAN positivo (1:320); ASLO = 800 U Todd (normal até 300 U); Demais exames sem alterações relevantes. Com base nesses achados, qual é a hipótese diagnóstica mais provável?",
     "options": [

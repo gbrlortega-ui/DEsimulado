@@ -289,6 +289,8 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2024-17',
+    topography: '4.1',
+    topic: 'Lesão renal aguda',
     module: 'Ciências Básicas',
     text: 'Em uma situação de suspeita de nefrose isquêmica, o exame histopatológico de rim revelou alterações caracterizadas como lesões difusas abrangendo região cortical, caracterizada pelo aumento de acidofilia, perda de limites celulares e preservação do arcabouço tubular, preferencialmente em túbulo contorcido proximal. Em função deste achado, assinale a alternativa que caracteriza adequadamente o padrão de lesão descrito:',
     options: [
@@ -487,6 +489,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2023-8',
+    topography: '3.1',
     module: 'Ciências Básicas',
     text: 'Uma mulher de 55 de anos queixa-se de dificuldade para engolir alguns tipos de alimentos nos últimos meses. Refere que teve problemas de azia e queimação há muitos anos e já tentou diferentes abordagens terapêuticas, como elevação da cabeceira da cama e uso de inibidores de bomba de prótons. Realizada uma biópsia endoscópica para investigação, esta revelou epitélio colunar com células caliciformes na mucosa esofágica, sem displasia associada. Uma resposta adaptativa semelhante a esta é encontrada também na seguinte situação:',
     image: '/images/tp2023-8.webp',
@@ -650,6 +653,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2023-17',
+    topography: '5.2',
     module: 'Ciências Básicas',
     text: 'Um ultrassom morfológico de segundo semestre de gestação identificou oligoâmnio (pouco líquido amniótico para essa idade gestacional). Pode ser responsável por essa alteração a seguinte condição:',
     options: [
@@ -1506,6 +1510,8 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2021-4',
+    topography: '7.1',
+    topic: 'Linfedema',
     module: 'Ciências Básicas',
     text: 'Paciente foi submetida a tratamento cirúrgico de câncer de mama e apresentou uma complicação denominada “escápula alada”, resultante de lesão do nervo:',
     options: [
@@ -1540,6 +1546,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2021-6',
+    topography: '10',
     module: 'Ciências Básicas',
     text: 'Em determinadas situações a biópsia de mucosa retal é realizada em pacientes com esquistossomose mansônica. Qual o objetivo da indicação deste exame?',
     options: [
@@ -1572,6 +1579,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2021-8',
+    topography: '11',
     module: 'Ciências Básicas',
     text: 'Mulher, 38 anos, terceiro trimestre gestacional, vem para consulta de pré-natal na Unidade Básica de Saúde, com o resultado do exame ultrassonográfico, que detectou a presença de saco herniário na linha mediana da região abdominal do feto, com diâmetro de ± 2 cm. Anomalia cardiovascular associada. O defeito consiste de:',
     options: [
@@ -2153,6 +2161,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2026-20',
+    topography: '11',
     module: 'Ciências Básicas',
     text: 'Recém-nascido de 10 dias, encaminhado ao ambulatório secundário por apresentar hipotonia, braquicefalia, fendas palpebrais oblíquas para cima, prega epicantal, mãos pequenas com clinodactilia do quinto dedo e prega palmar única bilateral. Considerando a hipótese diagnóstica principal, qual é o mecanismo genético mais frequente responsável pelo quadro e qual alteração citogenética corresponde a esse mecanismo, respectivamente?',
     options: [
@@ -2221,6 +2230,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2019-4',
+    topography: '1.1',
     module: 'Ciências Básicas',
     text: 'Mulher, 25 anos, portadora de Esclerose Lateral Amiotrófica (ELA) apresenta piora da deambulação. Exame físico geral: sem alterações aparentes. Exame neurológico com alteração motora importante em membros inferiores e moderada em membros superiores.\n\nConsiderando que a ELA é uma doença neurodegenerativa que atinge especificamente neurônios motores que controlam os músculos esqueléticos, a localização anatômica dos corpos celulares para os referidos neurônios é nos:',
     options: [
@@ -2272,6 +2282,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2019-7',
+    topography: '11',
     module: 'Ciências Básicas',
     text: 'Mulher, 38 anos, terceiro trimestre gestacional, vem para consulta de pré-natal na unidade básica de saúde com o resultado do exame ultrassonográfico, que detectou a presença de saco herniário na linha mediana da região abdominal do feto, com diâmetro de ± 2cm. Anomalia cardiovascular estava associada.\n\nO defeito consiste de:',
     options: [
@@ -2323,6 +2334,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2019-10',
+    topography: '10',
     module: 'Ciências Básicas',
     text: 'Menino, 5 anos, morador da zona urbana do centro-oeste paulista, compareceu à Unidade Básica de Saúde apresentando quadro de febre não aferida há 1 mês. Há 15 dias, a mãe também observou perda do apetite e emagrecimento, além de episódios de diarreia. Exame físico: regular estado geral, sinais vitais preservados, mucosas descoradas 2+/4+ e hepatoesplenomegalia. O hemograma revelou anemia, leucopenia e plaquetopenia.\n\nConsiderando que o paciente nunca se ausentou da cidade, nunca recebeu transfusão sanguínea, mora em casa de alvenaria, e os aspectos clínicos e epidemiológicos, a conduta é:',
     options: [
@@ -2427,6 +2439,8 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2019-16',
+    topography: '2.1',
+    topic: 'Embolia pulmonar',
     module: 'Ciências Básicas',
     text: 'Paciente com quadro de coágulo migratório (êmbolo) na veia femoral profunda direita, associado a trombo no ventrículo esquerdo.\n\nOs destinos finais dos fenômenos tromboembólicos podem ser, respectivamente:',
     options: [
@@ -2709,6 +2723,7 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2020-12',
+    topography: '10',
     module: 'Ciências Básicas',
     text: 'Paciente com 55 anos de idade é encaminhado para hospital com queixas de apresentar nos últimos 5 dias tosse não produtiva, febre (superior a 38ºC, aferida pelo próprio paciente), inflamação de garganta, cansaço e dificuldades respiratórias. O paciente relata viagem à China há 20 dias. No exame clínico apresentou febre de 38,2ºC, pressão arterial normal, frequência respiratória de 30 rpm e crepitações na ausculta pulmonar. Foi solicitado hemograma, que apresentou linfopenia, e TC de tórax, que apresentou opacidades com atenuação em vidro-fosco multifocais, bilateralmente. Tendo em vista o quadro clínico e as informações epidemiológicas, o diagnóstico presuntivo de infecção por SARS-CoV-2 foi estabelecido. Sendo solicitado exame de material de mucosa nasal para confirmação.\n\nEm relação às características do vírus associado a essa infecção, assinale abaixo a alternativa correta:',
     options: [
@@ -2793,6 +2808,8 @@ export const BASICAS_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2020-17',
+    topography: '15',
+    topic: 'Testes diagnósticos',
     module: 'Ciências Básicas',
     text: 'Durante a pandemia causada pelo Coronavírus, três tipos de testes para diagnóstico e/ou detecção de imunidade à COVID19 podem ser realizados: detecção de antígenos virais em material biológico do trato respiratório por RT-PCR (reverse transcription polymerase chain reverse) e detecção de anticorpos das classes IgM e IgG contra o vírus no sangue do paciente.\n\nBaseado nos resultados encontrados nas alternativas abaixo, assinale a mais provável:',
     options: [

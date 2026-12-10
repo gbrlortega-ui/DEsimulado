@@ -3,6 +3,7 @@ import { Question } from '../types';
 export const GINECOLOGIA_QUESTIONS: Question[] = [
   {
     id: 'tp2024-81',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'J.P., 42 anos, mamografia retroareolar esquerda: nódulo espiculado, alta radiodensidade, calcificações pleomorfas (2,2cm). Exame físico: retração do complexo areolopapilar, linfonodo axilar endurecido e fixo. Categoria BI-RADS e biópsias indicadas?',
     options: [
@@ -77,6 +78,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2024-85',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Adolescente, 17 anos, queixa-se de mamas pequenas. Exame: Tanner M5 e P5. Qual a orientação?',
     options: [
@@ -303,6 +305,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2024-97',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Tumor Phyllodes borderline (2,0cm), margem de 0,5cm. Conduta correta?',
     options: [
@@ -741,6 +744,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2023-100',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Paciente, sexo feminino, 46 anos, em uso de DIU de cobre. Refere saída espontânea de secreção avermelhada pelo mamilo esquerdo há três semanas. Última mamografia aos 43 anos, sem alterações. Nega uso de medicamentos. Ao exame físico, mamas de médio volume, ptose grau dois, com saída de secreção serossanguinolenta, uniorificial, espontânea, com ponto de gatilho às 3 horas na mama esquerda. Não apresenta nódulo palpável. Qual conduta seria mais adequada para o diagnóstico desta paciente?',
     options: [
@@ -796,6 +800,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2022-83',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Mulher na menacme com ciclos regulares apresenta: Estradiol 300pg/mL, Progesterona 450ng/dL (fase lútea ref: 183-2390), LH 8,0 UI/L, FSH 8,0 UI/L. Podemos afirmar que ela:',
     options: [
@@ -850,6 +855,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2022-86',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Mulher de 40 anos, nódulo mamário palpável. Mamografia BI-RADS 0. USG: nódulo hipoecogênico, regular, 1,2 cm, BI-RADS 3. Seguimento?',
     options: [
@@ -1035,6 +1041,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2022-96',
+    topography: '5.2',
     module: 'Ginecologia e Obstetrícia',
     text: 'Após a ovulação, o corpo lúteo produz progesterona. Na evolução da gestação, qual estrutura assume essa produção a partir da 12ª semana?',
     options: [
@@ -1235,6 +1242,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2025-87',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Uma mulher de 50 anos realiza mamografia de rastreamento, que evidencia nódulo espiculado de 2cm na mama direita, com microcalcificações pleomórficas associadas. Considerando o diagnóstico diferencial, qual dos achados abaixo reforça a suspeita de malignidade?',
     options: [
@@ -1960,6 +1968,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2026-87',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Mulher de 34 anos, preta, apresenta nódulo mamário palpável, móvel, sem sinais inflamatórios. Sem história familiar relevante. Indique a estratégia diagnóstica inicial.',
     options: [
@@ -2483,6 +2492,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2019-96',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Mulher, 32 anos de idade, identificou um nódulo na mama esquerda há 6 meses, que manteve o mesmo tamanho nesse período. Realizou mamografia que demonstrou lesão nodular única, ovalada, com margens bem definidas no quadrante superior externo. O exame físico revelou ausência de gânglios palpáveis, nódulo firme de aproximadamente 2cm de diâmetro, móvel, superfície regular, consistência elástica, indolor à palpação.\n\nNesse caso, a hipótese diagnóstica mais provável e a conduta inicial são:',
     options: [
@@ -2626,6 +2636,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2020-84',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     text: 'Em atendimento na UBS consulta-se mulher de 54 anos, com achado de “caroço” em sua mama esquerda há aproximadamente 1 mês, sem história de trauma, dor ou queixa de sinais flogísticos locais. No histórico ginecológico refere menarca aos 15 anos, teve seu primeiro filho aos 18 anos e todos os 4 filhos nasceram de parto cesariana, tendo amamentado todos por pelo menos 1 ano cada. Faz uso regular de anticoncepcional hormonal oral combinado devido ao medo de nova gravidez, já que no seu último parto o obstetra disse que seu útero estava “fino” e que agora com sua idade sabia que seria uma gestação de risco. Não tem histórico familiar de câncer de mama ou comorbidades. Última mamografia realizada 3 anos atrás, com laudo de BIRADS 0 devido a imagem arredondada de 2cm em QSL de mama esquerda. Ao exame físico nota-se: inspeção estática e dinâmica sem alterações, palpação de cadeias linfonodais sem anormalidades, palpação de nódulo móvel de consistência fibroelástica, indolor, não aderido a planos profundos, com aproximadamente 2cm de diâmetro em QSL de mama esquerda. Expressão mamária negativa. Em dúvida sobre a melhor conduta a ser tomada, você pede a opinião dos colegas do grupo da sala, que fizeram as seguintes considerações:\n\nI. A menarca tardia, juntamente com o histórico gestacional e lactacional desta paciente, são fatores protetores para câncer de mama.\nII. Com uma mamografia BIRADS 0, essa paciente já deveria ter sido submetida a ultrassonografia mamária para complementação diagnóstica.\nIII. O uso do anticoncepcional oral combinado é indispensável nessa situação, mas caso fosse uma terapia de reposição hormonal deveria ser suspensa imediatamente.\nIV. A ultrassonografia de mama com nódulo palpável no mínimo constaria como BIRADS 4, o que obrigaria a confirmação com ressonância magnética.\nV. Por tratar-se de nódulo em QSL, que é uma localidade com pouca ocorrência de lesões malignas, associado ao fato de o nódulo não ter crescido, dispensa qualquer conduta diagnóstica.\n\nAnalisando as afirmativas acima, assinale a alternativa correta:',
     options: [
@@ -2732,6 +2743,7 @@ export const GINECOLOGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2020-90',
+    topography: '5.1',
     module: 'Ginecologia e Obstetrícia',
     image: '/images/tp2020-90.webp',
     text: 'Os números 1, 2, 3 e 4 identificam aleatoriamente hormônios esteroides ovarianos e gonadotrofinas.\n\nBaseado no comportamento dessas linhas ao longo do ciclo, refletidas no esquema abaixo, assinale a alternativa INCORRETA:',

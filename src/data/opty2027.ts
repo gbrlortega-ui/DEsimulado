@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const OPTY_2027_QUESTIONS: Question[] = [
   {
     "id": "opty2027-1",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "A classificação da pressão arterial orienta o diagnóstico e o manejo da hipertensão no adulto, com faixas definidas de pressão sistólica e diastólica. Conforme a Diretriz Brasileira de Hipertensão Arterial de 2020, quanto à classificação da pressão arterial, é CORRETO afirmar:",
     "options": [
@@ -24,6 +26,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-2",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Paciente, sexo feminino, 22 anos, diabética tipo 1, chega ao pronto-socorro com dor abdominal, vômitos e respiração de Kussmaul, após interrupção da insulinoterapia há 3 dias. Os exames mostram glicemia de 480 mg/dL, pH de 7,12, bicarbonato de 8 mEq/L, cetonúria 4+ e potássio sérico de 5,4 mEq/L. Nesse caso, a conduta inicial CORRETA é:",
     "options": [
@@ -44,6 +48,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-3",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "O tratamento da insuficiência cardíaca com fração de ejeção reduzida no paciente estável apoia-se em classes farmacológicas que modificam o prognóstico. Conforme a Diretriz Brasileira de Insuficiência Cardíaca, a alternativa que apresenta o tratamento de base CORRETO é:",
     "options": [
@@ -64,6 +70,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-4",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 58 anos, tabagista e hipertenso, apresenta dor torácica retroesternal em aperto há 40 minutos, hemodinamicamente estável, atendido em hospital com unidade de hemodinâmica plenamente disponível. O eletrocardiograma evidencia supradesnivelamento do segmento ST de 3 mm de V2 a V5. Diante desse quadro, a alternativa que indica a estratégia de reperfusão a ser priorizada é:",
     "options": [
@@ -84,6 +92,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-5",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "A fibrilação atrial é a arritmia sustentada mais frequente na prática clínica. A respeito dessa condição, analise as sentenças:\n\n1. O escore CHA₂DS₂-VASc estratifica o risco tromboembólico na fibrilação atrial não valvar.\n\n2. Na fibrilação atrial aguda com instabilidade hemodinâmica, a conduta de escolha é o controle farmacológico da frequência cardíaca com betabloqueador endovenoso.\n\n3. O traçado eletrocardiográfico clássico apresenta ausência de ondas P e intervalos RR irregulares.\n\nConsiderando-se as alternativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -104,6 +114,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-6",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "O diagnóstico funcional da doença pulmonar obstrutiva crônica baseia-se em parâmetro espirométrico aferido após broncodilatador. Conforme a Iniciativa Global para Doença Pulmonar Obstrutiva Crônica (GOLD), a opção que define corretamente esse critério é:",
     "options": [
@@ -124,6 +136,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-7",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 28 anos, asmático em uso irregular de medicação, apresenta dispneia intensa, sibilos difusos, SatO₂ de 89% em ar ambiente, FR de 32 irpm e pico de fluxo expiratório de 45% do previsto. Com base nesse quadro, a opção que apresenta a conduta inicial adequada é:",
     "options": [
@@ -144,6 +158,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-8",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "A estratificação de gravidade da pneumonia adquirida na comunidade utiliza escores compostos por variáveis clínicas e laboratoriais simples. Quanto a um desses escores validados, a alternativa que apresenta corretamente esses critérios é:",
     "options": [
@@ -163,6 +179,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-9",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Paciente, sexo feminino, 65 anos, no 7º dia pós-operatório de artroplastia de quadril, apresenta dispneia súbita, dor torácica pleurítica, FC de 118 bpm, PA de 110 x 70 mmHg, SatO₂ de 90% e eletrocardiograma com padrão S1Q3T3; o D-dímero está elevado e a função renal preservada. Nesse caso, a alternativa que apresenta a conduta CORRETA é:",
     "options": [
@@ -183,6 +201,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-10",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "O diagnóstico de injúria renal aguda apoia-se em variações da creatinina sérica dentro de janelas de tempo definidas. Conforme os critérios KDIGO, a alternativa que apresenta o critério CORRETO é:",
     "options": [
@@ -203,6 +223,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-11",
+    "topography": "4.1",
+    "topic": "Distúrbios hidroeletrolíticos",
     "module": "Clínica Médica",
     "text": "Os distúrbios hidroeletrolíticos e acidobásicos são frequentes em pacientes hospitalizados e exigem reconhecimento e correção criteriosos. Diante disso, analise as afirmações:\n\nI. Na hiponatremia crônica grave, a correção da natremia em velocidade superior a 12 mEq/L em 24 horas é considerada conduta segura e recomendada.\n\nII. Na hipercalemia grave com alterações eletrocardiográficas, o gluconato de cálcio endovenoso é indicado para estabilização da membrana miocárdica.\n\nIII. A acidose metabólica com ânion gap aumentado pode decorrer de cetoacidose diabética, acidose lática, uremia e intoxicação por metanol ou etilenoglicol.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -224,6 +246,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-12",
+    "topography": "3.2",
+    "topic": "Peritonite bacteriana espontânea",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 55 anos, etilista crônico, é admitido com ascite volumosa, flapping e sonolência. A paracentese diagnóstica revela GASA de 1,5 g/dL, proteínas totais de 1,0 g/dL e contagem de neutrófilos de 280/mm³. Com base nesses achados, a alternativa que apresenta a hipótese diagnóstica principal e a conduta inicial é:",
     "options": [
@@ -244,6 +268,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-13",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Clínica Médica",
     "text": "A hemorragia digestiva alta não varicosa tem causa mais frequente, momento de abordagem endoscópica e metas transfusionais bem estabelecidos. A respeito dessa condição no adulto, a alternativa CORRETA é:",
     "options": [
@@ -264,6 +290,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-14",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 48 anos, obesa, apresenta dor no andar superior do abdome irradiada para o dorso, amilase de 1.250 U/L, lipase de 980 U/L, transaminases elevadas e ultrassonografia com colelitíase sem dilatação das vias biliares. Encontra-se hemodinamicamente estável, sem disfunção orgânica e com escore prognóstico na faixa de baixo risco. Diante desse quadro, a opção que apresenta a conduta adequada é:",
     "options": [
@@ -284,6 +312,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-15",
+    "topography": "9",
+    "topic": "Anemia ferropriva",
     "module": "Clínica Médica",
     "text": "A anemia ferropriva apresenta um perfil laboratorial característico, que envolve índices hematimétricos e marcadores do metabolismo do ferro. Quanto a esse perfil clássico no adulto, a opção CORRETA é:",
     "options": [
@@ -304,6 +334,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-16",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "A definição de sepse foi atualizada para incorporar a disfunção orgânica decorrente de resposta desregulada do hospedeiro à infecção. Conforme o consenso internacional vigente, a alternativa que define corretamente a sepse é:",
     "options": [
@@ -324,6 +356,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-17",
+    "topography": "6.1",
+    "topic": "Lúpus eritematoso sistêmico",
     "module": "Clínica Médica",
     "text": "O lúpus eritematoso sistêmico cursa com diferentes autoanticorpos, que variam em sensibilidade e especificidade diagnóstica. A respeito dessa doença no adulto, analise as afirmações:\n\n1. O Anticorpo Antinuclear (FAN) apresenta alta sensibilidade no lúpus eritematoso sistêmico, com especificidade limitada.\n\n2. Os anticorpos anti-DNA dupla fita e anti-Sm apresentam alta especificidade para o lúpus eritematoso sistêmico.\n\n3. O fator reumatoide é o autoanticorpo de maior especificidade para o diagnóstico de lúpus eritematoso sistêmico.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -344,6 +378,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-18",
+    "topography": "12",
+    "topic": "Síndrome da fragilidade",
     "module": "Clínica Médica",
     "text": "A síndrome da fragilidade no idoso é definida por um conjunto de componentes clínicos objetivos e mensuráveis. Conforme os critérios de Fried, a alternativa CORRETA quanto a esses componentes é:",
     "options": [
@@ -364,6 +400,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-19",
+    "topography": "8",
+    "topic": "Estado hiperosmolar",
     "module": "Clínica Médica",
     "text": "As emergências endocrinológicas exigem reconhecimento rápido e condutas específicas para reduzir a mortalidade. Diante disso, analise as sentenças:\n\nI. O estado hiperglicêmico hiperosmolar cursa com glicemia acentuadamente elevada e hiperosmolaridade, com cetoacidose ausente ou apenas discreta.\n\nII. Na crise adrenal, a reposição de hidrocortisona endovenosa deve ser adiada até a confirmação laboratorial do cortisol sérico basal.\n\nIII. O coma mixedematoso é tratado com reposição de hormônio tireoidiano endovenoso, suporte intensivo e hidrocortisona endovenosa, pela possibilidade de insuficiência adrenal associada.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -384,6 +422,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-20",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "O rastreamento de câncer colorretal em adultos de risco habitual no Sistema Único de Saúde define o exame inicial e a conduta diante de resultado alterado. Conforme as recomendações do Instituto Nacional de Câncer, a alternativa que descreve corretamente essa estratégia é:",
     "options": [
@@ -404,6 +444,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-21",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "O aleitamento materno tem tempo de exclusividade e de manutenção recomendados por diretrizes nacionais. Conforme a Sociedade Brasileira de Pediatria e o Ministério da Saúde, a alternativa que apresenta corretamente essas recomendações é:",
     "options": [
@@ -423,6 +465,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-22",
+    "topography": "11",
+    "topic": "Desidratação",
     "module": "Pediatria",
     "text": "Lactente de 10 meses, previamente hígido, apresenta diarreia aquosa há 48 horas, com mais de seis evacuações ao dia e episódios de vômitos. Ao exame: irritado, mucosas secas, olhos fundos, turgor cutâneo reduzido, enchimento capilar de 2 segundos, sem sinais de choque. Com base no quadro e conforme o Ministério da Saúde, a alternativa que apresenta o grau de desidratação e a conduta inicial é:",
     "options": [
@@ -443,6 +487,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-23",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Algumas vacinas são aplicadas já na maternidade, ao nascimento. Conforme o calendário do Programa Nacional de Imunizações, a alternativa que apresenta corretamente as vacinas administradas ao recém-nascido é:",
     "options": [
@@ -463,6 +509,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-24",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Lactente de 4 meses, sem comorbidades, com coriza e tosse há 3 dias, evolui com dispneia, sibilância difusa, taquipneia e tiragem subcostal. Ao exame: FR 62 irpm, SatO₂ 92% em ar ambiente, sibilos e crepitações difusas, sem sinais de gravidade que indiquem terapia intensiva. Diante desse quadro, a alternativa que apresenta a conduta inicial adequada é:",
     "options": [
@@ -483,6 +531,7 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-25",
+    "topography": "11",
     "module": "Pediatria",
     "text": "As doenças exantemáticas da infância têm agentes e achados clínicos característicos. A respeito desse tema, analise as afirmações:\n\n1. As manchas de Koplik surgem somente após o desaparecimento completo do exantema do sarampo e não possuem valor diagnóstico.\n\n2. A escarlatina, causada pelo estreptococo beta-hemolítico do grupo A, cursa com língua em framboesa, exantema micropapular áspero e sinal de Pastia nas dobras cutâneas.\n\n3. O exantema súbito (roséola infantil) caracteriza-se por febre alta que cede com o surgimento do exantema e associa-se ao herpes-vírus humano tipo 6.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -504,6 +553,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-26",
+    "topography": "1.3",
+    "topic": "Otite média aguda",
     "module": "Pediatria",
     "text": "O diagnóstico e o tratamento da otite média aguda seguem recomendações específicas quanto ao exame e à escolha do antibiótico. Conforme as diretrizes brasileiras de pediatria, é CORRETO afirmar:",
     "options": [
@@ -524,6 +575,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-27",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Pré-escolar de 3 anos, previamente hígido, com febre alta há 3 dias, tosse e dispneia. Ao exame: FR 52 irpm, tiragem subcostal e estertores crepitantes em base direita; a radiografia mostra opacidade alveolar em lobo inferior direito, sem derrame pleural significativo. Conforme o Ministério da Saúde e a Sociedade Brasileira de Pediatria, a alternativa que apresenta a conduta inicial adequada é:",
     "options": [
@@ -544,6 +597,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-28",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "A Caderneta da Criança lista os marcos do desenvolvimento esperados em cada idade. A alternativa CORRETA, quanto aos marcos esperados aos 12 meses, é:",
     "options": [
@@ -564,6 +619,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-29",
+    "topography": "11",
+    "topic": "Sepse neonatal",
     "module": "Pediatria",
     "text": "Recém-nascido a termo, com 36 horas de vida, apresenta hipoatividade, recusa alimentar, taquipneia e instabilidade térmica; a mãe teve bolsa rota há 22 horas, sem profilaxia intraparto para Streptococcus do grupo B. Diante da suspeita de sepse neonatal precoce, a alternativa que apresenta a conduta inicial é:",
     "options": [
@@ -584,6 +641,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-30",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "O manejo da crise asmática moderada na criança em pronto atendimento segue etapas definidas. Conforme as diretrizes brasileiras e o Global Initiative for Asthma (GINA), a alternativa que apresenta corretamente esse manejo é:",
     "options": [
@@ -604,6 +663,7 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-31",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A reanimação neonatal em sala de parto segue uma sequência de avaliação e intervenções. Conforme as diretrizes da Sociedade Brasileira de Pediatria, analise as afirmações:\n\nI. A frequência cardíaca é o principal parâmetro para indicar e orientar as manobras de reanimação do recém-nascido em sala de parto.\n\nII. A ventilação com pressão positiva está contraindicada nos primeiros minutos de vida, devendo-se priorizar a massagem cardíaca isolada.\n\nIII. A massagem cardíaca externa deve ser iniciada em todo recém-nascido que não chora ao nascer, antes de qualquer ventilação.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -624,6 +684,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-32",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Lactente de 18 meses, previamente hígido, apresenta crise tônico-clônica generalizada com duração inferior a 5 minutos durante quadro febril por infecção de vias aéreas superiores; recupera a consciência após a crise, com exame neurológico sem alterações focais e sem rigidez de nuca. Com base nesse quadro, a alternativa que apresenta o diagnóstico mais provável e a conduta é:",
     "options": [
@@ -644,6 +706,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-33",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Alguns achados diferenciam a icterícia neonatal patológica da fisiológica. Conforme a Sociedade Brasileira de Pediatria, a alternativa CORRETA quanto aos critérios que sugerem icterícia patológica é:",
     "options": [
@@ -664,6 +728,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-34",
+    "topography": "11",
+    "topic": "ITU pediátrica",
     "module": "Pediatria",
     "text": "Lactente do sexo feminino, 8 meses, com febre há 48 horas sem foco aparente, irritabilidade e recusa alimentar; o sumário de urina por sondagem vesical mostra nitrito positivo, esterase leucocitária positiva e leucocitúria significativa, com urocultura em andamento. Conforme a Sociedade Brasileira de Pediatria, a alternativa que apresenta a conduta inicial e o seguimento é:",
     "options": [
@@ -684,6 +750,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-35",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "A anemia ferropriva do lactente tem perfil laboratorial e tratamento bem definidos. Conforme a Sociedade Brasileira de Pediatria, a alternativa que descreve corretamente esse perfil e o tratamento é:",
     "options": [
@@ -704,6 +772,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-36",
+    "topography": "11",
+    "topic": "Maus-tratos infantis",
     "module": "Pediatria",
     "text": "Diante de suspeita ou confirmação de maus-tratos contra criança ou adolescente, o médico tem deveres legais específicos. Conforme o Estatuto da Criança e do Adolescente, um dos deveres legais é:",
     "options": [
@@ -725,6 +795,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-37",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "O rastreio de cardiopatias congênitas críticas no recém-nascido é feito por método padronizado. A respeito desse rastreio, analise as sentenças:\n\n1. O teste do coraçãozinho consiste na aferição da saturação periférica de oxigênio no membro superior direito e em um dos membros inferiores, entre 24 e 48 horas de vida.\n\n2. O resultado é considerado normal mesmo com saturação inferior a 85% nas medidas, dispensando qualquer reavaliação ou exame complementar.\n\n3. Diante de um resultado alterado, está indicada a realização de ecocardiograma para investigação de cardiopatia congênita crítica.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -745,6 +817,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-38",
+    "topography": "11",
+    "topic": "Prematuridade",
     "module": "Pediatria",
     "text": "O recém-nascido pré-termo é classificado em subgrupos conforme a idade gestacional. Quanto a essa classificação, a alternativa CORRETA é:",
     "options": [
@@ -765,6 +839,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-39",
+    "topography": "11",
+    "topic": "Maus-tratos infantis",
     "module": "Pediatria",
     "text": "O Estatuto da Criança e do Adolescente estabelece definições e direitos com reflexo no atendimento pediátrico no SUS. A respeito desse tema, analise as afirmações:\n\nI. Considera-se criança a pessoa até doze anos de idade incompletos e adolescente aquela entre doze e dezoito anos de idade, conforme o Estatuto da Criança e do Adolescente.\n\nII. Os profissionais de saúde têm o dever de comunicar ao Conselho Tutelar os casos de suspeita ou confirmação de maus-tratos contra criança ou adolescente, sob pena de responsabilização.\n\nIII. A criança e o adolescente internados têm direito a acompanhante durante todo o período de internação hospitalar, conforme o Estatuto da Criança e do Adolescente.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -785,6 +861,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-40",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Alguns sinais no segundo ano de vida sugerem precocemente o Transtorno do Espectro Autista (TEA). Conforme a Sociedade Brasileira de Pediatria, a alternativa que apresenta corretamente esses sinais é:",
     "options": [
@@ -805,6 +883,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-41",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "As feridas cutâneas no adulto cicatrizam por fases sequenciais e sobrepostas, cada uma com eventos celulares e bioquímicos próprios. Considerando esse processo, é CORRETO afirmar:",
     "options": [
@@ -825,6 +905,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-42",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Paciente, sexo masculino, 25 anos, previamente hígido, apresenta dor abdominal de início periumbilical há 18 horas, com migração para a fossa ilíaca direita, associada a náuseas, anorexia e febre baixa. Ao exame, evidenciam-se defesa muscular voluntária e dor à descompressão na fossa ilíaca direita, com leucocitose e desvio à esquerda. Considerando o quadro descrito, a alternativa que apresenta o diagnóstico mais provável e a conduta indicada é:",
     "options": [
@@ -845,6 +927,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-43",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "As hérnias da parede abdominal apresentam trajetos e pontos de fraqueza anatômicos próprios, que orientam o diagnóstico e a conduta. A partir dessas características, é CORRETO afirmar:",
     "options": [
@@ -865,6 +949,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-44",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "Paciente, sexo masculino, 50 anos, etilista e em uso crônico de anti-inflamatórios não esteroidais, chega ao pronto-socorro com dor de início súbito e intensa no andar superior do abdome há 8 horas. Ao exame, apresenta fácies de dor, abdome rígido em tábua e ruídos hidroaéreos abolidos. Diante desse quadro, a alternativa que reúne a hipótese diagnóstica e a conduta inicial é:",
     "options": [
@@ -885,6 +971,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-45",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "O atendimento ao trauma abdominal no adulto segue prioridades definidas pelo Advanced Trauma Life Support (ATLS), que orientam a escolha dos métodos diagnósticos conforme a estabilidade hemodinâmica. A respeito desse tema, analise as sentenças:\n\n1. No trauma abdominal contuso, o baço é o órgão sólido mais frequentemente lesado.\n\n2. O lavado peritoneal diagnóstico substituiu a tomografia computadorizada como exame de eleição no paciente estável.\n\n3. O FAST é um exame inicial útil para detectar líquido livre intracavitário no paciente instável.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -905,6 +993,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-46",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "A estimativa da perda volêmica orienta a reposição e a previsão de gravidade no choque hemorrágico do adulto, segundo a classificação do Advanced Trauma Life Support (ATLS). Com base nessa classificação, é CORRETO afirmar:",
     "options": [
@@ -925,6 +1015,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-47",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 52 anos, chega ao pronto-socorro com dor em hipocôndrio direito, febre com calafrios e icterícia. Ao exame, apresenta FC de 118 bpm, PA de 90 x 60 mmHg e confusão mental. A ultrassonografia de abdome evidencia dilatação das vias biliares e imagem sugestiva de cálculo no colédoco distal. Diante desse quadro, a alternativa que contempla a conduta indicada é:",
     "options": [
@@ -945,6 +1037,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-48",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "A drenagem torácica com selo d'água é indicada em situações específicas de acometimento pleural, distintas de quadros que dispensam o procedimento. Quanto a essas indicações no adulto, a opção que apresenta a indicação CORRETA é:",
     "options": [
@@ -965,6 +1059,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-49",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Paciente, sexo masculino, 60 anos, obeso, apresenta dor no andar superior do abdome irradiada para o dorso, vômitos e desidratação. Os exames revelam amilase de 1.800 U/L, lipase de 1.500 U/L, leucócitos de 18.000/mm³, proteína C-reativa de 240 mg/L e ureia de 65 mg/dL; a ultrassonografia demonstra colelitíase, sem dilatação das vias biliares. Com base nesses achados, a alternativa que apresenta a classificação de gravidade e a conduta inicial é:",
     "options": [
@@ -987,6 +1083,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-50",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "A doença diverticular do cólon tem distribuição anatômica preferencial e formas de apresentação que definem a conduta, do manejo conservador à indicação cirúrgica. Quanto a essa afecção no adulto, é CORRETO afirmar:",
     "options": [
@@ -1007,6 +1105,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-51",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "A correção das hérnias inguinais no adulto pode ser feita por diferentes técnicas, com ou sem tela e por via aberta ou laparoscópica. Diante disso, analise as afirmações:\n\nI. A técnica de Bassini fundamenta-se no reparo livre de tensão com tela de polipropileno, sendo considerada o padrão-ouro contemporâneo.\n\nII. A técnica de Lichtenstein emprega tela de polipropileno para reforço da parede posterior do canal inguinal, configurando reparo livre de tensão.\n\nIII. As abordagens laparoscópicas para a herniorrafia inguinal incluem o Acesso Transabdominal Pré-Peritoneal (TAPP) e o Acesso Totalmente Extraperitoneal (TEP).\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1027,6 +1127,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-52",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 68 anos, com antecedente de laparotomia prévia, procura o pronto-socorro com dor abdominal em cólica, parada da eliminação de gases e fezes há 36 horas, distensão abdominal e vômitos biliosos. A radiografia simples de abdome demonstra distensão de alças do delgado com níveis hidroaéreos dispostos em escada. Diante do quadro, a alternativa que apresenta a etiologia mais provável e a conduta inicial é:",
     "options": [
@@ -1047,6 +1149,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-53",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Clínica Médica",
     "text": "O sangramento por varizes esofágicas no paciente cirrótico exige medidas combinadas de suporte hemodinâmico, controle endoscópico e prevenção de complicações. A respeito desse manejo, é CORRETO afirmar:",
     "options": [
@@ -1068,6 +1172,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-54",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Paciente, sexo masculino, 35 anos, vítima de colisão automobilística, chega ao pronto-socorro com dispneia intensa, taquicardia, hipotensão e desconforto respiratório progressivo. À ausculta, o murmúrio vesicular está abolido no hemitórax direito, com timpanismo à percussão, turgência jugular e desvio da traqueia para o lado contralateral. Diante desse quadro, a alternativa que reúne o diagnóstico mais provável e a conduta imediata é:",
     "options": [
@@ -1088,6 +1194,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-55",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Cirurgia",
     "text": "O adenocarcinoma gástrico associa-se a condições predisponentes e a lesões que antecedem sua instalação, relevantes para o rastreamento. No que se refere a esses fatores de risco e lesões precursoras, é CORRETO afirmar:",
     "options": [
@@ -1108,6 +1216,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-56",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "O tratamento cirúrgico do adenocarcinoma colorretal localizado obedece a princípios oncológicos de margem, abordagem linfonodal e particularidades do reto. Conforme as diretrizes brasileiras de coloproctologia, a alternativa CORRETA é:",
     "options": [
@@ -1128,6 +1238,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-57",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "A tireoidectomia total pode cursar com complicações relacionadas a estruturas nervosas, ao metabolismo do cálcio e ao controle hormonal, que exigem reconhecimento precoce. A respeito dessas complicações, analise as sentenças:\n\n1. A lesão do nervo laríngeo recorrente unilateral cursa com rouquidão por paralisia da prega vocal ipsilateral.\n\n2. O hipoparatireoidismo pós-operatório pode manifestar-se por hipocalcemia, parestesias e sinais de Chvostek e Trousseau.\n\n3. A crise tireotóxica pós-operatória é tratada com reposição empírica de levotiroxina endovenosa em altas doses como conduta principal.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1148,6 +1260,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-58",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Cirurgia",
     "text": "A indicação de cirurgia bariátrica no adulto baseia-se no índice de massa corporal, na presença de comorbidades e na resposta ao tratamento clínico prévio. Conforme as indicações clássicas do Conselho Federal de Medicina e da Sociedade Brasileira de Cirurgia Bariátrica e Metabólica, a opção que apresenta os critérios CORRETOS é:",
     "options": [
@@ -1170,6 +1284,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-59",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "As complicações pós-operatórias em cirurgia geral englobam eventos da ferida, infecções do sítio cirúrgico e repercussões respiratórias, com critérios próprios de classificação. Diante disso, analise as afirmações:\n\nI. A deiscência da ferida operatória pode decorrer de falha técnica do fechamento, infecção, aumento da pressão intra-abdominal e fatores que comprometem a cicatrização.\n\nII. A infecção do sítio cirúrgico superficial, segundo o CDC, acomete a fáscia e o plano muscular.\n\nIII. A atelectasia é causa frequente de febre nas primeiras 48 horas do pós-operatório de cirurgia abdominal.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1190,6 +1306,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-60",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Cirurgia",
     "text": "A prevenção do tromboembolismo venoso no paciente cirúrgico considera a estratificação de risco e a escolha entre métodos farmacológicos e mecânicos. Conforme as diretrizes brasileiras e o escore de Caprini, é CORRETO afirmar:",
     "options": [
@@ -1210,6 +1328,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-61",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "O ciclo menstrual resulta da interação coordenada entre o eixo hipotálamo-hipófise-ovariano e o endométrio, com eventos hormonais sequenciais. A respeito do ciclo menstrual normal da mulher em idade reprodutiva, é CORRETO afirmar:",
     "options": [
@@ -1230,6 +1350,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-62",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 24 anos, com ciclos menstruais irregulares há 4 anos, acne facial, hirsutismo (escore de Ferriman-Gallwey de 12) e IMC de 31 kg/m². A ultrassonografia transvaginal demonstra ovários com múltiplos folículos antrais (mais de 20 por ovário) e volume ovariano de 12 cm³. Com base nesse quadro, a alternativa que apresenta o diagnóstico mais provável e a conduta é:",
     "options": [
@@ -1250,6 +1372,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-63",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Os métodos contraceptivos disponíveis no SUS variam quanto à duração, à composição hormonal e às indicações específicas. Conforme a FEBRASGO e o Ministério da Saúde, quanto a esses métodos, é CORRETO afirmar:",
     "options": [
@@ -1270,6 +1394,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-64",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 22 anos, sexualmente ativa e sem uso de método de barreira, apresenta dor pélvica há 5 dias, febre, leucorreia purulenta, dor à mobilização do colo uterino e dor à palpação dos anexos, sem sinais de irritação peritoneal generalizada nem massas anexiais à ultrassonografia. Conforme as diretrizes brasileiras, a alternativa que apresenta a conduta inicial adequada é:",
     "options": [
@@ -1290,6 +1416,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-65",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "As vulvovaginites estão entre as queixas ginecológicas mais frequentes e têm apresentação clínica e etiologia distintas. A respeito das vulvovaginites mais frequentes na mulher em idade reprodutiva, analise as sentenças:\n\n1. A tricomoníase é causada por fungo do gênero Candida e cursa classicamente com corrimento branco e grumoso, tipo leite coalhado, e prurido vulvar intenso.\n\n2. A candidíase vulvovaginal cursa com prurido vulvar intenso e corrimento branco e grumoso (tipo leite coalhado), sem odor fétido, e tem como tratamento de primeira linha os antifúngicos azólicos.\n\n3. A vaginose bacteriana cursa com corrimento acinzentado e fluido, odor fétido (peixe podre), teste das aminas positivo e presença de clue cells à bacterioscopia.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1311,6 +1439,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-66",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "O climatério decorre do declínio progressivo da função ovariana e cursa com alterações hormonais e clínicas características. Quanto a essas alterações na mulher, é CORRETO afirmar:",
     "options": [
@@ -1331,6 +1461,7 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-67",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 32 anos, sem antecedentes familiares de câncer de mama, apresenta há 3 meses nódulo mamário palpável, móvel, de consistência fibroelástica, contornos regulares e indolor, no quadrante superolateral da mama esquerda. A ultrassonografia mamária demonstra nódulo sólido, oval, paralelo à pele, com margens circunscritas, classificado como BI-RADS 3. Diante desse quadro, a alternativa CORRETA quanto à conduta é:",
     "options": [
@@ -1351,6 +1482,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-68",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "O rastreamento do câncer do colo uterino no Brasil define a população-alvo, o método e a periodicidade do exame. Conforme as diretrizes do Instituto Nacional do Câncer (INCA) e do Ministério da Saúde, a alternativa que descreve corretamente esse rastreamento é:",
     "options": [
@@ -1372,6 +1505,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-69",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 48 anos, apresenta sangramento pós-coital há 2 meses, secreção vaginal serossanguinolenta e dor pélvica. O exame especular evidencia lesão exofítica friável no colo uterino, com sangramento ao toque, e a biópsia confirma carcinoma escamoso invasivo do colo uterino. Com base nesse quadro, a alternativa que apresenta a conduta inicial é:",
     "options": [
@@ -1392,6 +1527,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-70",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "A endometriose pélvica cursa com dor e infertilidade e exige abordagem diagnóstica e terapêutica criteriosa. Conforme a FEBRASGO, a alternativa CORRETA a respeito do diagnóstico e do tratamento da endometriose na mulher em idade reprodutiva é:",
     "options": [
@@ -1412,6 +1549,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-71",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O sangramento uterino anormal na mulher em idade reprodutiva é sistematizado pela classificação PALM-COEIN da Federação Internacional de Ginecologia e Obstetrícia (FIGO). Diante disso, analise as afirmações:\n\nI. A classificação PALM-COEIN contempla tanto causas estruturais quanto não estruturais do sangramento uterino anormal.\n\nII. As causas estruturais (PALM) incluem pólipo, adenomiose, leiomioma e malignidade/hiperplasia endometrial.\n\nIII. As causas não estruturais (COEIN) limitam-se à coagulopatia e à disfunção ovulatória, não incluindo causas iatrogênicas ou endometriais.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1431,6 +1570,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-72",
+    "topography": "5.1",
+    "topic": "Câncer de endométrio",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 62 anos, pós-menopáusica há 12 anos, obesa, hipertensa e diabética, refere sangramento vaginal há 2 meses. A ultrassonografia transvaginal demonstra eco endometrial de 12 mm. Com base nesse quadro, a alternativa que apresenta a hipótese diagnóstica principal e a conduta inicial é:",
     "options": [
@@ -1451,6 +1592,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-73",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "A miomatose uterina varia em localização, tamanho e repercussão clínica, o que orienta a conduta. Quanto à miomatose uterina na mulher em idade reprodutiva, é CORRETO afirmar:",
     "options": [
@@ -1471,6 +1614,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-74",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 65 anos, pós-menopáusica, apresenta distensão abdominal progressiva há 4 meses, saciedade precoce, perda ponderal e ascite ao exame físico. A ultrassonografia transvaginal demonstra massa anexial complexa, sólido-cística, com componente sólido predominante, e o CA-125 sérico está significativamente elevado. Diante desse quadro, a alternativa CORRETA quanto à hipótese diagnóstica e à conduta inicial é:",
     "options": [
@@ -1491,6 +1636,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-75",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "O rastreamento populacional do câncer de mama no SUS estabelece o método de imagem, a faixa etária e a periodicidade. Conforme as diretrizes do Ministério da Saúde, a alternativa CORRETA quanto a esse rastreamento em mulheres de risco habitual é:",
     "options": [
@@ -1511,6 +1658,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-76",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "A investigação do casal infértil tem início definido conforme a idade da mulher e o tempo de tentativa. Conforme a FEBRASGO e a Sociedade Brasileira de Reprodução Assistida, a alternativa que apresenta corretamente esse início é:",
     "options": [
@@ -1530,6 +1679,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-77",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "Os prolapsos genitais e a incontinência urinária têm classificação e abordagem terapêutica próprias. A respeito desses quadros na mulher, analise as sentenças:\n\n1. A classificação POP-Q da Sociedade Internacional de Continência (ICS) quantifica o prolapso de órgãos pélvicos apenas pela presença ou ausência de sintomas, sem utilizar pontos anatômicos de referência.\n\n2. A incontinência urinária de urgência caracteriza-se por perda de urina associada exclusivamente aos esforços físicos, como tosse e espirro, sem componente de urgência miccional.\n\n3. A incontinência urinária de esforço pode ser tratada com fisioterapia do assoalho pélvico e, em casos selecionados, com sling suburetral.\n\nConsiderando-se as alternativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1550,6 +1701,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-78",
+    "topography": "5.1",
+    "topic": "Planejamento reprodutivo",
     "module": "Ginecologia e Obstetrícia",
     "text": "A laqueadura tubária no SUS está submetida a critérios legais de idade, prole e prazo. Conforme a Lei nº 9.263/1996 e suas alterações, a alternativa que define corretamente esses critérios é:",
     "options": [
@@ -1570,6 +1723,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-79",
+    "topography": "15",
+    "topic": "Saúde da mulher",
     "module": "Ginecologia e Obstetrícia",
     "text": "O atendimento à mulher em situação de violência sexual no SUS segue protocolos de acolhimento, profilaxia e amparo legal. Diante disso, analise as afirmações:\n\nI. O atendimento médico e a oferta de profilaxias e da contracepção de emergência independem da realização de exame pericial ou de registro de boletim de ocorrência.\n\nII. A profilaxia para infecções sexualmente transmissíveis (HIV, sífilis, gonorreia, clamídia e hepatites virais) integra o atendimento padrão no serviço de referência.\n\nIII. O aborto previsto em lei (Código Penal, art. 128) inclui as hipóteses de risco de morte materna e de gestação resultante de estupro.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1590,6 +1745,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-80",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "A terapia hormonal na pós-menopausa tem indicações precisas e contraindicações que exigem avaliação individualizada. Conforme a FEBRASGO, a alternativa CORRETA quanto às indicações e contraindicações da terapia hormonal é:",
     "options": [
@@ -1610,6 +1767,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-81",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Os princípios do Sistema Único de Saúde costumam ser organizados em doutrinários e organizativos, com fundamentos distintos. Conforme a Constituição Federal de 1988 e a Lei nº 8.080/1990, a alternativa que apresenta corretamente essa classificação é:",
     "options": [
@@ -1630,6 +1789,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-82",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um pesquisador deseja avaliar a associação entre exposição ao tabagismo e ocorrência de câncer de pulmão. Para isso, seleciona 500 pacientes com diagnóstico de câncer de pulmão e 500 indivíduos sem a doença, pareados por idade e sexo, e investiga retrospectivamente a exposição ao tabagismo nos dois grupos. Com base nesse desenho, a alternativa que apresenta o tipo de estudo e a medida de associação correspondentes é:",
     "options": [
@@ -1650,6 +1811,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-83",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Estratégia Saúde da Família organiza a atenção básica em torno de uma equipe multiprofissional com território e população definidos. Conforme a Política Nacional de Atenção Básica, a alternativa CORRETA quanto à composição dessa equipe é:",
     "options": [
@@ -1670,6 +1833,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-84",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Em uma população com prevalência de 1% de determinada doença, avaliou-se um teste diagnóstico com sensibilidade de 99% e especificidade de 95%. A respeito das propriedades do teste e do efeito da prevalência sobre os valores preditivos, é CORRETO afirmar:",
     "options": [
@@ -1690,6 +1855,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-85",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Os determinantes sociais da saúde explicam parte das diferenças no estado de saúde entre grupos populacionais. A respeito desse tema, conforme o modelo de Dahlgren e Whitehead adotado pelo Ministério da Saúde, analise as sentenças:\n\n1. Os determinantes sociais da saúde incluem condições de vida e trabalho, redes sociais e comunitárias, educação, habitação e renda.\n\n2. No modelo de Dahlgren e Whitehead, os fatores genéticos individuais constituem o principal e único elemento explicativo das diferenças no estado de saúde dos grupos populacionais.\n\n3. A iniquidade em saúde corresponde a quaisquer diferenças no estado de saúde entre indivíduos, independentemente de serem sistemáticas, injustas ou evitáveis.\n\nConsiderando-se as alternativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1712,6 +1879,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-86",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Os sistemas de informação em saúde do Ministério da Saúde registram dados distintos, alimentados por documentos próprios. Quanto a esses sistemas, a alternativa que apresenta a correspondência CORRETA é:",
     "options": [
@@ -1732,6 +1901,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-87",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 35 anos, morador de área urbana de alta densidade populacional, apresenta tosse produtiva há 4 semanas, febre vespertina, sudorese noturna, perda ponderal de 5 kg e hemoptoicos; a radiografia de tórax demonstra infiltrado em lobo superior direito com cavitação. Conforme o Ministério da Saúde, a alternativa que apresenta a conduta inicial adequada é:",
     "options": [
@@ -1752,6 +1923,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-88",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A notificação compulsória de doenças e agravos segue uma lista nacional e prazos definidos. Conforme a Portaria GM/MS nº 264/2020 e suas atualizações, a alternativa que descreve corretamente essa notificação é:",
     "options": [
@@ -1772,6 +1945,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-89",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um estudo de coorte com 1.000 indivíduos expostos e 1.000 não expostos, observou-se incidência cumulativa do desfecho de 20% no grupo exposto e de 5% no grupo não exposto. Com base nesses dados, a alternativa que apresenta as medidas de associação e de impacto CORRETAS é:",
     "options": [
@@ -1792,6 +1967,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-90",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Os indicadores de saúde traduzem, por meio de razões e taxas, a ocorrência de eventos em uma população. Quanto aos principais indicadores usados na vigilância em saúde pública, a alternativa que apresenta a definição CORRETA é:",
     "options": [
@@ -1812,6 +1989,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-91",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A vigilância em saúde no Brasil organiza-se em áreas com objetos e atribuições próprios. Conforme o Ministério da Saúde, analise as afirmações:\n\nI. A vigilância epidemiológica restringe-se ao controle de produtos, serviços e bens de interesse à saúde, sem ações de monitoramento de doenças e agravos.\n\nII. A vigilância sanitária tem por objetivo principal a investigação de surtos e a notificação compulsória de doenças transmissíveis na população.\n\nIII. A vigilância em saúde do trabalhador contempla a atenção à saúde dos trabalhadores, incluindo a notificação de acidentes e de doenças relacionadas ao trabalho.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1832,6 +2011,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-92",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Trabalhador de 45 anos, com 20 anos de exposição ocupacional a poeira de sílica em indústria de cerâmica, apresenta dispneia progressiva, tosse seca e tomografia de tórax com nódulos pulmonares predominantes em lobos superiores e linfonodopatia hilar bilateral. Com base nesse quadro, a alternativa que apresenta a hipótese diagnóstica, a notificação e a conduta é:",
     "options": [
@@ -1853,6 +2034,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-93",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O acompanhamento pré-natal da gestante de risco habitual tem número mínimo de consultas e periodicidade definidos. Conforme o Ministério da Saúde, a alternativa CORRETA quanto a esse número mínimo de consultas é:",
     "options": [
@@ -1873,6 +2056,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-94",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente, sexo masculino, 28 anos, com transtorno mental grave e uso prejudicial de álcool e crack há 5 anos, múltiplas internações psiquiátricas, em situação de rua e com ruptura de vínculos familiares. Diante desse quadro, a alternativa que apresenta o ponto da Rede de Atenção Psicossocial (RAPS) mais adequado para o acompanhamento longitudinal é:",
     "options": [
@@ -1894,6 +2079,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-95",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "O Programa Nacional de Imunizações inclui a vigilância dos eventos adversos pós-vacinação. Quanto a esse programa e a essa vigilância no Brasil, é CORRETO afirmar:",
     "options": [
@@ -1915,6 +2102,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-96",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O financiamento do SUS é tripartite e prevê percentuais mínimos de aplicação de recursos por ente federado. Conforme a Constituição Federal e a Lei Complementar nº 141/2012, a alternativa que apresenta corretamente essas regras é:",
     "options": [
@@ -1935,6 +2124,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-97",
+    "topography": "15",
+    "topic": "Bioética",
     "module": "Saúde Coletiva",
     "text": "Os princípios bioéticos clássicos orientam a tomada de decisão na prática médica. A respeito desses princípios, conforme Beauchamp e Childress, analise as sentenças:\n\n1. A justiça, em bioética, consiste em oferecer tratamento idêntico a todo paciente, sem ponderar necessidades ou vulnerabilidades individuais e populacionais.\n\n2. A beneficência e a não maleficência (primum non nocere) são princípios complementares, com a obrigação ética de promover o bem do paciente e de evitar danos.\n\n3. A autonomia do paciente é absoluta e dispensa o consentimento livre e esclarecido nas decisões sobre os cuidados em saúde.\n\nConsiderando-se as alternativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1955,6 +2146,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-98",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A Política Nacional de Humanização propõe diretrizes para qualificar o cuidado e a gestão no SUS. Quanto a essas diretrizes, a alternativa que apresenta corretamente esse conjunto é:",
     "options": [
@@ -1975,6 +2168,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-99",
+    "topography": "11",
+    "topic": "Maus-tratos infantis",
     "module": "Saúde Coletiva",
     "text": "A notificação de violências integra a Política Nacional de Redução da Morbimortalidade por Acidentes e Violências. Conforme o Ministério da Saúde, analise as afirmações:\n\nI. A notificação de violência interpessoal e autoprovocada é facultativa para os serviços de saúde, ficando a critério do profissional decidir pela comunicação ao Sistema de Informação de Agravos de Notificação (SINAN).\n\nII. A notificação de violência interpessoal contra criança, adolescente, mulher, pessoa idosa, pessoa com deficiência ou indígena é compulsória, com registro em ficha específica e notificação ao Sistema de Informação de Agravos de Notificação (SINAN).\n\nIII. A comunicação ao Conselho Tutelar dos casos de violência contra criança e adolescente é facultativa e depende de autorização judicial prévia.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1995,6 +2190,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "opty2027-100",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "A decisão de implantar um programa de rastreamento populacional apoia-se em critérios consagrados que ponderam a doença, o teste e o tratamento. Conforme os critérios de Wilson e Jungner adotados pela OMS, a alternativa que apresenta corretamente esses critérios é:",
     "options": [

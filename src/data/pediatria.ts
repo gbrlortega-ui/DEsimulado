@@ -3,6 +3,7 @@ import { Question } from '../types';
 export const PEDIATRIA_QUESTIONS: Question[] = [
   {
     id: 'tp2024-41',
+    topography: '11',
     module: 'Pediatria',
     text: 'Menino de 2 anos e 3 meses é levado por sua mãe à consulta pediátrica com queixa de febre de até 38,5°C há 3 dias e irritabilidade. A mãe queixa-se também de que o filho “não come nada”. As imagens mostradas (descritas no exame físico) são vesículas na região da mão e boca. Qual é o agente etiológico responsável pelo quadro?',
     image: '/images/tp2024-41.webp',
@@ -1249,6 +1250,7 @@ export const PEDIATRIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2025-47',
+    topography: '11',
     module: 'Pediatria',
     text: 'Uma lactente de 5 meses, previamente hígida, é levada à Unidade Básica de Saúde (UBS) com febre alta (39°C) há dois dias, associada a irritabilidade e recusa alimentar. A mãe relata que, nas últimas 24 horas, a criança passou a apresentar secreção nasal hialina, conjuntivite não purulenta e episódios de tosse seca. Ao exame físico observam-se irritabilidade, faringe hiperemiada e presença de lesões esbranquiçadas na mucosa jugal. Nas últimas horas, surgiram lesões maculopapulares eritematosas, iniciando-se na face e espalhando-se para o tronco, além de taquipneia sem sinais de esforço respiratório importante. Diante do quadro clínico apresentado, qual a principal hipótese diagnóstica e a conduta inicial mais adequada?',
     options: [
@@ -1967,6 +1969,7 @@ export const PEDIATRIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2026-47',
+    topography: '11',
     module: 'Pediatria',
     text: 'Criança, 3 anos, apresenta febre alta por 4 dias, com melhora súbita e surgimento de exantema róseo em tronco. Sem sintomas respiratórios associados. Assinale o diagnóstico mais provável.',
     options: [
@@ -2164,6 +2167,7 @@ export const PEDIATRIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2026-58',
+    topography: '11',
     module: 'Pediatria',
     text: 'Uma criança de 3 anos é levada à Unidade Básica de Saúde (UBS) pela mãe, devido a infecções recorrentes desde o primeiro ano de vida. A mãe relata episódios frequentes de infecções bacterianas como pneumonia, otite e infecções de pele, que muitas vezes necessitam de antibióticos e internações. A criança apresenta baixo ganho de peso para a idade. Diante desses achados, qual é a conduta inicial mais adequada?',
     options: [
@@ -2217,6 +2221,7 @@ export const PEDIATRIA_QUESTIONS: Question[] = [
   // ---- Teste de Progresso 2019 (gabarito oficial) ----
   {
     id: 'tp2019-41',
+    topography: '11',
     module: 'Pediatria',
     text: 'Menino, 2 anos, em consulta de rotina, apresenta ao exame físico: pregas palpebrais oblíquas para cima, epicanto, base nasal plana, face aplanada, protusão lingual, palato ogival, orelhas de implantação baixa, pavilhão auricular pequeno, cabelo fino, clinodactilia do 5º dedo da mão, pé plano, prega palmar única transversa, hipotonia, frouxidão ligamentar, excesso de tecido adiposo no dorso do pescoço, retrognatia, diástase de retos abdominais, hérnia umbilical e sopro sistólico.\n\nConsiderando a síndrome deste paciente, qual afirmativa apenas enumera doenças cuja incidência é maior do que na população normal?',
     options: [
@@ -2269,6 +2274,7 @@ export const PEDIATRIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2019-44',
+    topography: '11',
     module: 'Pediatria',
     text: 'Criança, 18 meses, iniciou quadro de febre alta há 3 dias e irritação durante os episódios febris. Passou por consulta 48 horas antes, tendo sido receitada amoxicilina para infecção de garganta, sem melhora do quadro. Mãe refere que hoje a febre cessou, mas surgiram manchas na pele, além de ter evacuado 3 vezes amolecido. Exame físico: bom estado geral, exantema maculopapular que desaparece à compressão na face, pescoço e tronco, mais discreto em membros, leve eritema de orofaringe, sem outras alterações.\n\nO diagnóstico mais provável e a conduta são:',
     options: [
@@ -2791,6 +2797,7 @@ export const PEDIATRIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2020-73',
+    topography: '11',
     module: 'Pediatria',
     image: '/images/tp2020-73.webp',
     text: 'Paciente de três anos iniciou há duas semanas com febre baixa por dois dias, mal-estar, cefaleia e por cinco dias com lesões eritematosas maculo papulares que se confluíram em face e espalharam para braços, pernas e pouco em tronco (conforme foto). Todos os sintomas desapareceram e há um dia, após ter frequentado parque aquático por um dia, reapareceram as lesões na pele.\n\nA mãe, preocupada com a volta da doença, procurou o atendimento e o pediatra pôde presumir que o agente infeccioso dessa patologia é:',

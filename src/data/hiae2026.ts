@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const HIAE_2026_QUESTIONS: Question[] = [
   {
     "id": "hiae2026-1",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 19 anos, procura atendimento por crises de tosse, sibilos e falta de ar quase diárias. Tem antecedente apenas de asma e, apesar do uso adequado de salbutamol inalatório — única medicação que usa —, não tem controle dos sintomas, com duas idas à unidade de pronto atendimento nos últimos 6 meses e uso de corticoterapia oral. Nunca foi intubado ou internado por crise. Ao exame, encontra-se bem, exceto por sibilos difusos, sem desconforto respiratório em repouso, sem fala entrecortada e sem tiragens. PA 128 × 67 mmHg, FC 87 bpm, FR 17 ipm, SatO₂ 98%.\n\nQual a melhor estratégia terapêutica nesse momento?",
     "options": [
@@ -27,6 +29,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-2",
+    "topography": "6.1",
+    "topic": "Pseudogota",
     "module": "Clínica Médica",
     "text": "Sobre a apresentação e o diagnóstico das artropatias induzidas por cristais, todas as alternativas estão corretas, EXCETO:",
     "options": [
@@ -48,6 +52,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-3",
+    "topography": "2.1",
+    "topic": "Pneumonia hospitalar",
     "module": "Clínica Médica",
     "text": "Paciente de 67 anos está internada em enfermaria para tratamento de infecção urinária complicada. No 5º dia de internação, inicia novo quadro febril (38,2 °C), com taquipneia (FR 24 ipm) e taquicardia (FC 110 bpm), normotensa (PA 136 × 79 mmHg) e bem perfundida, com estertores crepitantes em base esquerda. A tomografia mostra processo infeccioso broncopneumônico multifocal. A antibioticoterapia foi escalonada de ceftriaxona para cefepima e vancomicina.\n\nQuanto ao restante da investigação complementar, pode-se afirmar, EXCETO:",
     "options": [
@@ -69,6 +75,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-4",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Clínica Médica",
     "text": "Mulher de 50 anos, sem comorbidades, comparece à consulta de rotina para saber sobre exames de rastreio de câncer de cólon. Está assintomática, mas preocupada, pois seu pai foi diagnosticado com câncer colorretal aos 65 anos. Exame físico normal.\n\nQual das seguintes estratégias é a mais apropriada para esta paciente?",
     "options": [
@@ -111,6 +119,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-6",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Homem de 58 anos, com diabetes tipo 2 há 10 anos, apresenta pressão arterial de 150 × 92 mmHg na monitorização ambulatorial da pressão arterial (MAPA) de 24 horas. Não há história de doença cardiovascular. Função renal preservada (TFG > 60 mL/min/1,73 m²) e microalbuminúria positiva.\n\nQual a melhor conduta inicial, além de mudanças no estilo de vida, para o controle da hipertensão neste paciente?",
     "options": [
@@ -133,6 +143,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-7",
+    "topography": "2.2",
+    "topic": "Arritmias",
     "module": "Clínica Médica",
     "text": "Em relação à diferenciação dos tipos de BAV de 2º grau, assinale a alternativa correta.",
     "options": [
@@ -154,6 +166,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-8",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "O médico atende na sala vermelha um paciente com hipótese principal de tromboembolismo pulmonar. Nenhuma medida ou exame foi feito ainda.\n\nQuais são os exames e medicações iniciais indicados de acordo com a estratificação de risco por escore na suspeita de tromboembolismo pulmonar?",
     "options": [
@@ -175,6 +189,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-9",
+    "topography": "1.1",
+    "topic": "Meningite",
     "module": "Clínica Médica",
     "text": "Paciente de 26 anos procura o pronto atendimento com cefaleia há 3 dias, náuseas e febre, sem outros sintomas. Nega comorbidades ou medicações. Sinais vitais normais, exceto febre. Sem rigidez de nuca; Kernig e Brudzinski negativos. Refere piora da cefaleia ao mexer a cabeça horizontalmente por alguns segundos (jolt accentuation). Hemograma sem alterações. Líquor:\n• Celularidade: 153 leucócitos/µL, com predomínio de linfócitos\n• Hemácias: 0\n• Lactato, glicose e proteína sem alterações\n\nConsiderando as hipóteses diagnósticas mais prováveis, qual a conduta correta para o caso?",
     "options": [
@@ -197,6 +213,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-10",
+    "topography": "4.1",
+    "topic": "Pielonefrite",
     "module": "Clínica Médica",
     "text": "Paciente de 33 anos procura o departamento de emergência com disúria, polaciúria, náuseas e febre há 1 dia. Nega corrimento vaginal, possibilidade de gestação, cirurgias ou quadros semelhantes. FC 98 bpm, PA 118 × 62 mmHg, FR 18 irpm. Exames: leucocitose com neutrofilia, sem elevação da PCR ou alteração da função renal. Urina com leucocitúria e nitrito positivo, sem proteína, hematúria ou cilindros.\n\nQual a conduta correta nesse momento?",
     "options": [
@@ -218,6 +236,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-11",
+    "topography": "8",
+    "topic": "Diabetes insipidus",
     "module": "Clínica Médica",
     "text": "Paciente de 52 anos, com hipertensão e dislipidemia, está no segundo dia de internação após ressecção transesfenoidal de adenoma hipofisário. Exames de rotina:\n• Creatinina: 1,2 mg/dL\n• Ureia: 40 mg/dL\n• Sódio: 153 mEq/L\n• Potássio: 3,5 mEq/L\n\nQuais dados auxiliariam na confirmação da principal hipótese diagnóstica e seu tratamento?",
     "options": [
@@ -239,6 +259,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-12",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Homem de 63 anos, com diabetes tipo 2 controlado (HbA1c 7,1%), em uso de metformina e dapagliflozina, é internado para artroplastia eletiva de quadril. Está em jejum há 12 horas, com glicemia capilar de 148 mg/dL e exames normais. O anestesista questiona a segurança do uso pré-operatório da dapagliflozina (inibidor de SGLT2).\n\nConsiderando as evidências e recomendações atuais, qual é a conduta mais adequada em relação ao iSGLT2 no perioperatório?",
     "options": [
@@ -260,6 +282,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-13",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Homem de 52 anos, IMC 30,2 kg/m², com histórico familiar de diabetes tipo 2, apresenta glicemia de jejum de 112 mg/dL e HbA1c de 6,0%, configurando pré-diabetes. Relata falha em atingir perda ponderal significativa após 6 meses de dieta e exercício supervisionados.\n\nConsiderando a evidência e as diretrizes internacionais sobre análogos do GLP-1 nesse contexto, qual é a conduta mais adequada?",
     "options": [
@@ -281,6 +305,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-14",
+    "topography": "4.1",
+    "topic": "Nefropatia diabética",
     "module": "Clínica Médica",
     "text": "Homem de 55 anos com doença renal do diabetes, em acompanhamento ambulatorial, segue dieta com 1,6 g/kg/dia de proteína, orientado por seu treinador para manter massa muscular. Exames:\n• Creatinina: 2,9 mg/dL (VR 0,6–1,3)\n• TFG: 25 mL/min/1,73 m²\n• Albuminúria: 220 mg/g (VR < 30)\n• Potássio: 4,9 mEq/L (VR 3,5–5,0)\n• Bicarbonato: 21 mEq/L (VR 22–28)\n\nQual conduta apresenta maior impacto na progressão da doença renal e no controle das complicações metabólicas?",
     "options": [
@@ -302,6 +328,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-15",
+    "topography": "2.2",
+    "topic": "Síncope",
     "module": "Clínica Médica",
     "text": "Homem de 69 anos, com diabetes tipo 2 há 15 anos, refere episódios frequentes de tontura e visão borrada ao se levantar, especialmente pela manhã e após refeições volumosas, com dois episódios pré-sincopais na última semana, um deles ao sair do banho. Usa metformina 850 mg 2×/dia.\n\nExame:\n• PA após 5 minutos em decúbito: 138 × 84 mmHg; FC 72 bpm\n• PA após 3 minutos em ortostase: 108 × 70 mmHg; FC 70 bpm\n• Bulhas rítmicas, normofonéticas, sem sopros\n• Reflexos discretamente reduzidos nos tornozelos e sensibilidade vibratória diminuída nos pés, com força preservada\n\nQual é o diagnóstico mais provável para os sintomas desse paciente?",
     "options": [
@@ -323,6 +351,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-16",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Mulher de 65 anos, com hipertensão arterial e câncer de mama, iniciou dor em abdome inferior há 3 dias, com febre baixa (37,9 °C). Nega alteração do hábito intestinal, náuseas, vômitos, perda de peso e sintomas urinários. Teve episódio semelhante, mais leve, há 6 meses, com resolução espontânea. Bom estado geral, FC 82 bpm, PA 140 × 90 mmHg. Abdome globoso, normodistendido, RHA presentes, sem massas, doloroso em hipogastro e fossa ilíaca esquerda, sem irritação peritoneal. Toque retal normal.\n\nExames:\n• Hemoglobina: 13,2 g/dL; hematócrito: 40%\n• Leucócitos: 12.770/µL\n• Amilase: 69 U/L (VR 0–110)\n• Creatinina: 1,0 mg/dL\n\nLevando em conta a principal hipótese diagnóstica, assinale a conduta correta nesse momento.",
     "options": [
@@ -344,6 +374,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-17",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Homem de 32 anos, previamente hígido, com dor abdominal em andar superior de forte intensidade há 2 dias, associada a dois episódios de vômito. Nega sintomas prévios, mas refere ingestão de grande quantidade de bebida alcoólica há 3 dias. Dor constante, 8/10, em todo o andar superior.\n\nAo exame, regular estado geral, fácies de dor, vômito na admissão, FC 125 bpm, PA 110 × 85 mmHg; pouco colaborativo, não permite exame abdominal adequado. Realizou o exame de imagem abaixo e, ao retornar, evoluiu com rebaixamento do nível de consciência, hipotensão e má perfusão periférica.\n\nDiante do quadro, assinale a conduta terapêutica adequada nesse momento.",
     "options": [
@@ -366,6 +398,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-18",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Homem de 28 anos sofreu trauma doméstico com serra elétrica, com perda de substância na ponta do 2º quirodáctilo direito, com exposição da polpa, porém sem exposição óssea ou tendínea. O paciente está estável, sem outras lesões.\n\nQual é a melhor opção de fechamento para este defeito cutâneo?",
     "options": [
@@ -387,6 +421,7 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-19",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 69 anos, natural da Bahia, tabagista (50 maços-ano), procura a UBS por dificuldade progressiva para se alimentar há 4 meses, com perda de 5 kg. Inicialmente tinha dificuldade apenas com carnes e alimentos sólidos; atualmente também com líquidos, com regurgitação noturna. Nega odinofagia, hematêmese ou história familiar de câncer. Costuma tomar água nas refeições para 'empurrar' o alimento e conhece pessoas com doença de Chagas. Ao exame: emagrecido, corado, normotenso, sem outras alterações.\n\nCom base nesse caso, a conduta inicial adequada é:",
     "options": [
@@ -408,6 +443,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-20",
+    "topography": "1.3",
+    "topic": "Câncer de cabeça e pescoço",
     "module": "Cirurgia",
     "text": "Mulher de 48 anos refere nódulo cervical há 2 meses, que acredita estar crescendo. Nega febre, sudorese noturna, perda de peso, infecções recentes, tabagismo ou etilismo. À palpação, nódulo em nível II direito de 2 cm, firme, móvel, indolor, sem sinais flogísticos, sem outras alterações. Ultrassonografia: linfonodomegalia arredondada, única, em nível II direito, de 2,1 cm, com hilo central não caracterizado.\n\nSobre o caso, assinale a alternativa correta.",
     "options": [
@@ -429,6 +466,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-21",
+    "topography": "4.1",
+    "topic": "Nefrolitíase",
     "module": "Cirurgia",
     "text": "Mulher de 38 anos, sem doenças relevantes, chega ao pronto-socorro com dor súbita e intensa em flanco esquerdo e hematúria macroscópica. Sem febre. Dor à palpação do flanco esquerdo. A tomografia mostra cálculo de 6 mm no ureter distal esquerdo e leve dilatação do sistema coletor.\n\nQual é a melhor opção de manejo inicial para essa paciente?",
     "options": [
@@ -450,6 +489,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-22",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Mulher de 65 anos, diabética e obesa, foi submetida a mastectomia por câncer de mama. No 5º dia de pós-operatório, apresenta eritema e calor ao redor da incisão, com exsudato purulento e odor fétido. As glicemias domiciliares mostram hiperglicemia persistente. O exame mostra deiscência parcial e necrose superficial da ferida operatória. Usa suplementos de cálcio para osteoporose, insulina para o diabetes e, por histórico de vasculite, corticoide oral.\n\nDiante do caso, assinale a terapêutica indicada.",
     "options": [
@@ -471,6 +512,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-23",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Um paciente será submetido a cistectomia radical aberta com reconstrução urinária por conduto ileal à Bricker.\n\nQual é o momento adequado para realizar a profilaxia antimicrobiana?",
     "options": [
@@ -492,6 +535,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-24",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Mulher de 42 anos, vítima de capotamento a 90 km/h seguido de colisão com árvore há uma hora, condutora, com cinto de segurança, é levada em prancha rígida com colar cervical. Avaliação na admissão:\n• A: conversa, respiração sem ruídos, SatO₂ 92% com máscara não reinalante a 15 L/min.\n• B: FR 18 ipm, murmúrio vesicular presente sem ruídos adventícios, escoriações em tórax anterior e posterior, inspeção e palpação sem alterações.\n• C: PA 100 × 70 mmHg, FC 110 bpm, tempo de enchimento capilar de 4 segundos, escoriações abdominais, hematoma em flanco direito, dor difusa à palpação abdominal, FAST positivo nos espaços esplenorrenal e hepatorrenal, pelve estável, membros inferiores sem deformidade ou sangramento externo.\n• D: pupilas isocóricas e fotorreagentes, Glasgow 15 (AO 4, RV 5, RM 6).\n• E: escoriações em dorso, sem dor à palpação da coluna.\n\nÉ correto afirmar que, na admissão, as condutas pertinentes envolvem fazer expansão volêmica com:",
     "options": [
@@ -518,6 +563,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-25",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Mulher de 35 anos foi socorrida após incêndio no local de trabalho, um ambiente pequeno e fechado, de onde foi retirada agitada e confusa após 20 minutos. No local: PA 120 × 70 mmHg, FC 95 bpm, FR 22 ipm, SatO₂ 96% em ar ambiente. Chega à emergência em prancha rígida, com colar cervical e máscara de O₂ a 12 L/min, com dor em face e tórax. Respiração sem ruídos. Queimadura de face e região anterior e superior do tórax, não circunferencial, SatO₂ 98%, Glasgow 15.\n\nAssinale a alternativa que descreve corretamente alteração(ões) do exame físico que é(são) indício(s) de gravidade e, respectivamente, a conduta prioritária.",
     "options": [
@@ -539,6 +586,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-26",
+    "topography": "3.1",
+    "topic": "Doença hemorroidária",
     "module": "Cirurgia",
     "text": "Homem de 47 anos foi submetido a hemorroidectomia aberta pela técnica de Milligan-Morgan por doença hemorroidária grau III. Evoluiu bem no pós-operatório imediato, mas cerca de 4 semanas depois passou a ter evacuações progressivamente difíceis, fezes afiladas e dor anal persistente.\n\nO mecanismo mais provavelmente responsável por esse quadro é a:",
     "options": [
@@ -560,6 +609,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-27",
+    "topography": "3.3",
+    "topic": "Colelitíase",
     "module": "Cirurgia",
     "text": "Após colecistectomia laparoscópica em homem de 55 anos, observa-se na análise macroscópica que a vesícula biliar está muito distendida e preenchida por líquido transparente, semelhante à água, sem bile no interior.\n\nQual é o achado mais provável associado a esse quadro?",
     "options": [
@@ -581,6 +632,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-28",
+    "topography": "3.4",
+    "topic": "Câncer de pâncreas",
     "module": "Cirurgia",
     "text": "Homem de 74 anos apresenta icterícia progressiva há 1 mês, colúria e prurido intenso, com perda de 12 kg em 3 meses. Comorbidades: DPOC e hipertensão. Exame: abdome flácido, indolor, com massa fibroelástica palpável em hipocôndrio direito; PA 140 × 80 mmHg, FC 80 bpm, ictérico 3+/4+, ECOG 3.\n\nExames:\n• Bilirrubina total: 15,0 mg/dL; direta: 13,2 mg/dL\n• Fosfatase alcalina: 980 U/L; GGT: 820 U/L\n• INR: 1,3; creatinina: 0,9 mg/dL\n\nA tomografia mostra lesão de 25 mm na cabeça do pâncreas, com dilatação da via biliar e do ducto pancreático, sem contato com os vasos mesentéricos superiores e sem metástases.\n\nA conduta apropriada neste cenário é:",
     "options": [
@@ -606,6 +659,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-29",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "Homem de 32 anos, com retocolite ulcerativa há 5 anos, em uso irregular de mesalazina, procura o pronto-socorro por dor abdominal difusa e intensa há 24 horas, com distensão abdominal progressiva, febre (38,9 °C) e diarreia sanguinolenta há 5 dias. Abdome distendido, timpânico, difusamente doloroso, com ruídos hidroaéreos diminuídos. FC 124 bpm, PA 90 × 60 mmHg.\n\nExames:\n• Leucócitos: 18.500/mm³\n• Hemoglobina: 10,2 g/dL\n• PCR: 160 mg/L\n• Creatinina: 1,9 mg/dL\n\nA radiografia simples de abdome está abaixo. Foram iniciados jejum, hidratação, antibioticoterapia e corticoterapia, sem melhora nas primeiras 24 horas.\n\nA conduta indicada neste momento é:",
     "options": [
@@ -628,6 +683,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-30",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Sobre as contraindicações e precauções relacionadas ao uso de anestésicos locais nas diferentes técnicas anestésicas, assinale a alternativa correta.",
     "options": [
@@ -649,6 +706,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-31",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Menino de 10 anos, com anemia falciforme, é admitido com febre, dor torácica e taquipneia. A gasometria arterial mostra PaO₂ de 55 mmHg, e a radiografia de tórax, infiltrado pulmonar multilobar, confirmando síndrome torácica aguda (STA). Iniciados oxigenoterapia, hidratação venosa, ceftriaxona e azitromicina. Após 24 horas, a saturação permanece abaixo de 90% e a hemoglobina caiu para 6,5 g/dL.\n\nQual a conduta imediata indicada nesse momento?",
     "options": [
@@ -670,6 +729,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-32",
+    "topography": "11",
+    "topic": "ITU pediátrica",
     "module": "Pediatria",
     "text": "Menina de 1 ano e 8 meses, previamente saudável, apresenta febre há 3 dias, irritabilidade, recusa alimentar e vômitos isolados. Ao exame: mau estado geral, febril (38,8 °C), taquicárdica, com dor à palpação do flanco esquerdo. Exames: leucocitose de 16.000/mm³ com neutrofilia, leucocitúria +++, hematúria microscópica e nitrito positivo. Urocultura colhida por cateterismo, com antibiograma em 72 horas.\n\nQual o manejo terapêutico apropriado?",
     "options": [
@@ -691,6 +752,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-33",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "Lactente de 12 meses com quatro episódios de sibilância desde os 8 meses, um deles com hospitalização. Todos ocorreram após quadros respiratórios virais. Entre as crises, mantém sintomas respiratórios leves. Exame: eutrófico, eupneico, roncos de transmissão e lesões eczematosas em fossas cubitais e poplíteas.\n\nCom base no GINA 2025 para menores de 5 anos, qual a conduta terapêutica correta?",
     "options": [
@@ -712,6 +775,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-34",
+    "topography": "11",
+    "topic": "Alimentação complementar",
     "module": "Pediatria",
     "text": "Lactente de 6 meses, irmão de criança com alergia alimentar grave a castanhas, está em fase de introdução alimentar. Considerando o risco aumentado para alergia alimentar, qual a orientação adequada segundo as diretrizes atuais?",
     "options": [
@@ -733,6 +798,7 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-35",
+    "topography": "10",
     "module": "Pediatria",
     "text": "Menino de 14 anos apresenta febre alta há 7 dias, dor de garganta e exantema maculopapular disseminado. Nega uso recente de antibióticos. Ao exame: exsudato amarelado em amígdalas, linfadenopatia generalizada, esplenomegalia e hepatomegalia discretas. O exantema acomete tronco, face e membros, sem prurido.\n\nConsiderando a principal hipótese diagnóstica, qual achado laboratorial é mais característico?",
     "options": [
@@ -754,6 +820,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-36",
+    "topography": "2.1",
+    "topic": "SDRA",
     "module": "Pediatria",
     "text": "Paciente de 7 anos está internado em UTI pediátrica por queimaduras em 40% da superfície corporal. Está intubado, em ventilação mecânica, sem drogas vasoativas. Nas últimas 24 horas apresentou piora ventilatória importante (radiografia abaixo). Sem disfunção hemodinâmica grave; ecocardiograma funcional normal.\n\nParâmetros em modo assistido-controlado, pressão controlada:\n• PEEP: 8 cmH₂O\n• FR: 30 irpm\n• Pressão controlada (acima da PEEP): 18 cmH₂O\n• Tempo inspiratório: 0,8 s\n• FiO₂: 100%\n• Volume corrente médio: 7 mL/kg\n• Pressão média de vias aéreas: 15 cmH₂O\n\nGasometria arterial: pH 7,24; pCO₂ 60; pO₂ 100; HCO₃⁻ 23; BE –2; SatO₂ 84%.\n\nAssinale a alternativa com o valor mais adequado do Índice de Oxigenação (IO) e a melhor conduta ventilatória nesse momento.",
     "options": [
@@ -777,6 +845,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-37",
+    "topography": "3.2",
+    "topic": "Hepatites virais",
     "module": "Pediatria",
     "text": "Criança de 8 anos, previamente saudável, apresenta febre baixa, náuseas, prostração, dor abdominal e icterícia. Há 2 dias os pais notaram urina escura e fezes claras. Frequenta escola pública, onde colegas tiveram sintomas semelhantes. Exame: hepatomegalia dolorosa e icterícia. AST e ALT significativamente elevadas; bilirrubina total 6,5 mg/dL (direta 4,2 mg/dL). Aguarda sorologias.\n\nDe acordo com os dados, a conduta imediata adequada consiste em:",
     "options": [
@@ -798,6 +868,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-38",
+    "topography": "11",
+    "topic": "Doença de Kawasaki",
     "module": "Pediatria",
     "text": "Lactente de 5 meses é admitido com febre há 6 dias, conjuntivite bilateral não purulenta, língua em framboesa, exantema polimorfo e edema de mãos e pés. Exames: PCR 120 mg/L, plaquetas 600.000/mm³ e leucocitose. O ecocardiograma no 6º dia mostra escore-Z de 2,7 na artéria coronária direita.\n\nDe acordo com as diretrizes da American Heart Association (AHA) de 2024, qual terapêutica está indicada nos pacientes classificados como de alto risco nessa doença?",
     "options": [
@@ -819,6 +891,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-39",
+    "topography": "11",
+    "topic": "Obesidade infantil",
     "module": "Pediatria",
     "text": "Em consulta pediátrica de rotina, os pais de um menino de 8 anos relatam uso excessivo de telas e ausência de atividade física, exceto as aulas de Educação Física duas vezes por semana. A alimentação é inadequada, com pouca fruta e legume e preferência por ultraprocessados. O índice de massa corporal (IMC) está representado na curva abaixo.\n\nAssinale a alternativa com a classificação do estado nutricional e os exames complementares iniciais indicados pela Sociedade Brasileira de Pediatria.",
     "options": [
@@ -841,6 +915,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-40",
+    "topography": "1.1",
+    "topic": "Encefalite",
     "module": "Pediatria",
     "text": "Menina de 4 anos é levada ao pronto atendimento com febre há 48 horas, de até 38,8 °C. Nas últimas 12 horas, os pais notaram alteração do comportamento, com episódios de confusão mental, irritabilidade e sonolência progressiva. Na sala de emergência, apresentou pico febril e crise convulsiva focal, controlada com midazolam e fenitoína intravenosos.\n\nConsiderando o quadro, assinale as hipóteses diagnósticas mais prováveis.",
     "options": [
@@ -862,6 +938,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-41",
+    "topography": "4.1",
+    "topic": "Síndrome nefrítica",
     "module": "Pediatria",
     "text": "Menino de 10 anos é atendido na UBS por urina avermelhada há dois dias, sem febre, disúria ou queixas abdominais. Teve faringoamigdalite há cerca de 2 semanas, tratada ambulatorialmente. Ao exame: edema palpebral discreto (1+/4+) e PA de 130 × 85 mmHg, acima do percentil 95 para a idade. Foram solicitados exames, e o paciente segue em acompanhamento.\n\nCom base na hipótese diagnóstica mais provável, assinale a alternativa correta.",
     "options": [
@@ -883,6 +961,7 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-42",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Menina de 8 anos é levada à puericultura para avaliação do crescimento. A altura está abaixo do percentil 3, com velocidade de crescimento de 3 cm/ano. Ao exame: linfedema residual em dorso dos pés, pescoço curto e alado.\n\nConsiderando o diagnóstico mais provável, outras características comumente encontradas nessa doença são:",
     "options": [
@@ -904,6 +983,7 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-43",
+    "topography": "4.2",
     "module": "Pediatria",
     "text": "Na consulta de rotina, o pediatra não consegue palpar o testículo direito na bolsa escrotal de um menino de 1 ano e 6 meses e observa hipotrofia da bolsa correspondente. Considerando o diagnóstico de criptorquidia, assinale a alternativa correta em relação às informações que devem ser dadas à família.",
     "options": [
@@ -925,6 +1005,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-44",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Um bebê de 1 mês está mamando no seio materno quando, de repente, apresenta engasgo com tosse e cianose perioral, mantendo-se consciente. A mãe chama ajuda.\n\nQual conduta imediata está indicada?",
     "options": [
@@ -946,6 +1028,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-45",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Pediatria",
     "text": "Menino de 4 anos, com epilepsia em uso regular de ácido valproico há 8 meses e sem outras comorbidades, é levado ao pronto atendimento com dor epigástrica intensa há dois dias, náuseas e vômitos. Exame: regular estado geral, desidratado (2+/4+), dor à palpação epigástrica, sem irritação peritoneal, afebril, anictérico, com hábito intestinal preservado.\n\nExames:\n• TGO: 28 U/L (VR até 40)\n• TGP: 30 U/L (VR até 41)\n• Amilase: 450 U/L (VR até 100)\n• Lipase: 650 U/L (VR até 60)\n• Gama-GT e bilirrubinas normais\n\nQual é o diagnóstico mais provável?",
     "options": [
@@ -967,6 +1051,7 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-46",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 57 anos, assintomática, sem história familiar de câncer de mama, traz mamografia de rastreamento (imagem abaixo). O exame físico não mostra nódulos palpáveis nem linfadenopatia axilar.\n\nQual a conduta diagnóstica mais apropriada e a hipótese histopatológica mais provável, caso se confirme malignidade?",
     "options": [
@@ -990,6 +1075,7 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-47",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 16 anos procura o ambulatório de ginecologia por nunca ter menstruado. Sua mãe teve menopausa precoce aos 37 anos. O exame físico mostra mamas e pelos pubianos em Tanner IV, índice de Ferriman de 7, peso 59 kg e altura 1,65 m. Traz exames recentes:\n• FSH: 5 mUI/mL\n• LH: 7 mUI/mL\n• Prolactina: 17 ng/mL\n• TSH: 2,6 µUI/mL\n\nQual é o próximo passo na investigação diagnóstica?",
     "options": [
@@ -1011,6 +1097,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-48",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação aos cuidados no ciclo gravídico-puerperal de mulheres vivendo com HIV, é INCORRETO afirmar que:",
     "options": [
@@ -1032,6 +1120,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-49",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Quanto ao rastreio de pré-eclâmpsia, assinale a alternativa correta.",
     "options": [
@@ -1054,6 +1144,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-50",
+    "topography": "9",
+    "topic": "Coagulopatias",
     "module": "Ginecologia e Obstetrícia",
     "text": "Para uma gestante com diagnóstico de síndrome antifosfolípide, assinale a alternativa correta.",
     "options": [
@@ -1075,6 +1167,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-51",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Quanto à vigilância do bem-estar fetal diante de restrição do crescimento, é correto afirmar que:",
     "options": [
@@ -1096,6 +1190,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-52",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante G2P1, 39 semanas, à palpação obstétrica pelas manobras de Leopold apresenta: polo duro, regular e globoso no fundo uterino; superfícies irregulares e pequenas partes palpáveis bilateralmente, sem dorso definido; polo volumoso e móvel sobre a sínfise púbica; e estrutura mole e volumosa ocupando o estreito superior, sem pés palpáveis.\n\nAssinale a interpretação mais provável.",
     "options": [
@@ -1117,6 +1213,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-53",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante G3P0, 40 semanas, em período expulsivo há 50 minutos, com analgesia por duplo bloqueio, apresenta desaceleração prolongada de 6 minutos na cardiotocografia, sem resposta às medidas iniciais de ressuscitação fetal. Ao toque: dilatação total, occípito-direita-anterior, plano +2 de De Lee, pelve adequada e líquido claro.\n\nQual a conduta mais adequada nesse momento?",
     "options": [
@@ -1138,6 +1236,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-54",
+    "topography": "5.2",
+    "topic": "Gravidez ectópica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 28 anos, G2P0A1, 6 semanas pela DUM, com dor pélvica leve e sangramento genital escuro. USG transvaginal: massa anexial esquerda de 2,5 cm, sem líquido livre. β-hCG inicial: 3.200 mUI/mL. Opta-se por metotrexato em dose única (50 mg/m²). No 4º dia: β-hCG 3.050 mUI/mL; no 7º dia: 2.750 mUI/mL. A paciente permanece assintomática.\n\nAssinale a conduta mais adequada.",
     "options": [
@@ -1160,6 +1260,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-55",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "As Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero com testes moleculares para detecção de DNA-HPV oncogênico foram aprovadas em 2025.\n\nAssinale a alternativa que NÃO está de acordo com as recomendações de transição do rastreamento citológico para o rastreamento com teste de DNA-HPV oncogênico.",
     "options": [
@@ -1181,6 +1283,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-56",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher cis de 62 anos com urgeincontinência e 3 episódios de infecção urinária nos últimos 6 meses. Hipertensa, em uso de losartana 50 mg/dia. Nuligesta, menopausa aos 49 anos, sem terapia hormonal; sem atividade sexual há 5 anos. Exame: genitais externos hipotróficos, sem perda urinária ao esforço; ao especular, conteúdo vaginal escasso, redução da rugosidade das paredes vaginais e petéquias subepiteliais.\n\nAssinale a alternativa correta em relação à abordagem terapêutica.",
     "options": [
@@ -1202,6 +1306,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-57",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher cis de 25 anos, nulípara, com ciclos irregulares, procura orientação contraceptiva. Relata episódios de enxaqueca com aura nos últimos 6 meses, em acompanhamento com neurologista.\n\nQual é a melhor opção contraceptiva para essa paciente?",
     "options": [
@@ -1223,6 +1329,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-58",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 50 anos com fluxo menstrual volumoso, dismenorreia e dor pélvica há um ano, presumivelmente por mioma, sendo essa a única alteração nos exames de rastreamento e pré-operatórios. Será submetida a histerectomia total laparoscópica e, pelo tamanho do útero, precisará de fragmentação (morcelamento) protegida, dentro de um saco de contenção intra-abdominal, para evitar disseminação de tecido no peritônio. Assim, caso haja achado incidental de tumor maligno no pós-operatório, espera-se não piorar o estadiamento e o prognóstico.\n\nQual é a neoplasia que justifica essa conduta cirúrgica?",
     "options": [
@@ -1244,6 +1352,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-59",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Dentre as indicações para o tratamento cirúrgico da endometriose, qual é considerada relativa, e não absoluta?",
     "options": [
@@ -1265,6 +1375,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-60",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Dentre as afirmações a seguir, assinale a alternativa correta.",
     "options": [
@@ -1286,6 +1398,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-61",
+    "topography": "12",
+    "topic": "Delirium",
     "module": "Clínica Médica",
     "text": "Mulher de 84 anos é levada à UBS por alteração do comportamento há 36 horas, com momentos de apatia alternando com agitação noturna. Nega febre, tosse, dor torácica ou queixas urinárias. Constipação há cinco dias.\n\nMedicações:\n• Enalapril 10 mg/dia\n• Amitriptilina 25 mg à noite (iniciada há dez dias para dor neuropática)\n• Oxibutinina 5 mg 2×/dia para bexiga hiperativa\n• Difenidramina 50 mg à noite 'para dormir' nas últimas cinco noites\n• Ciclobenzaprina ocasional\n\nExame: PA 138 × 82 mmHg, FR 18 rpm, SatO₂ 96% em ar ambiente, afebril, mucosas ressecadas, abdome timpânico com fecaloma palpável, sem sinais neurológicos focais. Teste 4AT: 6 (alteração do alerta, inatenção e curso flutuante).\n\nQual é a conduta mais apropriada para o manejo inicial do caso?",
     "options": [
@@ -1308,6 +1422,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-62",
+    "topography": "6.1",
+    "topic": "Osteoartrose",
     "module": "Clínica Médica",
     "text": "Mulher de 72 anos procura a UBS por dor crônica em ambos os joelhos, sem horário preferencial, pior ao subir escadas. Nega sinais inflamatórios. Hipertensa há 15 anos, controlada com enalapril 20 mg/dia. Usa paracetamol 'de vez em quando', pois não gosta de tomar comprimidos, com pouco alívio. Sem úlcera péptica, sangramento ou hepatopatia; dispepsia esporádica. Exame: crepitação bilateral nos joelhos e dor à palpação da interlinha medial. IMC 29 kg/m². Radiografias com osteófitos e redução do espaço tibiofemoral bilateral. TFG estimada: 80 mL/min/1,73 m².\n\nConsiderando as melhores evidências e as preferências da paciente, qual é a melhor conduta?",
     "options": [
@@ -1330,6 +1446,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-63",
+    "topography": "12",
+    "topic": "Quedas",
     "module": "Saúde Coletiva",
     "text": "Em visita domiciliar, o médico atende Carolina, de 76 anos, com duas quedas nos últimos seis meses (uma ao levantar-se à noite e outra no banheiro). Refere tontura ao levantar, medo de cair e diminuição da capacidade para as atividades diárias. Usa hidroclorotiazida 25 mg/dia, metoprolol 50 mg 2×/dia e clonazepam 0,5 mg à noite, sem mudança recente. No domicílio há tapetes soltos na sala e iluminação fraca no corredor para o banheiro; ela usa chinelos moles e às vezes caminha de meias. Exame: marcha lenta, sem sinais neurológicos focais. PA sentada 140 × 85 mmHg; ortostática 130 × 80 mmHg.\n\nQual é a conduta com maior impacto imediato na redução do risco de novas quedas nesse caso?",
     "options": [
@@ -1352,6 +1470,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-64",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Rita, 44 anos, trabalhadora doméstica, procura a UBS numa sexta-feira, por demanda espontânea, com dor lombar há três meses, pior aos esforços, sem irradiação. Já usou analgésicos por conta própria, com alívio parcial, e pede encaminhamento ao ortopedista. No acolhimento, a enfermeira colhe história dirigida, verifica sinais de alerta (negativos) e agenda avaliação com a médica da equipe para o início da semana seguinte, para definir o plano terapêutico.\n\nCom base nos atributos da Atenção Primária à Saúde, assinale a interpretação mais adequada da situação.",
     "options": [
@@ -1373,6 +1493,7 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-65",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Diana, 25 anos, trata acne desde o início da adolescência, com vários tratamentos tópicos e orais usados de forma intermitente e curta (menos de 30 dias): assim que melhorava, parava. Hoje foi à UBS pedir encaminhamento ao dermatologista, pois quer 'dar fim ao problema'. Trabalha e estuda, mora com os pais, vacinas em dia, sem outras queixas, tem vida sexual ativa e usa anticoncepcional oral, mas deseja trocar por dispositivo intrauterino. A foto da paciente está abaixo.\n\nConsiderando todas as informações, assinale a conduta adequada.",
     "options": [
@@ -1396,6 +1517,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-66",
+    "topography": "2.1",
+    "topic": "Tabagismo",
     "module": "Saúde Coletiva",
     "text": "Christian, 16 anos, foi sozinho à UBS buscar ajuda. Está preocupado porque fuma desde os 12 anos, e ontem seu tio foi internado por tosse com sangue, que a família atribui ao cigarro. Fernanda, médica de família, acolhe-o e percebe que ele está em fase de ação para parar de fumar. Ele não usa medicamentos contínuos, bebe cerveja eventualmente com amigos e iniciou atividade sexual, sem parceria fixa no momento.\n\nEm relação ao tabagismo, assinale a alternativa correta sobre o cuidado dessa pessoa.",
     "options": [
@@ -1417,6 +1540,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-67",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Roberto, 80 anos, obeso, hipertenso e diabético, tem vida ativa e sem limitações: vai ao clube, viaja aos fins de semana e acompanha os negócios com os filhos. Costuma fazer rastreamento para câncer de próstata e, neste ano, voltou ao médico de família para solicitá-lo.\n\nAssinale a alternativa que descreve de forma completa as informações necessárias para decidir solicitar ou não o exame, com base no conceito de prevenção quaternária.",
     "options": [
@@ -1439,6 +1564,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-68",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Analise o boletim abaixo, considerando o seu objetivo.\n\nConsiderando os princípios filosóficos do SUS, com qual dos princípios a seguir o boletim se relaciona?",
     "options": [
@@ -1461,6 +1588,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-69",
+    "topography": "6.1",
+    "topic": "Fibromialgia",
     "module": "Saúde Coletiva",
     "text": "Lúcia, 74 anos, viúva, aposentada, mora sozinha, tem hipertensão controlada com losartana e insuficiência renal leve (TFG 55 mL/min). Há 14 meses queixa-se de dor difusa, fadiga intensa e insônia, com diagnóstico de fibromialgia feito por reumatologista há 8 meses. O paracetamol regular não ajudou. Relata tristeza, isolamento social e abandono de atividades que fazia, como os encontros da igreja. Pede 'um remédio mais forte' e diz não acreditar em 'exercícios que nunca funcionaram'.\n\nQual deve ser a conduta prioritária?",
     "options": [
@@ -1483,6 +1612,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-70",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Saúde Coletiva",
     "text": "Imigrante moçambicano de 35 anos, no Brasil há oito meses, divide um quarto com outros dez trabalhadores em moradia coletiva. Relata boa saúde, sem tosse, febre ou perda de peso. Foi identificado como contato domiciliar de caso bacilífero de tuberculose pulmonar confirmado na mesma residência. Prova tuberculínica (PPD) de 5 mm e radiografia de tórax normal. HIV negativo, sem comorbidades.\n\nQual é a conduta mais adequada nesse caso?",
     "options": [
@@ -1504,6 +1635,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-71",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Saúde Coletiva",
     "text": "Mulher de 36 anos, parda, mora em município do semiárido nordestino com baixo IDH. Mãe solo de três filhos, diarista, recebe Bolsa Família. Relata insegurança alimentar frequente, especialmente no fim do mês, quando recorre a ultraprocessados por serem mais baratos; o acesso a frutas e verduras é limitado. Obesa desde a adolescência (IMC 34), com pressão arterial limítrofe e fadiga constante. Já tentou 'dietas restritivas da internet' sem sucesso e deseja emagrecer 'para melhorar a saúde e cuidar dos filhos'.\n\nQual deve ser a prioridade da equipe de APS diante desse caso?",
     "options": [
@@ -1525,6 +1658,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-72",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 24 anos, 30 semanas, procura atendimento por dor intensa e feridas genitais há cinco dias, que dificultam a deambulação. Há cerca de um ano teve quadro muito semelhante, sem procurar atendimento. Exame: múltiplas úlceras rasas, de fundo avermelhado e bordas irregulares, algumas já cicatrizando; linfonodos inguinais discretamente aumentados e dolorosos. Refere que o quadro começou com lesões bolhosas.\n\nQual a conduta correta para esse caso?",
     "options": [
@@ -1546,6 +1681,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-73",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Young et al. ('Glucose self-monitoring in non-insulin-treated patients with type 2 diabetes in primary care settings: a randomized trial') estudaram o automonitoramento da glicemia capilar (AMGC) no controle da HbA1c de pacientes com diabetes tipo 2. O grupo-controle (sem AMGC) manteve o uso habitual dos medicamentos e fez exames laboratoriais trimestrais. Os demais foram instruídos a fazer AMGC: um grupo sem suporte adicional (AMGC sem mensagens) e outro com lembretes por mensagens de texto (AMGC com mensagens). Os resultados estão na figura abaixo.\n\nSobre a interpretação desses resultados, assinale a alternativa correta.",
     "options": [
@@ -1569,6 +1706,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-74",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Forde et al. publicaram ('Overall survival with neoadjuvant nivolumab plus chemotherapy in lung cancer') a sobrevida global do estudo CheckMate 816, em que 358 pacientes com câncer de pulmão foram randomizados em dois grupos iguais: nivolumabe (imunoterapia) + quimioterapia neoadjuvante (grupo experimental) contra quimioterapia isolada (grupo-controle). O desfecho primário, para o qual foi calculada a amostra, foi sobrevida livre de evento e resposta patológica completa.\n\nOs principais resultados estão na imagem abaixo (NA = não alcançado).\n\nSobre a interpretação dos dados, assinale a alternativa correta.",
     "options": [
@@ -1592,6 +1731,8 @@ export const HIAE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2026-75",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Paciente de 62 anos, hipertenso e diabético, é atendido em pronto-socorro de município do interior por médico plantonista. Diante da suspeita de síndrome coronariana aguda, o profissional aciona por telemedicina um cardiologista de referência na capital, que orienta condutas diagnósticas e terapêuticas. Algumas condutas são adotadas pelo médico local sem registro detalhado das orientações recebidas. O paciente evolui com complicações, e a família questiona judicialmente quem deve ser responsabilizado.\n\nConsiderando os princípios éticos e legais da prática médica, qual é a interpretação correta em relação à responsabilidade profissional nesse caso?",
     "options": [

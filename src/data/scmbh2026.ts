@@ -27,6 +27,7 @@ export const SCMBH_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "scmbh2026-2",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Um homem feodérmico, de 63 anos, procurou o serviço médico por sentir fraqueza e perceber emagrecimento. Ao exame físico, o paciente estava em bom estado geral, com mucosa hipocorada +/4+ e sinal de Troisier, sem outras manifestações.\n\nDentre as seguintes doenças, assinale a que deve, obrigatoriamente, ser investigada.",
     "options": [
@@ -140,6 +141,7 @@ export const SCMBH_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "scmbh2026-7",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Uma senhora feodérmica, de 27 anos, estava em acompanhamento, no segundo mês de gravidez, com seu obstetra. A gravidez estava seguindo sem intercorrências e o médico solicitou ultrassom de abdome total, que revelou dois cistos, com diâmetro medindo dois e três centímetros, localizados no polo inferior e junto ao pedículo vascular do baço, com paredes finas e conteúdo líquido límpido.\n\nCom base apenas nos dados apresentados, qual é a conduta MAIS adequada entre as seguintes?",
     "options": [
@@ -161,6 +163,7 @@ export const SCMBH_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "scmbh2026-8",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Um homem leucodérmico e com idade de 61 anos, etilista e tabagista por mais de 40 anos, emagrecido, mas sem uso de medicamentos, procurou o seu consultório com queixa de dificuldade para engolir alimentos sólidos. Entre os exames solicitados, a endoscopia mostrou uma lesão de quatro centímetros, dois centímetros distalmente ao esfincter esofágico superior. A biópsia confirmou a suspeita de carcinoma espinocelular.\n\nCom base apenas nessas informações, entre os itens seguintes, qual o tratamento INDICADO nesse caso?",
     "options": [
@@ -305,6 +308,7 @@ export const SCMBH_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "scmbh2026-14",
+    "topography": "3.3",
     "module": "Cirurgia",
     "text": "Um homem leucodérmico, de 26 anos, procurou atendimento médico por perceber a sua esclera ocular tornar-se amarelada, sem outras queixas. Ao exame físico, confirmou-se a icterícia e sua bilirrubina direta estava em 9 mg/dl, enquanto a indireta era de 1,2 mg/dl. Em exames de imagem consecutivos, a ressonância magnética confirmou a doença de Caroli, restrita ao segmento VI do fígado, com seu ducto biliar obstruído e sem outras anormalidades hepáticas.\n\nQual é a conduta MAIS adequada nesse paciente?",
     "options": [
@@ -512,6 +516,7 @@ export const SCMBH_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "scmbh2026-23",
+    "topography": "3.2",
     "module": "Clínica Médica",
     "text": "Homem de 52 anos, diabético tipo 2, apresenta febre baixa e dor em hipocôndrio direito há 10 dias, associadas à inapetência e perda ponderal de 4 kg. Nega icterícia, náuseas ou vômitos. Relata controle glicêmico irregular. Exame físico: temperatura 38,1 °C, dor à palpação profunda em hipocôndrio direito, sem visceromegalias palpáveis. Laboratório: leucócitos 13.000/mm³, PCR 80 mg/L, TGO/TGP discretamente elevadas.\n\nHemoculturas positivas para Klebsiella pneumoniae adquirida na comunidade. Ultrassonografia prévia de abdome sem colelitíase. Qual complicação deve ser ativamente investigada nesse paciente?",
     "options": [
@@ -880,6 +885,7 @@ export const SCMBH_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "scmbh2026-39",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "A puberdade é o período em que surgem os caracteres sexuais secundários e o indivíduo adquire a capacidade de reproduzir. As alterações surgem direta ou indiretamente da maturação do hipotálamo, da estimulação dos órgãos sexuais e da secreção de esteroides sexuais.\n\nSobre o desenvolvimento desse período, é CORRETO afirmar:",
     "options": [
@@ -1450,6 +1456,7 @@ export const SCMBH_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "scmbh2026-64",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Criança de 1 ano e 6 meses de idade, sexo masculino, foi levado à consulta por apresentar exantema maculopapular róseo, inicialmente no tronco e disseminado para o pescoço, membros superiores, face e membros inferiores há 24 horas. A acompanhante afirma que a criança estava febril nos últimos três dias antes do surgimento das lesões. No exame físico, lactente em bom estado geral, hiperemia de orofaringe e presença do exantema maculopapular em tronco, face e membros. Os demais achados do exame físico estavam dentro da normalidade.\n\nMediante esse caso clínico, qual a sua PRINCIPAL hipótese de diagnóstico?",
     "options": [

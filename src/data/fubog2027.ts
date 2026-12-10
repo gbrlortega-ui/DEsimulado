@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const FUBOG_2027_QUESTIONS: Question[] = [
   {
     "id": "fubog2027-1",
+    "topography": "8",
+    "topic": "Insuficiência adrenal",
     "module": "Clínica Médica",
     "text": "Paciente de 45 anos, com diagnóstico prévio de Doença de Addison, é admitido no pronto-socorro com quadro de prostração intensa, náuseas, vômitos e dor abdominal difusa após quadro infeccioso respiratório. Ao exame físico, apresenta-se desidratado, com hiperpigmentação de mucosas e pressão arterial de 80/40 mmHg, que se mantém refratária à reposição volêmica inicial com dois litros de cristaloide. Considerando a fisiopatologia e o manejo da crise adrenal aguda, é CORRETO afirmar:",
     "options": [
@@ -28,6 +30,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-2",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "A progressão da Doença Renal Crônica (DRC) envolve adaptações hemodinâmicas glomerulares que, embora inicialmente compensatórias, resultam em fibrose intersticial e declínio da taxa de filtração. O manejo clínico foca na redução da proteinúria e no controle das complicações metabólicas para retardar a necessidade de terapia substitutiva renal. No que se refere às diretrizes de tratamento e diagnóstico da DRC, é CORRETO afirmar:",
     "options": [
@@ -50,6 +54,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-3",
+    "topography": "6.1",
+    "topic": "Artrite reumatoide",
     "module": "Clínica Médica",
     "text": "A Artrite Reumatoide é uma patologia inflamatória sistêmica de caráter autoimune que atinge primordialmente as articulações diartrodiais, podendo evoluir com deformidades permanentes e manifestações extra-articulares. O sucesso terapêutico está atrelado à estratégia de tratamento por metas, utilizando drogas modificadoras do curso da doença de forma precoce. Sobre a avaliação laboratorial e o tratamento da AR, é CORRETO afirmar:",
     "options": [
@@ -71,6 +77,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-4",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Clínica Médica",
     "text": "Paciente de 38 anos, com diagnóstico de HIV e histórico de má adesão à terapia antirretroviral, apresenta cefaleia holocraniana progressiva há duas semanas, associada a episódios de confusão mental e vômitos. O exame físico revela rigidez de nuca leve, e a contagem de linfócitos T-CD4 é de 45 células/mm³. Após a realização de punção lombar, a análise do líquido cefalorraquidiano demonstra abertura sob pressão elevada e presença de leveduras encapsuladas na coloração com tinta da China. Sobre o manejo da meningite criptocócica, é CORRETO afirmar:",
     "options": [
@@ -94,6 +102,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-5",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "O manejo da hipertensão arterial sistêmica visa à proteção de órgãos-alvo e à redução do risco cardiovascular global por meio de metas pressóricas individualizadas. A escolha da terapia medicamentosa inicial considera as comorbidades do paciente e a eficácia das diferentes classes de anti-hipertensivos na redução de desfechos maiores. De acordo com as diretrizes brasileiras de hipertensão arterial, é CORRETO afirmar:",
     "options": [
@@ -116,6 +126,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-6",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Clínica Médica",
     "text": "Adolescente de 14 anos procura assistência médica devido à dor migratória em grandes articulações (joelhos e tornozelos) iniciada há três dias, associada à febre e fadiga. Relata quadro de orofaringite purulenta não tratada há aproximadamente três semanas. Ao exame cardiovascular, nota-se sopro holossistólico em foco mitral com irradiação para a axila, sugerindo insuficiência mitral aguda. Diante da aplicação dos Critérios de Jones para o diagnóstico de febre reumática, é CORRETO afirmar:",
     "options": [
@@ -138,6 +150,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-7",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "O manejo farmacológico da Insuficiência Cardíaca visa à redução da mortalidade e da frequência de internações hospitalares por meio do bloqueio neuro-hormonal. Sobre as diretrizes atuais relacionadas à terapia otimizada da IC com fração de ejeção reduzida, analise as afirmações:\n\nI. O uso de bloqueadores dos receptores de angiotensina em associação com alisquireno é a estratégia recomendada para potencializar a ação da neprilisina, garantindo estabilidade pressórica em quadros de congestão pulmonar.\nII. A espironolactona atua como antagonista competitivo da vasopressina nos túbulos coletores, sendo a monitorização da calcemia o parâmetro clínico para o ajuste de dose em pacientes com doença renal crônica.\nIII. Os inibidores do cotransportador sódio-glicose 2 (iSGLT2) promovem glicosúria, reduzem a pré-carga por efeito osmótico e têm indicação para pacientes com ICFEr com ou sem diabetes mellitus, com benefício em mortalidade e hospitalizações.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -160,6 +174,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-8",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "O diagnóstico de tromboembolismo pulmonar baseia-se na probabilidade clínica pré-teste e no uso racional de exames de imagem e biomarcadores. Acerca disso, analise as sentenças:\n\n1. O escore de Wells permite a estratificação dos pacientes em diferentes níveis de risco, sendo a dosagem do D-dímero indicada para excluir o diagnóstico nos pacientes com baixa ou moderada probabilidade clínica.\n2. A angiotomografia de tórax é o exame de escolha para a confirmação diagnóstica, permitindo a visualização direta de falhas de enchimento nas artérias pulmonares, com boa sensibilidade para a detecção de trombos em ramos segmentares.\n3. O achado eletrocardiográfico de inversão da onda T de V1 a V4 indica sobrecarga do ventrículo esquerdo, e a administração de betabloqueadores é a conduta inicial para reduzir o risco de infarto pulmonar.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -183,6 +199,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-9",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "A Doença Pulmonar Obstrutiva (DPOC) caracteriza-se por limitação crônica ao fluxo aéreo, geralmente progressiva e associada a uma resposta inflamatória anormal dos pulmões a partículas ou gases nocivos. O diagnóstico baseia-se na espirometria, e o tratamento visa à melhora dos sintomas, da tolerância ao exercício e à prevenção de exacerbações. Sobre a classificação e o manejo da DPOC, é CORRETO afirmar:",
     "options": [
@@ -205,6 +223,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-10",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "O tratamento do Infarto Agudo do Miocárdio (IAM) com supradesnivelamento do segmento ST baseia-se na reperfusão miocárdica imediata para limitar a área de necrose e reduzir complicações mecânicas e elétricas. O tempo decorrido entre o início dos sintomas e a abertura da artéria culpada é o principal determinante do prognóstico a curto e longo prazos. Sobre as estratégias de reperfusão, é CORRETO afirmar:",
     "options": [
@@ -228,6 +248,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-11",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 52 anos, etilista crônico, apresenta dor abdominal em barra, de forte intensidade, em andar superior do abdome, com irradiação para o dorso, acompanhada de múltiplos episódios de vômitos. Laboratorialmente, apresenta amilase e lipase três vezes acima do limite superior da normalidade, com hematócrito de 48% e ureia elevada. A tomografia de abdome demonstra edema glandular difuso e borramento da gordura peripancreática, sem coleções. Sobre a abordagem terapêutica inicial da pancreatite aguda, é CORRETO afirmar:",
     "options": [
@@ -250,6 +272,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-12",
+    "topography": "3.2",
+    "topic": "Hepatites virais",
     "module": "Clínica Médica",
     "text": "A hepatite B é uma infecção viral que pode evoluir para formas crônicas, cirrose e carcinoma hepatocelular, sendo o diagnóstico baseado em marcadores sorológicos e na carga viral. O manejo clínico envolve a identificação da fase da doença e a necessidade de tratamento antiviral para suprimir a replicação do vírus. Sobre a interpretação sorológica da hepatite B, é CORRETO afirmar:",
     "options": [
@@ -272,6 +296,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-13",
+    "topography": "1.5",
+    "topic": "Tempestade tireotóxica",
     "module": "Clínica Médica",
     "text": "A tempestade tireoidiana é uma emergência endócrina caracterizada pela exacerbação grave dos sintomas do hipertireoidismo, frequentemente desencadeada por eventos agudos como infecções ou cirurgias. O reconhecimento clínico baseia-se em critérios de disfunção orgânica, como febre, taquicardia e alterações do sistema nervoso central. Sobre o tratamento da crise tireotóxica, é CORRETO afirmar:",
     "options": [
@@ -294,6 +320,7 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-14",
+    "topography": "1.1",
     "module": "Clínica Médica",
     "text": "Paciente de 28 anos relata episódios de ptose palpebral bilateral e diplopia que pioram ao final do dia e melhoram após períodos de repouso. Recentemente, passou a apresentar dificuldade para mastigar e fraqueza em membros superiores ao realizar atividades de rotina, como pentear o cabelo. O exame físico demonstra fatigabilidade muscular após esforço repetido, sem alterações de sensibilidade ou de reflexos osteotendíneos. Diante da suspeita de distúrbio da junção neuromuscular, é CORRETO afirmar:",
     "options": [
@@ -315,6 +342,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-15",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "O acidente vascular cerebral isquêmico resulta da oclusão de um vaso arterial cerebral, levando à isquemia e à necrose do tecido neural dependente do suprimento vascular. O atendimento hospitalar prioriza a estabilização do paciente e a avaliação da elegibilidade para terapias de reperfusão, visando à redução de sequelas funcionais. Considerando as janelas terapêuticas e as contraindicações da trombólise venosa, é CORRETO afirmar:",
     "options": [
@@ -337,6 +366,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-16",
+    "topography": "9",
+    "topic": "Anemia ferropriva",
     "module": "Clínica Médica",
     "text": "A anemia ferropriva é a carência nutricional mais comum no mundo, sendo frequentemente secundária a perdas sanguíneas crônicas ou má absorção intestinal. O diagnóstico laboratorial fundamenta-se na análise do hemograma e do perfil de ferro, sendo o tratamento focado na reposição dos estoques corporais e na investigação da causa de base. Sobre os achados laboratoriais da anemia ferropriva, é CORRETO afirmar:",
     "options": [
@@ -359,6 +390,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-17",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "O rastreamento do diabetes mellitus tipo 2 em adultos assintomáticos fundamenta-se na identificação de fatores de risco e na aplicação de exames laboratoriais padronizados. Sobre os critérios estabelecidos pelas sociedades brasileiras e internacionais, analise as afirmações:\n\nI. O teste de tolerância oral à glicose utiliza sobrecarga de 100 g de dextrosol para avaliar a fase precoce de secreção de insulina, sendo o valor de jejum acima de 90 mg/dL o ponto de corte para pré-diabetes em adultos.\nII. Hemoglobina glicada com valor igual ou superior a 6,5% confirma o diagnóstico de diabetes, sendo necessária a repetição do exame na ausência de sintomas inequívocos de hiperglicemia.\nIII. A glicemia de jejum entre 100 e 125 mg/dL define o quadro de resistência à insulina, sendo a insulinização basal a terapia inicial de escolha para evitar a progressão para microalbuminúria.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -382,6 +415,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-18",
+    "topography": "3.2",
+    "topic": "Hipertensão portal",
     "module": "Clínica Médica",
     "text": "A cirrose hepática representa o estágio final de diversas agressões crônicas ao fígado, resultando em alterações hemodinâmicas que levam ao surgimento de varizes esofágicas e ascite. Acerca disso, analise as sentenças:\n\n1. O rastreamento de varizes esofagogástricas é realizado por endoscopia digestiva alta em pacientes cirróticos, visando à instituição de profilaxia primária com betabloqueadores não seletivos ou ligadura elástica nas varizes de médio e grosso calibre.\n2. A administração de albumina humana está indicada logo após a realização de paracentese de pequeno volume (< 2 litros), para expansão do espaço intersticial e prevenção da encefalopatia hepática induzida pela amônia intestinal.\n3. O diagnóstico de Peritonite Bacteriana Espontânea fundamenta-se na contagem de polimorfonucleares no líquido ascítico superior a 250 células/mm³, sendo a Escherichia coli o patógeno mais frequentemente isolado.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -405,6 +440,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-19",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "A Cetoacidose Diabética é uma complicação metabólica aguda caracterizada pela tríade de hiperglicemia, acidose metabólica e cetonemia, resultante da deficiência absoluta ou relativa de insulina. O tratamento envolve a expansão volêmica, a correção eletrolítica e a insulinoterapia venosa contínua para reverter o estado catabólico. Sobre os critérios diagnósticos e o manejo da CAD, é CORRETO afirmar:",
     "options": [
@@ -426,6 +463,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-20",
+    "topography": "4.1",
+    "topic": "Pielonefrite",
     "module": "Clínica Médica",
     "text": "Paciente de 25 anos, sem comorbidades conhecidas, apresenta-se com febre alta (39°C), calafrios, náuseas e dor lombar intensa à direita há 24 horas. Ao exame físico, apresenta sinal de Giordano positivo à direita e estabilidade hemodinâmica, sem evidências de gestação. O exame de urina demonstra leucocitúria maciça e nitrito positivo, sugerindo infecção do trato urinário superior. Considerando o manejo da pielonefrite não complicada em pacientes jovens, é CORRETO afirmar:",
     "options": [
@@ -448,6 +487,7 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-21",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 3 semanas, sexo masculino, chega à emergência com vômitos não biliosos em jato após todas as mamadas há 4 dias. Ao exame: desidratado, com massa palpável em formato de oliva no hipocôndrio direito. A gasometria mostra alcalose metabólica hipoclorêmica. Diante da principal hipótese diagnóstica, a conduta CORRETA é:",
     "options": [
@@ -470,6 +510,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-22",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "A icterícia tardia do leite materno é uma das causas de hiperbilirrubinemia indireta prolongada em lactentes, com curso tipicamente benigno. Sobre isso, a alternativa que melhor descreve o seu mecanismo é:",
     "options": [
@@ -492,6 +534,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-23",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Durante a assistência em sala de parto a um recém-nascido a termo, a intervenção mais importante da reanimação neonatal é:",
     "options": [
@@ -514,6 +558,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-24",
+    "topography": "1.3",
+    "topic": "Laringite",
     "module": "Pediatria",
     "text": "Criança de 2 anos apresenta, após 2 dias de coriza e febre baixa, tosse ladrante (“de cachorro”), rouquidão e estridor inspiratório em repouso, com tiragem subcostal moderada e saturação de 95%, sem sialorreia. Nesse caso, a conduta CORRETA é:",
     "options": [
@@ -536,6 +582,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-25",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "No Calendário Nacional de Vacinação da criança, uma das vacinas é aplicada ao nascimento por via intradérmica, em dose única, visando prevenir formas graves de tuberculose.\n\nCom relação a essa e outras vacinas do calendário, é CORRETO afirmar:",
     "options": [
@@ -558,6 +606,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-26",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Pediatria",
     "text": "Paciente de 7 anos apresenta febre alta, dor de garganta e cefaleia de início súbito; após 24 horas, evolui com exantema micropapular em textura de lixa, língua em morango, palidez perioral (sinal de Filatov) e acentuação nas dobras de flexão (linhas de Pastia). Sobre esse quadro clínico, é CORRETO afirmar:",
     "options": [
@@ -580,6 +630,7 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-27",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Sobre a doença mão-pé-boca na infância, analise as afirmações:\n\nI. O agente etiológico principal é o Coxsackie A16, com tratamento focado no controle sintomático da dor e na manutenção da hidratação oral.\nII. A transmissão é hematogênica por vetores artrópodes, sendo o aciclovir venoso o tratamento padrão para evitar progressão para herpangina bolhosa.\nIII. O período de transmissibilidade encerra-se com o surgimento das crostas melicéricas, exigindo isolamento respiratório por 30 dias para retorno escolar.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -602,6 +653,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-28",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "Um dos grandes avanços da pediatria moderna foi a compreensão de que a composição do leite materno se adapta às necessidades do lactente em cada fase. Acerca dessa fisiologia, analise as sentenças:\n\n1. O colostro tem alta concentração de proteínas e imunoglobulinas (principalmente IgA), sendo o baixo teor de gordura uma característica que facilita a digestão nos primeiros dias de vida.\n2. O leite anterior é rico em água e carboidratos e garante hidratação, enquanto o leite posterior tem maior densidade lipídica, contribuindo para saciedade e ganho de peso.\n3. A suplementação universal de ferro é iniciada na primeira hora de vida em todos os recém-nascidos, para corrigir a baixa biodisponibilidade do ferro no leite humano.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -624,6 +677,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-29",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "A prevenção das carências de micronutrientes é um dos pilares recomendações da Sociedade Brasileira de Pediatria, é CORRETO afirmar:",
     "options": [
@@ -646,6 +701,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-30",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Pediatria",
     "text": "O ressurgimento do sarampo em algumas regiões tornou essencial o reconhecimento clínico precoce da doença. Sobre suas manifestações clínicas, é CORRETO afirmar:",
     "options": [
@@ -668,6 +725,7 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-31",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 2 meses, a termo, com peso adequado e em aleitamento materno exclusivo, apresenta palidez discreta em consulta de rotina, sem outras alterações. O hemograma revela hemoglobina de 10 g/dL, com índices hematimétricos normais e reticulócitos baixos. O mecanismo mais provável para esse achado é:",
     "options": [
@@ -689,6 +747,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-32",
+    "topography": "11",
+    "topic": "ITU pediátrica",
     "module": "Pediatria",
     "text": "A infecção do trato urinário é causa frequente de febre sem sinal localizatório em lactentes e exige coleta de urina com rigor técnico. O método preferencial para confirmação microbiológica em lactentes sem controle esfincteriano é:",
     "options": [
@@ -711,6 +771,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-33",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "No tratamento de manutenção da asma persistente em crianças, a terapia de primeira escolha é:",
     "options": [
@@ -732,6 +794,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-34",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Pediatria",
     "text": "Lactente de 9 meses apresenta dor abdominal intermitente, puxa os membros inferiores e chora inconsolavelmente, alternando com períodos de letargia. Nas últimas 2 horas, apresentou vômitos e evacuou fezes em “geleia de morango”. Diante da principal hipótese diagnóstica, a conduta adequada é:",
     "options": [
@@ -754,6 +818,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-35",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "A convulsão febril é o distúrbio convulsivo mais comum entre 6 meses e 5 anos de idade e, na maioria das vezes, tem curso benigno. Nesse caso, uma crise é considerada simples:",
     "options": [
@@ -775,6 +841,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-36",
+    "topography": "11",
+    "topic": "Desidratação",
     "module": "Pediatria",
     "text": "Na diarreia aguda da criança, a Terapia de Reidratação Oral (TRO) continua sendo a intervenção de primeira escolha em casos leves e moderados. A característica da solução preconizada pela OMS que explica a sua eficácia é:",
     "options": [
@@ -798,6 +866,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-37",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "O rastreamento neonatal para hipotireoidismo congênito visa evitar sequelas irreversíveis do desenvolvimento neuropsicomotor. Sobre o tema, analise as afirmações:\n\nI. O fenótipo clássico ao nascimento inclui fontanela posterior fechada e choro agudo, sendo a ecografia cervical suficiente para confirmação diagnóstica sem necessidade de coleta de sangue venoso.\nII. A tri-iodotironina (T3) sintética é administrada por via intramuscular em dose mensal, com monitorização da glicemia de jejum como parâmetro para ajuste da dose na primeira infância.\nIII. A dosagem do TSH no teste do pezinho é o método de triagem utilizado para identificar falha na produção de tiroxina, sendo o início da reposição com levotiroxina recomendado nos primeiros dias de vida.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -821,6 +891,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-38",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "A vigilância do desenvolvimento neuropsicomotor é parte obrigatória da consulta pediátrica, pois permite a detecção precoce de atrasos que podem ser trabalhados com intervenções oportunas. Acerca disso, analise as sentenças:\n\n1. O lactente atinge a sustentação cefálica completa por volta dos 3 meses de idade; a fixação do olhar e o sorriso social são marcos esperados até o fim do 2º mês.\n2. A pinça fina (polegar e indicador) é habilidade motora observada aos 6 meses, sendo o sentar sem apoio o critério para a introdução de texturas sólidas.\n3. A ansiedade de separação e o medo de estranhos surgem entre o 8º e o 9º mês, coincidindo com o início da locomoção independente (engatinhar).\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -842,6 +914,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-39",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "A puberdade é o período de transição entre a infância e a idade adulta, marcado por surgimento de caracteres sexuais secundários, estirão de crescimento e maturação gonadal. A respeito do seu desenvolvimento normal, é CORRETO afirmar:",
     "options": [
@@ -864,6 +938,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-40",
+    "topography": "1.1",
+    "topic": "Meningite",
     "module": "Pediatria",
     "text": "Lactente de 8 meses chega ao pronto-socorro com febre alta, irritabilidade e recusa alimentar há 12 horas, evoluindo com vômitos e fontanela tensa; há petéquias em tronco e membros inferiores, e os sinais meníngeos clássicos estão ausentes. Nesse caso, a abordagem inicial CORRETA é:",
     "options": [
@@ -886,6 +962,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-41",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Paciente de 60 anos, com diagnóstico prévio de Doença de Chagas e constipação crônica, é admitido com distensão abdominal acentuada, parada de eliminação de gases e fezes e dor abdominal, sem sinais de peritonite. A radiografia simples de abdome demonstra alça colônica vastamente dilatada, com imagem em “U” invertido (“grão de café”), sugerindo volvo de sigmoide. Considerando a abordagem inicial, é CORRETO afirmar:",
     "options": [
@@ -908,6 +986,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-42",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "A cicatrização de feridas é um processo dinâmico que envolve a interação de diversas linhagens celulares, citocinas e componentes da matriz extracelular para restaurar a integridade tecidual. Sobre a biologia da cicatrização, é CORRETO afirmar:",
     "options": [
@@ -930,6 +1010,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-43",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Paciente, sexo masculino, 25 anos, vítima de acidente automobilístico, é admitido no pronto-socorro hemodinamicamente estável após a infusão de 1.000 mL de cristaloide. A tomografia de abdome com contraste evidencia lesão hepática grau II (laceração < 3 cm, sem extravasamento ativo de contraste) e pequeno hemoperitônio. Sobre a conduta terapêutica neste caso, é CORRETO afirmar:",
     "options": [
@@ -951,6 +1033,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-44",
+    "topography": "3.3",
+    "topic": "Pancreatite biliar",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 38 anos, apresenta dor epigástrica súbita com irradiação para o dorso, vômitos e elevação de amilase três vezes acima do limite superior da normalidade. A ultrassonografia evidencia colelitíase, via biliar principal fina e pâncreas com edema. A tomografia realizada após 72 horas classifica o quadro como Balthazar A. A paciente encontra-se em boa evolução clínica. Sobre o tratamento desta paciente, é CORRETO afirmar:",
     "options": [
@@ -973,6 +1057,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-45",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "O manejo inicial do paciente queimado foca na manutenção da patência das vias aéreas, na ressuscitação volêmica adequada e na prevenção da hipotermia e das infecções. Sobre o tratamento das queimaduras, é CORRETO afirmar:",
     "options": [
@@ -995,6 +1081,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-46",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Paciente de 20 anos, vítima de acidente automobilístico, apresenta dor em hipocôndrio esquerdo com irradiação para o ombro (sinal de Kehr). Encontra-se hemodinamicamente estável após a infusão de 1.000 mL de cristaloides, e a tomografia demonstra lesão esplênica grau II com pequeno hemoperitônio, sem evidência de extravasamento ativo de contraste (blush). Sobre a conduta para este paciente, é CORRETO afirmar:",
     "options": [
@@ -1016,6 +1104,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-47",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "O diagnóstico da apendicite aguda baseia-se na correlação entre achados clínicos e exames complementares para a definição da conduta cirúrgica. Sobre a fisiopatologia e o diagnóstico desta condição, analise as afirmações:\n\nI. O sinal de Murphy caracteriza-se pela interrupção da inspiração profunda durante a palpação do ponto de McBurney, indicando a presença de abscesso periapendicular em alças de intestino delgado.\nII. A ultrassonografia demonstra o apêndice inflamado com diâmetro reduzido e ar em seu interior, sendo a ressonância magnética o exame inicial de escolha para pacientes com obesidade.\nIII. A obstrução do lúmen apendicular por fecálitos promove supercrescimento bacteriano e aumento da pressão intraluminal, com isquemia parietal e dor visceral periumbilical que migra para a fossa ilíaca direita quando há irritação do peritônio parietal.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1038,6 +1128,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-48",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "O conhecimento da anatomia da região inguinal é fundamental para a correção cirúrgica eficaz das hérnias e para a minimização do risco de recidiva e de dor crônica pós-operatória. Acerca disso, análise as sentenças:\n\n1. A hérnia inguinal indireta ocorre lateralmente aos vasos epigástricos inferiores devido à persistência do conduto peritoneovaginal, sendo o tipo mais comum tanto em homens quanto em mulheres.\n2. A técnica de Lichtenstein utiliza uma tela de polipropileno para o reforço do assoalho do canal inguinal sem tensão, resultando em menores taxas de recorrência quando comparada às técnicas teciduais.\n3. O triângulo de Doom é delimitado pelos vasos deferentes e pelos vasos ilíacos externos, sendo a fixação de grampos nessa zona a medida de segurança que impede a lesão do nervo genitofemoral durante a cirurgia laparoscópica.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1060,6 +1152,7 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-49",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "O câncer gástrico é neoplasia de alta incidência que exige estadiamento rigoroso para a definição do potencial de ressecabilidade e da necessidade de terapia neoadjuvante. Sobre o tratamento cirúrgico do adenocarcinoma gástrico, é CORRETO afirmar:",
     "options": [
@@ -1082,6 +1175,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-50",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "O suporte nutricional perioperatório é fundamental para reduzir as taxas de infecção de sítio cirúrgico e acelerar a recuperação funcional do paciente. Sobre a terapia nutricional no paciente cirúrgico, é CORRETO afirmar:",
     "options": [
@@ -1104,6 +1199,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-51",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Cirurgia",
     "text": "Paciente de 70 anos, portador de fibrilação atrial crônica sem anticoagulação, apresenta dor abdominal súbita e intensa, desproporcional ao exame físico. Evolui em poucas horas com distensão abdominal, acidose láctica e eliminação de fezes com aspecto de “geleia de morango”. A angiotomografia confirma oclusão da artéria mesentérica superior, com sinais tomográficos de sofrimento de alça. Sobre o manejo dessa emergência, é CORRETO afirmar:",
     "options": [
@@ -1126,6 +1223,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-52",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "A diverticulite aguda é complicação frequente da doença diverticular dos cólons, apresentando espectro que varia de inflamação leve a peritonite. O manejo é guiado pela classificação de Hinchey e pelo estado clínico do paciente. Sobre a diverticulite aguda, é CORRETO afirmar:",
     "options": [
@@ -1148,6 +1247,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-53",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "A lesão por inalação é causa importante de mortalidade em vítimas de incêndio em espaços fechados, resultando em edema de vias aéreas e toxicidade sistêmica por gases. Sobre a lesão térmica e de vias aéreas, é CORRETO afirmar:",
     "options": [
@@ -1171,6 +1272,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-54",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 50 anos, com pirose e regurgitação ácida há 5 anos, com resposta parcial e recorrência após inibidores de bomba de prótons. A endoscopia evidencia esofagite erosiva grau C de Los Angeles; a manometria esofágica demonstra hipotonia do esfíncter esofágico inferior, com motilidade do corpo esofágico preservada. Sobre o tratamento cirúrgico deste caso, é CORRETO afirmar:",
     "options": [
@@ -1193,6 +1296,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-55",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "O câncer colorretal é uma das neoplasias mais incidentes no Brasil, e o estadiamento e o tratamento cirúrgico adequados são determinantes para o prognóstico. Sobre os princípios do estadiamento e do tratamento cirúrgico do câncer colorretal, é CORRETO afirmar:",
     "options": [
@@ -1215,6 +1320,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-56",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "A antibioticoprofilaxia em cirurgia é uma das principais medidas para a prevenção de infecção de sítio cirúrgico, e sua eficácia depende da escolha da droga, do momento da administração e da duração adequada. Sobre a antibioticoprofilaxia cirúrgica, é CORRETO afirmar:",
     "options": [
@@ -1237,6 +1344,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-57",
+    "topography": "3.3",
+    "topic": "Colecistite aguda",
     "module": "Cirurgia",
     "text": "A colecistite aguda calculosa é causa frequente de abdome agudo inflamatório, cujo diagnóstico e estratificação de gravidade seguem as diretrizes internacionais. Sobre o diagnóstico e o tratamento desta condição, analise as afirmações:\n\nI. A colecistectomia videolaparoscópica deve ser postergada por cerca de 6 meses após o início dos sintomas, visando à maturação das aderências fibrinosas para evitar a lesão iatrogênica da via biliar.\nII. O espessamento da parede vesicular superior a 4–5 mm, associado ao sinal de Murphy ultrassonográfico e à distensão vesicular, compõe o bloco de achados de imagem que, em conjunto com os sinais locais e sistêmicos de inflamação, estabelece o diagnóstico segundo as Tokyo Guidelines.\nIII. O nível elevado de amilase sérica é o critério laboratorial que define a colecistite aguda como grau III (grave), sendo a drenagem percutânea por agulha fina a conduta definitiva em pacientes com baixo risco cirúrgico.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1259,6 +1368,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-58",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "A obstrução mecânica do intestino delgado exige diagnóstico e tratamento oportunos para a prevenção de isquemia e de translocação bacteriana. Acerca disso, analise as sentenças:\n\n1. As bridas ou aderências pós-operatórias constituem a principal causa de obstrução mecânica do intestino delgado em adultos, e o quadro clínico inclui dor em cólica, parada de eliminação de gases e fezes, vômitos e distensão abdominal, cuja intensidade varia conforme o nível da obstrução.\n2. A administração de bário por via oral é a conduta inicial para identificar o ponto de transição em alças com suspeita de estrangulamento, promovendo a desobstrução imediata pelo aumento do gradiente oncótico intraluminal.\n3. O empilhamento de moedas (válvulas coniventes) na radiografia simples de abdome em ortostase é sinal sugestivo de distensão de alças de delgado, enquanto a pneumatose intestinal e o gás no sistema portal na tomografia são achados sugestivos de sofrimento vascular de alça.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1281,6 +1392,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-59",
+    "topography": "1.5",
+    "topic": "Nódulos tireoidianos",
     "module": "Cirurgia",
     "text": "A abordagem do nódulo tireoidiano exige correlação entre achados clínicos, ultrassonográficos e citopatológicos, sendo a Punção Aspirativa por Agulha Fina (PAAF) com avaliação pelo sistema Bethesda fundamental para a definição da conduta. Sobre o nódulo tireoidiano e a indicação cirúrgica, é CORRETO afirmar:",
     "options": [
@@ -1303,6 +1416,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-60",
+    "topography": "3.3",
+    "topic": "Coledocolitíase",
     "module": "Cirurgia",
     "text": "Paciente, sexo masculino, 45 anos, obeso, apresenta dor em cólica no hipocôndrio direito após ingestão de alimentos gordurosos, associada a icterícia flutuante e colúria. Os exames laboratoriais evidenciam elevação de bilirrubina direta e fosfatase alcalina; a ultrassonografia mostra colelitíase e dilatação do colédoco de 12 mm. Sobre a propedêutica e o tratamento para este paciente, é CORRETO afirmar:",
     "options": [
@@ -1325,6 +1440,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-61",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "As diretrizes brasileiras para o diagnóstico do Diabetes Mellitus Gestacional (DMG)\n\nestabelecem critérios laboratoriais bem definidos para o pré-natal. Sobre isso, é CORRETO afirmar:",
     "options": [
@@ -1347,6 +1464,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-62",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Adolescente de 16 anos com mamas e pelos pubianos desenvolvidos (Tanner V), mas sem menarca, apresenta ausência de útero à ultrassonografia pélvica. O cariótipo é 46, XX. O diagnóstico mais provável é:",
     "options": [
@@ -1369,6 +1488,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-63",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Entre as diversas ferramentas para a predição e o manejo do trabalho de parto prematuro, uma das mais utilizadas na prática é a medida do comprimento cervical.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1391,6 +1512,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-64",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Puérpera de 32 anos, após parto vaginal, apresenta sangramento vaginal volumoso e útero amolecido. Apesar da massagem uterina e da ocitocina endovenosa, mantém hipotensão progressiva. Neste caso, a conduta indicada é:",
     "options": [
@@ -1413,6 +1536,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-65",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "A conduta diante de achados citopatológicos anormais no rastreamento do câncer do colo do útero segue diretrizes bem estabelecidas pelo Ministério da Saúde. Sobre isso, é CORRETO afirmar:",
     "options": [
@@ -1435,6 +1560,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-66",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 24 semanas apresenta dor abdominal periumbilical que migrou para o flanco direito, com Blumberg positivo. Sobre a apendicite aguda na gestação, é CORRETO afirmar:",
     "options": [
@@ -1457,6 +1584,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-67",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "A Síndrome dos Ovários Policísticos é a endocrinopatia mais comum em mulheres em idade reprodutiva e seu diagnóstico segue os Critérios de Rotterdam. Considerando essa afirmação, analise as afirmações:\n\nI. O hirsutismo é avaliado pela escala de Ferriman-Gallwey modificada, e os contraceptivos orais combinados são opção terapêutica para o hiperandrogenismo.\nII. A ultrassonografia confirma morfologia policística quando identifica 12 ou mais folículos em cada ovário, sendo o espessamento endometrial critério obrigatório.\nIII. Os critérios de Rotterdam exigem a presença simultânea de irregularidade menstrual, hiperandrogenismo e resistência insulínica comprovada. Desta forma, é CORRETO afirmar:",
     "options": [
@@ -1479,6 +1608,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-68",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "A endometriose é uma doença inflamatória estrogênio-dependente com grande impacto na qualidade de vida e na fertilidade. Acerca do seu diagnóstico e tratamento, analise as sentenças:\n\n1. A ultrassonografia transvaginal com preparo intestinal apresenta boa sensibilidade para a detecção de lesões em ligamentos uterossacros e compartimento retrocervical.\n2. Os análogos do GnRH promovem hipoestrogenismo para alívio da dor, sendo a terapia add-back indicada para mitigar efeitos colaterais.\n3. A drenagem com ablação da cápsula preserva melhor a reserva ovariana que a cistectomia de endometrioma e é superior em pacientes jovens.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1501,6 +1632,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-69",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Diante de uma paciente com diagnóstico clínico de Doença Inflamatória Pélvica (DIP) aguda, com estabilidade hemodinâmica e sem abscesso tubo-ovariano, a conduta terapêutica apropriada é:",
     "options": [
@@ -1523,6 +1656,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-70",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na abordagem da mastite lactacional, a conduta correta é:",
     "options": [
@@ -1545,6 +1680,7 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-71",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 20 semanas com diagnóstico de carcinoma ductal invasor, receptores hormonais positivos e sem metástases. Nesse caso, a quimioterapia pode ser administrada com segurança:",
     "options": [
@@ -1567,6 +1703,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-72",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Quanto à classificação e ao tratamento dos miomas uterinos, é CORRETO afirmar:",
     "options": [
@@ -1589,6 +1727,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-73",
+    "topography": "5.2",
+    "topic": "Isoimunização Rh",
     "module": "Ginecologia e Obstetrícia",
     "text": "O acompanhamento da gestante Rh negativo envolve a prevenção da sensibilização materna ao antígeno D fetal. A respeito desse manejo, é CORRETO afirmar:",
     "options": [
@@ -1611,6 +1751,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-74",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 55 anos, menopausa há 5 anos, com fogachos frequentes e T-score de -2,7 em colo de fêmur, sem fratura prévia. A terapêutica apropriada é:",
     "options": [
@@ -1633,6 +1775,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-75",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "O sistema POP-Q utiliza pontos de referência anatômicos para graduar o descenso dos órgãos pélvicos. Sobre isso, é CORRETO afirmar:",
     "options": [
@@ -1654,6 +1798,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-76",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Os critérios médicos de elegibilidade da OMS orientam a escolha do método contraceptivo diante de condições clínicas específicas.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1676,6 +1822,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-77",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "O manejo ativo do quarto período do parto e a identificação precoce da hemorragia pós-parto são ferramentas essenciais na redução da mortalidade materna. Acerca desse contexto, analise as sentenças:\n\nI. A manobra de Hamilton consiste na compressão bimanual do útero para tratamento da inversão uterina aguda, e o misoprostol endovenoso é o tratamento farmacológico.\nII. O balão de Bakri atua por tamponamento intrauterino em casos de laceração de trajeto, e o ácido tranexâmico é administrado após 12 horas de sangramento.\nIII. O índice de choque tem maior sensibilidade que a pressão arterial isolada na detecção precoce de hipovolemia, e a ocitocina profilática é a medida padrão após a expulsão fetal.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1698,6 +1846,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-78",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "As síndromes hipertensivas da gestação requerem identificação precoce e implementação de medidas preventivas em grupos de risco. Acerca disso, analise as sentenças:\n\n1. A aspirina em baixa dose, iniciada antes da 16ª semana em gestantes com história de pré-eclâmpsia anterior, reduz o risco de pré-eclâmpsia e suas complicações.\n2. O diagnóstico de pré-eclâmpsia exige obrigatoriamente proteinúria superior a 300 mg em urina de 24 horas, não podendo ser feito na ausência desse achado.\n3. O sulfato de magnésio é a droga de escolha para a prevenção e o tratamento da eclâmpsia, exigindo monitorização da diurese e dos reflexos patelares.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1720,6 +1870,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-79",
+    "topography": "5.2",
+    "topic": "Rotura prematura de membranas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 30 semanas apresenta perda súbita de líquido claro por via vaginal, sem contrações ou sinais de infecção; o exame especular confirma ruptura de membranas. Nesse caso, a conduta CORRETA é:",
     "options": [
@@ -1742,6 +1894,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-80",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 19 anos, com 10 semanas de gestação, apresenta sangramento vaginal, útero maior que o esperado e ultrassonografia com imagem em “tempestade de neve”, sem embrião. O beta-hCG é superior a 200.000 UI. Nesse caso, o tratamento é:",
     "options": [
@@ -1764,6 +1918,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-81",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Recém-nascido tem diagnóstico confirmado de anemia falciforme pelo Programa Nacional de Triagem Neonatal. Considerando a Política Nacional de Saúde Integral da População Negra (PNSIPN), é CORRETO afirmar:",
     "options": [
@@ -1787,6 +1943,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-82",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "A probabilidade pré-teste de uma doença interfere diretamente na interpretação dos valores preditivos de um exame diagnóstico.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1809,6 +1967,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-83",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "No Planejamento Estratégico Situacional (PES) de Carlos Matus, o objetivo do momento explicativo é:",
     "options": [
@@ -1831,6 +1991,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-84",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Gestante de alto risco com pré-eclâmpsia grave precisa transitar entre a Unidade Básica de Saúde e o hospital de referência com UTI neonatal de forma coordenada. Esse fluxo assistencial é garantido pelo princípio de:",
     "options": [
@@ -1853,6 +2015,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-85",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Na vigilância em saúde, o coeficiente de incidência é um dos indicadores mais utilizados para medir o impacto das doenças em uma população. Sobre o coeficiente, é CORRETO afirmar:",
     "options": [
@@ -1874,6 +2038,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-86",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Adolescente de 16 anos solicita prescrição de método contraceptivo e pede que os pais não sejam informados. O médico considera que o jovem tem maturidade para compreender sua condição. Segundo o Código de Ética Médica, a conduta CORRETA do médico é:",
     "options": [
@@ -1896,6 +2062,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-87",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Os níveis de prevenção descritos por Leavell & Clark orientam as intervenções em saúde desde a fase pré-patogênica até a reabilitação. Sobre esse tema, analise as afirmações:\n\nI. A prevenção secundária consiste no rastreamento de doenças crônicas em pacientes terminais, reduzindo iatrogenias pelo uso de imunobiológicos na fase de patogênese.\nII. A prevenção primária fundamenta-se na proteção específica e na promoção da saúde para reduzir a incidência de agravos, antes do início do processo patológico.\nIII. A prevenção quaternária foca na reintegração do indivíduo à sociedade após a cura, utilizando fisioterapia motora para limitar a invalidez por complicações cirúrgicas.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1917,6 +2085,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-88",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Os princípios doutrinários do SUS, estabelecidos pela Constituição Federal de 1988, orientam toda a organização do sistema público de saúde brasileiro. Acerca disso, analise as sentenças:\n\n1. A universalidade garante o acesso de todos os cidadãos às ações e serviços de saúde em todos os níveis de complexidade, sem discriminação.\n2. A equidade baseia-se no tratamento diferenciado conforme as necessidades dos indivíduos, priorizando grupos vulneráveis para reduzir desigualdades injustas.\n3. A descentralização consiste na transferência da gestão financeira para indústrias farmacêuticas multinacionais, com controle social exercido por conselhos privados.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1939,6 +2109,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-89",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A Declaração de Óbito (DO) é o documento-base do Sistema de Informação sobre Mortalidade (SIM). Sobre o seu preenchimento e fluxo, é CORRETO afirmar:",
     "options": [
@@ -1961,6 +2133,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-90",
+    "topography": "15",
+    "topic": "Bioética",
     "module": "Saúde Coletiva",
     "text": "No principialismo proposto por Beauchamp e Childress, a autonomia é um dos pilares da bioética clínica. A afirmativa que melhor descreve esse princípio é:",
     "options": [
@@ -1983,6 +2157,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-91",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Auxiliar de enfermagem sofre ferimento com agulha contaminada em paciente HIV positivo.\n\nAcerca do Nexo Técnico Epidemiológico Previdenciário (NTEP) nesse contexto, é CORRETO afirmar:",
     "options": [
@@ -2005,6 +2181,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-92",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Desde 2017, as transferências federais do SUS passaram a ser organizadas em um modelo unificado de blocos. Sobre o financiamento federal do SUS, é CORRETO afirmar:",
     "options": [
@@ -2026,6 +2204,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-93",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "A classificação de Schilling é utilizada pela perícia e pela medicina do trabalho para caracterizar o papel do trabalho na gênese ou no agravamento de doenças. Sobre as doenças do Grupo II, é CORRETO afirmar:",
     "options": [
@@ -2047,6 +2227,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-94",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Uma equipe de Saúde da Família identifica, na territorialização, altos índices de violência doméstica e uso abusivo de álcool. A ação que corresponde ao momento explicativo do Planejamento Estratégico Situacional nessa situação é:",
     "options": [
@@ -2069,6 +2251,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-95",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O modelo sanitarista (campanhista) é um dos modelos históricos de organização da atenção à saúde no Brasil. A afirmativa que o caracteriza CORRETAMENTE é:",
     "options": [
@@ -2090,6 +2274,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-96",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Entre os desenhos de estudo epidemiológicos, a coorte é especialmente útil para avaliar a incidência de desfechos e o risco relativo associado a uma exposição. A afirmativa que caracteriza corretamente esse desenho é:",
     "options": [
@@ -2112,6 +2298,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-97",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A transição demográfica e a transição epidemiológica são processos simultâneos que alteram a estrutura etária e o perfil de doenças de uma população. A esse respeito, analise as afirmações:\n\nI. A transição epidemiológica caracteriza-se pelo aumento relativo das doenças crônicas não transmissíveis e das causas externas, em substituição ao predomínio das doenças infectocontagiosas.\nII. O bônus demográfico manifesta-se quando a taxa de mortalidade infantil supera a natalidade, promovendo o crescimento da população dependente.\nIII. A transição demográfica ocorre pelo aumento da fecundidade associado à redução da expectativa de vida, resultando em estreitamento do ápice da pirâmide etária.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -2134,6 +2322,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-98",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Os indicadores de saúde são instrumentos fundamentais para a análise da situação sanitária e o planejamento de intervenções. Acerca disso, analise as sentenças:\n\n1. A taxa de letalidade mede o risco de morte entre as pessoas que apresentam determinada doença, refletindo a gravidade da patologia e a eficácia da assistência médica.\n2. O coeficiente de prevalência expressa a força com que a doença surge em uma população suscetível, sendo calculado pela divisão dos casos novos pelo total de pessoas em risco.\n3. A mortalidade infantil é composta pelos componentes neonatal e pós-neonatal, refletindo condições de assistência ao parto, pré-natal e saneamento básico.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -2156,6 +2346,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-99",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Entre os atributos da Atenção Primária à Saúde definidos por Starfield, a coordenação do cuidado exerce papel central na integração das redes assistenciais. A alternativa que melhor descreve esse atributo é:",
     "options": [
@@ -2178,6 +2370,8 @@ export const FUBOG_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2027-100",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Em um surto de febre tifoide em uma pequena localidade, foram identificados 200 casos da doença em uma população de 10.000 habitantes; 10 pacientes evoluíram para óbito em 30 dias. Sobre os indicadores epidemiológicos desse surto, é CORRETO afirmar:",
     "options": [

@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const FMJ_2026_QUESTIONS: Question[] = [
   {
     "id": "fmj2026-1",
+    "topography": "3.2",
+    "topic": "Hipertensão portal",
     "module": "Cirurgia",
     "text": "Assinale a região que não é acometida pela hipertensão portal, decorrente da cirrose hepática.",
     "options": [
@@ -28,6 +30,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-2",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Assinale a opção que apresenta o local adequado para a realização da flebotomia da veia safena magna no trauma grave.",
     "options": [
@@ -51,6 +55,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-3",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Assinale a opção correta, em relação à hérnia umbilical na criança.",
     "options": [
@@ -73,6 +79,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-4",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Assinale a opção correta quanto ao toque retal (TR) no diagnóstico do câncer colorretal (CCR).",
     "options": [
@@ -96,6 +104,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-5",
+    "topography": "3.1",
+    "topic": "Constipação intestinal",
     "module": "Cirurgia",
     "text": "Assinale a opção compatível com a imagem radiológica característica de fecaloma no RX simples de abdome.",
     "options": [
@@ -119,6 +129,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-6",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Um examinador realizou uma compressão da fossa ilíaca direita, com um paciente em decúbito dorsal. Ao mesmo tempo, o paciente era instruído a elevar o membro inferior direito estendido. Sinal positivo: o paciente referiu uma dor intensa durante a elevação da perna, indicando irritação peritoneal localizada.\n\nCom base nesse caso clínico hipotético, é correto afirmar que essa descrição semiológica, na avaliação de apendicite aguda, recebe o nome de",
     "options": [
@@ -142,6 +154,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-7",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Perda sanguínea de 750 a 1500 ml, frequência cardíaca (FC) de 100 bpm, redução da pressão de pulso, pressão arterial sistêmica normal, débito urinário de 20‑30 ml/h, frequência respiratória de 20‑30 irpm, discreta agitação ou ansiedade.\n\nCom base nessas informações, é correto afirmar que essas características estão presentes no choque hemorrágico classe",
     "options": [
@@ -164,6 +178,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-8",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Cirurgia",
     "text": "Assinale a opção correta, em relação ao condiloma acuminado.",
     "options": [
@@ -187,6 +203,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-9",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Paciente vítima de ferimento corto‑contuso na face de aproximadamente 7 cm que se estende do queixo até a parte interna do lábio inferior.\n\nCom base nesse caso clínico hipotético, assinale a opção correta, em relação ao melhor fio para a realização da dessa sutura.",
     "options": [
@@ -214,6 +232,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-10",
+    "topography": "3.1",
+    "topic": "Fissura anal",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 33 anos de idade com queixa de sangramento, dor e abaulamento anal há 5 semanas. Nega comorbidades. Refere pouca ingesta de fibras e 3 litros de água por dia. Hábito intestinal 1x por semana com fezes endurecidas. Ao exame, presença de plicoma na região posterior do ânus associado a ulceração, papila hipertrófica e hipertonia esfincteriana.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta o tratamento correto.",
     "options": [
@@ -240,6 +260,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-11",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Assinale a opção correta, acerca das queimaduras.",
     "options": [
@@ -262,6 +284,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-12",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Utilizando a “regra dos nove” para avaliar a área de superfície corpórea queimada (ASCQ) na criança, assinale a opção que corresponda à região das costas.",
     "options": [
@@ -285,6 +309,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-13",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Na intubação orotraqueal no adulto de 70 kg, assinale a opção que corresponda à sequência correta dos eventos que devem ser realizados.",
     "options": [
@@ -309,6 +335,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-14",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Assinale a opção que apresenta um conceito diagnóstico ou terapêutico incompatível com a prática clínica adequada.",
     "options": [
@@ -332,6 +360,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-15",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Assinale a opção correta, a respeito das hérnias inguinais.",
     "options": [
@@ -355,6 +385,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-16",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "Assinale a opção que apresenta as características das fístulas perianais na doença de Crohn.",
     "options": [
@@ -378,6 +410,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-17",
+    "topography": "16",
+    "topic": "Abdome agudo",
     "module": "Cirurgia",
     "text": "Assinale a opção que apresenta os tipos de abdome agudo cujo diagnóstico é facilitado por meio do exame de ultrassonografia.",
     "options": [
@@ -400,6 +434,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-18",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Assinale a opção que corresponda, respectivamente, à doença que se caracteriza pela Tríade de Charcot e pela Pêntade de Reynolds.",
     "options": [
@@ -423,6 +459,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-19",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Assinale a opção correta, acerca de como deve ser realizada a intubação orotraqueal em um paciente com colar cervical.",
     "options": [
@@ -446,6 +484,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-20",
+    "topography": "1.1",
+    "topic": "TCE",
     "module": "Cirurgia",
     "text": "Assinale a opção correta, em relação a quantos pontos na escala de coma de Glasgow, corresponde à resposta motora compatível com decorticação.",
     "options": [
@@ -468,6 +508,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-21",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Um homem de 65 anos de idade, diabético, com DRC estágio 4 (TFG estimada 28 ml/min/1,73 m²) e hipertenso relatou possuir arritmia há anos, bem como insuficiência cardíaca com fração de ejeção preservada. O paciente estava em uso de losartana e apresentava PA de 150/90 mmHg e FC de 115 na consulta. Foram confirmadas aferições em valores semelhantes em controle, o que fora trazido pelo próprio paciente.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta o próximo agente farmacológico preferencial para o tratamento anti‑hipertensivo ao caso em específico.",
     "options": [
@@ -492,6 +534,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-22",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Um homem de 65 anos de idade, diabético, com DRC estágio 4 (TFG estimada 28 ml/min/1,73 m²) e hipertenso relatou possuir arritmia há anos, bem como insuficiência cardíaca com fração de ejeção preservada. O paciente estava em uso de losartana e apresentava PA de 150/90 mmHg e FC de 115 na consulta. Foram confirmadas aferições em valores semelhantes em controle, o que fora trazido pelo próprio paciente.\n\nA figura a seguir trata de um eletrocardiograma realizado uma semana antes da consulta relatada no caso clínico apresentado.\n\nCom base nesses resultados, assinale a opção correta, quanto à anticoagulação.",
     "options": [
@@ -521,6 +565,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-23",
+    "topography": "1.1",
+    "topic": "Epilepsia",
     "module": "Clínica Médica",
     "text": "Um paciente de 62 anos de idade, com histórico de AVCi recente, apresentou‑se no departamento de emergência com rebaixamento do nível de consciência, sem atividade motora evidente. No exame físico, observaram‑se automatismo oral discreto e movimentos oculares erráticos. A glicemia capilar estava em 128. Foi apontada urina 1 com discreta leucocitúria, sem mais alterações. Aguardava exames de sangue.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a principal hipótese diagnostica e a conduta inicial recomendada na emergência.",
     "options": [
@@ -544,6 +590,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-24",
+    "topography": "1.5",
+    "topic": "Tempestade tireotóxica",
     "module": "Clínica Médica",
     "text": "Um homem de 38 anos de idade, com sinusite crônica e sem mais patologias, chegou ao departamento de emergência com quadro de febre alta (39,5 °C), sudorese intensa, agitação psicomotora, vômitos recorrentes e dor abdominal há 24 horas. No exame, apresentou taquicardia (132 bpm), pressão arterial 110/60 mmHg, confusão mental e tremores finos nas mãos. Estava com boa perfusão periférica. O ECG mostrou fibrilação atrial de alta resposta ventricular. O exame físico resultou em contexto sem lesões cutâneas, sem sopros ou outras alterações dignas de nota. Não havia outros sinais de infecção evidente, de uso de drogas e medicamentos, de episódio prévio semelhante ou de história de abstinência alcoólica.\n\nFamiliares relataram que, há algumas semanas, o paciente foi submetido a uma cirurgia com otorrinolaringologista, após a visualização de uma anormalidade na TC de face.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a principal hipótese diagnóstica e a conduta adequada na emergência.",
     "options": [
@@ -567,6 +615,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-25",
+    "topography": "1.5",
+    "topic": "Tempestade tireotóxica",
     "module": "Clínica Médica",
     "text": "Um homem de 38 anos de idade, com sinusite crônica e sem mais patologias, chegou ao departamento de emergência com quadro de febre alta (39,5 °C), sudorese intensa, agitação psicomotora, vômitos recorrentes e dor abdominal há 24 horas. No exame, apresentou taquicardia (132 bpm), pressão arterial 110/60 mmHg, confusão mental e tremores finos nas mãos. Estava com boa perfusão periférica. O ECG mostrou fibrilação atrial de alta resposta ventricular. O exame físico resultou em contexto sem lesões cutâneas, sem sopros ou outras alterações dignas de nota. Não havia outros sinais de infecção evidente, de uso de drogas e medicamentos, de episódio prévio semelhante ou de história de abstinência alcoólica.\n\nFamiliares relataram que, há algumas semanas, o paciente foi submetido a uma cirurgia com otorrinolaringologista, após a visualização de uma anormalidade na TC de face.\n\nApós a estabilização do paciente apresentado nesse caso clínico, assinale a opção que apresenta o exame prioritário para a continuidade do manejo do paciente.",
     "options": [
@@ -590,6 +640,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-26",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "Um homem de 68 anos de idade, diabético, hipertenso e dislipidêmico dirigiu‑se à emergência do pronto‑socorro apresentando tosse, escarro produtivo, febre, confusão mental, hipotensão (PA 85/50 mmHg), taquipneia (FR de 26 irpm), oligúria e tempo de enchimento capilar de 4 segundos. O paciente negou internação recente ou intercorrências nos últimos meses.\n\nAssinale a opção correta que apresenta a conduta, com maior prioridade no quadro em questão.",
     "options": [
@@ -614,6 +666,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-27",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "Um homem de 68 anos de idade, diabético, hipertenso e dislipidêmico dirigiu‑se à emergência do pronto‑socorro apresentando tosse, escarro produtivo, febre, confusão mental, hipotensão (PA 85/50 mmHg), taquipneia (FR de 26 irpm), oligúria e tempo de enchimento capilar de 4 segundos. O paciente negou internação recente ou intercorrências nos últimos meses.\n\nCom base no caso clínico hipotético apresentado, assinale a opção que apresenta o tratamento empírico adequado.",
     "options": [
@@ -637,6 +691,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-28",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Um adulto hígido de 28 anos de idade compareceu ao pronto atendimento devido a uma mordedura de um cão. O paciente compareceu ao hospital 8 horas após o acidente e informou que o animal era de seu vizinho. O homem não apresentou qualquer mudança clínica recente, estava sob vigilância em domicilio e não possuía comprovação vacinal. A ferida estava localizada na mão esquerda, e se mostrava profunda e com exposição de tecido subcutâneo.\n\nAssinale a opção que apresenta a conduta adequada na avaliação inicial deste paciente.",
     "options": [
@@ -660,6 +715,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-29",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Um adulto hígido de 28 anos de idade compareceu ao pronto atendimento devido a uma mordedura de um cão. O paciente compareceu ao hospital 8 horas após o acidente e informou que o animal era de seu vizinho. O homem não apresentou qualquer mudança clínica recente, estava sob vigilância em domicilio e não possuía comprovação vacinal. A ferida estava localizada na mão esquerda, e se mostrava profunda e com exposição de tecido subcutâneo.\n\nConsiderando o quadro clínico descrito, assinale a opção que apresenta a conduta adequada em relação ao antibiótico.",
     "options": [
@@ -683,6 +739,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-30",
+    "topography": "10",
+    "topic": "Raiva",
     "module": "Clínica Médica",
     "text": "Um adulto hígido de 28 anos de idade compareceu ao pronto atendimento devido a uma mordedura de um cão. O paciente compareceu ao hospital 8 horas após o acidente e informou que o animal era de seu vizinho. O homem não apresentou qualquer mudança clínica recente, estava sob vigilância em domicilio e não possuía comprovação vacinal. A ferida estava localizada na mão esquerda, e se mostrava profunda e com exposição de tecido subcutâneo.\n\nEm relação às condutas menos prioritárias e seguimento no pós‑alta, assinale a opção mais adequada.",
     "options": [
@@ -706,6 +764,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-31",
+    "topography": "3.2",
+    "topic": "Ascite",
     "module": "Clínica Médica",
     "text": "Paciente masculino, 62 anos de idade, diagnóstico de câncer colorretal com metástase hepática, evolui com ascite de instalação subaguda. Exames laboratoriais: albumina sérica 3,2 g/dl; albumina do líquido ascítico 1,8 g/dl; contagem de neutrófilos no líquido ascítico 120/mm³. Ao exame físico: hepatomegalia e circulação colateral abdominal.\n\nAssinale a opção que apresenta o valor do GASA e sua interpretação clínica.",
     "options": [
@@ -729,6 +789,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-32",
+    "topography": "3.2",
+    "topic": "Ascite",
     "module": "Clínica Médica",
     "text": "Paciente masculino, 62 anos de idade, diagnóstico de câncer colorretal com metástase hepática, evolui com ascite de instalação subaguda. Exames laboratoriais: albumina sérica 3,2 g/dl; albumina do líquido ascítico 1,8 g/dl; contagem de neutrófilos no líquido ascítico 120/mm³. Ao exame físico: hepatomegalia e circulação colateral abdominal.\n\nConsiderando o mecanismo da ascite nesse paciente, assinale a opção que apresenta a conduta mais adequada em relação ao uso de diuréticos.",
     "options": [
@@ -752,6 +814,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-33",
+    "topography": "3.2",
+    "topic": "Peritonite bacteriana espontânea",
     "module": "Clínica Médica",
     "text": "Paciente masculino, 62 anos de idade, diagnóstico de câncer colorretal com metástase hepática, evolui com ascite de instalação subaguda. Exames laboratoriais: albumina sérica 3,2 g/dl; albumina do líquido ascítico 1,8 g/dl; contagem de neutrófilos no líquido ascítico 120/mm³. Ao exame físico: hepatomegalia e circulação colateral abdominal.\n\nNo que diz respeito à análise do liquido ascítico do paciente e à suspeita de infecção associada, assinale a opção que apresenta os procedimentos corretos.",
     "options": [
@@ -774,6 +838,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-34",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Um paciente de 38 anos de idade, com diabetes tipo 1 há 12 anos, em seguimento ambulatorial, relatou dificuldades financeiras e, por isso, só dispunha de insulina NPH e insulina regular humana. Ele tinha histórico de hipoglicemias noturnas, especialmente entre 2h e 4h da manhã, com glicemias de jejum frequentemente <70 mg/ dl. O paciente realizava três refeições diárias em horários regulares, mas tinha dificuldade para realizar contagem de carboidratos. O paciente utilizava um esquema de três aplicações diárias: NPH e regular pela manhã; regular antes do jantar; e NPH ao se deitar. O paciente monitorizava glicemia capilar antes das refeições e ao acordar.\n\nConsiderando as opções de ajuste de insulinoterapia ambulatorial para esse paciente, assinale a opção que apresenta a conduta mais adequada, visando minimizar hipoglicemias noturnas, otimizar controle glicêmico e facilitar o autogerenciamento.",
     "options": [
@@ -797,6 +863,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-35",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Um paciente de 38 anos de idade, com diabetes tipo 1 há 12 anos, em seguimento ambulatorial, relatou dificuldades financeiras e, por isso, só dispunha de insulina NPH e insulina regular humana. Ele tinha histórico de hipoglicemias noturnas, especialmente entre 2h e 4h da manhã, com glicemias de jejum frequentemente <70 mg/ dl. O paciente realizava três refeições diárias em horários regulares, mas tinha dificuldade para realizar contagem de carboidratos. O paciente utilizava um esquema de três aplicações diárias: NPH e regular pela manhã; regular antes do jantar; e NPH ao se deitar. O paciente monitorizava glicemia capilar antes das refeições e ao acordar.\n\nAssinale a opção que representa a estratégia mais adequada para rastreamento de complicações microvasculares e macrovasculares nesse paciente, considerando limitações de acesso e recursos.",
     "options": [
@@ -820,6 +888,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-36",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "Um paciente de 62 anos de idade, previamente hipertenso, apresentava dor torácica típica já há 2 horas, irradiando para o braço esquerdo, associada à sudorese e às náuseas. No exame físico, apresentava‑se estável hemodinamicamente. O eletrocardiograma de admissão está disposto logo a seguir. O paciente chegou ao serviço médico às 19 horas, na troca de plantão, passando‑se, assim, 45 minutos sem reavaliação. O paciente estava em um hospital sem serviço de hemodinâmica, e o centro de referência mais próximo tinha um tempo estimado de recebimento do paciente em 80 minutos.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada.",
     "options": [
@@ -845,6 +915,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-37",
+    "topography": "9",
+    "topic": "Anemia hemolítica",
     "module": "Clínica Médica",
     "text": "Paciente homem de 32 anos de idade apresentou anemia grave (Hb 7,2 g/dl), reticulocitose, icterícia, esplenomegalia e história familiar de anemia. Laboratorialmente apresentava os seguintes resultados: VCM 90 fL; LDH elevado; bilirrubina indireta aumentada; haptoglobina indetectável; teste de Coombs negativo; esfregaço de sangue periférico abaixo.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta o provável diagnostico.",
     "options": [
@@ -868,6 +940,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-38",
+    "topography": "13",
+    "topic": "Transtornos de ansiedade",
     "module": "Clínica Médica",
     "text": "Mulher de 26 anos de idade, saudável, sem uso prévio de medicações, procurou atendimento por crises frequentes de ansiedade generalizada há vários meses, com sintomas diários de preocupação excessiva, insônia, irritabilidade, tensão muscular e dificuldade de concentração. Relatou episódios atuais, frequentes e intensos de ansiedade, com palpitações, sudorese e sensação de falta de controle, que a impedem de realizar atividades acadêmicas e sociais. Após avaliação psiquiátrica, foi indicado início de tratamento farmacológico.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta farmacológica mais adequada para essa paciente.",
     "options": [
@@ -891,6 +965,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-39",
+    "topography": "14",
+    "topic": "Insuficiência respiratória",
     "module": "Clínica Médica",
     "text": "Paciente masculino, 42 anos de idade, asmático grave, apresentou crise de asma refratária apesar de nebulização com β2‑agonista de alta dose, corticosteroides intravenosos e oxigenoterapia. Referiu histórico de insuficiência cardíaca crônica com fração de ejeção 35%. Estava taquipneico, com uso intenso de musculatura acessória, saturação 88% em oxigênio suplementar e apresentava hipercapnia progressiva na gasometria arterial. Equipe de emergência decidiu realizar intubação orotraqueal de sequência rápida devido à falha da terapia medicamentosa e ao risco iminente de fadiga respiratória.\n\nCom base nesse caso clínico hipotético e considerando sedação e indução para intubação, assinale a opção que apresenta maior potência broncodilatadora e perfil mais seguro para esse paciente.",
     "options": [
@@ -914,6 +990,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-40",
+    "topography": "7.1",
+    "topic": "Trombose venosa profunda",
     "module": "Clínica Médica",
     "text": "Paciente feminina, 35 anos de idade, obesa (IMC 34 kg/m²), internada no primeiro dia por colecistite aguda, apresentou clearance de creatinina estimado 28 mL/min/1,73 m². Referiu histórico de trombose venosa profunda já há 5 anos, ocorrida após uma viagem internacional de avião, que foi tratada com anticoagulação por seis meses sem recidiva.\n\nCom base nesse caso clínico hipotético e considerando o perfil de risco para TEV, assinale a opção que apresenta a conduta adequada para a profilaxia de TEV.",
     "options": [
@@ -937,6 +1015,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-41",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente com 16 anos de idade, em amenorreia primária, foi diagnosticada com síndrome de Turner, na forma não mosaico.\n\nCom base nesse caso clínico hipotético, em relação a esse diagnóstico, é correto afirmar que",
     "options": [
@@ -960,6 +1039,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-42",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 60 anos de idade, com menopausa aos 48, referiu sangramento genital em pequena quantidade sem cólicas por 4 dias, e que findou há 20 dias espontaneamente. O exame ginecológico foi normal e a ultrassonografia transvaginal revelou útero com 56 cc de volume, mioma intramural de 1 cm e eco endometrial de 3 mm. Referiu ter diabetes tipo 2 e hipertensão arterial com uso de metformina e enalapril. A causa do sangramento é",
     "options": [
@@ -983,6 +1064,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-43",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "A endometriose pélvica afeta cerca de 10 a 12% de mulheres em idade reprodutiva, podendo causar infertilidade e dor pélvica. Em relação a essa afecção, é correto afirmar que",
     "options": [
@@ -1006,6 +1089,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-44",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 45 anos de idade, com exame ginecológico normal e assintomática, foi submetida à mamografia de rotina. O laudo concluiu como resultado BI‑RADS 3.\n\nCom base nesse caso clínico hipotético, assinale a opção correta a respeito da conduta a ser seguida.",
     "options": [
@@ -1029,6 +1113,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-45",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma forma eficaz de prevenção do câncer de colo uterino e das verrugas genitais é a vacina contra o HPV. Em relação a essa medida, é correto afirmar que",
     "options": [
@@ -1052,6 +1138,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-46",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 54 anos de idade em amenorreia há 1 ano referiu calores corporais tipo fogachos, irritabilidade e insônia. Há 8 anos, foi submetida à histerectomia por mioma uterino e, no momento, não faz uso de nenhuma medicação. A paciente apresenta mamografia e exames laboratoriais normais. O ginecologista indicou terapia hormonal do climatério.\n\nCom base nesse caso clínico hipotético, é correto afirmar que",
     "options": [
@@ -1075,6 +1163,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-47",
+    "topography": "5.1",
+    "topic": "Candidíase vaginal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma das principais queixas em ambulatórios de ginecologia é o corrimento vaginal, variando de cor, aspecto, se prurido ou não. Em relação a esse tipo de afecção, é correto afirmar que",
     "options": [
@@ -1098,6 +1188,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-48",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Um dos melhores métodos de avaliação da cavidade uterina é a histeroscopia. A respeito dessa propedêutica, assinale a opção correta.",
     "options": [
@@ -1121,6 +1212,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-49",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "A melhor propedêutica para diagnosticar a incontinência urinária feminina é o(a)",
     "options": [
@@ -1143,6 +1236,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-50",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na pós‑menopausa, há queda importante do estrogênio e da progesterona. Por outro lado, aumentam o FSH e o LH. Porém, ainda há produção estrogênica.\n\nCom base nessa informação, assinale a opção correta, a respeito do estrogênio que predomina nesta fase.",
     "options": [
@@ -1166,6 +1261,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-51",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "Recentemente, a vacina contra o vírus sincicial respiratório (VSR) foi incorporada ao SUS. Considerando essa informação, assinale a opção que apresenta a faixa gestacional recomendada para a administração da vacina materna contra o vírus sincicial respiratório, a fim de que haja proteção do recém‑nascido.",
     "options": [
@@ -1190,6 +1287,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-52",
+    "topography": "14",
+    "topic": "Emergências obstétricas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma parturiente, durante o trabalho de parto, apresentou parada cardiorrespiratória.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a prioridade imediata da equipe obstétrica.",
     "options": [
@@ -1212,6 +1311,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-53",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 30 anos de idade, primigesta, com idade gestacional de 28 semanas e 2 dias, realizou um teste oral de tolerância a glicose (TOTG) com jejum 94 mg/dl, 1 hora 130 mg/dl, 2 horas 160 mg/dl. Após orientação de dieta e de monitorização domiciliar, a paciente apresentou glicemias de jejum entre 95‑100mg/dl e, 2 horas após a refeição, o resultado já foi de 140‑150mg/dl.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta apropriada.",
     "options": [
@@ -1235,6 +1336,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-54",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher secundigesta, já com um parto normal realizado anteriormente, encontrava‑se com 33 semanas de idade gestacional e com diagnóstico de pré‑eclâmpsia. A paciente apresentou exames laboratoriais com AST 320, LDH alta e plaquetas 48.000.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada.",
     "options": [
@@ -1258,6 +1361,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-55",
+    "topography": "14",
+    "topic": "Emergências obstétricas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma primigesta, com idade gestacional de 39 semanas, encontrava‑se em trabalho de parto ativo e tinha apresentação cefálica com monitorização exibindo desacelerações tardias intermitentes. Após a ruptura espontânea das membranas, foi visualizado um prolapso de cordão umbilical. Nesse momento, a paciente estava com 6 centímetros de dilatação.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta indicada.",
     "options": [
@@ -1280,6 +1385,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-56",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma tercigesta, com 2 partos normais prévios, com o último tendo ocorrido há 18 meses, e com idade gestacional de 32 semanas e 5 dias, compareceu ao pronto‑socorro queixando‑se de dor tipo cólica, a qual já estava ocorrendo há cerca de 4 horas. A paciente negou outras queixas, como também perdas vaginais e comorbidades. Foi diagnosticada uma boa movimentação fetal nessa paciente.\n• No exame físico, indicaram‑se bom estado geral, altura uterina 31 cm, BCF 130‑145 bpm sem desacelerações, movimentação fetal presente, tônus uterino normal e dinâmica uterina ausente.\n• No toque vaginal, identificaram‑se colo grosso, posterior, dilatação de 1 polpa justa, apresentação cefálica, ‑3 de DeLee e bolsa íntegra.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a orientação inicial a ser dada para essa paciente.",
     "options": [
@@ -1302,6 +1409,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-57",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante G2P1, com 24 anos de idade e 9 semanas de gestação, compareceu à primeira consulta de pré‑natal na UBS. A paciente negou comorbidades. Os exames indicaram PA de 110 × 70 mmHg e IMC de 23 kg/m². O exame físico estava sem alterações.\n\nCom base nesse caso clínico hipotético, assinale a opção correta, acerca da assistência de pré‑natal de baixo risco.",
     "options": [
@@ -1325,6 +1434,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-58",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma puérpera imediata, com parto vaginal realizado há 30 minutos, apresentou perda sanguínea estimada em 900 ml, útero amolecido e elevado, além de sangramento em jorros.\n\nA placenta estava íntegra, sem lacerações importantes do canal de parto. Outros dados: PA de 90 × 60 mmHg; FC de 120 bpm; e pele fria.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a hipótese etiológica e a conduta inicial a ser tomada.",
     "options": [
@@ -1348,6 +1459,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-59",
+    "topography": "5.2",
+    "topic": "Rotura prematura de membranas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma primigesta, com 40 semanas e 1 dia de vida, compareceu ao pronto‑socorro relatando perda de líquido vaginal que vinha ocorrendo há aproximadamente 20 horas, em moderada quantidade. A paciente referiu poucas cólicas irregulares, e desejava parto normal. O pré‑natal apresentava‑se de risco habitual, sem comorbidades.\n\nO exame físico apontou os dados a seguir.\n• Altura uterina: 37 cm.\n• BCF: 135–150 bpm, sem desacelerações.\n• Movimentação fetal presente.\n• Dinâmica uterina: 1 contração fraca a cada 10 minutos.\n• Toque vaginal: colo posterior; 2 cm; 40% apagado; e apresentação cefálica alta.\n• Especular: saída de líquido claro, odor característico.\n• Bolsa rota confirmada.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada para esse caso.",
     "options": [
@@ -1371,6 +1484,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-60",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 24 anos de idade, com PO4 de parto cesárea por sofrimento fetal agudo, procurou o pronto‑socorro obstétrico com queixa de febre e dor pélvica. Ao exame físico, apresentou‑se com temperatura oral de 38,5 °C, PA de 120 × 60 mmHg, FC 98 bpm e FR 14 ipm. O abdome estava flácido, o útero em involução, além de haver uma ferida operatória em bom estado, sem sinais flogísticos e loquiação fisiológica. A paciente foi internada para elucidação diagnóstica e foi prescrito cefazolina endovenosa. Dois dias depois (PO6) a paciente mantinha febre, apesar de ter apresentado hemograma, rotina de urina e ecografia pélvica sem alterações.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a hipótese diagnóstica e a medicação de escolha.",
     "options": [
@@ -1394,6 +1509,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-61",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Em relação à dose zero da vacina contra o sarampo para crianças menores de um ano de idade, conforme orientações do Ministério da Saúde, é correto afirmar que a dose zero",
     "options": [
@@ -1417,6 +1534,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-62",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Recém‑nascido, 12 dias de vida, em uso de fórmula láctea desde o nascimento por contraindicação ao aleitamento materno, apresenta fezes com sangue há 3 dias, irritabilidade após as mamadas e regurgitação frequente. Nasceu a termo e adequado para a idade gestacional. Exame físico sem alterações de pele, sem fissuras anais, abdome flácido, indolor e sem massas palpáveis.\n\nCom base nesse caso clínico hipotético e na principal hipótese diagnóstica, assinale a conduta adequada.",
     "options": [
@@ -1440,6 +1558,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-63",
+    "topography": "1.3",
+    "topic": "Otite externa",
     "module": "Pediatria",
     "text": "Uma criança de 7 anos de idade, previamente hígida, foi levada ao pronto atendimento com otalgia à direita há 1 dia. Refere que o quadro iniciou com prurido no ouvido direito, evoluindo para dor intensa local. Nega febre, coriza ou tosse. Estava na praia há 10 dias. Exame físico: dor intensa à palpação do tragus, edema do meato acústico externo e presença de secreção branco‑amarelada à otoscopia.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta, respectivamente, o diagnóstico provável e o tratamento de escolha.",
     "options": [
@@ -1462,6 +1582,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-64",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "Um recém‑nascido, termo, com 7 dias de vida, foi trazido para a primeira consulta de rotina. A mãe referiu dificuldade na amamentação e acreditava que o leite materno era insuficiente. O exame físico não apontou alterações. Outros dados: peso ao nascer de 2.900 g; e peso atual: 2.755 g.\n\nCom base nesse caso clínico hipotético, assinale a opção correta.",
     "options": [
@@ -1485,6 +1607,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-65",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Um lactente de 20 dias de vida, nascido pré‑termo tardio (36 semanas e 5 dias), com peso de nascimento de 2.200 g, foi levado para consulta de rotina.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada em relação à suplementação medicamentosa profilática de ferro.",
     "options": [
@@ -1508,6 +1632,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-66",
+    "topography": "14",
+    "topic": "Anafilaxia",
     "module": "Pediatria",
     "text": "Um menino de 5 anos de idade, previamente hígido, foi levado ao pronto atendimento após picada de abelha, apresentando dor abdominal intensa, vômitos repetidos. Ao exame: PA 75 x 45 mmHg; FC: 145 bpm; e sem urticária ou angioedema.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada para o caso.",
     "options": [
@@ -1531,6 +1657,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-67",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Pediatria",
     "text": "Criança de 3 anos de idade foi trazida pelos familiares ao pronto‑socorro, vítima de afogamento em piscina há cerca de 10 minutos. Chegou à sala de emergência arresponsiva, sem respiração e sem pulso central palpável.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta imediata adequada.",
     "options": [
@@ -1554,6 +1682,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-68",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Um lactente de 1 ano e 1 mês de vida, previamente hígido, foi trazido ao pronto atendimento com quadro de tosse e coriza havia já 3 dias. Foi dito que houve pico febril de 38 ºC no primeiro dia de sintomas. A mãe referiu boa hidratação e aceitação alimentar. No exame físico: coriza nasal hialina e congestão nasal; oroscopia com edema e hiperemia de tonsilas e parede posterior de orofaringe; ausculta pulmonar sem alterações.\n\nCom base nesse caso clínico hipotético e considerando a hipótese diagnóstica adequada, é correto afirmar que o",
     "options": [
@@ -1577,6 +1706,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-69",
+    "topography": "7.2",
+    "topic": "Impetigo",
     "module": "Pediatria",
     "text": "Uma criança de seis anos de idade, previamente hígida, apresentou lesões na face e nos membros inferiores, as quais se iniciaram como máculas eritematosas, evoluindo rapidamente para vesículas e pústulas, o que formou uma crosta melicérica com halo eritematoso havia já três dias. Negou‑se febre, e o estado geral do paciente manteve‑se bom.\n\nCom base nesse caso clínico hipotético e considerando a hipótese diagnóstica adequada, é correto afirmar que",
     "options": [
@@ -1600,6 +1731,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-70",
+    "topography": "11",
     "module": "Pediatria",
     "text": "No que diz respeito aos distúrbios da puberdade, assinale a opção correta.",
     "options": [
@@ -1622,6 +1754,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-71",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Pediatria",
     "text": "Um recém‑nascido a termo era filho de uma mãe que foi diagnosticada com sífilis, durante a gestação. A genitora realizou um teste rápido positivo no 1º trimestre, com VDRL 1:64, e foi tratada com três doses de penicilina benzatina 2.400.000 U, com a aplicação de uma dose por semana. Exames maternos para o 2º trimestre: VDRL 1:8; exames maternos para o 3º trimestre: VDRL 1:4; e, no parto: VDRL 1:8. O parceiro foi tratado adequadamente, e a gestante não apresentou sinais clínicos da doença durante o pré‑natal. O recém‑nascido nasceu assintomático, com VDRL 1:4.\n\nCom base nesse caso clínico hipotético, é correto afirmar que se trata de",
     "options": [
@@ -1645,6 +1779,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-72",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Um garoto de quatro anos de idade foi levado ao pronto atendimento com dor leve na região do quadril esquerdo e com claudicação, sentida já havia um dia. Os responsáveis negaram febre. Foi referido que tem ocorrido um episódio de resfriado há uma semana. No exame físico, encontrava‑se em bom estado geral, com limitação dolorosa da rotação interna e abdução do quadril esquerdo, sem outras alterações. Exames laboratoriais: VHS 2 mm/h; PCR 0,1 mg/dl; hemograma normal (Hb 12,5 g/dl, leucócitos 9.000/mm³, plaquetas 220.000/mm³). A radiografia de quadris não apresentou alterações. A ultrassonografia mostrava um pequeno derrame articular no quadril esquerdo.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a principal hipótese diagnóstica.",
     "options": [
@@ -1667,6 +1802,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-73",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Acerca do transtorno do espectro autista (TEA), é correto afirmar que",
     "options": [
@@ -1689,6 +1826,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-74",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Criança do sexo masculino, 1 ano e 8 meses de idade, previamente hígida, é levada ao pronto‑socorro após episódio de crise convulsiva tônico‑clônica generalizada com duração de aproximadamente 1 minuto, seguida de recuperação completa do nível de consciência em poucos minutos. Mãe relata febre no momento da crise e coriza no mesmo dia. Ao exame físico: bom estado geral, temperatura 38,8 °C, exame neurológico normal, presença de coriza hialina e sem outras alterações.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada.",
     "options": [
@@ -1711,6 +1850,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-75",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "De acordo com a Cartilha de Desenvolvimento Infantil da Sociedade Brasileira de Pediatria, assinale a opção que apresenta as habilidades esperadas para uma criança de 6 meses de vida.",
     "options": [
@@ -1733,6 +1874,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-76",
+    "topography": "1.3",
+    "topic": "Rinite alérgica",
     "module": "Pediatria",
     "text": "Criança do sexo feminino, 7 anos de idade em consulta de rotina, apresenta quadro de prurido nasal, congestão nasal, coriza hialina e espirros frequentes há cerca de 3 meses, ocorrendo em média cinco vezes por semana. A mãe refere roncos noturnos, sonolência diurna, queda no desempenho escolar e dificuldade na prática de esportes, além de intenso desconforto devido ao prurido e à obstrução nasal. Ao exame físico, observa‑se presença de pregas infrapalpebrais, prega transversa no dorso nasal e mucosa pálida e edemaciada.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a principal hipótese diagnóstica.",
     "options": [
@@ -1756,6 +1899,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-77",
+    "topography": "11",
+    "topic": "Doença de Kawasaki",
     "module": "Pediatria",
     "text": "Criança do sexo masculino, previamente hígida, 3 anos e 6 meses de idade, foi levada ao pronto‑socorro com quadro de febre há 5 dias, persistente e associada à irritabilidade. No segundo dia de febre, evoluiu com hiperemia conjuntival bilateral não exsudativa e exantema máculo‑papular difuso, inicialmente no tronco. No quarto dia de sintomas, o cuidador notou fissuras nos lábios e edema em mãos. Ao exame físico, observou‑se adenomegalia cervical. Considerando esse caso clínico hipotético, assinale a opção que apresenta a principal hipótese diagnóstica.",
     "options": [
@@ -1778,6 +1923,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-78",
+    "topography": "4.1",
+    "topic": "Síndrome nefrótica",
     "module": "Pediatria",
     "text": "Criança do sexo masculino, 1 ano e 9 meses de idade, foi levada ao pronto atendimento com ganho de peso acentuado no último mês e edema na face, nos pés e nas pernas há cerca de 10 dias. Foi internada para investigação diagnóstica. Exames laboratoriais: proteína urinária (amostra isolada): 6,4 g/l; creatinina urinária: 0,8 g/l; albumina sérica: 1,8 g/dl; triglicerídeos: 420 mg/dl.\n\nCom base nesse caso clínico e laboratorial hipotético, assinale a opção que apresenta o tratamento inicial de escolha e o padrão histológico renal provável.",
     "options": [
@@ -1801,6 +1948,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-79",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Uma criança do sexo feminino, com 1 ano e 2 meses de vida, acometida por anemia falciforme, foi levada ao pronto‑socorro por palidez súbita há 1 hora e letargia. Estava resfriada há 4 dias. Exame físico: descorada 3+/4+; hipoativa; FC 160 bpm; PA 68/30 mmHg; e esplenomegalia.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a hipótese diagnóstica e a conduta adequada.",
     "options": [
@@ -1824,6 +1973,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-80",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Um lactente de 9 meses de vida foi levado ao pronto atendimento por manchas vermelhas pelo corpo há 12 horas. Pais referem febre por 4 dias (T máx. 39 °C), porém a criança mantinha bom estado geral e alimentava‑se bem. A febre cessou há 36 horas, e as lesões iniciaram‑se no tronco hoje. Exame físico: bom estado geral; exantema máculo‑papular difuso; e sem outras alterações.\n\nConsiderando o caso clínico hipotético apresentado, assinale a opção que apresenta a principal hipótese diagnóstica e a conduta adequada.",
     "options": [
@@ -1847,6 +1997,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-81",
+    "topography": "7.2",
+    "topic": "Melanoma",
     "module": "Saúde Coletiva",
     "text": "Um paciente de 58 anos de idade, autodeclarado branco, compareceu à unidade básica de saúde (UBS) preocupado com uma mancha escurecida que surgiu na região dorsal da mão direita.\n\nCom base nesse caso clínico hipotético, é correto afirmar que o Ministério da Saúde esclareceu que não existem critérios definidos para o rastreamento do câncer de pele, porém ele recomenda",
     "options": [
@@ -1871,6 +2023,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-82",
+    "topography": "2.1",
+    "topic": "Tabagismo",
     "module": "Saúde Coletiva",
     "text": "Um homem de 55 anos de idade era tabagista já há 40 anos. Durante a consulta, ele manifestou desejo em parar de fumar, porém não referiu tentativas anteriores. Nos últimos 10 anos, tem fumado 30 cigarros por dia. O homem afirmou que fuma o primeiro cigarro imediatamente após acordar. Ele referiu que fuma mais frequentemente pela manhã e que tinha dificuldade para deixar de fumar o primeiro cigarro matinal. Além disso, ele citou que não considerava difícil evitar fumar em locais proibidos e que, quando estava doente, não fumava.\n\nCom base nesse caso clínico hipotético e utilizando a escala de Fagerström, que avalia o grau de dependência química à nicotina, é correto afirmar que a pontuação e a classificação da dependência referente a esse paciente é",
     "options": [
@@ -1894,6 +2048,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-83",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Saúde Coletiva",
     "text": "Um homem de 53 anos de idade era acometido por asma desde a infância e relata hipertensão há 10 anos. Na última prescrição, constavam os medicamentos anti‑hipertensivos de uso contínuo: hidroclorotiazida 25 mg uma vez por dia; losartana 50 mg duas vezes por dia; e anlodipina 2,5 mg uma vez por dia. A pressão arterial aferida por automonitoramento nos últimos três meses apresentava diversos valores acima de 140 x 90 mmHg, e, durante a consulta, a pressão arterial aferida foi de 155 x 95 mmHg. O médico orientou e repactuou a intensificação na mudança do estilo de vida e certificou‑se de que as medicações prescritas têm sido utilizadas adequadamente.\n\nCom base nesse caso clínico hipotético e em relação ao ajuste medicamentoso, a assinale a opção que apresenta a conduta adequada para o manejo da hipertensão.",
     "options": [
@@ -1917,6 +2073,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-84",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 26 anos de idade, com 28 semanas de gestação, retornou à consulta de pré‑natal. O resultado do teste oral de tolerância à glicose, com 75 gramas de glicose anidra (TOTG), apresentou jejum: 82 mg/dl; 1h: 185 mg/dl; e 2h: 150 mg/dl.\n\nCom base nesse caso clínico hipotético, é correto afirmar que a paciente tem",
     "options": [
@@ -1940,6 +2098,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-85",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Saúde Coletiva",
     "text": "Uma mulher de 77 anos de idade, acometida por diabetes mellitus tipo 2 há 8 anos, buscou atendimento na unidade básica de saúde (UBS) por demanda espontânea referindo tosse há 2 meses e perda ponderal não intencional de 7 kg.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada para a situação.",
     "options": [
@@ -1963,6 +2123,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-86",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Saúde Coletiva",
     "text": "Uma mulher de 29 anos de idade migrou da Bolívia para o Brasil há três anos. A jornada de trabalho era de 10 horas por dia, em um local fechado, com uma folga semanal.\n\nRecentemente, uma colega do trabalho iniciou tratamento para tuberculose pulmonar e, para isso, procurou atendimento na unidade básica de saúde, porque estava preocupada com uma possibilidade de contrair a doença. Ela apresentava bom quadro de saúde, não relatou doenças crônicas e, no momento, estava assintomática, sem tosse e com peso estável.\n\nCom base nesse caso clínico hipotético, assinale a opção que apresenta a conduta adequada para a situação.",
     "options": [
@@ -1986,6 +2148,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-87",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 25 anos de idade iniciou acompanhamento pré‑natal na unidade básica de saúde. O teste rápido para sífilis na abertura do acompanhamento pré‑natal foi reagente. Ela não relatou história pregressa de sífilis e não se recordava de úlceras genitais ou de lesões cutâneas nos últimos 12 meses. Ela referiu que o seu companheiro atual e pai da criança recebeu tratamento para IST há 6 meses, com penicilina benzatina.\n\nCom base nesse caso clínico hipotético, e de acordo com o protocolo de ISTs do Ministério da Saúde (2023), assinale a opção que apresenta a conduta adequada para esse caso, além de testar o parceiro.",
     "options": [
@@ -2010,6 +2174,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-88",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Uma equipe de Saúde da Família (eSF) identificou o caso de uma menina de 3 anos de idade com suspeita de maus‑tratos. Seguindo as normativas vigentes, o caso foi notificado ao Sistema de Vigilância Epidemiológica. Foi realizada uma investigação ampliada, envolvendo uma abordagem intersetorial com a cooperação da assistência social, do conselho tutelar e da escola da criança. O resultado da investigação não confirmou a situação de negligência ou violência por parte da família nos cuidados prestados à criança, e a suspeita inicial foi descartada. Apesar disso, identificou‑se a necessidade de suporte psicossocial. Assim, a criança e os seus pais passaram a receber assistência psicológica e continuaram em seguimento longitudinal coordenado pela equipe da UBS.\n\nConsiderando essa situação hipotética, bem como a complexidade do caso e a abordagem multiprofissional e intersetorial implementada para o acompanhamento contínuo dessa família na atenção primária, é recomendado que a equipe proceda à confecção de",
     "options": [
@@ -2033,6 +2199,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-89",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Um médico que atua na Estratégia Saúde da Família estava organizando o seu atendimento na unidade básica de saúde. Durante uma reunião de equipe, surgiu uma discussão sobre os princípios doutrinários do Sistema Único de Saúde (SUS) estabelecidos pela Lei Federal nº 8.080/1990. O médico, então, precisou esclarecer à equipe qual era o princípio que garantia que todos os cidadãos brasileiros tenham direito ao acesso aos serviços de saúde, independentemente de sua condição socioeconômica, raça, religião ou qualquer outra característica.\n\nCom base nessa situação hipotética, é correto afirmar que o princípio apresentado é o da",
     "options": [
@@ -2055,6 +2223,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-90",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Novas infecções vêm fazendo parte, de forma endêmica ou epidêmica, do dia a dia das gestantes e das puérperas, dentre elas, a covid‑19. Com relação às gestantes e às puérperas, segundo dados de 2023 do boletim do Observatório Obstétrico Brasileiro covid‑19 (OOBr covid‑19), no Brasil já houve 25.163 casos de síndrome respiratória aguda grave (SRAG)\n\nconfirmados por covid‑19 e 2.000 óbitos. Houve redução de 462 óbitos maternos em 2020 para 75 óbitos em 2022.\n\nCom base nessas informações, bem como em relação à covid‑19 e à gestação, assinale a opção correta.",
     "options": [
@@ -2077,6 +2247,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-91",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Na abordagem clínica ampliada, a anamnese transcende o levantamento de dados objetivos, exigindo do profissional médico uma escuta qualificada e interpretativa que articule a narrativa do paciente aos fundamentos biopsicossociais do processo de adoecimento.\n\nCom base nessa informação e nas diretrizes da medicina centrada na pessoa e nos princípios da clínica ampliada, assinale a opção que apresenta a concepção contemporânea de entrevista clínica.",
     "options": [
@@ -2100,6 +2272,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-92",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Um médico atendeu uma paciente de 45 anos de idade com diabete mellitus tipo 2 descompensada que relatou dificuldade em aderir ao plano terapêutico prescrito. Durante a consulta, a paciente mencionou sentir‑se sobrecarregada com as responsabilidades familiares e acreditava que o tratamento não lhe estava ajudando. O médico decidiu adotar o método clínico centrado na pessoa (MCCP).\n\nCom base nesse caso clínico hipotético e no método referido, assinale a opção que apresenta a abordagem correta para esse caso.",
     "options": [
@@ -2123,6 +2297,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-93",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Atenção Primária à Saúde (APS) é reconhecida como a base para a organização dos sistemas de saúde, sendo dotada de atributos específicos que a diferenciam dos outros níveis de atenção e que são essenciais para o seu bom desempenho. A compreensão desses atributos é fundamental para a prática do médico que atua nesse cenário.\n\nCom base nessa informação, assinale a opção que apresenta um dos atributos essenciais da APS.",
     "options": [
@@ -2145,6 +2321,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-94",
+    "topography": "15",
+    "topic": "Saúde do idoso",
     "module": "Saúde Coletiva",
     "text": "Um paciente de 72 anos de idade compareceu à UBS apresentando dispneia para tomar banho e fazer a barba, limitação para atividades diárias e agravamento do padrão de tosse produtiva, com mudança da coloração do escarro. Durante a consulta, o médico observou múltiplas contusões em diferentes estágios de cicatrização nos membros superiores e abrasões no dorso. Após estabelecer vínculo de confiança, o idoso revelou que o seu filho, com quem reside, tem consumido álcool excessivamente e se tornado agressivo, especialmente quando o pai tosse durante a noite. O paciente referiu histórico de tabagismo (50 maços/ano), duas internações por exacerbação de DPOC no último ano e que o filho frequentemente se apropriava de sua aposentadoria e não permitia que o pai adquirisse as suas medicações regularmente.\n\nConsiderando esse caso clínico hipotético, que envolve manejo clínico da DPOC e situação de vulnerabilidade por violência, assinale a opção que apresenta a conduta adequada.",
     "options": [
@@ -2169,6 +2347,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-95",
+    "topography": "1.1",
+    "topic": "Demências",
     "module": "Clínica Médica",
     "text": "Um homem de 75 anos de idade apresentou dificuldade de concentração e atenção, lentidão cognitiva e episódios de confusão que têm ocorrido de forma episódica nos últimos dois anos. Não houve relato de heteroagressividade. Ele tinha histórico de hipertensão e dislipidemia não controladas. A ressonância nuclear magnética (FLAIR) revelou lacunas subcorticais e hiperintensidades de substância branca periventriculares. A avaliação clínica descartou sinais de doença de Parkinson ou alucinações visuais.\n\nCom base nesse caso clínico hipotético, é correto afirmar que o diagnóstico provável e a abordagem inicial adequada de manejo são, respectivamente,",
     "options": [
@@ -2192,6 +2372,7 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-96",
+    "topography": "10",
     "module": "Saúde Coletiva",
     "text": "O SARS‑CoV‑2 faz parte de uma família de vírus que causam infecções respiratórias, e o novo agente do coronavírus que provoca a doença é chamado de covid‑19. Considerando essa informação, é correto afirmar que o tratamento recomendado para os casos leves deve considerar acompanhamento ambulatorial, monitoramento de sintomas e",
     "options": [
@@ -2214,6 +2395,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-97",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Um paciente de 68 anos de idade, motorista aposentado, relatou que fica acometido por tosse seca matinal e dispneia progressiva atualmente, quando caminha no plano. Era tabagista de 45 maços‑ano. O paciente negou internação hospitalar e exacerbação respiratória nos últimos 12 meses. Ele realizou espirometria com o seguinte resultado: capacidade vital forçada (CVF) com 78% do previsto; volume expiratório forçado no primeiro segundo pós‑BD (VEF1): 48%; relação VEF1/CVF pós‑BD: 64% do previsto; e resposta negativa ao broncodilatador.\n\nA partir desse caso clínico hipotético, assinale a opção que apresenta a classificação do DPOC e a conduta terapêutica adequada, conforme as recomendações GOLD 2025.",
     "options": [
@@ -2238,6 +2421,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-98",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "O câncer de mama é o tipo de neoplasia maligna que mais acomete as mulheres no Brasil.\n\nForam estimados 73.610 casos novos de câncer de mama em 2024 no território brasileiro.\n\nCom base nessa informação, é correto afirmar que, quanto ao rastreamento e à detecção precoce do câncer de mama, recentemente o Ministério da Saúde do Brasil passou a recomendar",
     "options": [
@@ -2265,6 +2450,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-99",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Saúde Coletiva",
     "text": "Um homem de 45 anos de idade, diabético tipo 2, auxiliar de enfermagem, realizou teste tuberculínico (PPD), cujo resultado foi 7mm. A radiografia de tórax resultou normal, e ele não referiu tosse, febre ou perda ponderal não intencional.\n\nCom base nesse caso clínico hipotético e de acordo com as orientações do Manual de Recomendações para o Controle da Tuberculose no Brasil, a conduta terapêutica adequada para esse paciente é",
     "options": [
@@ -2289,6 +2476,8 @@ export const FMJ_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "fmj2026-100",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Saúde Coletiva",
     "text": "Um homem de 25 anos de idade buscou atendimento na unidade básica de saúde com sintomas febre ocorrentes já há três dias, cefaleia retrorbitária e exantema maculopapular difuso, acompanhado de vômitos persistentes, dor abdominal intensa e epistaxe. No exame físico, encontrava‑se consciente, hidratado, com pressão arterial de 90 x 60 mmHg, frequência cardíaca de 98 bpm, frequência respiratória de 18 irpm, saturação de oxigênio de 98% e glicemia capilar de 107 mg/dl. Não foi detectado edema em membros inferiores.\n\nConsiderando esse caso clínico hipotético e os critérios do Ministério da Saúde para a classificação da dengue, assinale a opção que apresenta a classificação e a conduta inicial adequada para esse paciente.",
     "options": [

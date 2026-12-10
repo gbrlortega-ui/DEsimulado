@@ -97,6 +97,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-5",
+    "topography": "1.1",
     "module": "Clínica Médica",
     "text": "Um homem de 62 anos, advogado, com hipertensão arterial, diabetes mellitus tipo 2 e dislipidemia, começou a apresentar fraqueza muscular progressiva nos membros superiores, especialmente nas mãos, com dificuldade para segurar objetos e realizar tarefas manuais finas. Além disso, desenvolveu espasmos musculares e fasciculações visíveis nos braços. O paciente relatou também perda de peso. Nos últimos meses, progrediu para membros inferiores, comprometendo sua capacidade de caminhar. Durante o exame neurológico, foram observados reflexos tendinosos exacerbados, sinal de Babinski bilateral e atrofia muscular. A função sensitiva estava preservada. Com base nesse quadro clínico, qual o diagnóstico?",
     "options": [
@@ -411,6 +412,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-19",
+    "topography": "9",
     "module": "Clínica Médica",
     "text": "Homem, 51 anos, retorna à consulta ambulatorial para resultado de exames após acidente vascular cerebral isquêmico há 1 mês, com boa evolução da fase aguda. Antecedente pessoal: cirurgia por úlcera gástrica hemorrágica há 2 anos. Hemoglobina = 13 g/dL, VCM = 73 fL, leucócitos = 9.000/µL (segmentados 76%, linfócitos 15%, monócitos 5%; eosinófilos 4%), plaquetas = 850.000/µL. Ferritina = 4 ng/mL. Exame físico: baço palpável a 2 cm do rebordo costal esquerdo. Qual o diagnóstico?",
     "options": [
@@ -635,6 +637,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-29",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 23 anos, queixando quadro de dor em região perianal há 3 dias que evoluiu com piora progressiva e início de picos de febre alta com calafrios. Ao exame físico, apresenta-se em REG, pálido e sudoreico, febril, taquicárdico, taquipneico e levemente hipotenso. O exame proctológico revelou área edemaciada e eritematosa, com flutuação e bastante dolorosa à palpação, em região perianal às 2:00. Devido ao quadro de dor, optou-se pela não realização do toque retal. Sobre o caso, assinale a alternativa CORRETA:",
     "options": [
@@ -677,6 +680,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-31",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 52 anos, com história de dispepsia crônica há vários anos que evoluiu com discreta piora há 3 meses associada a intolerância a alimentos sólidos, plenitude pós prandial e vômitos. Refere ter perdido cerca de 14kg no período e que após 1 episódio de hematêmese, procurou atendimento médico. Ao exame físico, o paciente se encontra hipocorado ++/4, eupneico, afebril, anictérico e hemodinamicamente estável. Abdome plano, flácido, simétrico e indolor à palpação, sem massas palpáveis ou ascite. Ausência de linfonodos palpáveis em região cervical e axilar. Traz consigo endoscopia que evidencia lesão úlcero-infiltrativa em região do antro gástrico, parcialmente obstruindo o piloro. O exame histopatológico revelou tratar-se de adenocarcinoma do tipo intestinal de Lauren. Sobre o estadiamento deste paciente, assinale a alternativa INCORRETA:",
     "options": [
@@ -857,6 +861,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-39",
+    "topography": "1.5",
     "module": "Cirurgia",
     "text": "Paciente do sexo feminino, 12 anos, é trazido pela mãe para consulta devido a pequena massa cística cervical, localizada na linha média a nível do osso hióide, móvel à deglutição. Ao exame físico observamos pequena lesão cística com sinais flogísticos e flutuação. Mãe refere história de outros processos inflamatórios locais que foram tratados com drenagem e antibióticos. Sobre a fisiopatologia e tratamento desta lesão, assinale a alternativa CORRETA:",
     "options": [
@@ -992,6 +997,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-45",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "A fecundação de um óvulo normal por dois espermatozoides da origem a:",
     "options": [
@@ -1304,6 +1310,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-59",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente 30 anos, assintomática, realizou exame de ultrassonografia mamaria de rotina que evidenciou nódulo sólido, hipoecóico, classificação BI-RADS 4A. Assinale a alternativa que representa a conduta adequada para o melhor cuidado com a paciente?",
     "options": [
@@ -1325,6 +1332,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-60",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Durante uma histerectomia abdominal, o cirurgião deve identificar e ligar a artéria uterina para evitar sangramento excessivo. Ao fazer isso, ele precisa tomar cuidado para evitar lesionar qual estrutura anatômica adjacente que passa imediatamente inferior à artéria uterina?",
     "options": [
@@ -1458,6 +1466,8 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-66",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Pediatria",
     "text": "Escolar de 9 anos, apresenta quadro de febre alta (TAX: 40°C), tonsilite pultácea, petéquias em palato, exantema micropapular difuso com intensidade nas dobras de flexão (SINAL DE PASTIA) e palidez peribucal com início há cinco dias (SINAL DE FILATOV). A principal hipótese diagnostica e a conduta indicada para o caso é:",
     "options": [
@@ -1502,6 +1512,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-68",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Recém-nascido à termo nasceu apresentando malformação congênita de parede abdominal, ocasionando exposição de estrutura intra abdominal. A hipótese diagnóstica é:",
     "options": [
@@ -1638,6 +1649,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-74",
+    "topography": "10",
     "module": "Pediatria",
     "text": "Eduardo tem três anos e há 10 dias apresenta febre alta. Ao exame físico, apresenta edema palpebral bilateral, petéquias no palato, exsudato amigdaliano, adenomegalia cervical anterior e posterior, fígado palpável a 4cm do rebordo costal direito e baço a 5cm do rebordo costa esquerdo. Qual exame mais indicado para confirmação do diagnóstico neste momento?",
     "options": [
@@ -1750,6 +1762,7 @@ export const CERMAN_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cerman2025-79",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A hipoglicemia neonatal é caracterizada pelos seguintes sinais e sintomas:",
     "options": [

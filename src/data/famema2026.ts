@@ -681,6 +681,7 @@ export const FAMEMA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "famema2026-30",
+    "topography": "3.2",
     "module": "Cirurgia",
     "text": "Mulher de 32 anos, previamente hígida, procura o pronto-atendimento por dor discreta em hipocôndrio direito há dois meses. Nega icterícia, febre ou perda de peso. Relata uso contínuo de anticoncepcionais orais há 12 anos. Ao exame físico, não há sinais de hepatomegalia nem estigmas de hepatopatia crônica. Ultrassonografia de abdome mostra uma lesão sólida, bem delimitada, de 5,0 cm no lobo direito hepático. A ressonância magnética evidencia lesão hipervascular, sem cicatriz central, e com áreas de hemorragia intralesional. Sorologias para hepatites B e C são negativas, e o alfafetoproteína (AFP) está dentro dos valores de referência.\n\nCom base nesse caso clínico e nos conhecimentos sobre as neoplasias hepáticas, assinale a alternativa correta.",
     "options": [
@@ -1281,6 +1282,7 @@ export const FAMEMA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "famema2026-56",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 53 anos foi submetida à mamografia acompanhada de ultrassonografia mamária como método de rastreamento. Ao ultrassom, apresentou nódulo de 1,5 cm, em junção dos quadrantes laterais da mama D, com maior eixo perpendicular à pele, limites irregulares, sem reforço acústico posterior. A mamografia revelou calcificação grosseira em região do nódulo e axilas com linfonodos de aspecto habitual. Esse achado deve corresponder à classificação BI-RADS ________, e a conduta correta é solicitar ________.\n\nAssinale a alternativa que preenche, correta e respectivamente, as lacunas.",
     "options": [

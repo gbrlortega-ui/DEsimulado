@@ -142,6 +142,7 @@ export const UNIFESP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "unifesp2025-7",
+    "topography": "11",
     "module": "Cirurgia",
     "text": "Recém-nascido de 35 semanas de idade gestacional, apresenta desconforto respiratório logo após o nascimento. Ao exame, está cianótico +/4+, com murmúrio vesicular presente bilateralmente com roncos disseminados; sopro sistólico rude no foco aórtico; abdome globoso, distendido, flácido, RHA + e normais, ausência de orifício anal; apresenta escoliose e deformidade em perna e pé à direita.\n\nQual é a conduta inicial mais adequada?",
     "options": [
@@ -295,6 +296,7 @@ export const UNIFESP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "unifesp2025-14",
+    "topography": "2.1",
     "module": "Cirurgia",
     "text": "Mulher, 32 anos, vem ao ambulatório com tubo T devido estenose traqueal. Refere que está com esta órtese há 7 meses. Durante investigação complementar é realizada uma broncoscopia que evidencia estenose fixa, compreendendo 1º e 2º anéis traqueais sem processo inflamatório local.\n\nQual a conduta mais adequada?",
     "options": [
@@ -358,6 +360,7 @@ export const UNIFESP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "unifesp2025-17",
+    "topography": "14",
     "module": "Cirurgia",
     "text": "Mulher, 62 anos de idade, em estado crítico após sepse grave, necessita de acesso vascular central para administração de medicamentos e monitorização hemodinâmica. Após a punção venosa, a ultrassonografia revela a presença de bolhas de ar entre a agulha de punção e a veia jugular interna.\n\nQual é a conduta mais adequada?",
     "options": [
@@ -881,6 +884,7 @@ export const UNIFESP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "unifesp2025-40",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Homem, 28 anos de idade, apresenta lesões de pele há 4 dias, após 10 dias do início do uso de carbamazepina. Exame físico: lesões em alvo atípico na pele, vesículas e bolhas sobre base eritematosa difusa, com áreas de descolamento da pele (total cerca de 10% de pele descolada), erosões na mucosa oral e na glande e eritema conjuntival.\n\nQual é o diagnóstico mais provável?",
     "options": [
@@ -1365,6 +1369,7 @@ export const UNIFESP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "unifesp2025-61",
+    "topography": "1.1",
     "module": "Clínica Médica",
     "text": "Mulher, 30 anos de idade, previamente saudável, vem apresentando nos últimos 3 meses quadro progressivo de fraqueza, envolvendo principalmente o segmento craniocervical. Relata engasgos frequentes, voz anasalada e percebe também que no final do dia sua pálpebra direita está um pouco mais “caída” em relação a pálpebra esquerda, além da presença de discreta diplopia, também pior no final do dia. Nega outras doenças ou história familiar de doença neurológica.\n\nNesta situação clínica quais exames seriam os mais adequados a serem solicitados?",
     "options": [
@@ -1496,6 +1501,7 @@ export const UNIFESP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "unifesp2025-67",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 44 anos de idade, multípara, realizou a primeira mamografia da vida (quatro incidências básicas) que mostrou mamas lipossubstituídas com presença de calcificações heterogêneas localizadas na região retroareolar da mama esquerda, BI-RADS 0.\n\nQual é o complemento mamográfico adicional necessário para a classificação adequada?",
     "options": [
@@ -2186,6 +2192,7 @@ export const UNIFESP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "unifesp2025-97",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Menino, 7 anos de idade, apresenta baixa estatura, dificuldade de aprendizagem e comportamento hiperativo. Mãe relata uso frequente de álcool durante toda a gestação. Exame físico: fendas palpebrais curtas, hipoplasia de face média, filtro nasolabial apagado e lábio superior fino.\n\nConsiderando o diagnóstico de transtorno do espectro alcoólico fetal, qual é a alternativa correta?",
     "options": [

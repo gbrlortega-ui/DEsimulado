@@ -332,6 +332,7 @@ export const ENAMED_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "enamed-2026-16",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Criança de 1 ano e 9 meses, previamente hígida, é levada a uma Unidade Básica de Saúde devido a quadro de rash cutâneo iniciado há 12 horas. Nos últimos três dias, vinha apresentando febre, irritabilidade e inapetência, sem outras manifestações. A febre cessou quando o rash cutâneo surgiu, de maneira repentina, inicialmente no tórax, seguido pelos braços. O exame físico revela paciente em estado geral preservado, ativo, brincando durante avaliação e afebril. Constata-se presença de exantema maculopapular de coloração rosada em face, tronco e extremidades. Palpado linfonodo em região cervical anterior direita, indolor, móvel, fibroelástico, de aproximadamente 0,5 cm. Não há outros achados.\n\nQual é o agente etiológico do caso relatado?",
     "options": [
@@ -1144,6 +1145,7 @@ export const ENAMED_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "enamed-2026-53",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Recém-nascido a termo, masculino, Apgar 9/9, peso, comprimento e perímetro cefálico adequados para idade gestacional. Ultrassom morfológico com polidrâminio. Logo após o nascimento, evoluiu com salivação excessiva. Realizada aspiração da secreção com melhora da saturação, sem necessidade de oxigenioterapia. Ausência de sinais de desconforto respiratório; murmúrio vesicular presente bilateralmente com roncos de transmissão difusos; abdome escavado e extremidades bem perfundidas. Realizada passagem de sonda orogástrica com dificuldade na progressão após a introdução de 10 cm. Solicitada radiografia com contraste iodado (imagem a seguir).\n\nCom base no quadro clínico, trata-se de qual tipo de atresia?",
     "options": [
@@ -1406,6 +1408,7 @@ export const ENAMED_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "enamed-2026-65",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Homem de 30 anos, sem comorbidades prévias, procura Unidade Básica de Saúde devido à lesão pruriginosa em região da panturrilha direita, com 3 semanas de evolução. O exame físico mostra lesão anular de cerca de 3 cm de diâmetro, com bordas eritematosas, elevadas e descamativas, com clareamento central.\n\nQual medicamento deve ser prescrito para o tratamento dessa lesão?",
     "options": [
@@ -1624,6 +1627,7 @@ export const ENAMED_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "enamed-2026-75",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 28 anos, com ciclos menstruais regulares, comparece a uma Unidade de Pronto Atendimento apresentando dor pélvica iniciada há 2 dias e localizada na fossa ilíaca direita. Nega febre, corrimento vaginal ou outros sintomas associados. Refere data da última menstruação há 16 dias e uso regular de preservativo masculino nas relações sexuais. O exame físico mostra dor à palpação superficial na fossa ilíaca direita, sem sinais de irritação peritoneal e sem outras alterações. Foi realizada ultrassonografia transvaginal do ovário direito, que revelou imagem medindo 2,5 cm, com componente cístico central, parede espessada e regular, ecos internos avasculares e vascularização periférica, conforme a imagem.\n\nCom base nos achados da ultrassonografia e no contexto clínico descrito, a hipótese diagnóstica mais provável é cisto",
     "options": [
@@ -1932,6 +1936,7 @@ export const ENAMED_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "enamed-2026-89",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 72 anos, diabética, procura atendimento devido a uma lesão pruriginosa em vulva, há 8 meses. Fez uso de corticosteroides tópicos e aciclovir por 6 semanas, sem melhora dos sintomas ou redução da lesão. O exame físico revela: lesão no lábio externo, arredondada, circunscrita, ulcerada, com 3 cm de diâmetro, bordas discretamente elevadas e pouco definidas, fundo hiperemiado e granulado, com depósitos esbranquiçados na região central.\n\nConsiderando-se o caso clínico, qual é o exame indicado para confirmar a hipótese diagnóstica?",
     "options": [
@@ -1997,6 +2002,7 @@ export const ENAMED_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "enamed-2026-92",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 3 meses é levado a uma Unidade Básica de Saúde por apresentar crises de tosse intensa há 15 dias, acentuando-se há 10 dias em crises sucessivas, com associação de vômitos. Durante as crises, apresenta cianose, hemorragia conjuntival, petéquias e rubor facial. Foi realizada imunização somente ao nascimento.\n\nQual exame deve ser realizado para confirmação da hipótese diagnóstica nesse caso?",
     "options": [
@@ -2103,6 +2109,7 @@ export const ENAMED_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "enamed-2026-97",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Criança de 3 anos é levada para consulta de rotina. Apresenta-se irritada, com relato materno de febre intermitente e perda ponderal de 2 kg nos últimos 2 meses. O exame físico mostra que a PA está no percentil 95 para a idade e altura. Nota-se presença de equimoses periorbitárias bilaterais e de massa firme em flanco direito que ultrapassa a linha média abdominal.\n\nQual é o diagnóstico mais provável nessa situação?",
     "options": [

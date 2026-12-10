@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const ICCII_2026_QUESTIONS: Question[] = [
   {
     "id": "iccii2026-1",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Dom João VI, que perdeu dois irmãos e um filho acometidos pela varíola, criou, ainda como Príncipe Regente, em 1811, o(a)",
     "options": [
@@ -27,6 +29,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-2",
+    "topography": "10",
+    "topic": "Febre amarela",
     "module": "Saúde Coletiva",
     "text": "A teoria miasmática na febre amarela sustentava que a doença era causada por emanações pútridas ou \"miasmas\" provenientes de matéria orgânica em decomposição e condições ambientais insalubres, e não pela transmissão por agentes específicos. Para contestar essa teoria, dois sanitaristas se deixaram picar pelo mosquito. Os médicos que fizeram tal experimento se chamavam",
     "options": [
@@ -49,6 +53,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-3",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "De acordo com os níveis de prevenção das doenças, propostos por Leavell & Clark, é considerada uma forma de prevenção primária, por promoção da saúde, a(o)",
     "options": [
@@ -71,6 +77,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-4",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A expectativa de vida ou esperança de vida é calculada utilizando-se a tábua de vida, que se baseia em dados demográficos, como as taxas de mortalidade de uma população por cada idade. Dentre os países, assinale o que exibe a maior expectativa de vida ao nascer atualmente.",
     "options": [
@@ -93,6 +101,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-5",
+    "topography": "10",
     "module": "Saúde Coletiva",
     "text": "A filariose ou elefantíase tem como vetores os",
     "options": [
@@ -115,6 +124,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-6",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Trata-se de uma doença infecciosa causada pela bactéria Burkholderia pseudomalei. Encontrada contaminando solo e água, a bactéria se dissemina para humanos e animais através do contato direto com fonte contaminada e tem sido considerada um patógeno em potencial para armas biológicas. É doença de climas tropicais, especialmente do Sudeste Asiático, onde é endêmica, e casos esporádicos têm sido descritos nos EUA e em países das Américas Central e do Sul, inclusive no Brasil. Estamos falando de",
     "options": [
@@ -137,6 +147,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-7",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "É uma condição associada a um desequilíbrio da microbiota vaginal. Pode ser assintomática ou apresentar corrimento vaginal, por vezes com odor fétido, especialmente em situações de alcalinidade (como contato com sêmen ou sangue). Está associada a complicações como mal prognóstico obstétrico e maior risco de infecção por HPV e HIV. Essa descrição aplica-se a",
     "options": [
@@ -159,6 +171,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-8",
+    "topography": "10",
+    "topic": "Raiva",
     "module": "Clínica Médica",
     "text": "O primeiro relato de cura da raiva divulgado na literatura internacional data do ano de 2004, nos EUA, em paciente que não recebeu vacina e no qual foi aplicado um tratamento denominado Protocolo de",
     "options": [
@@ -181,6 +195,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-9",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Constituiu um princípio básico da Reforma Sanitária para o Brasil",
     "options": [
@@ -203,6 +219,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-10",
+    "topography": "15",
     "module": "Saúde Coletiva",
     "text": "Sobre os efeitos dos clorofluorcarbonos (CFCs) na camada de ozônio é correto afirmar que",
     "options": [
@@ -225,6 +242,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-11",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Um homem de 68 anos, portador de insuficiência cardíaca com fração de ejeção reduzida (ICFER – FEVE 30%), internado por descompensação, apresenta melhora clínica após diurético venoso. Encontra-se em uso de carvedilol, enalapril e furosemida. Na reavaliação ambulatorial, mantém classe funcional II da NYHA. Segundo diretrizes mais recentes (2022-2023), qual a conduta adicional mais indicada para reduzir mortalidade?",
     "options": [
@@ -251,6 +270,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-12",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Uma médica de 30 anos, sem comorbidades, realiza PPD com 12 mm após exposição ocupacional a paciente com TB bacilífera. Exame de imagem de tórax é normal, sem sintomas. Qual a conduta mais adequada?",
     "options": [
@@ -274,6 +295,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-13",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Clínica Médica",
     "text": "Paciente de 32 anos, HIV positivo, em TARV com CD4 = 650 células/mm³ e carga viral indetectável. Solicita atualização vacinal. Qual vacina é contraindicada neste paciente atualmente?",
     "options": [
@@ -297,6 +320,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-14",
+    "topography": "9",
+    "topic": "Leucemias",
     "module": "Clínica Médica",
     "text": "Homem de 45 anos apresenta febre, fadiga intensa e sangramentos gengivais. Exame físico: palidez, petéquias, hepatoesplenomegalia discreta. Hemograma: Hb = 7,8 g/dL, leucócitos = 42.000/mm³ (blastos 60%), plaquetas = 20.000/mm³. Esfregaço: bastonetes de Auer. Qual a conduta inicial prioritária neste paciente?",
     "options": [
@@ -319,6 +344,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-15",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Cirurgia",
     "text": "Paciente de 47 anos com diverticulite complicada apresenta peritonite e choque séptico, já em norepinefrina. Culturas são colhidas; hemodinamicamente instável. Qual a melhor estratégia inicial de antibioticoterapia empírica?",
     "options": [
@@ -341,6 +368,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-16",
+    "topography": "1.5",
+    "topic": "Tempestade tireotóxica",
     "module": "Clínica Médica",
     "text": "Mulher de 39 anos com história de doença tireoidiana não tratada apresenta febre alta, taquicardia (150 bpm), confusão, vômitos e icterícia. Laboratórios mostram T4 livre elevado. Qual a conduta inicial mais adequada?",
     "options": [
@@ -363,6 +392,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-17",
+    "topography": "2.1",
+    "topic": "Fibrose pulmonar",
     "module": "Clínica Médica",
     "text": "Mulher de 54 anos, professora, tosse progressiva há 9 meses, dispneia aos pequenos esforços e perda de 5 kg. Ex-tabagista (parou há 15 anos). TC de tórax mostra padrão fibrótico predominantemente nas áreas centrais com bronquiectasias de tração; prova de função pulmonar com redução importante de DLCO. Biópsia transbrônquica sugere pneumonite por hipersensibilidade. Qual a melhor abordagem terapêutica inicial?",
     "options": [
@@ -385,6 +416,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-18",
+    "topography": "2.2",
+    "topic": "Endocardite infecciosa",
     "module": "Clínica Médica",
     "text": "Paciente com prótese valvar aórtica biológica, febre e sopro novo. Ecocardiograma mostra vegetação de 18 mm no lado arterial da válvula. Nas últimas 24 horas apresentou déficit neurológico compatível com AVC embólico isquêmico. Hemoculturas positivas para Staphylococcus aureus sensível. Qual a melhor conduta cirúrgica/antimicrobiana?",
     "options": [
@@ -407,6 +440,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-19",
+    "topography": "1.1",
+    "topic": "Meningite",
     "module": "Clínica Médica",
     "text": "Homem de 58 anos chega prostrado, febril, rigidez de nuca e alteração do nível de consciência. Suspeita de meningite bacteriana. Qual a sequência imediata correta no pronto-socorro?",
     "options": [
@@ -429,6 +464,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-20",
+    "topography": "9",
+    "topic": "Neutropenia febril",
     "module": "Clínica Médica",
     "text": "Homem de 56 anos com linfoma difuso de grandes células em quimioterapia (ciclo R-CHOP há 7 dias) procura pronto-socorro com febre de início súbito (38,6 °C), calafrios e mialgia. Está hipotenso (PA: 92/58 mmHg), FC: 115 bpm, taquipneico. Exame: mucosas secas. Hemograma: leucócitos 300/mm³, neutrófilos absolutos 60/mm³; creatinina 1,9 mg/dL (pré-quimioterapia 0,9), bilirrubina normal. Ele recebeu ciprofloxacino profilático oral durante o período aplásico até 48 horas atrás. Não há foco evidente de infecção localizada. Qual a conduta imediata mais correta?",
     "options": [
@@ -451,6 +488,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-21",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Cirurgia",
     "text": "Em relação às indicações clássicas da cirurgia bariátrica, assinale a alternativa correta.",
     "options": [
@@ -473,6 +512,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-22",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "A respeito do manejo das principais complicações pós operatórias relacionadas ao uso de anestésicos locais, assinale a alternativa INCORRETA.",
     "options": [
@@ -496,6 +537,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-23",
+    "topography": "3.4",
+    "topic": "Pancreatite crônica",
     "module": "Cirurgia",
     "text": "Complicações típicas da pancreatite crônica incluem",
     "options": [
@@ -518,6 +561,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-24",
+    "topography": "6.2",
+    "topic": "Síndrome compartimental",
     "module": "Cirurgia",
     "text": "Paciente, 35 anos de idade, vítima de esmagamento no membro superior esquerdo, durante atropelamento por automóvel, chega ao Pronto Atendimento com sinais compatíveis com Síndrome Compartimental. A respeito dessa síndrome, assinale a alternativa correta.",
     "options": [
@@ -540,6 +585,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-25",
+    "topography": "3.2",
+    "topic": "Hepatocarcinoma",
     "module": "Cirurgia",
     "text": "Qual, dentre os abaixo relacionados, é o principal fator de risco para o carcinoma hepatocelular?",
     "options": [
@@ -562,6 +609,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-26",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "A decisão de incorporar, no âmbito do SUS, os testes moleculares para detecção de HPV oncogênico, em 2024, permitiu a atualização das diretrizes de rastreamento do câncer de cérvice uterina. Com base nesta publicação, pode se afirmar corretamente em relação ao rastreamento do câncer de colo uterino.",
     "options": [
@@ -584,6 +633,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-27",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Paciente, 30 anos, politraumatizado, deu entrada no pronto socorro com desconforto respiratório moderado, FR 30, sat O2 85% em ar ambiente, PA: 80x50 mmHg. No exame físico, possuía turgência jugular, expansão torácica assimétrica e murmúrio vesicular abolido em hemitórax esquerdo, abdome flácido, e depressível, pelve sem sinais de instabilidade. Diante do diagnóstico presuntivo do caso acima, conforme o ATLS 10ª edição, qual dos manejos abaixo em relação ao caso está INCORRETO?",
     "options": [
@@ -606,6 +657,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-28",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Um paciente de 22 anos apresenta dor abdominal há 24 horas, inicialmente em região periumbilical, que migrou para fossa ilíaca direita, associada a náuseas, febre baixa e anorexia. No exame físico, apresenta dor à palpação profunda em fossa ilíaca direita, sinal de Blumberg positivo e leucocitose com desvio à esquerda. Qual é a conduta mais adequada?",
     "options": [
@@ -628,6 +681,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-29",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "A anestesia locorregional emprega um anestésico para promover insensibilidade reversível e transitória em determinada região do corpo sem perda de consciência. A respeito desse tema, considere os itens a seguir:\n\nI- Associar adrenalina (vasoconstritor) aumenta a velocidade de absorção sistêmica do anestésico local, aumenta a dose máxima tolerada e a duração da analgesia e contribui para hemostasia. II- Dentre os sintomas de toxicidade iniciais dos anestésicos locais, incluem: sensação de gosto metálico, distúrbios visuais, convulsão tônico–clônica, e em casos mais graves, os sintomas podem progredir para rebaixamento do nível de consciência, coma, depressão respiratória e morte. III- A dose máxima da lidocaína sem vasoconstritor é 7 mg/kg, e com vasoconstritor 4,5 mg/kg.\n\nEstã(ão) correto(s)",
     "options": [
@@ -650,6 +704,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-30",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "A respeito de manejo de dor no pós-operatório, assinale a alternativa correta.",
     "options": [
@@ -672,6 +728,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-31",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "A displasia do desenvolvimento do quadril (DDQ) é uma afecção que acompanha a história da medicina e caracteriza-se por englobar todas as variações que afetam a estabilidade coxofemoral em crescimento do bebê. Considerando os fatores epidemiológicos e etiológicos, pode-se considerar um grupo de pacientes com maior risco de desenvolver a DDQ se",
     "options": [
@@ -694,6 +752,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-32",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Segundo a Organização Mundial de Saúde, em todo o mundo, há relato de mais de 370 mil mortes todos os anos em decorrência de afogamento. Sobre isso, é correto afirmar que",
     "options": [
@@ -716,6 +776,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-33",
+    "topography": "11",
     "module": "Pediatria",
     "text": "O momento do nascimento envolve um sentimento de satisfação plena e de bem-estar de uma família que passa nove meses planejando a chegada da criança e a melhor forma de recebê-la, com amor, carinho e atenção. Contudo, globalmente, um em cada dez recém-nascidos (RN) não apresenta movimentos respiratórios ao nascer, demandando procedimentos da reanimação para prevenir a asfixia. Sobre asfixia neonatal e encefalopatia hipóxico-isquêmica (EHI), é melhor dizer que",
     "options": [
@@ -738,6 +799,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-34",
+    "topography": "11",
+    "topic": "Desnutrição",
     "module": "Pediatria",
     "text": "A desnutrição energético-proteica (DEP) é um problema de saúde pública global, especialmente em crianças menores de 5 anos. De acordo com a Organização Mundial de Saúde (OMS), 47 milhões de crianças com menos de 5 anos são desnutridas, sendo que 14,3 milhões possuem desnutrição grave, contribuindo com 45% das mortes nesta faixa etária. Sobre esta temática, é mais correto dizer que",
     "options": [
@@ -760,6 +823,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-35",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Algumas infecções maternas ocorridas durante a gestação, uso de algumas medicações e até algumas doenças maternas crônicas frequentemente se associam a cardiopatias congênitas dos bebês. Sobre essa temática, o melhor que se pode se relacionar é",
     "options": [
@@ -782,6 +847,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-36",
+    "topography": "9",
     "module": "Pediatria",
     "text": "A incidência de câncer em lactentes, nos EUA, é de 234 casos por milhão de lactentes por ano. Enquanto no Brasil, representa 6,3% do total de casos de câncer em crianças de 0 a 14 anos. Sobre essa temática, é correto afirmar que",
     "options": [
@@ -804,6 +870,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-37",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "A acne é uma doença causada por um distúrbio multifatorial da unidade pilossebácea, caracterizada pela presença de comedões, pápulas, pústulas e nódulos. A apresentação clínica pode variar de um quadro comedônico, não inflamatório, até a uma doença inflamatória, com manifestações sistêmicas, chamada de acne fulminante. Sua importância também é dada pela alta prevalência, afetando aproximadamente 85% das pessoas, com pico de incidência durante a adolescência, sendo uma das queixas mais frequentes nos consultórios pediátricos e dermatológicos. Sobre acne na pediatria, o item mais assertivo é",
     "options": [
@@ -826,6 +893,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-38",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "A deficiência de glicose-6-fosfato desidrogenase (G6PD) faz parte de um grupo de distúrbios hereditários que envolvem o metabolismo eritrocitário, as eritroenzimopatias. Sobre essa deficiência, a melhor opção é",
     "options": [
@@ -848,6 +917,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-39",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "A estatura é uma característica pessoal cada vez mais valorizada em nossa sociedade, sendo associada a melhor desempenho social, profissional, autoestima e qualidade de vida. A baixa estatura e a queda do ritmo de crescimento são queixas frequentes no atendimento pediátrico e um dos principais motivos de procura pelo endocrinologista pediátrico. Sobre baixa estatura, está correto, de forma mais assertiva, explicar que",
     "options": [
@@ -870,6 +941,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-40",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "A bronquiolite viral aguda (BVA) é uma doença inflamatória inespecífica que afeta as vias aéreas de pequeno calibre, e é caracterizada por inflamação aguda, edema e necrose de células epiteliais do trato respiratório das pequenas vias aéreas, promovendo impactação de muco intraluminal, causada por vírus. O termo BVA geralmente se aplica ao primeiro episódio de sibilância em lactentes. Sobre BVA e sua importante associação ao vírus sincicial respiratório (VSR), está correto afirmar, mais provavelmente, que",
     "options": [
@@ -892,6 +965,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-41",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual é a estrutura embrionária que geralmente regride nos fetos femininos?",
     "options": [
@@ -914,6 +988,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-42",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 17 anos, G1P1, procura atendimento para iniciar método contraceptivo. Refere menstruações muito intensas e prolongadas (hipermenorragia) associadas a cólicas moderadas, com impacto na qualidade de vida. Relata dificuldade em lembrar de tomar medicamentos diariamente e tem muita preocupação com o ganho de peso. Está saudável, sem contraindicações clínicas. Qual o método mais adequado para essa paciente?",
     "options": [
@@ -936,6 +1012,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-43",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 33 anos, G0P0, com infertilidade primária há dois anos, realiza avaliação ginecológica. O ultrassom transvaginal revela presença de miomas. Ela deseja engravidar e questiona se a retirada dos miomas pode melhorar suas chances. Com base nas evidências atuais, qual das seguintes afirmações é correta?",
     "options": [
@@ -958,6 +1036,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-44",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Durante a anamnese de uma paciente de 62 anos, você identifica os seguintes dados: menarca aos 11 anos, nulípara, menopausa aos 54 anos e avó com histórico de câncer de mama. Com base nessas informações, marque a opção que descreve os fatores de risco para câncer de mama.",
     "options": [
@@ -980,6 +1059,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-45",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma adolescente de 16 anos comparece à consulta sem apresentar menarca, embora tenha iniciado o desenvolvimento mamário aos 11 anos. Com base na classificação das anormalidades puberais, qual é o diagnóstico mais provável?",
     "options": [
@@ -1002,6 +1082,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-46",
+    "topography": "5.2",
+    "topic": "Síndrome HELLP",
     "module": "Ginecologia e Obstetrícia",
     "text": "Para realizar cesariana em paciente com síndrome HELLP apresentando plaquetopenia acentuada, a anestesia de escolha é a",
     "options": [
@@ -1024,6 +1106,7 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-47",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Malformação congênita que mais frequentemente se associa à poliidrâmnia é a",
     "options": [
@@ -1047,6 +1130,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-48",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na gestação gemelar quando a divisão do ovo ocorre do quarto ao oitavo dia, resultará em ovos",
     "options": [
@@ -1069,6 +1154,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-49",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "O quarto período do parto se caracteriza pela",
     "options": [
@@ -1091,6 +1178,8 @@ export const ICCII_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iccii2026-50",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual é método mais utilizado para avaliação da vitalidade fetal intraparto?",
     "options": [

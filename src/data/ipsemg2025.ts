@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const IPSEMG_2025_QUESTIONS: Question[] = [
   {
     "id": "ipsemg2025-1",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Paciente com dor intensa no hipocôndrio direito, febre e icterícia. Qual é o diagnóstico mais provável?",
     "options": [
@@ -26,6 +28,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-2",
+    "topography": "7.1",
+    "topic": "Aneurisma de aorta abdominal",
     "module": "Cirurgia",
     "text": "Homem com história de dor abdominal intensa e imagem de aneurisma da aorta abdominal na tomografia. Qual é a conduta?",
     "options": [
@@ -46,6 +50,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-3",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Paciente apresenta dor em fossa ilíaca direita com febre e anorexia. O exame físico revela dor à descompressão brusca. Qual é o diagnóstico mais provável?",
     "options": [
@@ -67,6 +73,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-4",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Paciente com diagnóstico de úlcera duodenal complicada apresenta sangramento. Qual é o manejo inicial?",
     "options": [
@@ -89,6 +97,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-5",
+    "topography": "7.1",
+    "topic": "Aneurisma de aorta abdominal",
     "module": "Cirurgia",
     "text": "Homem com histórico de tabagismo apresenta massa abdominal pulsátil. O próximo exame indicado é:",
     "options": [
@@ -110,6 +120,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-6",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Paciente com história de trauma abdominal apresenta dor e instabilidade hemodinâmica. A conduta inicial é:",
     "options": [
@@ -132,6 +144,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-7",
+    "topography": "3.3",
+    "topic": "Colelitíase",
     "module": "Cirurgia",
     "text": "Mulher com dor em hipocôndrio direito e ultrassonografia que revela cálculos na vesícula biliar sem sinais de inflamação. Qual é o próximo passo?",
     "options": [
@@ -153,6 +167,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-8",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente com dor intensa no quadrante inferior direito e diagnóstico de apendicite é tratado com apendicectomia. Qual é a complicação mais comum?",
     "options": [
@@ -175,6 +191,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-9",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "Homem de 50 anos com história de úlcera péptica apresenta dor súbita e intensa em epigástrio. Qual é o diagnóstico mais provável?",
     "options": [
@@ -196,6 +214,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-10",
+    "topography": "3.3",
+    "topic": "Colangiocarcinoma",
     "module": "Cirurgia",
     "text": "Paciente com icterícia obstrutiva é diagnosticado com colangiocarcinoma. Qual é a abordagem mais indicada?",
     "options": [
@@ -239,6 +259,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-12",
+    "topography": "3.4",
+    "topic": "Câncer de pâncreas",
     "module": "Cirurgia",
     "text": "Na cirurgia de Whipple (pancreatoduodenectomia), quais estruturas são comumente removidas?",
     "options": [
@@ -260,6 +282,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-13",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Paciente apresenta dor intensa no quadrante inferior esquerdo do abdome e febre. A tomografia revela inflamação do cólon sigmoide. Qual é o diagnóstico mais provável?",
     "options": [
@@ -281,6 +305,7 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-14",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 65 anos com queixa de disfagia progressiva é diagnosticado com carcinoma esofágico. Qual é o tipo histológico mais comum em pacientes com histórico de tabagismo e etilismo?",
     "options": [
@@ -302,6 +327,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-15",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "Paciente com dor súbita e intensa no epigástrio, acompanhada de rigidez abdominal. A tomografia revela ar livre na cavidade abdominal. Qual é a causa mais provável?",
     "options": [
@@ -323,6 +350,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-16",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "No manejo da sepse abdominal, quais são as principais diretrizes para o controle de foco e suporte hemodinâmico inicial?",
     "options": [
@@ -345,6 +374,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-17",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "Paciente com história de doença de Crohn apresenta dor abdominal intensa, febre e sinais de peritonite. Qual é a complicação mais provável?",
     "options": [
@@ -366,6 +397,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-18",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Cirurgia",
     "text": "Homem de 70 anos apresenta sangramento retal intenso e hipotensão. A colonoscopia revela um divertículo sangrante. Qual é a conduta inicial mais indicada?",
     "options": [
@@ -387,6 +420,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-19",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente com colecistite aguda calculosa é submetido à colecistectomia. Qual das seguintes complicações é mais comumente associada ao procedimento?",
     "options": [
@@ -409,6 +444,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-20",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Clínica Médica",
     "text": "Homem com histórico de etilismo crônico apresenta hematêmese e hipotensão. A endoscopia revela varizes esofágicas. Qual é a primeira medida terapêutica?",
     "options": [
@@ -431,6 +468,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-21",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Na insuficiência cardíaca com fração de ejeção reduzida, qual é o papel dos Inibidores da Enzima Conversora de Angiotensina (IECA) no remodelamento cardíaco?",
     "options": [
@@ -453,6 +492,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-22",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Em pacientes com diabetes mellitus tipo 2, qual é o mecanismo de ação dos inibidores da SGLT2 e sua principal vantagem terapêutica?",
     "options": [
@@ -475,6 +516,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-23",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "Homem de 65 anos apresenta dor torácica intensa irradiando para o braço esquerdo, sudorese e náuseas. O ECG mostra elevação do segmento ST. Qual é o diagnóstico mais provável?",
     "options": [
@@ -496,6 +539,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-24",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Paciente com insuficiência renal crônica apresenta anemia normocítica e normocrômica. Qual é a causa mais comum dessa anemia?",
     "options": [
@@ -517,6 +562,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-25",
+    "topography": "6.1",
+    "topic": "Artrite reumatoide",
     "module": "Clínica Médica",
     "text": "Uma mulher de 50 anos apresenta dor em joelho e quadril, rigidez matinal que dura cerca de 30 minutos e nódulos em pequenas articulações das mãos. Qual é o diagnóstico mais provável?",
     "options": [
@@ -543,6 +590,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-26",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "No tratamento de pneumonia adquirida na comunidade em adultos hospitalizados, quais são os fatores de risco que indicam a necessidade de cobertura para Pseudomonas aeruginosa?",
     "options": [
@@ -563,6 +612,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-27",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Um homem de 70 anos com histórico de hipertensão e diabetes é diagnosticado com insuficiência cardíaca congestiva.\n\nQual das seguintes classes de medicamentos é fundamental para melhorar o prognóstico desses pacientes?",
     "options": [
@@ -584,6 +635,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-28",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Paciente com Doença Pulmonar Obstrutiva Crônica (DPOC) apresenta dispneia e sibilância ao esforço. Qual é o tratamento de escolha para manejo sintomático?",
     "options": [
@@ -605,6 +658,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-29",
+    "topography": "2.1",
+    "topic": "Câncer de pulmão",
     "module": "Clínica Médica",
     "text": "Uma mulher de 60 anos, tabagista, apresenta tosse persistente e perda de peso. A tomografia computadorizada de tórax revela lesão de 3 cm no lobo superior direito.\n\nQual é o próximo passo para o diagnóstico?",
     "options": [
@@ -627,6 +682,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-30",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "Homem de 50 anos apresenta febre, tosse produtiva e dor torácica. A radiografia de tórax mostra consolidação no lobo inferior esquerdo. Qual é o tratamento empírico inicial mais indicado?",
     "options": [
@@ -648,6 +705,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-31",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "No contexto da Insuficiência Renal Crônica (IRC), como o hiperparatireoidismo secundário se desenvolve e quais são as consequências ósseas associadas?",
     "options": [
@@ -670,6 +729,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-32",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Paciente de 55 anos com diagnóstico de fibrilação atrial crônica é indicado para uso de anticoagulante oral. Qual exame de acompanhamento é necessário para ajustar a dose?",
     "options": [
@@ -693,6 +754,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-33",
+    "topography": "13",
+    "topic": "Dependência química",
     "module": "Clínica Médica",
     "text": "Uma mulher de 45 anos com histórico de alcoolismo apresenta confusão mental e ataxia. Qual é a deficiência de vitamina mais provável?",
     "options": [
@@ -715,6 +778,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-34",
+    "topography": "2.1",
+    "topic": "Câncer de pulmão",
     "module": "Clínica Médica",
     "text": "Homem de 70 anos, tabagista, apresenta perda de peso e dor torácica. A tomografia revela massa no mediastino. Qual é a etiologia mais provável?",
     "options": [
@@ -736,6 +801,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-35",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Um paciente com DPOC avançada apresenta dispneia aos mínimos esforços. Qual é o tratamento indicado para prolongar a sobrevida em pacientes com hipoxemia crônica?",
     "options": [
@@ -758,6 +825,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-36",
+    "topography": "3.2",
+    "topic": "Hepatites virais",
     "module": "Clínica Médica",
     "text": "Na hepatite C crônica, qual é o papel do tratamento antiviral direto em comparação aos tratamentos convencionais, e qual é seu principal benefício?",
     "options": [
@@ -780,6 +849,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-37",
+    "topography": "6.1",
+    "topic": "Lúpus eritematoso sistêmico",
     "module": "Clínica Médica",
     "text": "Paciente com diagnóstico de lúpus eritematoso sistêmico apresenta febre, anemia e lesões renais. Qual exame é fundamental para avaliar o comprometimento renal?",
     "options": [
@@ -802,6 +873,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-38",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Um homem de 40 anos é diagnosticado com hipertensão renovascular. Qual é o exame de imagem de escolha para investigar a etiologia?",
     "options": [
@@ -823,6 +896,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-39",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Clínica Médica",
     "text": "Uma mulher de 65 anos com osteoporose é indicada para iniciar bifosfonatos. Qual é o principal efeito adverso associado a longo prazo com esse tratamento?",
     "options": [
@@ -845,6 +920,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-40",
+    "topography": "3.2",
+    "topic": "Encefalopatia hepática",
     "module": "Clínica Médica",
     "text": "Homem de 60 anos com história de alcoolismo crônico apresenta confusão mental e tremores. Qual é a principal suspeita diagnóstica?",
     "options": [
@@ -867,6 +944,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-41",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "No manejo da pré-eclâmpsia, qual é o mecanismo de ação do sulfato de magnésio e seu papel na prevenção de complicações?",
     "options": [
@@ -889,6 +968,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-42",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual é o papel do ácido fólico no pré-natal, e quais são os benefícios de sua suplementação antes da concepção?",
     "options": [
@@ -911,6 +992,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-43",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante com 36 semanas apresenta prurido generalizado, principalmente em mãos e pés. O diagnóstico mais provável é:",
     "options": [
@@ -932,6 +1015,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-44",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 30 anos apresenta dor pélvica crônica e dismenorreia intensa. A laparoscopia revela presença de implantes endometriais no peritônio. Qual é o diagnóstico?",
     "options": [
@@ -954,6 +1039,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-45",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher com 28 semanas de gestação apresenta pressão arterial elevada e proteinúria. Qual é o diagnóstico mais provável?",
     "options": [
@@ -975,6 +1062,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-46",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na hemorragia pós-parto (HPP), quais são as quatro principais causas, conhecidas como os “4 Ts”, e como cada uma contribui para a condição?",
     "options": [
@@ -997,6 +1086,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-47",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente apresenta-se com sangramento vaginal anormal e dor pélvica. A ultrassonografia revela espessamento endometrial. Qual é o diagnóstico inicial mais provável?",
     "options": [
@@ -1018,6 +1109,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-48",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 32 anos com diagnóstico de síndrome dos ovários policísticos apresenta hirsutismo e ciclos menstruais irregulares. Qual é a primeira linha de tratamento recomendada?",
     "options": [
@@ -1040,6 +1133,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-49",
+    "topography": "5.1",
+    "topic": "Candidíase vaginal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente apresenta candidíase vaginal recorrente. Qual é o tratamento de manutenção recomendado para reduzir as recorrências?",
     "options": [
@@ -1061,6 +1156,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-50",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 12 semanas apresenta sorologia positiva para toxoplasmose. Qual é o próximo passo mais indicado para avaliar a infecção fetal?",
     "options": [
@@ -1083,6 +1180,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-51",
+    "topography": "5.2",
+    "topic": "Síndrome HELLP",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na síndrome HELLP, quais são as manifestações clínicas e laboratoriais típicas, e como cada uma contribui para o diagnóstico?",
     "options": [
@@ -1104,6 +1203,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-52",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 25 anos, grávida de 28 semanas, apresenta glicemia elevada em jejum. Qual teste adicional é indicado para confirmação de diabetes gestacional?",
     "options": [
@@ -1126,6 +1227,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-53",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com história de hipertensão arterial crônica é diagnosticada com pré-eclâmpsia. Qual é a complicação mais temida associada a essa condição?",
     "options": [
@@ -1147,6 +1250,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-54",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante com 32 semanas de gestação apresenta líquido amniótico reduzido e restrição de crescimento fetal. Qual é o termo para essa condição?",
     "options": [
@@ -1168,6 +1273,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-55",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 29 anos com diagnóstico de endometriose apresenta dor intensa e infertilidade. Qual é o tratamento inicial recomendado?",
     "options": [
@@ -1189,6 +1296,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-56",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual é a principal diferença entre placenta prévia e descolamento prematuro de placenta, considerando a apresentação clínica e o manejo?",
     "options": [
@@ -1211,6 +1320,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-57",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 33 anos apresenta carcinoma de colo uterino em estágio inicial. Qual é o tratamento de escolha para preservar a fertilidade?",
     "options": [
@@ -1233,6 +1344,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-58",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 30 semanas com sangramento vaginal e dor uterina é diagnosticada com descolamento prematuro de placenta. Qual é o próximo passo no manejo?",
     "options": [
@@ -1254,6 +1367,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-59",
+    "topography": "5.1",
+    "topic": "Tricomoníase",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 24 anos apresenta corrimento vaginal e prurido. O exame microscópico revela tricomoníase. Qual é o tratamento indicado?",
     "options": [
@@ -1276,6 +1391,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-60",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 50 anos apresenta fogachos e sintomas de menopausa. Qual é o tratamento não hormonal recomendado para aliviar os sintomas?",
     "options": [
@@ -1298,6 +1415,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-61",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Na avaliação de um programa de vacinação em massa, qual é o papel dos indicadores de cobertura vacinal e como eles influenciam a política de saúde pública?",
     "options": [
@@ -1320,6 +1439,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-62",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Qual é a diferença entre as ações de prevenção primária, secundária e terciária no controle de doenças crônicas?",
     "options": [
@@ -1340,6 +1461,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-63",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Uma paciente com histórico de tabagismo é diagnosticada com câncer de pulmão. Em qual nível de prevenção a cessação do tabagismo está incluída?",
     "options": [
@@ -1362,6 +1485,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-64",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em relação aos estudos epidemiológicos, qual é a principal vantagem de um estudo de coorte?",
     "options": [
@@ -1383,6 +1508,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-65",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O uso excessivo de exames de rastreamento em pacientes sem sintomas, que pode levar a danos e tratamentos desnecessários, refere-se a qual conceito?",
     "options": [
@@ -1405,6 +1532,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-66",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Em saúde pública, qual é a importância dos indicadores de morbidade e mortalidade para o planejamento de ações e políticas de saúde?",
     "options": [
@@ -1427,6 +1556,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-67",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "No contexto das doenças crônicas não transmissíveis, qual é o principal objetivo das ações de promoção de saúde?",
     "options": [
@@ -1449,6 +1580,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-68",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Qual é a característica principal de um ensaio clínico randomizado?",
     "options": [
@@ -1470,6 +1603,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-69",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Na vigilância epidemiológica, qual é o principal objetivo do sistema de notificação compulsória de doenças?",
     "options": [
@@ -1491,6 +1626,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-70",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O conceito de “determinantes sociais da saúde” inclui fatores como:",
     "options": [
@@ -1511,6 +1648,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-71",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em epidemiologia, qual é a diferença entre Risco Relativo (RR) e Odds Ratio (OR), e em quais estudos cada um é mais comumente utilizado?",
     "options": [
@@ -1533,6 +1672,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-72",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Qual é a principal finalidade de um programa de rastreamento de câncer de colo do útero?",
     "options": [
@@ -1554,6 +1695,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-73",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em uma população exposta a um fator de risco específico, o que significa um risco atribuível elevado?",
     "options": [
@@ -1575,6 +1718,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-74",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Na formulação de uma política de saúde, qual é o papel das análises de custo-efetividade?",
     "options": [
@@ -1597,6 +1742,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-75",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Em um programa de controle de doenças infecciosas, qual é o objetivo principal da quarentena?",
     "options": [
@@ -1619,6 +1766,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-76",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Quais são as principais características de um sistema de vigilância epidemiológica eficiente e como ele contribui para o controle de surtos?",
     "options": [
@@ -1640,6 +1789,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-77",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "No contexto da promoção de saúde, qual é o papel das ações intersetoriais?",
     "options": [
@@ -1662,6 +1813,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-78",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Um estudo revela que 90% dos casos de uma doença estão concentrados em uma área geográfica específica. Qual é o termo epidemiológico utilizado para descrever essa situação?",
     "options": [
@@ -1684,6 +1837,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-79",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Em qual situação é recomendada a vacinação de bloqueio?",
     "options": [
@@ -1706,6 +1861,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-80",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Qual é o objetivo principal das ações de prevenção quaternária?",
     "options": [
@@ -1728,6 +1885,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-81",
+    "topography": "11",
+    "topic": "Desnutrição",
     "module": "Pediatria",
     "text": "Na avaliação da desnutrição infantil, quais são os principais indicadores antropométricos utilizados, e como cada um contribui para o diagnóstico?",
     "options": [
@@ -1750,6 +1909,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-82",
+    "topography": "11",
+    "topic": "Sepse neonatal",
     "module": "Pediatria",
     "text": "Quais são os critérios clínicos para diagnóstico de sepse neonatal, e qual é a importância de sua identificação precoce?",
     "options": [
@@ -1771,6 +1932,7 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-83",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Uma criança apresenta febre alta e súbita, lesões na boca e erupção vesicular nas mãos e nos pés. Qual é o diagnóstico mais provável?",
     "options": [
@@ -1793,6 +1955,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-84",
+    "topography": "3.1",
+    "topic": "Doença celíaca",
     "module": "Pediatria",
     "text": "Criança de 3 anos com história de diarreia crônica e distensão abdominal é diagnosticada com má absorção. Qual exame é indicado para diagnóstico de doença celíaca?",
     "options": [
@@ -1815,6 +1979,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-85",
+    "topography": "11",
+    "topic": "Síndrome do desconforto respiratório neonatal",
     "module": "Pediatria",
     "text": "Um recém-nascido com gemência e dificuldade respiratória é diagnosticado com síndrome do desconforto respiratório neonatal. Qual é o tratamento inicial mais indicado?",
     "options": [
@@ -1837,6 +2003,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-86",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "No manejo da asma em crianças, quais são os principais fatores de risco para exacerbações graves e como o tratamento profilático pode prevenir crises?",
     "options": [
@@ -1859,6 +2027,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-87",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Uma criança de 2 anos apresenta febre alta e convulsão febril. Qual é a conduta inicial mais apropriada?",
     "options": [
@@ -1881,6 +2051,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-88",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Qual é a vacina indicada ao nascimento para prevenção de tuberculose em áreas de alta prevalência?",
     "options": [
@@ -1903,6 +2075,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-89",
+    "topography": "11",
+    "topic": "Desidratação",
     "module": "Pediatria",
     "text": "Um lactente apresenta sintomas de diarreia e sinais de desidratação leve. Qual é a recomendação inicial de reidratação?",
     "options": [
@@ -1925,6 +2099,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-90",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Pediatria",
     "text": "Criança de 5 anos com febre e dor de garganta é diagnosticada com faringite estreptocócica. Qual é o antibiótico de primeira linha indicado?",
     "options": [
@@ -1947,6 +2123,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-91",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Quais são os principais sinais de alerta para suspeita de autismo em uma criança de 2 anos, e qual é a importância da intervenção precoce?",
     "options": [
@@ -1969,6 +2147,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-92",
+    "topography": "9",
+    "topic": "Anemia hemolítica",
     "module": "Pediatria",
     "text": "Criança de 3 meses apresenta palidez, icterícia e hepatoesplenomegalia. Qual é o diagnóstico mais provável?",
     "options": [
@@ -1991,6 +2171,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-93",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Pediatria",
     "text": "Uma criança com suspeita de infecção por mononucleose apresenta fadiga intensa e linfadenopatia generalizada. Qual é o agente etiológico mais provável?",
     "options": [
@@ -2013,6 +2195,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-94",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Qual é a idade recomendada para a primeira dose da vacina tríplice viral (sarampo, caxumba e rubéola)?",
     "options": [
@@ -2035,6 +2219,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-95",
+    "topography": "11",
+    "topic": "Púrpura de Henoch-Schönlein",
     "module": "Pediatria",
     "text": "Uma criança de 5 anos apresenta febre, dor abdominal e artralgia. O exame revela púrpura palpável nos membros inferiores. Qual é o diagnóstico mais provável?",
     "options": [
@@ -2057,6 +2243,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-96",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Em recém-nascidos com icterícia, quais são as principais diferenças entre icterícia fisiológica e patológica, e qual é o momento ideal para investigação?",
     "options": [
@@ -2078,6 +2266,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-97",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Criança de 6 meses apresenta irritabilidade, perda de apetite e febre baixa, além de gengivas avermelhadas. Qual é a causa provável desses sintomas?",
     "options": [
@@ -2099,6 +2289,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-98",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Qual é o primeiro reflexo a desaparecer durante o desenvolvimento normal de um lactente?",
     "options": [
@@ -2120,6 +2312,8 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-99",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Uma criança apresenta febre, tosse e taquipneia. A radiografia de tórax mostra consolidação no lobo superior direito. Qual é o diagnóstico mais provável?",
     "options": [
@@ -2142,6 +2336,7 @@ export const IPSEMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2025-100",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Uma criança apresenta manchas de Koplik na mucosa oral e erupção cutânea. Qual é o agente etiológico dessa condição?",
     "options": [

@@ -4,6 +4,8 @@ import { Question } from '../types';
 export const PSUMG_2025_QUESTIONS: Question[] = [
   {
     "id": "psumg2025-1",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Mulher de 52 anos encontrava-se internada para a realização de colecistectomia videolaparacoscópica. No 2º dia do pós operatório, apresentou dispneia, de início súbito e pré-síncope. Ao exame físico, PA 70/50mmHg, FC 134bpm, FR 32ipm e SpO₂ 86% (ar ambiente). A pele estava pálida e sudorética, e o tempo de enchimento capilar periférico era maior que 3 segundos. Após a ressuscitação volêmica com 1.000mL de solução cristaloide e administração de oxigênio pelo cateter nasal a 3L/min, os dados vitais eram PA 104/64mmHg, FC 118bpm, FR 20ipm e SpO₂ 94% (ar ambiente). A angioTC do tórax revelou falhas de enchimento nas artérias dos lobos inferiores de ambos os pulmões. A dosagem de troponina sérica resultou em 0,34ng/mL. O ecocardiograma revelou dilatação e hipocontratilidade do ventrículo direito. Assinale a alternativa que apresenta o tratamento imediato MAIS ADEQUADO:",
     "options": [
@@ -24,6 +26,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-2",
+    "topography": "3.1",
+    "topic": "Diarreia crônica",
     "module": "Clínica Médica",
     "text": "Mulher de 52 anos encontrava-se internada para a realização de colecistectomia videolaparacoscópica. No 2º dia do pós operatório, apresentou dispneia, de início súbito e pré-síncope. Ao exame físico, PA 70/50mmHg, FC 134bpm, FR 32ipm e SpO₂ 86% (ar ambiente). A pele estava pálida e sudorética, e o tempo de enchimento capilar periférico era maior que 3 segundos. Após a ressuscitação volêmica com 1.000mL de solução cristaloide e administração de oxigênio pelo cateter nasal a 3L/min, os dados vitais eram PA 104/64mmHg, FC 118bpm, FR 20ipm e SpO₂ 94% (ar ambiente). A angioTC do tórax revelou falhas de enchimento nas artérias dos lobos inferiores de ambos os pulmões. A dosagem de troponina sérica resultou em 0,34ng/mL. O ecocardiograma revelou dilatação e hipocontratilidade do ventrículo direito. Cerca de oito meses depois, a paciente apresenta cinco episódios ao dia de evacuação com fezes líquidas, sem sangue, muco, pus ou restos alimentares. O sintoma iniciou logo após a alta hospitalar da internação para a cirurgia eletiva. As evacuações ocorrem predominantemente no período diurno, principalmente após as refeições. Nega emagrecimento. Desconhece comorbidades e nega uso de medicamentos. O estudo por endoscopia digestiva alta e colonoscopia não revelam anormalidades. EXAMES DE LABORATÓRIO: hemoglobina 15,2g/dL; leucócitos 6.300/mm³; proteína C reativa 3mg/L; antitransglutaminase tecidual IgA não reagente; IgA total 280mg/dL; anti-HIV não reagente; exame parasitológico de fezes: negativo. Assinale a alternativa que indica o tratamento MAIS ADEQUADO nesse caso:",
     "options": [
@@ -45,6 +49,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-3",
+    "topography": "1.1",
+    "topic": "Cefaleias",
     "module": "Clínica Médica",
     "text": "Mulher de 42 anos anos informa ter migrânea, manifestando aura de hemiplegia. Relata que tem apresentado duas crises por semana de cefaleia intensa, com limitação das atividades de vida. É portadora de dismenorreia e hipertensão arterial sistêmica. Faz uso de ciproterona/etinilestradiol e losartana. Para o controle das crises de cefaleia, faz uso de anti-inflamatório não esteroidal. Ao exame físico, PA 152/94mmHg; FC 68bpm. Sem anormalidades outras. Assinale a alternativa ERRADA em relação à prevenção de acidente vascular encefálico nessa paciente:",
     "options": [
@@ -66,6 +72,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-4",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Clínica Médica",
     "text": "Mulher de 25 anos vai ao Pronto Socorro queixando-se de dor torácica ventilatório-dependente no hemitórax direito e dor nos quatro membros há dois dias. No momento, apresenta dispneia aos mínimos esforços e piora das dores. É portadora de anemia falciforme SS, e a hemoglobina basal é 9,6g/dL. Iniciou o uso de hidroxiureia há duas semanas. Ao exame físico, PA 124/82mmHg, FC 122bpm, SpO₂ 88% (ar ambiente), FR 24ipm, TAx 38,4°C. O exame respiratório revela taquipneia e crepitações teleinspiratórias na base do hemitórax direito. EXAMES DE LABORATÓRIO: Hg 7,2g/dL; leucócitos 15.900/mm³; neutrófilos 13.430/mm³; proteína C reativa 45mg/L. RADIOGRAFIA DO TÓRAX:\n\nAssinale a alternativa que apresenta uma conduta INADEQUADA:",
     "options": [
@@ -87,6 +95,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-5",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Homem de 62 anos queixa-se de dispneia e dor torácica aos esforços e astenia por duas semanas. É portador de hipertensão arterial sistêmica e doença renal crônica (creatinina basal 2,9mg/dL; clearance de creatina 24mL/min/1,73 m²). EXAMES DE LABORATÓRIO: hemoglobina 6,4g/dL; VCM 75fL; HCM 25pg; CHCM 29g/dL; RDW 16,5%; leucócitos 6.500/mm³; neutrófilos 3.560/mm³; ferritina 20pmol/L; índice de saturação da transferrina 6%. Assinale a alternativa que apresenta uma conduta inicial INADEQUADA:",
     "options": [
@@ -108,6 +118,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-6",
+    "topography": "6.1",
+    "topic": "Gota",
     "module": "Clínica Médica",
     "text": "Homem de 55 anos queixa-se de dor, edema e calor na 1ª articulação metatarsofalangeana esquerda há dois dias. Nega febre ou dores em outras articulações. É portador de doença renal crônica (clearance de creatinina 18mL/min/1.73m²). Faz uso de furosemida, carbonato de cálcio e alopurinol há mais de um ano. Ao exame físico, PA 120/78mmHg, FC 84bpm, FR 16ipm. Apresenta vermelhidão, calor e limitação de movimento na 1ª articulação metatarsofalangeana esquerda, sem derrame articular significativo. EXAMES DE LABORATÓRIO: leucócitos 6.800/mm³; neutrófilos 3.560/mm³; proteína C reativa 16mg/L; ácido úrico 4,5mg/dL. Assinale a alternativa que apresenta a conduta MAIS ADEQUADA nesse caso:",
     "options": [
@@ -128,6 +140,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-7",
+    "topography": "3.2",
+    "topic": "Síndrome hepatorrenal",
     "module": "Clínica Médica",
     "text": "Mulher de 56 anos vai ao Pronto Socorro queixando-se de mal estar e hiporexia há três dias. Nega outras queixas. É portadora de cirrose hepática por hepatite C crônica, Faz uso de furosemida, espironolactona e carvedilol. Ao exame físico, PA 104/64mmHg, FC 55bpm, Tax 36,2°C. O exame do abdome apresenta submacicez dos flancos, a palpação é indolor e revela normotensão. EXAMES DE LABORATÓRIO: leucócitos 6.780/mm³; creatinina 1,6mg/dL (valor basal 0,7mg/dL); ureia 54mg/dL; proteína C reativa 4mg/L. Assinale a alternativa que apresenta uma conduta inicial INADEQUADA:",
     "options": [
@@ -149,6 +163,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-8",
+    "topography": "2.2",
+    "topic": "Arritmias",
     "module": "Clínica Médica",
     "text": "Homem de 61 anos queixa-se de dor torácica à esquerda em aperto ao subir morros e durante situações de estresse emocional, associada a dispneia. Relata melhora em até 5 minutos da interrupção do esforço físico. É obeso, tabagista e portador de asma brônquica. Ao exame físico, apresenta sibilos expiratórios difusamente à ausculta respiratória. Apresenta o seguinte traçado eletrocardiográfico:\n\nAssinale a alternativa que apresenta um achado auscultatório que pode ser encontrado ao exame físico deste paciente por causa da anormalidade observada no ECG:",
     "options": [
@@ -171,6 +187,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-9",
+    "topography": "2.2",
+    "topic": "Doença arterial coronariana crônica",
     "module": "Clínica Médica",
     "text": "Homem de 61 anos queixa-se de dor torácica à esquerda em aperto ao subir morros e durante situações de estresse emocional, associada a dispneia. Relata melhora em até 5 minutos da interrupção do esforço físico. É obeso, tabagista e portador de asma brônquica. Ao exame físico, apresenta sibilos expiratórios difusamente à ausculta respiratória. Apresenta o seguinte traçado eletrocardiográfico:\n\nAssinale a alternativa que apresenta um teste inicial ADEQUADO para a propedêutica da dor torácica nesse paciente:",
     "options": [
@@ -192,6 +210,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-10",
+    "topography": "1.5",
+    "topic": "Hipoparatireoidismo",
     "module": "Clínica Médica",
     "text": "Homem de 54 anos queixa-se de formigamento nas mãos e nos pés e fraqueza generalizada. Realizou tireoidectomia total há duas semanas por causa de bócio multinodular e faz uso de levotiroxina 150mcg ao dia. Ao exame físico, apresenta contratura carpal após 3 minutos de insuflação do manguito do esfigmomanômetro acima da pressão arterial sistólica. EXAMES DE LABORATÓRIO: cálcio total 7,3mg/dL; fósforo 5,4mg/dL; albumina 4,3g/dL. Assinale a alternativa que apresenta uma complicação precoce ou tardia que NÃO ocorre devido ao distúrbio metabólico mais provavelmente apresentado pelo paciente:",
     "options": [
@@ -212,6 +232,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-11",
+    "topography": "2.1",
+    "topic": "Derrame pleural",
     "module": "Clínica Médica",
     "text": "Mulher de 28 anos queixa-se de dispneia aos esforços há três semanas. Apresentou picos febris de até 37,9°C, sudorese profusa durante as noites e perda de 3kg neste período. Nega ortopneia, dispneia paroxística noturna ou edema periférico. A tomografia do tórax revelou derrame pleural moderado à esquerda e linfonodomegalias mediastinais; o parênquima pulmonar não apresenta anormalidades, a área cardíaca está preservada e não há derrame pericárdico ou alteração do pericárdico. Realizou-se toracocentese diagnóstica. EXAMES DE LABORATÓRIO: Material - sangue: LDH 168U/L; proteínas totais 7,2g/dL. Material líquido pleural: aspecto límpido. LDH 60U/L; proteínas totais 2,4g/dL; células 134/mm³; hemácias ausentes; células atípicas: ausentes. Dentre as seguintes alternativas, assinale aquela que apresenta o diagnóstico diferencial MAIS PROVÁVEL nesse caso:",
     "options": [
@@ -232,6 +254,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-12",
+    "topography": "3.2",
+    "topic": "Hipertensão portal",
     "module": "Clínica Médica",
     "text": "Homem de 55 anos vai ao consultório com os resultados de exames. Interrompeu o etilismo há três meses; fazia o uso de 760g de álcool por semana. Nega internações ou doenças prévias conhecidas. Nega aumento de volume abdominal, sangramento digestivo ou episódios de confusão mental. ULTRASSONOGRAFIA DO ABDOME: fígado de dimensões reduzidas, superfície irregular e nodular, e parênquima com aumento difuso da ecogenicidade. A veia porta apresenta diâmetro aumentado. Esplenomegalia leve. Ausência de líquido livre na cavidade abdominal. EXAMES DE LABORATÓRIO: hemoglobina 13g/dL; leucócitos totais 4.100/mm³; plaquetas 152.000/mm³. ELASTOGRAFIA HEPÁTICA: medida da rigidez hepática pela elastografia transitória de 26 kPa. Assinale a alternativa CORRETA sobre o caso:",
     "options": [
@@ -253,6 +277,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-13",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Clínica Médica",
     "text": "Assinale a alternativa que apresenta um contexto em que a terapia anti-retroviral NÃO deve ser iniciada em até sete dias do primodiagnóstico da infecção pelo HIV.",
     "options": [
@@ -274,6 +300,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-14",
+    "topography": "1.1",
+    "topic": "Demências",
     "module": "Clínica Médica",
     "text": "Homem de 89 anos é levado pelos familiares para consulta com a queixa de perda de memória, como dificuldade de concentração e esquecimento de alguns nomes de pessoas e de algumas palavras. Apresenta insônia, vários despertares noturnos, noctúria e sonolência diurna. O exame físico não apresenta anormalidades. O mini-exame do estado mental revela pontuação 21, considerada baixa para a escolaridade (ensino superior). EXAMES DE LABORATÓRIO: vitamina B12 387pg/mL; TSH 8,8mcUI/mL; T4 livre 1,3ng/dL; sorologia para Treponema pallidum IgG reagente; anti-HIV não reagente. Assinale, entre as abaixo, a conduta inicial INADEQUADA em relação ao manejo das queixas cognitivas nesse paciente:",
     "options": [
@@ -296,6 +324,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-15",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Mulher de 45 anos vai ao Pronto Socorro queixando-se de dor há 12h no andar superior do abdome, intensa, associada a náuseas e vômitos, piora após a alimentação. Desconhece comorbidades e nega uso de medicamentos ou drogas. Ao exame físico, PA 130/92mmHg, FC 128bpm, FR 22ipm, SpO₂ 98% (ar ambiente). A palpação do andar superior do abdome é dolorosa, e não há sinais de irritação peritoneal. EXAMES DE LABORATÓRIO: hemoglobina 16,7g/dL; leucócitos 13.450/mm³; neutrófilos 9.880/mm³; plaquetas 156.000/mm³; proteína C reativa 56mg/L; creatinina 1,5mg/dL; ureia 89mg/dL; amilase 590U/L; lipase 1340U/L. Assinale a alternativa que apresenta uma prescrição inicial INADEQUADA nesse caso:",
     "options": [
@@ -316,6 +346,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-16",
+    "topography": "3.4",
     "module": "Cirurgia",
     "text": "Paciente de 70 anos, do sexo feminino, comparece a consulta trazendo exame de tomografia computadorizada de abdome, feita no Pronto Atendimento devido a quadro de lombalgia, evidenciando nódulo hipervascular no colo do pâncreas de 1,9cm de diâmetro. Nega outros sintomas e diz estar sentindo-se muito bem, porém está muito apreensiva devido ao resultado do exame pela possibilidade de ser um câncer de pancreas. Dentre as opções abaixo, em relação á conduta frente está situação, assinale a alternativa CORRETA:",
     "options": [
@@ -336,6 +367,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-17",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Cirurgia",
     "text": "Paciente de 72 anos, sexo masculino, submetido a gastrectomia total há cinco dias, inicia quadro de agitação e confusão mental, taquipneia (30irpm), drenagem de secreção de mau cheiro pela ferida operatória, alteração aguda de 5 pontos no escore SOFA (Sequential Sepsis related Organ Failure Assessment), necessitando de vasopressores para manutenção da pressão arterial média maior ou igual a 65mmHg e dosagem de lactato de 7mmol/litro, mesmo após reposição volêmica adequada. Considerando os dados descritos acima, o diagnóstico MAIS PRECISO para o quadro apresentado por este paciente é:",
     "options": [
@@ -356,6 +389,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-18",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "PCF, 58 anos, sexo feminino, engenheira, relata empachamento pós-prandial desde há cerca de um mês, que foi se intensificando a ponto de conseguir ingerir somente uma quantidade muito pequena de alimentos. Apresentou emagrecimento de cerca de 5kg com a moléstia atual. Ao exame físico, foi palpada massa no epigástrio e quadrante superior esquerdo. Realizou tomografia de abdome, onde foi vista tumoração sólida retroperitoneal de formato ovóide, com cerca de 18cm de diâmetro, heterogênea, com aspecto sugestivo de conter gordura macroscópica em seu interior, comprimindo e desviando o estômago cranialmente e anteriormente, e deslocando o cólon transverso caudalmente e o rim, anteriormente. Não há evidências radiológicas de invasão local ou metástase à distância. EM relação a este caso, assinale a alternativa ERRADA:",
     "options": [
@@ -377,6 +411,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-19",
+    "topography": "4.1",
+    "topic": "Distúrbios hidroeletrolíticos",
     "module": "Clínica Médica",
     "text": "A hipocalemia é um distúrbio hidroeletrolítico comum e potencialmente fatal quando grave. Um número significativo de pacientes candidatos à cirurgia apresenta essa condição clínica e o diagnóstico e a conduta apropriada são fundamentais para a boa evolução clínica do paciente. Em relação aos pacientes com hipocalemia é CORRETO afirmar:",
     "options": [
@@ -397,6 +433,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-20",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "A resposta orgânica ao trauma, também conhecida como REMIT (Resposta Endocrino, Metabólica e Imunológica ao Trauma), é um conjunto de reações que o organismo desenvolve para manter a homeostasia. Na fase inicial da REMIT ocorrem várias alterações metabólicas e imunológicas e, portanto, é CORRETO afirmar:",
     "options": [
@@ -417,6 +454,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-21",
+    "topography": "4.1",
+    "topic": "Distúrbios ácido-base",
     "module": "Cirurgia",
     "text": "Paciente de 67 anos, sexo masculino, foi submetido a colectomia parcial há cinco dias. Iniciou distensão abdominal importante, taquicardia, taquipneia, hipotensão arterial e sonolência. Gasometria arterial e ionograma apresentou pH 7,18; PaCO₂ 36 mmHg; PaO₂ 70 mmHg; HCO₃⁻ 13 mEq/L; BE 12 mEq/l; Na 135 mEq/L; K 2,8 mEq/L; Cl 97 mEq/L. Qual o distúrbio ácido-base apresentado pelo paciente?",
     "options": [
@@ -438,6 +477,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-22",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "DBD, 17 anos, sexo masculino, estudante, apresentou quadro de dor periumbilical, acompanhada de inapetência e náusea, ontem. Hoje apresenta dor abdominal localizada no quadrante inferior direito do abdome, com temperatura axilar de 37,8°C, sem defesa abdominal, com relato de dor à palpação profunda, mas sem dor à descompressão abdominal. A hiperextensão da coxa direita provoca dor lombar à direita e em fossa ilíaca direita. Exames laboratoriais mostraram 12.050 leucócitos/mm³ com 6% de bastonetes. Assinale qual das alternativas abaixo está ERRADA:",
     "options": [
@@ -458,6 +499,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-23",
+    "topography": "3.3",
+    "topic": "Colecistite aguda",
     "module": "Cirurgia",
     "text": "Sobre a dissecção cirúrgica durante a colecistectomia videolaparoscópica nas colecistites agudas, é CORRETO afirmar:",
     "options": [
@@ -479,6 +522,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-24",
+    "topography": "3.3",
+    "topic": "Colelitíase",
     "module": "Cirurgia",
     "text": "Mulher, 37 anos, sem comorbidades, realizou ultrassonografia abdominal para avaliação de dor pélvica bem localizada e mal caracterizada. O exame revelou cisto ovariano de médio tamanho, sem sinais de complicação/gravidade e colecistolitíase (cálculo único de 3cm), sem dilatação de vias biliares intra e extra-hepática. Sem outras queixas e achados relevantes ao exame físico. Em relação ao caso clínico acima, assinale a alternativa CORRETA:",
     "options": [
@@ -499,6 +544,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-25",
+    "topography": "1.5",
+    "topic": "Nódulos tireoidianos",
     "module": "Cirurgia",
     "text": "Paciente de 52 anos apresenta aumento cervical anterior com presença de um nódulo tireoidiano. A ultrassonografia revela um nódulo sólido de 3cm com microcalcificações. A punção aspirativa por agulha fina (PAAF) sugere malignidade. Assinale a alternativa que apresenta o tipo MAIS COMUM de câncer de tireoide associado a esses achados:",
     "options": [
@@ -519,6 +566,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-26",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "WEF, 42 anos, sexo feminino, bancária, vem apresentando disfagia desde há seis anos. No início, a disfagia se manifestava somente com sólidos, deglutidos em porções maiores, mas progrediu para dificuldade de ingestão até de água. Apresentou perda ponderal de cerca de três quilos, nos últimos seis meses. Sobre a propedeutica para esse caso, e os achados possíveis, qual das alternativas abaixo está ERRADA:",
     "options": [
@@ -539,6 +587,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-27",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Cirurgia",
     "text": "Mulher de 28 anos, faxineira, com índice de massa corporal (IMC) de 42 kg/m², busca tratamento para obesidade mórbida. Ela possui um histórico de tentativas frustradas de perda de peso por meio de dieta, exercícios e terapia comportamental. A paciente apresenta hipertensão arterial e síndrome da apneia obstrutiva do sono, ambas controladas. É também diabética, controlada com medicação oral e tem distúrbio de ansiedade. Relata passado de alcoolismo. Após uma avaliação detalhada por uma equipe multidisciplinar, é sugerida a realização de cirurgia bariátrica. Considerando a avaliação pré-operatória e os critérios para a indicação da cirurgia bariátrica, qual das seguintes condições representa uma CONTRAINDICAÇÃO RELATIVA que deve ser cuidadosamente considerada antes da realização do procedimento?",
     "options": [
@@ -559,6 +609,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-28",
+    "topography": "3.2",
+    "topic": "Hepatocarcinoma",
     "module": "Cirurgia",
     "text": "Paciente de 65 anos, sexo masculino, comparece ao consultório trazendo o resultado de exame de ultrassonografia do abdome que foi realizada para controle de cálculo renal, cujo resultado evidenciou nódulo hipoecogênico localizado no lobo esquerdo do fígado, de 3,2cm de diâmetro. O laudo do ultrassonografista sugere hemangioma. Durante a consulta, o paciente não manifestou nenhuma queixa e relatou que ingere bebidas alcoólicas quase diariamente há vários anos. Em relação a essa situação, qual deve ser a conduta MAIS ADEQUADA neste momento?",
     "options": [
@@ -579,6 +631,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-29",
+    "topography": "7.2",
+    "topic": "Carcinoma espinocelular",
     "module": "Cirurgia",
     "text": "Em relação aos tumores de pele, assinale entre as afirmativas abaixo a alternativa CORRETA:",
     "options": [
@@ -599,6 +653,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-30",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "PVRG, 72 anos, sexo masculino, é portador de volumosa hérnia inguinal à direita com episódios eventuais de dor em cólica. Relata que consegue reduzir o conteúdo herniário com manobras manuais, com alívio dos sintomas de cólicas. É tabagista. Outras comorbidades: diabetes, obesidade, hipertrofia prostática. Procurou um cirurgião e recebeu algumas orientações. Assinale a assertiva que apresenta uma orientação ERRADA:",
     "options": [
@@ -619,6 +675,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-31",
+    "topography": "1.5",
+    "topic": "Tireoidites",
     "module": "Pediatria",
     "text": "As doenças autoimunes pediátricas são um desafio, tanto em seu reconhecimento e diagnóstico, quanto pela forma de abordagem multifacetada. Em relação às doenças autoimunes que podem acometer crianças e adolescentes, está CORRETA a afirmação:",
     "options": [
@@ -639,6 +697,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-32",
+    "topography": "11",
+    "topic": "Obesidade infantil",
     "module": "Pediatria",
     "text": "Criança de 5 anos e 6 meses compareceu à Unidade Básica de Saúde para consulta de rotina em Pediatria. A mãe se mostra preocupada com a alimentação da criança, pois esta se baseia em poucos alimentos, a saber: arroz, batata, macarrão e carne de frango ou ovo. Não aceita outros legumes, verduras ou quaisquer frutas. Gosta de doces e salgadinhos industrializados. Hoje, na avaliação pôndero estatural, tem peso de 29Kg (Escore-Z no gráfico da Organização Mundial de Saúde - OMS - entre + 2 e +3) e estatura 116cm (Escore-Z no gráfico da OMS entre 0 e +1) e IMC de 21,5 (Escore-Z no gráfico da OMS =3). Diante do caso apresentado e considerando os distúrbios nutricionais na infância, é CORRETO afirmar que:",
     "options": [
@@ -659,6 +719,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-33",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Em relação à educação de crianças em situações especiais é ERRADO afirmar:",
     "options": [
@@ -679,6 +740,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-34",
+    "topography": "11",
+    "topic": "Desidratação",
     "module": "Pediatria",
     "text": "Filomena, de 12 meses de idade, previamente saudável, está apresentando diarreia líquida há sete dias, com fezes volumosas, sem sangue, eliminadas de forma explosiva acompanhada de distensão abdominal e assadura importante na região perianal. Ao exame físico, pesa 6Kg, está levemente enoftálmica, com sede, diurese diminuída. A perfusão de extremidades é de quatro segundos. Em uso de dieta normal para a idade e com fórmula alimentar habitual.\n\nQual deve ser a conduta inicial MAIS ADEQUADA em relação à hidratação?",
     "options": [
@@ -700,6 +763,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-35",
+    "topography": "11",
+    "topic": "Diarreia aguda",
     "module": "Pediatria",
     "text": "Filomena, de 12 meses de idade, previamente saudável, está apresentando diarreia líquida há sete dias, com fezes volumosas, sem sangue, eliminadas de forma explosiva acompanhada de distensão abdominal e assadura importante na região perianal. Ao exame físico, pesa 6Kg, está levemente enoftálmica, com sede, diurese diminuída. A perfusão de extremidades é de quatro segundos. Em uso de dieta normal para a idade e com fórmula alimentar habitual.\n\nDentre as medidas terapêuticas listadas abaixo, a MAIS INDICADA para o tratamento desta criança é:",
     "options": [
@@ -720,6 +785,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-36",
+    "topography": "11",
+    "topic": "Maus-tratos infantis",
     "module": "Pediatria",
     "text": "O Decreto n.º 11.074/2022, publicado em 18 de maio de 2022, instituiu o Programa de Proteção Integral da Criança e do Adolescente - Protege Brasil, em alusão ao \"Maio Laranja\", mês de combate ao abuso e à exploração sexual do público infanto-juvenil no Brasil. Sobre esse tema, assinale a alternativa ERRADA:",
     "options": [
@@ -740,6 +807,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-37",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "As causas de parada cardiorrespiratória (PCR) em bebês e crianças diferem da PCR em adultos de acordo com um número crescente de evidências científicas que vêm sendo analisadas e publicadas. Baseado nisso, a American Heart Association em 2020 lançou novas diretrizes para o Suporte Básico e Avançado de Vida em Pediatria. Considerando estas diretrizes, assinale a alternativa ERRADA:",
     "options": [
@@ -760,6 +829,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-38",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Pediatria",
     "text": "Você está de plantão em um Pronto Atendimento e avalia uma criança de 4 anos de idade com quadro, há dois dias, de febre alta, inapetência, vômitos e dor abdominal aguda, em cólica, com piora ao deambular. Há relato de piora progressiva. Os pais estão ansiosos e pensam que pode ser apendicite. Considerando as causas de dor abdominal aguda na infância, assinale a alternativa ERRADA:",
     "options": [
@@ -780,6 +851,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-39",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Você está em uma unidade de atenção primária de saúde atendendo um lactente de 12 meses de idade. O paciente vinha evoluindo bem, com cartão de vacina em dia e testes de triagem neonatal sem alterações. Há quatro meses iniciou diarreia, com eliminação de fezes volumosas semiliquidas ou pastosas 4 a 5 vezes ao dia, sem muco ou sangue, algumas vezes com resto alimentar. Concomitantemente, houve redução do ganho ponderal. Recebeu aleitamento materno até os seis meses de vida, e, a seguir, foram introduzidos alimentos em geral, incluindo leite de vaca e glúten. Resultados de exames: anemia ferropriva leve, hipoalbuminemia discreta, pesquisa de leucocitos nas fezes positivo. Baseando-se no caso descrito, é considerado ERRADA a alternativa:",
     "options": [
@@ -801,6 +873,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-40",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Você está atendendo uma criança de 3 anos e 6 meses de idade em uma unidade de saúde de atenção primária. A mãe está apreensiva, pois considera que existe um atraso na linguagem. Diante disto, podemos considerar que para avaliar o desenvolvimento da linguagem da criança nesta idade são esperados alguns marcos de desenvolvimento. Em relação ao desenvolvimento da linguagem desta criança, qual dentre os parâmetros abaixo NÃO É considerado um marco adequado à idade:",
     "options": [
@@ -821,6 +895,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-41",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Lactente, sexo masculino, 2 meses e meio de idade, vem apresentando \"chieira\" intermitente nos últimos dias. Hoje está com dificuldade respiratória. Ao exame clínico, está acianótico, com dificuldade respiratória leve e saturação de oxigênio de 95% em ar ambiente. A ausculta revela sibilos esparsos e um sopro holossistólico ao longo da borda esternal esquerda. Abdome flácido, fígado palpado a 2cm do rebordo costal direito. Restante do exame sem alterações. O diagnóstico MAIS PROVÁVEL é:",
     "options": [
@@ -841,6 +917,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-42",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Pediatria",
     "text": "Criança de 7 anos comparece à Unidade de Saúde com quadro de febre há três dias, dor abdominal leve e exantema petequial em tronco. Apresentou hoje um episódio de vomito. Realizado teste rápido para dengue com resultado positivo. Assinale a alternativa que descreve a MELHOR conduta a ser instituída neste momento:",
     "options": [
@@ -861,6 +939,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-43",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Criança de 9 anos comparece à Unidade de Saúde com relato de linfadenomegalia cervical e febre há quatro dias. Ao exame físico, você identifica dois linfonodos cervicais anteriores de 2cm à direita e 1cm à esquerda, móveis e fibroelásticos, sem sinais flogísticos, sem outras alterações ao exame físico. Assinale a alternativa que contém o exame laboratorial MAIS INDICADO neste momento para o diagnóstico da doença:",
     "options": [
@@ -881,6 +960,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-44",
+    "topography": "1.1",
+    "topic": "Meningite",
     "module": "Pediatria",
     "text": "Paciente do sexo feminino, de 12 anos, com quadro de cefaléia, febre e convulsões é admitida no Pronto Atendimento com diagnóstico de meningite. Iniciado ceftriaxone imediatamente, sendo realizada punção lombar no 2º dia de tratamento. Líquor: 243células (65% neutrófilos, 23% linfocitos, 12% monócitos), glicose 22mg/dL, proteínas 317mg/dL, Gram de líquor sem visualização de bactérias, cultura do líquor em andamento. Glicemia capilar: 112mg/dL. Diante desses resultados, assinale a MELHOR CONDUTA:",
     "options": [
@@ -901,6 +982,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-45",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Paciente de 3 meses é hospitalizado com quadro de febre, coriza e tosse há quatro dias. Ao exame físico, você percebe taquipneia (FR: 62irpm), esforço respiratório leve, sibilos e crepitações difusas à ausculta respiratória, com saturação de 89% em ar ambiente. A radiografia de tórax mostra infiltrado intersticial e hiperinsuflação. A mãe nega episódios semelhantes anteriormente. Em relação ao tratamento desta criança, assinale a alternativa CORRETA:",
     "options": [
@@ -921,6 +1004,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-46",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "A detecção precoce e o acompanhamento da sífilis na gestação são fundamentais para prevenir a transmissão vertical e as complicações materno-fetais. Em relação aos exames complementares para o diagnóstico e acompanhamento da sífilis em gestantes, assinale a alternativa CORRETA:",
     "options": [
@@ -941,6 +1026,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-47",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente GHS, 25 anos, primigesta, com 40 semanas de gestação, encontra-se no período expulsivo há 2 horas. A paciente está exausta, com contrações adequadas, dilatação cervical completa, bolsa rota e o feto está em apresentação cefálica, posição occipito esquerda anterior, com a cabeça no plano +2 de De Lee. O monitoramento fetal indica bradicardia fetal persistente de 90bpm. Considerando o cenário clínico acima, é CORRETO afirmar:",
     "options": [
@@ -962,6 +1049,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-48",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, 17 anos, com 35 semanas de gestação, comparece à maternidade apresentando pressão arterial 140x90mmHg há sete dias e cefaleia persistente desde o dia anterior. Nega outras intercorrências na gravidez. Ao exame físico, PA 140x90mmHg, frequência cardíaca (FC) de 92bpm, saturação de oxigênio de 99%, altura uterina de 31cm, cardiotocografia reativa à movimentação fetal, com linha de base de 132bpm; feto cefálico com dorso à direita. Não foram identificadas contrações uterinas e o colo uterino está fechado. Propedeutica de HELLP sem alterações. Com base no quadro clínico apresentado, dentre as alternativas abaixo, a conduta MAIS APROPRIADA nesse momento é:",
     "options": [
@@ -982,6 +1071,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-49",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 42 anos, grávida de 38 semanas e quatro dias, foi admitida na maternidade com queixa de contrações. Foi internada e acompanhada segundo partograma abaixo: Trata-se de gestação única, o feto encontra-se cefálico e o peso fetal estimado pela ultrassonografia há dois dias foi 3705g. É hipertensa e diabética, e a gravidez se deu após tratamento de FIV (fertilização in vitro). As comorbidades estão bem controladas e não houve intercorrências durante o pré natal. O exame físico e os exames laboratoriais não tinham alterações dignas de nota, Assinale a alternativa CORRETA:",
     "options": [
@@ -1003,6 +1094,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-50",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação à inervação dos músculos do assoalho pélvico e do períneo, assinale a alternativa CORRETA:",
     "options": [
@@ -1023,6 +1116,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-51",
+    "topography": "5.2",
+    "topic": "Isoimunização Rh",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, 23 anos, sem doenças prévias, retorna após 15 dias, à sua segunda consulta de pré-natal trazendo exames solicitados anteriormente. Encontra-se na consulta atual com 16 semanas e três dias de idade gestacional (confirmada por biometria fetal), sem queixas ginecológicas ou relativas à gestação e com cartão de vacina atualizado. Exames laboratoriais evidenciam: grupo sanguíneo B Rh negativo; glicemia de jejum = 91mg/dL; VDRL = não reator; anti-HIV não reator; HbsAg = não reator; anti-HCV = não reator; HTLV 1 e 2 = não reator; toxoplasmose = IgM negativo, IgG positivo; hemoglobina = 11,5g/dL, hematócrito = 34%, CM = 88fL, HCM = 27pg; urina rotina evidenciando glicosúria (2+ em 4+), urocultura sem crescimento bacteriano, e eletroforese de hemoglobina com padrão AA. Exame físico: Peso = 62Kg, I.M.C. = 22,4Kg/m²; PA = 110x80mmHg, FC = 88bpm; útero-fita = 15cm; B.C.F. = 142bpm; ausência de edemas em membros inferiores. É conduta ADEQUADA a ser indicada nesta consulta de pré-natal:",
     "options": [
@@ -1043,6 +1138,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-52",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 32 anos, 60 dias após parto por cesareana comparece em consulta de puerpério em Centro de Saúde. Queixa-se que após fissura em mamilo esquerdo sua mama apresenta-se edemaciada, endurecida, com dor intensa e eritema. Apresentou em domicílio dois picos febris de 39 graus, com melhora após uso de dipirona. Devido à fissura, paciente foi orientada por cunhada a só manter aleitamento na mama não fissurada. Ao exame físico: identifica-se mama esquerda com área de 5cm em quadrante supero lateral com endurecimento, dor, calor e vermelhidão. Não são visualizados trajetos fistulosos, secreção purulenta ou pontos de flutuação. Em relação ao caso, assinale a alternativa que apresenta o diagnóstico e a conduta CORRETOS:",
     "options": [
@@ -1063,6 +1160,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-53",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Considere uma gestante que manipula alimentos frescos em seu local de trabalho, onde auxilia os cozinheiros no preparo das refeições. No pré-natal, foi advertida quanto aos riscos de contrair algumas doenças, bem como comportamentos que atuam na prevenção desses agravos. Dentre esses agravos, a médica atendente reforçou cuidados em relação à toxoplasmose. Assinale a alternativa CORRETA sobre essa doença:",
     "options": [
@@ -1083,6 +1182,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-54",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 45 anos, com história de ciclos menstruais regulares, apresenta sangramento uterino anormal (SUA) intermitente nos últimos seis meses. Foi realizada biópsia de endométrio que revelou hiperplasia endometrial simples sem atipias. Após exclusão de malignidade, qual seria A MELHOR ESTRATÉGIA de manejo a longo prazo no seguimento ambulatorial, levando-se em conta fatores de risco para recorrência?",
     "options": [
@@ -1103,6 +1204,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-55",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "A dor pélvica e abdominal baixa é uma das queixas mais comuns em atendimento de urgência e nos ambulatórios, sendo divididas em dois grandes grupos: aguda, geralmente iniciada há uma semana e crônica. Esta última pode ter origem visceral, somática ou mista, podendo se apresentar de várias formas. Sobre este grupo de dor pélvica crônica, assinale a alternativa ERRADA:",
     "options": [
@@ -1123,6 +1226,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-56",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 20 anos, primigesta, admitida na maternidade com idade gestacional de 39 semanas, em trabalho de parto. Ao realizar toque vaginal foi identificado colo uterino com 10cm de dilatação, bolsa rota, feto no plano zero de De Lee apresentando variedade de apresentação OTD (occipito transverso direita) identificado sutura sagital mais próxima à sínfise púbica e distante do sacro. Paciente não deseja analgesia. Diante deste quadro, é CORRETO afirmar:",
     "options": [
@@ -1143,6 +1248,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-57",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Você atende na UBS paciente de 42 anos que apresenta os seguintes exames: Citologia cervical: Lesão intra-epitelial de alto grau (HSIL) Biópsia de colo: Neoplasia intra-epitelial grau III (NIC III), Foi submetida à conização há 45 dias e a peça cirúrgica apresenta o seguinte laudo: Neoplasia intra-epitelial grau III (NIC III). Ausência de sinais de invasão com margens cirúrgicas livres A MELHOR CONDUTA para acompanhamento pós-conização é realizar:",
     "options": [
@@ -1163,6 +1270,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-58",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "O acretismo placentário se caracteriza pela aderência anormal do trofoblasto ao miométrio uterino. Atualmente, se apresenta como uma etiologia de incidência crescente e de elevada letalidade por hemorragia. Entre as alternativas abaixo, assinale aquela que NÃO apresenta fatores de risco para o acretismo placentário:",
     "options": [
@@ -1183,6 +1292,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-59",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a alternativa CORRETA quanto ao período de transição menopausica.",
     "options": [
@@ -1203,6 +1314,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-60",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 55 anos, hígida, com menopausa aos 50 anos vem à Unidade Básica de Saúde com queixa de sensação de peso em baixo ventre. Ao exame físico, foi identificado prolapso de parede vaginal anterior +3cm e prolapso da posterior +2cm. Em relação a este caso, assinale a alternativa CORRETA:",
     "options": [
@@ -1223,6 +1336,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-61",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Considerando a Portaria GM/MS Nº 3.148, de 06 de fevereiro de 2024, que estabelece a lista nacional de notificação compulsória de doenças, agravos e eventos de Saúde Pública, nos serviços de saúde públicos e privados em todo o território nacional, assinale abaixo a opção em que TODAS AS DOENÇAS são de notificação imediata, em até 24 horas nos níveis de gestão municipal, estadual e federal.",
     "options": [
@@ -1243,6 +1358,7 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-62",
+    "topography": "15",
     "module": "Saúde Coletiva",
     "text": "Segundo a Resolução De Diretoria Colegiada - RDC n° 406/2020 da Agência Nacional de Vigilância Sanitária – Anvisa, a farmacovigilância se refere a ciência e atividades relativas à detecção, avaliação, compreensão e prevenção de Eventos Adversos ou quaisquer outros problemas relacionados a medicamentos. Dentre as afirmações abaixo, qual se encaixa MELHOR nesta atividade?",
     "options": [
@@ -1263,6 +1379,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-63",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Saúde Coletiva",
     "text": "A Febre Reumática (FR) é a principal causa de cardiopatia adquirida entre 5 anos e 15 anos (infância e adolescência) no Brasil. Com relação à sua prevenção, é CORRETO afirmar:",
     "options": [
@@ -1283,6 +1401,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-64",
+    "topography": "1.3",
+    "topic": "Otite média aguda",
     "module": "Pediatria",
     "text": "Criança de 3 anos de idade chega à Unidade Básica de Saúde com quadro de otalgia intensa à direita, de início súbito e acompanhada de febre, há três dias. Ao realizar exame físico, nota-se uma hiperemia importante e abaulamento da membrana timpânica direita, temperatura axilar de 39.5°C, sem outras alterações. Com relação à indicação de antibioticoterapia para esta criança, é CORRETO afirmar:",
     "options": [
@@ -1303,6 +1423,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-65",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre os princípios do Sistema Único de Saúde (SUS) no Brasil, considere as afirmativas a seguir: I. O princípio da universalidade garante que todos os cidadãos brasileiros têm direito a acesso aos serviços de saúde, independentemente de sua situação econômica ou social. II. A iniciativa privada poderá participar do Sistema Único de Saúde (SUS), em caráter complementar, devendo a prestação do serviço ser voluntária. III. O princípio da equidade defende que todos devem receber o mesmo tratamento, independentemente de suas necessidades individuais. IV. A integralidade busca garantir ao indivíduo uma assistência à saúde que transcenda a prática curativa, contemplando o indivíduo em todos os níveis de atenção e considerando o sujeito inserido em um contexto social, familiar e cultural. Estão CORRETAS as afirmativas:",
     "options": [
@@ -1323,6 +1445,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-66",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Pediatria",
     "text": "Ao ensinar sobre a reidratação oral para crianças com diarreia, qual das seguintes orientações para agentes comunitários de saúde está CORRETA?",
     "options": [
@@ -1343,6 +1467,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-67",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Qual alternativa contém CORRETAMENTE ações pertinentes à esfera pública considerando o conceito de vigilância da saúde ambiental?",
     "options": [
@@ -1363,6 +1489,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-68",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "As lesões de trânsito são importante problema de saúde pública global, situando-se entre as dez principais causas de morte em países de baixa e média renda e a sexta causa de DALY (Disability Adjusted Life Years - Anos de vida perdidos ajustados por incapacidade). Sobre as lesões de trânsito no Brasil assinale a alternativa CORRETA:",
     "options": [
@@ -1383,6 +1511,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-69",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Estudante do sexo masculino de 17 anos de idade, iniciou no dia 30/07/2024 com um quadro de tosse, cefaleia, mialgia e no dia 04/08/2024 apresentou exantema em todo corpo. Havia viajado para a Inglaterra e retornado ao Brasil no dia 28/07/2024. Não frequentou escola após seu retorno. O exame de biologia molecular (RT-PCR) teve resultado detectável para vírus do sarampo. Havia recebido a última dose da vacina tríplice viral em 2012. Com relação a este caso é correto afirmar:",
     "options": [
@@ -1403,6 +1533,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-70",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Analise o texto: \"Jeca Tatu era um pobre caboclo que morava no mato, numa casinha de sapé. Vivia na maior pobreza, em companhia da mulher, muito magra e feia e de vários filhinhos pálidos e tristes... Ele não é assim, ele está assim... Examinando-lhe o sangue assombra em pobreza...\" (Urupês Monteiro Lobato, 1914). Este personagem serviu como referência para a denominação de uma doença que após mais de um século, ainda atinge milhões de pessoas em todo o mundo e é considerado pela Organização Mundial da Saúde, como uma doença tropical negligenciada. Assinale a alternativa que apresenta CORRETAMENTE esta doença:",
     "options": [
@@ -1423,6 +1555,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-71",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "FDS, 25 anos, sexo masculino, solteiro, agricultor, com relato de familiares de ter ingerido composto organofosforado após desentendimento familiar. O paciente foi encontrado desacordado e encaminhado à unidade de emergência no município de Belo Horizonte. Apresentava rebaixamento do nível de consciência (Escala de Coma de Glasgow: 2/15), sialorreia intensa, sudorese, miose, ptose palpebral, bradicardia com hipotensão arterial. Apesar de todas as medidas tomadas ele evoluiu para óbito cerca de uma hora após dar entrada no Pronto Socorro. Assinale a alternativa que apresenta a atitude CORRETA do médico da unidade de emergência - que constatou o óbito em relação a Declaração de óbito (DO) para esse paciente:",
     "options": [
@@ -1443,6 +1577,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-72",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A obesidade é uma condição crônica não transmissível (DCNT) de origem multifatorial e complexa, sendo considerada grave problema de saúde pública no mundo. Sobre as inúmeras e reconhecidas repercussões da obesidade, sabe-se que ela aparece como um importante fator de risco para outras doenças crônicas não transmissíveis (DCNTs). Sobre a situação da obesidade no Brasil, assinale a assertiva CORRETA:",
     "options": [
@@ -1463,6 +1599,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-73",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Clínica Médica",
     "text": "Mulher de 66 anos de idade, residente em município onde está ocorrendo epidemia de dengue. é atendida em uma Unidade Básica de Saúde com quadro de febre, mal estar e cefaleia de início há três dias. Em uso de rivaroxabana há dois meses, devido a trombose venosa profunda em membro inferior. Ao exame físico, apresentava-se desidratada, com PA = 120x80mmHg, FC = 100bpm. Sem alterações à ausculta cardíaca e pulmonar. No hemograma foi observado hematócrito = 54,3% (Valor de Referência (VR) para mulheres = 35% a 45%) e plaquetas = 43.000células/mm³ (VR = 150.000 a 400.000células/mm³). Sobre o atendimento desta paciente dentro da Rede de Atenção à Saúde, é CORRETO afirmar:",
     "options": [
@@ -1484,6 +1622,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-74",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "As vacinas foram inicialmente desenvolvidas contra infecções muito graves com grande morbimortalidade por doença aguda. Como as doenças não transmissíveis, incluindo o câncer, se tornaram as causas mais frequentes de morte nos países industrializados e em alguns países em desenvolvimento, as vacinas também estão sendo usadas para evitá-las, quando os agentes infecciosos estão envolvidos na carcinogenese. São exemplos de vacinas que LEVAM SECUNDARIAMENTE À PROTEÇÃO contra o câncer:",
     "options": [
@@ -1505,6 +1645,8 @@ export const PSUMG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psumg2025-75",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Saúde Coletiva",
     "text": "No período de 1980 a 2023 foram registrados mais de 1 milhão de casos de AIDS no Brasil. Sobre a situação epidemiológica da infecção pelo HIV e da AIDS no Brasil é CORRETO afirmar:",
     "options": [

@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const IAMSPE_2026_QUESTIONS: Question[] = [
   {
     "id": "iamspe2026-1",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Um médico plantonista recebe um paciente de 68 anos com queixa de palpitações e dispneia leve há 3 horas. O paciente é hipertenso em uso regular de losartana. Ao exame físico, pressão arterial de 130/80 mmHg, frequência cardíaca irregular de aproximadamente 110 bpm, ausculta pulmonar sem alterações. O eletrocardiograma de 12 derivações evidencia ausência de ondas P identificáveis, intervalos RR completamente irregulares e complexos QRS estreitos. Identifique a arritmia apresentada pelo paciente:",
     "options": [
@@ -28,6 +30,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-2",
+    "topography": "2.2",
+    "topic": "Arritmias",
     "module": "Clínica Médica",
     "text": "Paciente de 72 anos é atendido no pronto-socorro com história de síncope. Refere episódios prévios de tonturas. É portador de cardiopatia chagásica. Ao exame físico encontra-se lúcido, normotenso, bradicárdico. O eletrocardiograma evidencia ondas P com frequência de 75 bpm e complexos QRS largos com frequência de 35 bpm, sem relação entre as ondas P e os complexos QRS. O intervalo PP é regular, assim como o intervalo RR. Identifique o tipo de bloqueio atrioventricular apresentado:",
     "options": [
@@ -51,6 +55,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-3",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Um paciente de 72 anos, hipertenso e diabético, é admitido no pronto-socorro com dor torácica opressiva há 40 minutos. O médico solicita um eletrocardiograma para avaliação inicial. Analise o traçado considerando os critérios de sobrecarga ventricular esquerda:",
     "options": [
@@ -74,6 +80,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-4",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "Médico plantonista atende paciente de 55 anos, sexo masculino, admitido com quadro de dor torácica típica há 2 horas. Ao exame físico apresenta-se ansioso, sudoreico, com pressão arterial de 150/90 mmHg e frequência cardíaca de 95 bpm. O eletrocardiograma de admissão revela supradesnivelamento do segmento ST nas derivações DII, DIII e aVF. Considerando a necessidade de investigar possível acometimento do ventrículo direito, determine quais derivações adicionais devem ser solicitadas.",
     "options": [
@@ -97,6 +105,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-5",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Um homem de 50 anos, com histórico de doença pulmonar obstrutiva crônica (DPOC) há 15 anos, realiza um eletrocardiograma de rotina. O laudo menciona achados sugestivos de sobrecarga atrial direita. Identifique o achado eletrocardiográfico característico desta condição:",
     "options": [
@@ -120,6 +130,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-6",
+    "topography": "2.2",
+    "topic": "Arritmias",
     "module": "Clínica Médica",
     "text": "Paciente de 45 anos, previamente hígido, é levado ao pronto-socorro após episódio sincopal. Familiares referem que o paciente apresentou movimentos tônico-clônicos generalizados. Ao exame físico encontra-se consciente, orientado, normotenso. O eletrocardiograma evidencia ritmo cardíaco com frequência de aproximadamente 180 bpm, ausência de ondas P identificáveis, complexos QRS estreitos e regulares, com presença de pseudo-S em DII, DIII e aVF, e pseudo-R em V1. Identifique o diagnóstico eletrocardiográfico mais provável.",
     "options": [
@@ -143,6 +155,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-7",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Um paciente é diagnosticado com pancreatite aguda e evolui com piora do quadro clínico.\n\nIdentifique o marcador laboratorial cuja elevação está mais consistentemente associada a um prognóstico grave e a maior risco de complicações nesta condição:",
     "options": [
@@ -166,6 +180,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-8",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "Um adulto de meia-idade, previamente hígido, inicia quadro abrupto de febre, calafrios, tosse e dispneia, evoluindo com dor torácica e opacidade radiográfica focal. Estabeleça a conduta diagnóstica inicial mais adequada no manejo sindrômico desse caso, considerando etiologias usuais e achados cardinais:",
     "options": [
@@ -189,6 +205,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-9",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Em um paciente com insuficiência cardíaca descompensada e hipoperfusão periférica refratária à terapia inicial com diuréticos, indique a droga vasoativa de escolha que possui efeito inotrópico positivo puro, sem ação vasoconstritora significativa:",
     "options": [
@@ -212,6 +230,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-10",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Um paciente idoso com história de dispneia progressiva, ortopneia e edemas em membros inferiores é avaliado com crepitações pulmonares e turgência jugular. Organize o diagnóstico sindrômico de insuficiência cardíaca, segundo critérios validados para prática clínica:",
     "options": [
@@ -235,6 +255,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-11",
+    "topography": "6.1",
+    "topic": "Artrite reumatoide",
     "module": "Clínica Médica",
     "text": "Um paciente do sexo masculino, 58 anos, é avaliado no ambulatório com queixa de rigidez articular matinal que persiste por 90 minutos após o despertar, acompanhada de edema e calor articular em articulações de pequenas articulações das mãos. Ao exame físico, identifica-se   poliartrite  simétrica     acometendo     interfalangeanas     proximais   e metacarpofalangeanas, sem evidências de eroses ósseas ao radiograma. Solicitados exames laboratoriais que revelam elevação de marcadores inflamatórios. Analise a sequência de manifestações clínicas e características apresentadas e identifique qual aspecto é compatível com o padrão de apresentação de uma doença articular reumática:",
     "options": [
@@ -259,6 +281,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-12",
+    "topography": "6.1",
+    "topic": "Lúpus eritematoso sistêmico",
     "module": "Clínica Médica",
     "text": "Uma paciente com diagnóstico confirmado de lúpus eritematoso sistêmico em acompanhamento ambulatorial refere desenvolvimento insidioso de edema em membros inferiores, hematúria e redução gradual de acuidade visual nos últimos três meses. A avaliação laboratorial revela proteinúria significativa, elevação de creatinina sérica e redução de complemento C3 e C4. Biópsia renal é realizada para confirmação diagnóstica. Qual classificação histológica de glomerulonefrite lúpica é mais frequentemente associada com prognóstico mais grave e maior necessidade de terapia imunossupressora agressiva?",
     "options": [
@@ -282,6 +306,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-13",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Um paciente com histórico de fibrilação atrial é admitido na emergência com um novo episódio de arritmia. Após estabilização inicial, a equipe médica opta por iniciar a infusão de amiodarona. Diante do caso, avalie a correta administração do fármaco:",
     "options": [
@@ -305,6 +331,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-14",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Um adulto com episódios recorrentes de dispneia, tosse e sibilos, sem alterações estruturais prévias, chega assintomático à consulta de seguimento. Defina o procedimento diagnóstico prioritário para comprovar obstrução variável ao fluxo aéreo, quando necessário para classificação do caso:",
     "options": [
@@ -328,6 +356,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-15",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Um paciente apresenta dor súbita em andar superior do abdome com irradiação dorsal, náuseas e vômitos, sinais inflamatórios e instabilidade inicial. Estabeleça os elementos necessários para firmar o diagnóstico de pancreatite aguda no atendimento inicial:",
     "options": [
@@ -351,6 +381,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-16",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "Um paciente apresenta-se ao pronto-socorro com dor precordial retroesternal em aperto há 45 minutos, acompanhada de diaforese profusa, náuseas e sensação de morte iminente. O sintoma foi desencadeado durante repouso, sem esforço físico prévio, e persiste apesar do repouso contínuo. O eletrocardiograma evidencia ondas T invertidas difusas com discreto infradesnivelamento do segmento ST. Identifique a classificação de síndrome coronariana aguda correspondente a este padrão de apresentação:",
     "options": [
@@ -374,6 +406,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-17",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Uma mulher de 45 anos com história clínica de insuficiência cardíaca é internada com dispneia paroxística noturna há três noites consecutivas, edema bilateral de tornozelos ao final do dia com melhora após repouso noturno, hepatomegalia dolorosa à palpação profunda e refluxo hepatojugular positivo. Radiografia de tórax evidencia cardiomegalia (índice cardiotorácico > 0,5) e linhas B de Kerley. Selecione o critério diagnóstico de insuficiência cardíaca adequadamente representado neste caso clínico:",
     "options": [
@@ -397,6 +431,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-18",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Ciências Básicas",
     "text": "Paciente de 62 anos, com diagnóstico de hipertensão arterial e histórico de taquicardia supraventricular, inicia tratamento com um fármaco que também é utilizado para controle de tremores essenciais. A melhora do quadro hipertensivo se dá pela redução do débito cardíaco e da resistência vascular periférica. Assinale a alternativa que descreve o mecanismo de ação principal do propranolol:",
     "options": [
@@ -420,6 +456,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-19",
+    "topography": "14",
+    "topic": "Intoxicações",
     "module": "Ciências Básicas",
     "text": "Um paciente é trazido ao serviço de emergência com depressão respiratória, miose puntiforme e rebaixamento do nível de consciência. A suspeita clínica é de intoxicação exógena por analgésicos narcóticos. Um fármaco é prontamente administrado por via endovenosa, resultando em melhora rápida e significativa do padrão respiratório e do estado de alerta do paciente. Indique o mecanismo de ação do fármaco de primeira escolha para reverter este quadro:",
     "options": [
@@ -443,6 +481,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-20",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente gestante, com 32 semanas, é admitida na sala de emergência com diagnóstico de pré-eclâmpsia grave, apresentando cefaleia, escotomas visuais e níveis pressóricos elevados. A equipe médica decide iniciar a infusão de sulfato de magnésio 10% para neuroproteção e prevenção de eclâmpsia. Determine o parâmetro de monitoramento e a via de administração adequados durante a terapia:",
     "options": [
@@ -466,6 +506,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-21",
+    "topography": "10",
+    "topic": "Raiva",
     "module": "Clínica Médica",
     "text": "Chega no seu plantão em Unidade de Pronto Atendimento em São Paulo um adolescente de 16 anos com ferimento cortocontuso de 2 cm em face por mordedura de sagui doméstico pertencente à família. A respeito da sua conduta, aponte a alternativa mais adequada:",
     "options": [
@@ -489,6 +531,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-22",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Durante consulta de seguimento habitual de Hipertensão Arterial na Unidade Básica de Saúde, seu paciente masculino de 67 anos pede sua avaliação sobre ferimento em sua perna. Ele teve um trauma leve há cerca de 7 dias com área de 3 cm de afastamento de bordos cutâneos, com exposição de tecido subcutâneo. No momento, a ferida apresenta-se seca, bordos ligeiramente elevados e róseos claros, com uma crosta sobre cicatrização da ferida. Aponte a alternativa correta:",
     "options": [
@@ -512,6 +556,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-23",
+    "topography": "2.1",
+    "topic": "Pneumotórax",
     "module": "Cirurgia",
     "text": "Homem, 32 anos, piloto de avião, procura o pronto socorro com dor leve em hemitórax direito há cerca de 2 horas, de início súbito, sem dispneia ou história de trauma. Na admissão, apresenta pouca dor, sem uso de musculatura acessória ou turgência jugular. Na suspeita de pneumotórax espontâneo, aponte a alternativa correta para este caso:",
     "options": [
@@ -535,6 +581,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-24",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Dumping é um complexo de sintomas causado pelo rápido esvaziamento gástrico pós-prandial. Sobre o Dumping, assinale a alternativa correta:",
     "options": [
@@ -558,6 +606,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-25",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Mulher, 57 anos, com fraqueza e mal-estar há 1 dia, sem náusea ou vômito, procura pronto atendimento hoje após episódio de evacuação enegrecida de odor intenso. À entrada, tem pressão arterial 100 x 70 mmhg, pulso 106 bpm, contactuando, consciente, orientada. Considerando a principal hipótese diagnóstica, assinale a alternativa correta:",
     "options": [
@@ -581,6 +631,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-26",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Homem de 62 anos se apresenta no pronto socorro com dor mesogástrica e distensão abdominal, náusea com vômitos incoercíveis há 1 dia. Fumante de alta carga tabágica, tem antecedente de hipertensão arterial, pré-diabetes e dislipidemia. Nega procedimentos cirúrgicos abdominais. À entrada, apresenta Pressão Arterial 120 x 80 mmHg, pulso 92 bpm, glicemia capilar 123 mg/dL. À avaliação e conduta de entrada, assinale a melhor alternativa neste momento:",
     "options": [
@@ -604,6 +656,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-27",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Cirurgia",
     "text": "A neoplasia de próstata é o câncer mais frequente no homem, quando não consideramos tumores de pele. No Brasil, devido estado atual de cobertura de detecção e assistência, cerca de um quarto dos pacientes vão morrer da doença. O rastreamento tem como objetivo identificar a doença em estágio localizado, o que está associado a taxas de cura superiores a 90%, contribuindo para modificar significativamente o atual panorama da condição. Para o rastreamento de câncer de próstata, assinale a alternativa correta:",
     "options": [
@@ -628,6 +682,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-28",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Paciente masculino de 26 anos de idade, vítima de acidente de moto contra anteparo fixo (árvore na via pública), em uso de capacete, com velocidade aproximada de 80 Km/h, foi socorrido por equipe especializada e encaminhado ao hospital. Recebido em sala de emergência, queixando-se de forte dor abdominal, realizado avaliação inicial, com via aérea pérvia, sem cervicalgia, mantido colar cervical, saturação de 94% em ar ambiente, frequência respiratória de 20 ipm, frequência cardíaca de 96 bpm, pressão arterial de 100/70 mmHg, abdome plano, tenso, com dor à palpação difusa, pior em quadrante superior esquerdo, escala de Glasgow 15, pupilas isofotorreagentes, ausência de lesões externas relacionadas ao trauma. Submetido a exames laboratoriais com hemoglobina em 12,9 g/dL, hematócrito 40%, demais sem outras alterações. Assinale a alternativa que apresenta a melhor conduta a ser realizada na sequência:",
     "options": [
@@ -651,6 +707,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-29",
+    "topography": "6.2",
+    "topic": "Pé diabético",
     "module": "Cirurgia",
     "text": "Paciente feminina de 56 anos de idade, com antecedente de Hipertensão Arterial e Diabetes Mellitus, faz uso irregular de losartana e insulina. Vai ao pronto socorro do hospital acompanhada de sua filha, com relato de mal-estar geral e febre de 38,6 °C com 2 dias de evolução, relata que observou ferida no pé direito, com saída de secreção purulenta escassa, e que sente pouca dor no local. Em avaliação inicial paciente consciente, frequência respiratória de 22 ipm, frequência cardíaca de 106 bpm, pressão arterial de 130/87 mmHg. Membro inferior direito com edema no pé até terço médio da perna associado com hiperemia em todo pé estendendo até tornozelo, úlcera em região plantar do antepé direito com centro necrótico e saída de secreção purulenta à expressão. Exames laboratoriais com leucograma em 2.000/mm3, hemoglobina 11g/dL, proteína C reativa 28mg/dL (V.R. <1,0 mg/dL), creatinina 2,5mg/dL, ureia 130 mg/dL, glicemia 356 mg/dL. Radiografia simples de pé direito sem sinais de osteomielite. Assinale alternativa reúne a melhor conduta a seguir:",
     "options": [
@@ -674,6 +732,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-30",
+    "topography": "1.1",
+    "topic": "TCE",
     "module": "Cirurgia",
     "text": "Paciente feminina de 63 anos de idade, faz uso de rivaroxabana. Procura o pronto socorro do hospital por queda após tropeçar em desnível da calçada com trauma em região frontal direita. Via aérea pérvia, sem cervicalgia, mantém expansibilidade torácica normal com frequência respiratória de 19 ipm, saturação de 97% em ar ambiente, pressão arterial de 134/70 mmHg, frequência cardíaca de 85 bpm, escala de Glasgow 15, pupilas isofotorreagentes, presença de escoriações e edema em região frontal direita. Assinale a alternativa com a melhor conduta a seguir:",
     "options": [
@@ -697,6 +757,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-31",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Paciente feminina de 68 anos de idade, procura o pronto socorro por quadro de vômitos escuros hoje e fezes pretas há 3 dias. Refere ser o primeiro episódio. Tem antecedente de Hipertensão Arterial, Diabetes Mellitus e Dislipidemia, faz uso contínuo de losartana, dapaglifozina e atorvastatina. Após avaliar e corrigir alterações hemodinâmica, assinale a alternativa com melhor sequência de atendimento inicial:",
     "options": [
@@ -720,6 +782,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-32",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Paciente masculino de 46 anos de idade, chega ao pronto socorro do hospital, trazido por seus familiares por relato de haver sofrido acidente com água fervente após cair panela sobre seu dorso há cerca de 2 horas, apresenta-se consciente, com via aérea pérvia, sem cervicalgia, boa expansibilidade torácica, frequência respiratória 24 ipm, pulsos cheios, pressão arterial de 150/90 mmHg, frequência cardíaca 110 bpm, escala de Glasgow 15, com pupilas isofotorreagentes. Ao realizar exposição, observa-se as seguintes lesões: queimadura com eritema, muito dolorosa e sem bolha em região anterior do tórax; queimadura com fundo rosado, com bolhas, dolorosas, associado a áreas mais opacas, sem bolha em toda região do dorso; queimadura com aspecto amarronzado, áspero e sem dor em região cervical posterior estendendo se para ombro direito. Assinale a alternativa correta:",
     "options": [
@@ -743,6 +807,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-33",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Mulher de 36 anos, dois partos normais, refere dor leve e abaulamento na linha média supraumbilical. Ultrassonografia confirma hérnia epigástrica de 1,5 cm. Qual alternativa é verdadeira?",
     "options": [
@@ -766,6 +832,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-34",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Cirurgia",
     "text": "Homem de 42 anos, IMC 41 kg/m², com refluxo gastroesofágico sintomático documentado por endoscopia (esofagite grau C de Los Angeles) e pHmetria positiva. Sem cirurgias prévias. Deseja tratamento cirúrgico para obesidade. Qual o melhor procedimento?",
     "options": [
@@ -789,6 +857,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-35",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Dentre as indicações de gastrostomia, destaca-se:",
     "options": [
@@ -812,6 +882,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-36",
+    "topography": "3.3",
+    "topic": "Pancreatite biliar",
     "module": "Cirurgia",
     "text": "Mulher de 50 anos é internada com um dia de história de dor epigástrica intensa associada a náuseas e vômitos, com hemograma normal e amílase 1189 U/L (normal até 100 U/L), e achado de colelitíase à ultrassonografia. Melhora da dor e retorno do apetite após 24 horas de tratamento clínico, aceitando dieta. Qual a conduta definitiva para prevenir recidiva?",
     "options": [
@@ -835,6 +907,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-37",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Em relação aos pólipos colônicos, assinale a alternativa INCORRETA:",
     "options": [
@@ -858,6 +932,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-38",
+    "topography": "3.1",
+    "topic": "Doença hemorroidária",
     "module": "Cirurgia",
     "text": "Em relação à doença hemorroidária é correto afirmar:",
     "options": [
@@ -881,6 +957,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-39",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Assinale a alternativa INCORRETA em relação ao câncer colorretal:",
     "options": [
@@ -904,6 +982,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-40",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 62 anos, com quadro de dor abdominal, febre e leucocitose. Ao exame físico, PA 90 x 60 mmHg e FC 110 bpm, com dor à palpação difusa do abdome e descompressão brusca positiva. A tomografia computadoriza apresenta divertículos em cólon sigmoide e espessamento de sua parede, além de grande quantidade de líquido livre no abdome. A melhor conduta neste caso é:",
     "options": [
@@ -927,6 +1007,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-41",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "A figura abaixo representa          malformações   uterinas   que   podem   ser   classificadas respectivamente como:",
     "options": [
@@ -951,6 +1032,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-42",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "A portaria conjunta SAES/SECTICS nº 13, de 29 de julho de 2025 aprovou as novas diretrizes brasileiras para o rastreamento do câncer de colo do útero, utilizando testes moleculares para detecção de DNA-HPV oncogênico. Segundo essa atualização, como rastreamento primário, as mulheres consideradas como de risco padrão devem:",
     "options": [
@@ -974,6 +1057,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-43",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 32 anos, nuligesta, procura seu ginecologista com queixa de sangramento uterino anormal, refratário ao tratamento clínico medicamentoso nos últimos 3 anos. Está tentando engravidar nesse período sem sucesso. Investigação de infertilidade do parceiro não identificou alterações. Realizou histeroscopia diagnóstica evidenciando: útero pouco aumentado de volume, com mioma submucoso único, classificação da FIGO tipo 1, medindo 1,5 cm. A base do nódulo ocupa 1/3 da cavidade endometrial e está localizada na parede lateral direita, terço médio da cavidade. Segundo a classificação proposta por Lasmar, conhecida como STEP - W (Size, Topography, Extension, Penetration - lateral Wall), qual é a melhor conduta para essa paciente?",
     "options": [
@@ -997,6 +1082,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-44",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com queixa de corrimento vaginal de odor fétido, que piora durante a menstruação. Ao exame observado corrimento abundante, branco acinzentado e com pequenas bolhas. Após adição de KOH a 10% sobre uma gota do conteúdo vaginal notou-se odor semelhante a peixe cru. Qual o provável agente etiológico?",
     "options": [
@@ -1020,6 +1107,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-45",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "O câncer de colo do útero é o segundo mais frequente em mulheres que vivem em regiões em desenvolvimento. Como prevenção, a Organização Mundial de Saúde (OMS) recomenda a prática sexual segura, incluindo educação para jovens e promoção do uso e fornecimento de preservativos para pessoas que já iniciaram atividade sexual. Contudo, a prevenção mais eficaz e eficiente – indicada pela OMS – é a vacinação contra o HPV. Segundo a recomendação do Programa Nacional de Imunizações, deve-se vacinar os seguintes grupos, EXCETO:",
     "options": [
@@ -1043,6 +1132,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-46",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "O rastreamento do câncer de mama no Brasil é feito principalmente por meio da mamografia, sendo que as recomendações variam entre as diretrizes oficiais do Ministério da Saúde e as de entidades médicas, como a Sociedade Brasileira de Mastologia. O objetivo é detectar a doença em estágio inicial, aumentando as chances de cura. Em setembro de 2025, o Ministério da Saúde atualizou a recomendação para o rastreamento do câncer de mama no Brasil, alinhando-se a orientações internacionais. Sobre o rastreamento mamográfico no SUS, segundo o protocolo do Ministério da Saúde, assinale a alternativa CORRETA:",
     "options": [
@@ -1066,6 +1157,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-47",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Nuligesta, 32 anos com dor pélvica cíclica limitante, associada à dispareunia de profundidade, tentando engravidar há 2 anos sem sucesso. Investigação de infertilidade do parceiro sem alterações. Relata presença de sangue nas fezes no período menstrual nos últimos 6 meses. Procurou o ginecologista que solicitou USG transvaginal com preparo intestinal para pesquisa de endometriose que mostrou sinais de endometriose profunda em compartimento posterior da pelve. Fez colonoscopia evidenciando lesão sugestiva de endometriose intestinal a 12 cm da borda anal, comprometendo ao redor de 20% da luz da alça, com extensão de 2,0 cm no maior diâmetro. Biópsia da lesão confirmou presença de células endometriais na amostra avaliada. Dosagens hormonais dentro da normalidade, sugerindo manutenção da ovulação. A melhor conduta no caso seria:",
     "options": [
@@ -1089,6 +1182,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-48",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 25 anos, previamente sem queixas ginecológicas, procura o PS de Ginecologia com quadro de dor em baixo-ventre de forte intensidade associada à febre nos últimos 3 dias. Vida sexual ativa, sem método contraceptivo no momento. Na admissão apresentava-se normotensa, temperatura axilar de 38,5 °C, frequência cardíaca de 100 bpm. No exame físico tinha descompressão brusca abdominal dolorosa, dor à mobilização de colo uterino ao toque bimanual e à palpação de fundo de saco de Douglas, além de cervicite mucopurulenta no exame especular. Presença de leucocitose com desvio à esquerda e aumento de 5 vezes o valor de referência laboratorial para PCR. USG transvaginal mostrava imagens anexiais bilaterais, 7 cm à direita e 9 cm à esquerda, com conteúdo heterogêneo e debris no seu interior, sem fluxo vascular ao doppler, com moderada quantidade de líquido livre na cavidade pélvica. Qual a principal hipótese diagnóstica e a melhor conduta nesse caso?",
     "options": [
@@ -1112,6 +1207,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-49",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "A drenagem venosa do infundíbulo pélvico à esquerda se dá para:",
     "options": [
@@ -1135,6 +1231,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-50",
+    "topography": "4.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 55 anos, refere sensação de desconforto pélvico, principalmente quando a bexiga está cheia, com sensação de alívio após a micção. Esses sintomas iniciaram há 1 ano, com piora progressiva desde então. Tem disúria associada a episódios de hematúria, urgência miccional e urge-incontinência. Depois da realização de exames laboratoriais e de imagem sem conseguir esclarecer a causa dos sintomas, seu ginecologista solicitou uma cistoscopia com biópsia que evidenciou úlceras de Hunner na parede vesical. Qual a principal hipótese diagnóstica?",
     "options": [
@@ -1158,6 +1255,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-51",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "A cirurgia fetal antenatal para correção de espinha bífida (meningomielocele fetal) é considerada atualmente o padrão ouro para tratamento da doença. Sabe-se que ela pode não só dobrar as chances do acometido deambular sem auxílio de aparelhos, como também reduzir a necessidade de colocação de válvula de derivação ventrículo peritoneal para tratamento de hidrocefalia em mais de 50% dos casos, assim como melhorar o prognóstico urológico e intestinal, quando comparada ao tratamento pós-natal neurocirúrgico convencional. Sobre a cirurgia fetal pela técnica SAFER (Skin-over biocellulose for Antenatal FEtoscopic Repair) para correção de meningomielocele, assinale a alternativa CORRETA:",
     "options": [
@@ -1181,6 +1280,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-52",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante, 3G1P(N)1A, IG 39 semanas e 3 dias, dá entrada na maternidade referindo contrações uterinas rítmicas há 2 horas. Nega sangramento ou perda de líquido. Pré-natal realizado sem intercorrências, não apresenta comorbidades. Ao exame tem dilatação cervical de 4,0 cm, colo médio, medionizado, feto em apresentação cefálica, bolsa íntegra, amnioscopia com líquido claro com grumos. Abaixo vemos a cardiotocografia realizada na admissão. Qual a melhor conduta?",
     "options": [
@@ -1205,6 +1306,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-53",
+    "topography": "5.2",
+    "topic": "Isoimunização Rh",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 21 anos descobre gravidez após procurar PS de ginecologia referindo aumento do volume abdominal e atraso menstrual de aproximadamente 4 meses. Ciclos sempre irregulares, sem método contraceptivo, vida sexual ativa. Nega acompanhamento ginecológico nos últimos 3 anos, desde que teve um abortamento, ocorrido com 9 semanas de gestação e sem necessidade de curetagem. Ao exame apresenta abdome gravídico, compatível com 22 semanas de gravidez, BCF 144bpm. Foram solicitados exames de rotina e encaminhado a paciente para consulta de pré-natal. Na consulta ela traz os exames realizados, sorologias negativas, tipagem sanguínea O Rh negativo, Coombs indireto positivo, anti-D com titulação 1:8, demais exames laboratoriais sem alterações significativas. Realiza USG morfológico que confirma gestação de aproximadamente 22 semanas, morfológico normal, cujo doppler fetal mostra aumento da velocidade do pico sistólico da artéria cerebral média (1,7 MoM), sem outras alterações. A principal hipótese diagnóstica e a conduta neste caso seria:",
     "options": [
@@ -1228,6 +1331,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-54",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 27 anos, primigesta nulípara procurou a maternidade com gravidez de 39 semanas e bolsa rota há 3 horas. Sinais vitais sem alterações. Ao exame físico apresentava altura uterina de 35 cm, feto único, batimentos cardíacos fetais de 148/min, colo dilatado para 2,0 cm, 50% esvaecido, apresentação cefálica no plano 0 de De Lee, escoamento espontâneo de líquido amniótico claro com grumos grossos pela vagina. Optou-se por indução de parto que teve sucesso, com parto normal, recém-nascido do sexo feminino, peso 3120 g, Apgar 8 e 10 respectivamente no primeiro e no quinto minutos, dequitação espontânea. Teve alta após 3 dias, sem queixas. No sétimo dia de pós-parto apresentou sangramento vaginal importante e retornou ao hospital. Estava com mucosas descoradas, PA de 90X60 mmHg, pulso 100 bpm, útero 3,0 cm abaixo da cicatriz umbilical, colo dilatado para 3,0 cm, sangramento vaginal ativo em moderada quantidade. Qual o mais provável diagnóstico e qual a melhor conduta?",
     "options": [
@@ -1251,6 +1356,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-55",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Considerando o consenso da International Association of Diabetes in Pregnancy Study Group (IADPSG), referendado pela Organização Mundial da Saúde (OMS), dentro de uma situação de viabilidade financeira e disponibilidade técnica total, para diagnóstico adequado das alterações glicêmicas durante a gravidez, assinale a alternativa INCORRETA:",
     "options": [
@@ -1274,6 +1381,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-56",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Anomalias cromossômicas ocorrem em 0,1% a 0,2% dos nascidos vivos, sendo a aneuploidia clinicamente significativa mais comum entre os recém-nascidos vivos a síndrome de Down (trissomia 21). Os marcadores ultrassonográficos de aneuploidia fetal podem indicar um risco aumentado, mas não são diagnósticos por si só, pois também podem aparecer em fetos saudáveis.\n\nFrente a cálculo de risco aumentado, pode ser discutido com a gestante a possibilidade de testes mais específicos ou invasivos, como por exemplo cariótipo fetal em amostra de líquido amniótico. As alternativas abaixo indicam marcadores ultrassonográficos de aneuploidia fetal observados no primeiro trimestre de gravidez, EXCETO:",
     "options": [
@@ -1297,6 +1406,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-57",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre estática fetal, a variedade de posição representada na figura abaixo é:",
     "options": [
@@ -1321,6 +1432,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-58",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "São causas possíveis de polidrâmnio, EXCETO:",
     "options": [
@@ -1344,6 +1456,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-59",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "A hemorragia puerperal é uma perda sanguínea excessiva após o parto, geralmente definida como a perda de mais de 500 ml após um parto vaginal ou 1000 ml após uma cesárea. É uma emergência obstétrica e a principal causa de morte materna no mundo, podendo ocorrer nas primeiras 24 horas ou até seis semanas após o parto. As principais causas incluem atonia uterina, trauma do canal de parto, retenção de restos placentários e distúrbios de coagulação. A figura abaixo representa um procedimento obstétrico bastante útil para controlar a hemorragia pós-parto grave causada pela atonia uterina. Consiste em uma sutura compressiva para pressionar mecanicamente o útero, ajudando-o a contrair e cessar o sangramento sem a necessidade de cirurgia pélvica maior. É uma opção eficaz que pode ajudar a preservar o útero e a fertilidade da paciente. Assinale a alternativa a que a figura se refere:",
     "options": [
@@ -1368,6 +1482,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-60",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 25 anos, sem comorbidades, gestante de 8 semanas, na sua primeira consulta de pré natal relata ao seu obstetra estar preocupada com o risco de hipertensão gestacional, visto que sua mãe teve pré-eclâmpsia na gravidez de sua irmã. Para melhor avaliar o risco de desenvolvimento de pré-eclâmpsia durante a gravidez, seu obstetra utiliza uma combinação de parâmetros maternos, segundo o modelo de predição de desenvolvimento de pré-eclâmpsia da Fetal Medicine Foundation (FMF) e, após análise dos exames colhidos na 12ª semana de gravidez, opta por prescrever AAS, início imediato, devendo ela manter a medicação até 36 semanas. Sobre o algoritmo proposto pela FMF, referendado pela Federação Internacional de Ginecologia e Obstetrícia (FIGO), inclusive para uso no Brasil, podemos afirmar que:",
     "options": [
@@ -1391,6 +1507,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-61",
+    "topography": "11",
+    "topic": "Síndrome do desconforto respiratório neonatal",
     "module": "Pediatria",
     "text": "Lactente de 2 dias de vida, nascido a termo por cesariana eletiva, apresenta taquipneia de 80 irpm, batimento de aletas nasais e necessidade de oxigênio suplementar com FiO2 de 40%. Radiografia de tórax mostra volume pulmonar aumentado, estrias peri-hilares e líquido nas fissuras. Identifique a fisiopatologia responsável pelo quadro apresentado:",
     "options": [
@@ -1414,6 +1532,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-62",
+    "topography": "11",
+    "topic": "Síndrome do desconforto respiratório neonatal",
     "module": "Pediatria",
     "text": "Recém-nascido de 6 horas de vida apresenta desconforto respiratório progressivo, com taquipneia persistente superior a uma semana. Nasceu a termo com líquido amniótico meconial espesso. Radiografia evidencia infiltrado bilateral, volume pulmonar aumentado e áreas de hiperinsuflação alternadas com hipotransparência. Analise o mecanismo fisiopatológico que explica a hiperinsuflação observada na radiografia:",
     "options": [
@@ -1437,6 +1557,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-63",
+    "topography": "11",
+    "topic": "Prematuridade",
     "module": "Pediatria",
     "text": "Recém-nascido prematuro de 30 semanas apresenta episódios recorrentes de cessação do fluxo respiratório por mais de 20 segundos, acompanhados de bradicardia e cianose. Durante a investigação, foram descartadas infecção, distúrbios metabólicos e patologias do sistema nervoso central. Estabeleça o tratamento farmacológico de primeira escolha e seu mecanismo de ação:",
     "options": [
@@ -1460,6 +1582,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-64",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Recém-nascido a termo com 12 horas de vida apresenta cianose refratária e desconforto respiratório progressivo. História de sofrimento fetal durante o trabalho de parto. Gasometria arterial pré-ductal mostra saturação de 75% e pós-ductal de 68%. Ecocardiograma revela pressões na artéria pulmonar superiores às pressões sistêmicas com shunt direito-esquerdo pelo canal arterial. Determine a estratégia terapêutica vasodilatadora específica recomendada:",
     "options": [
@@ -1483,6 +1606,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-65",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "RN a termo, 48 h de vida, em aleitamento materno exclusivo, bom estado geral, sem colúria ou acolia. Exame físico com icterícia até tronco. Bilirrubina total 11,8 mg/dL, direta 0,4 mg/dL. Indique o mecanismo fisiopatológico predominante para o quadro descrito:",
     "options": [
@@ -1506,6 +1631,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-66",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Menino de 10 meses, previamente hígido e com vacinação incerta, apresenta crise tônico-clônica generalizada de curta duração associada a febre alta no primeiro dia de doença respiratória. Chega ao PS em bom estado geral, sem sinais meníngeos, exame neurológico sem déficits. Definir a conduta diagnóstica quanto à necessidade de punção lombar, neuroimagem e EEG, considerando idade, características da crise e status vacinal:",
     "options": [
@@ -1529,6 +1656,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-67",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Lactente de 3 meses, no 4º dia de sintomas respiratórios altos, evolui com taquipneia, tiragens subcostais e sibilância diffusa; saturação em ar ambiente 90%. Sem comorbidades conhecidas. Indique a conduta imediata mais apropriada na admissão:",
     "options": [
@@ -1552,6 +1681,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-68",
+    "topography": "11",
+    "topic": "Diarreia aguda",
     "module": "Pediatria",
     "text": "Lactente de 8 meses inicia fezes líquidas e ácidas logo após reintrodução de fórmula com lactose após quadro viral recente; há dermatite perianal e melhora parcial com jejum curto, piora após mamadas. Sem sangue nas fezes, sem toxemia. Estabelecer o mecanismo fisiopatológico predominante para o quadro e sua base conceitual:",
     "options": [
@@ -1575,6 +1706,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-69",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Menino de 3 anos, febre baixa, tosse e taquipneia leve, sem sinais de gravidade, com boa aceitação de líquidos e sem alergias medicamentosas; ausculta com estertores localizados e FR dentro do ponto de corte para idade. Definir o esquema antibiótico de primeira linha no ambulatório:",
     "options": [
@@ -1598,6 +1731,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-70",
+    "topography": "11",
+    "topic": "Desidratação",
     "module": "Pediatria",
     "text": "Um lactente de 4 meses é levado ao pronto socorro com diarreia aquosa e vômitos há 24 horas. Ao exame, o médico nota que a criança está letárgica, hipotônica, com olhos muito fundos e secos, e não é capaz de beber a solução de reidratação oferecida. O enchimento capilar está muito prejudicado (acima de 5 segundos). Identifique a classificação do estado de hidratação e o plano terapêutico imediato:",
     "options": [
@@ -1621,6 +1756,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-71",
+    "topography": "11",
+    "topic": "Desidratação",
     "module": "Pediatria",
     "text": "Um pediatra atende uma criança de 2 anos com diagnóstico de diarreia aguda aquosa, classificada como Plano A. Além da terapia de reidratação oral e manutenção da dieta, o médico avalia o uso de terapias coadjuvantes. Determine a conduta correta em relação ao uso de antieméticos e probióticos:",
     "options": [
@@ -1644,6 +1781,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-72",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "Criança de 7 anos com sibilância e dispneia aos esforços há 24 h, sem febre, saturação 96% em ar ambiente, bom estado geral e sem sinais de exaustão. Estabelecer a medida farmacológica inicial na sala de atendimento:",
     "options": [
@@ -1667,6 +1806,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-73",
+    "topography": "11",
+    "topic": "Diarreia aguda",
     "module": "Pediatria",
     "text": "Um médico avalia um lactente com quadro de diarreia aguda. A maioria dos casos é autolimitada e de etiologia viral, não necessitando de terapia antimicrobiana. Determine a situação clínica em que a antibioticoterapia está indicada:",
     "options": [
@@ -1690,6 +1831,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-74",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Uma criança de 4 meses comparece à unidade básica de saúde acompanhada pela mãe para atualização do calendário vacinal. A mãe relata que a criança já recebeu as vacinas aos 2 meses de idade conforme orientação do serviço. O enfermeiro verifica a caderneta de vacinação e observa registro das doses realizadas no segundo mês de vida. Indique o esquema vacinal preconizado pelo Calendário Nacional de Vacinação para esta faixa etária:",
     "options": [
@@ -1714,6 +1857,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-75",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Um adolescente de 12 anos procura a unidade de saúde para atualização da carteira de vacinação. A equipe de enfermagem identifica que o paciente não recebeu nenhuma vacina desde os 9 anos de idade e o encaminha ao pediatra. Considerando as recomendações do Calendário Nacional de Vacinação para adolescentes, determine qual vacina está indicada especificamente para a faixa etária de 11 a 14 anos como dose única:",
     "options": [
@@ -1737,6 +1882,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-76",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Uma criança de 12 meses comparece à unidade de saúde com sua mãe para consulta de vacinação. A mãe refere que a criança recebeu as vacinas conforme protocolo até os 9 meses de idade. Identifique as vacinas que devem ser administradas neste momento:",
     "options": [
@@ -1761,6 +1908,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-77",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Menina de 2 anos e 2 meses vem sendo acompanhada desde o primeiro ano de vida com medidas deitadas. Na consulta atual, a equipe decide iniciar a aferição em pé e calcular a velocidade no período. Qual é a conduta técnica correta para evitar erro sistemático na curva e na velocidade anual?",
     "options": [
@@ -1784,6 +1933,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-78",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Menino de 7 anos, previamente no P50 de altura, apresenta queda progressiva para P10 em 18 meses, sem doença crônica aparente. Pais medem 176 cm (pai) e 165 cm (mãe). Estabelecer a interpretação correta do achado e a conduta inicial recomendada na atenção primária:",
     "options": [
@@ -1807,6 +1958,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-79",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Um recém-nascido prematuro com peso de 950 gramas ao nascer encontra-se em acompanhamento ambulatorial. A mãe questiona sobre a necessidade de suplementação de ferro para prevenção de anemia ferropriva. Considerando as recomendações do Consenso sobre Anemia Ferropriva da Sociedade Brasileira de Pediatria, determine a dose profilática de ferro elementar indicada para esse paciente.",
     "options": [
@@ -1830,6 +1983,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-80",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Uma lactente de 18 meses em tratamento para anemia ferropriva recebe suplementação de ferro oral há 35 dias na dose de 4 mg/kg/dia. A mãe retorna à consulta para reavaliação laboratorial conforme orientação médica. Identifique o parâmetro que deve demonstrar resposta terapêutica adequada ao tratamento instituído:",
     "options": [
@@ -1853,6 +2008,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-81",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Um Médico de Saúde da Família, atuando em uma área rural, identifica vários casos de infecções cutâneas por Staphylococcus e, simultaneamente, é notificado pela equipe do Núcleo de Apoio à Saúde da Família (NASF) sobre um surto de mastite no gado leiteiro da região. Ao correlacionar os casos, ele levanta a hipótese de uma zoonose. Com base na classificação das zoonoses, identifique o tipo de transmissão que ocorre quando a doença circula de maneira igualmente distribuída entre humanos e outros animais.",
     "options": [
@@ -1876,6 +2033,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-82",
+    "topography": "15",
     "module": "Saúde Coletiva",
     "text": "Um Médico de Saúde da Família discute com sua equipe a alta prevalência de resistência antimicrobiana em infecções comunitárias na sua área de abrangência. Ele propõe uma abordagem baseada no conceito de Saúde Única (One Health) para compreender o problema. Indique o fator que, segundo essa abordagem, é um pilar do problema global da resistência antimicrobiana:",
     "options": [
@@ -1899,6 +2057,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-83",
+    "topography": "15",
     "module": "Saúde Coletiva",
     "text": "Um médico epidemiologista, ao analisar a emergência da COVID-19 (SARS-CoV2) e surtos anteriores como Ebola (2013) e H1N1 (2009), reconhece a necessidade de uma abordagem interdisciplinar. Ele busca fundamentar suas recomendações de vigilância nos \"Princípios de Manhattan\", que estruturam as bases da Saúde Única. Determine qual dos princípios abaixo é uma das diretrizes fundamentais estabelecidas nesse documento:",
     "options": [
@@ -1922,6 +2081,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-84",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Durante a investigação de um surto de Leishmaniose Visceral em uma área periurbana, um médico de saúde da família e um médico veterinário do NASF debatem o ciclo da doença. Eles observam a presença de hospedeiros vertebrados (humanos e cães) e do vetor invertebrado (o flebotomíneo). Indique a classificação correta da zoonose baseada no ciclo de manutenção do agente:",
     "options": [
@@ -1945,6 +2106,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-85",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Um gestor de saúde, ao revisar os fundamentos do Sistema Único de Saúde (SUS), analisa a diferença conceitual entre Saúde Pública e Saúde Coletiva, visto que a segunda inspirou a Reforma Sanitária brasileira. Determine a distinção epistemológica fundamental entre os dois movimentos.",
     "options": [
@@ -1968,6 +2131,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-86",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Um médico epidemiologista investiga a emergência de zoonoses em uma região que sofreu rápida urbanização e desmatamento. A análise busca identificar os fatores que facilitam o \"salto\" de patógenos entre espécies, baseando-se no conceito de Saúde Única. Indique os fatores que alteram a dinâmica dos vetores e o contato com reservatórios animais, favorecendo a emergência de zoonoses:",
     "options": [
@@ -1991,6 +2156,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-87",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Um paciente de 45 anos retorna à consulta com queixas de insônia e ansiedade, refratárias ao tratamento inicial. Durante a anamnese, ele relata intenso estresse relacionado ao \"peso\" de ser o único cuidador de seus pais idosos e, ao mesmo tempo, ter que lidar com a \"distância\" de seus filhos adolescentes. O médico de família decide avaliar a estrutura e as relações familiares. Indique o instrumento de abordagem familiar mais adequado para visualizar a estrutura familiar, as relações entre os membros e os padrões de adoecimento ao longo das gerações:",
     "options": [
@@ -2014,6 +2181,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-88",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Um paciente do sexo masculino, 52 anos, assintomático e sem histórico familiar relevante, procura a Unidade de Saúde da Família solicitando \"todos os exames de check-up\", incluindo a dosagem do PSA, pois está preocupado com câncer de próstata. O médico de família explica os potenciais benefícios e malefícios do rastreamento. Determine a competência clínica que envolve a análise crítica deste pedido, visando evitar intervenções desnecessárias:",
     "options": [
@@ -2037,6 +2206,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-89",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "O Programa Nacional de Imunizações (PNI), criado em 1973, representa uma das políticas públicas de saúde mais bem-sucedidas do Brasil, sendo responsável pela erradicação e controle de diversas doenças imunopreveníveis. O calendário vacinal estabelecido pelo Ministério da Saúde define os imunobiológicos que devem ser administrados em cada faixa etária, garantindo proteção adequada desde os primeiros dias de vida. A vacinação precoce é fundamental para proteger o recém-nascido contra doenças graves, considerando a imaturidade do sistema imunológico nessa fase. De acordo com o calendário vacinal do PNI vigente, as vacinas que a criança deverá receber no primeiro mês de vida (ao nascer) são:",
     "options": [
@@ -2060,6 +2231,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-90",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A Lei n.º 8.080/90 dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências. Com base no Art. 7º, que traz os princípios do Sistema Único de Saúde – SUS, o uso da epidemiologia (inciso VII), como princípio do sistema, é indicado para:",
     "options": [
@@ -2083,6 +2256,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-91",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Um paciente apresenta-se ao ambulatório com relato de estar recebendo mensagens codificadas através da televisão e do rádio, que o orientam sobre conspirações contra sua vida. Refere que essas mensagens são exclusivamente direcionadas a ele, sendo capaz de descodificá-las apenas através de sua inteligência especial. O paciente mantém crítica relativa à natureza da vivência, reconhecendo que outras pessoas não conseguem captar tais mensagens. Identifique o fenômeno psicopatológico que melhor caracteriza essa apresentação clínica:",
     "options": [
@@ -2107,6 +2282,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-92",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Uma mulher de 42 anos, em surto agudo de esquizofrenia, relata transformação profunda de sua vivência temporal. Descreve que o tempo parece encolhido, não passa normalmente, e que experimenta fragmentação completa de sua percepção do fluxo temporal junto com vivências de estranhamento radical do tempo passado e futuro. Refere ainda perda de controle sobre sua percepção temporal, como se alguém externo controlasse o passar do tempo. Analise o mecanismo fisiopatológico subjacente a essa alteração da vivência temporal.",
     "options": [
@@ -2130,6 +2307,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-93",
+    "topography": "13",
+    "topic": "Transtornos de ansiedade",
     "module": "Clínica Médica",
     "text": "Um paciente com diagnóstico estabelecido de fobia específica apresenta medo intenso desencadeado pela exposição a seringas ou agulhas. Reconhece plenamente o caráter irracional e desproporcional de seu medo, porém apresenta comportamento de evitação persistente. Identifique a característica fundamental que diferencia esta fobia específica de outras manifestações psicopatológicas de medo:",
     "options": [
@@ -2153,6 +2332,7 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-94",
+    "topography": "13",
     "module": "Clínica Médica",
     "text": "Um homem de 35 anos, diagnosticado com transtorno dissociativo de identidade, apresenta dois estados distintos de personalidade recorrentes que controlam alternadamente sua consciência e comportamento. Refere amnésia durante transições entre os estados. Analise o mecanismo psicopatológico central que caracteriza este transtorno:",
     "options": [
@@ -2176,6 +2356,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-95",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Um paciente com esquizofrenia em fase crônica apresenta progressivo isolamento social, ausência de iniciativa para realizar atividades, incapacidade de sentir prazer em atividades que antes o gratificavam e fala cada vez mais reduzida e monótona. Identifique o conjunto de sintomas negativos que caracteriza este padrão de apresentação clínica crônica:",
     "options": [
@@ -2199,6 +2381,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-96",
+    "topography": "14",
+    "topic": "Crise hipertensiva",
     "module": "Clínica Médica",
     "text": "Paciente de 58 anos, hipertenso há 15 anos em uso irregular de enalapril, comparece ao pronto-socorro referindo cefaleia intensa de início há 2 horas. À admissão, apresenta PA de 210/130 mmHg em ambos os membros superiores, confirmada após três aferições. Ao exame físico, encontra-se consciente, orientado, sem déficits neurológicos focais, ausculta cardiopulmonar sem alterações e sem sinais de edema periférico. Eletrocardiograma mostra ritmo sinusal sem alterações isquêmicas e radiografia de tórax com área cardíaca normal. Estabeleça o diagnóstico e o tratamento inicial adequado para esse caso.",
     "options": [
@@ -2222,6 +2406,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-97",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "Homem de 62 anos com história de diabetes mellitus e dislipidemia é atendido na emergência com queixa de dor torácica em aperto retroesternal com irradiação para membro superior esquerdo, iniciada há 40 minutos durante atividade física leve. O eletrocardiograma realizado 8 minutos após admissão evidencia elevação do segmento ST de 3 mm em V2 e V3, e de 1,5 mm em V4, V5 e V6. Identifique a classificação do quadro e a localização da parede cardíaca acometida:",
     "options": [
@@ -2245,6 +2431,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-98",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "Paciente de 54 anos, tabagista, é admitida no pronto-socorro com queixa de dor torácica em aperto iniciada há 1 hora, durante caminhada leve. Relata história de hipertensão arterial e dislipidemia em tratamento irregular. É realizado eletrocardiograma que evidencia depressão do segmento ST em derivações precordiais e dosagem de troponina convencional na admissão com resultado de 0,8 ng/mL (limite superior: 0,04 ng/mL). Nova dosagem de troponina 3 horas após apresenta valor de 1,5 ng/mL. Determine a classificação diagnóstica e a interpretação da variação dos biomarcadores neste caso:",
     "options": [
@@ -2268,6 +2456,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-99",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Homem de 67 anos é levado ao serviço de emergência com quadro de dispneia súbita e dor torácica pleurítica iniciadas há 2 horas. Apresenta história de neoplasia de próstata em tratamento quimioterápico. Ao exame físico: FR=28 irpm, FC=110 bpm, PA=100/60 mmHg, SatO2=91% em ar ambiente, sem edema ou sinais flogísticos em membros inferiores. É realizado eletrocardiograma que evidencia onda S em D1, onda Q em D3 e inversão de onda T em D3. Identifique o achado eletrocardiográfico encontrado e sua relação com a fisiopatologia do quadro clínico:",
     "options": [
@@ -2291,6 +2481,8 @@ export const IAMSPE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2026-100",
+    "topography": "8",
+    "topic": "Estado hiperosmolar",
     "module": "Clínica Médica",
     "text": "Médica plantonista atende dois pacientes diabéticos com descompensação metabólica na mesma madrugada. O primeiro apresenta glicemia de 450 mg/dL, pH 7,15, cetonemia acentuada e padrão respiratório de Kussmaul. O segundo paciente exibe glicemia de 1100 mg/dL, pH 7,32, ausência de cetoacidose, rebaixamento do nível de consciência e desidratação grave. Estabeleça as principais características que diferenciam o estado hiperglicêmico hiperosmolar da cetoacidose diabética:",
     "options": [

@@ -6,6 +6,8 @@ import { Question } from '../types';
 export const HUSE_2026_QUESTIONS: Question[] = [
   {
     "id": "huse2026-1",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Homem de 65 anos, tabagista, com angina estável controlada, agendada para colectomia eletiva por câncer de cólon. ECO recente mostra FEVE 40%. Segundo o manejo perioperatório recomendado em Cirurgia Geral, qual a conduta mais adequada em relação ao risco cardíaco?",
     "options": [
@@ -27,6 +29,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-2",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Mulher de 58 anos será submetida a colectomia esquerda eletiva por adenocarcinoma de sigmóide. Não há sinais de infecção ativa. Qual o esquema de profilaxia antibiótica mais apropriado?",
     "options": [
@@ -47,6 +51,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-3",
+    "topography": "1.5",
+    "topic": "Câncer de tireoide",
     "module": "Cirurgia",
     "text": "Paciente de 35 anos com nódulo tireoidiano de 2,5 cm, citologia Bethesda VI (carcinoma papilífero), sem linfonodos palpáveis nem metástases à distância no exame físico e complementares de estadiamento. Qual é a abordagem cirúrgica inicial de escolha?",
     "options": [
@@ -69,6 +75,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-4",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 55 anos, etilista e tabagista pesado, com disfagia progressiva para sólidos e perda ponderal importante. EDA mostra estenose vegetante no terço médio do esôfago, biópsia: carcinoma espinocelular. Em paciente potencialmente ressecável, qual é o tratamento cirúrgico padrão?",
     "options": [
@@ -90,6 +97,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-5",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Sobre a anatomia da região inguinal: a hérnia associada com o Triângulo de Hesselbach e o seu limite superolateral são, respectivamente:",
     "options": [
@@ -112,6 +121,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-6",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Mulher de 45 anos com dor e discreto abaulamento na borda lateral do músculo reto abdominal direito. TC de abdome revelou protrusão de conteúdo intra-abdominal por parte das camadas da parede porém com aponeurose do músculo oblíquo externo íntegra. Tem antecedente de 02 cesarianas. Qual diagnóstico mais provável?",
     "options": [
@@ -133,6 +144,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-7",
+    "topography": "3.3",
+    "topic": "Colelitíase",
     "module": "Cirurgia",
     "text": "Mulher de 45 anos, previamente hígida, vem há 05 dias com dor no hipocôndrio direito. Ultrassom mostrou múltiplos cálculos em vesícula biliar a qual está com paredes espessadas. Apresenta ainda dilatação de vias biliares intra-hepáticas com colédoco de diâmetro normal. Tem leucocitose, colestase e elevação de transaminases nos exames laboratoriais. Sobre o quadro acima, qual assertiva está incorreta?",
     "options": [
@@ -155,6 +168,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-8",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Homem de 58 anos, cirrótico por hepatite C, chega com hematêmese volumosa. Pressão 80/40 mmHg, taquicárdico. Qual a medida inicial mais importante?",
     "options": [
@@ -177,6 +192,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-9",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Homem de 72 anos, sem comorbidades, iniciou há 03 dias com dor abdominal em cólica e distensão abdominal e diarreia por um dia. Hoje iniciou com vômitos e parada de eliminação de flatos. Raio-X mostra sinal de empilhamento de moedas. Tem antecedente de apendicectomia há 12 anos. Qual é o tipo e a causa mais provável desse quadro?",
     "options": [
@@ -199,6 +216,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-10",
+    "topography": "16",
+    "topic": "Abdome agudo",
     "module": "Cirurgia",
     "text": "Sobre a dor, nos quadros de abdome agudo, assinale a opção incorreta:",
     "options": [
@@ -220,6 +239,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-11",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Mulher de 62 anos com perda ponderal, anemia e saciedade precoce. EDA com biópsia revela adenocarcinoma gástrico antral, sem metástases à distância nos exames de estadiamento. Qual é, em geral, a ressecção padrão para tumor restrito ao antro distal?",
     "options": [
@@ -241,6 +261,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-12",
+    "topography": "7.1",
+    "topic": "Aneurisma de aorta abdominal",
     "module": "Cirurgia",
     "text": "Homem de 70 anos, tabagista, apresenta dor abdominal vaga e exame físico revela massa pulsátil em mesogástrio. USG mostra aneurisma de aorta abdominal infrarrenal de 6,0 cm. Qual é a conduta mais adequada?",
     "options": [
@@ -261,6 +283,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-13",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Homem de 64 anos, com adenocarcinoma de reto médio, tocável a 5 cm da borda anal, sem metástases à distância, estádio T3N1. Qual conduta é mais alinhada ao manejo atual?",
     "options": [
@@ -283,6 +307,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-14",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Mulher de 55 anos com dor em fossa ilíaca esquerda, febre e leucocitose. TC de abdome mostra diverticulite do sigmóide com coleção pericólica de 4 mL, e sem pneumoperitônio livre. Qual é a conduta mais adequada?",
     "options": [
@@ -304,6 +330,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-15",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Mulher de 63 anos com dor em hipocôndrio direito, febre e icterícia. Apresenta leucocitose e colestase laboratorial. Ultrassonografia com colecistolitíase, vesícula de paredes finas e dilatação de vias biliares intra e extra-hepáticas. Qual é a prioridade terapêutica?",
     "options": [
@@ -326,6 +354,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-16",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Homem de 45 anos, etilista, com dor epigástrica intensa em faixa, vômitos e amilase sérica > 3x o limite superior. TC inicial mostra pancreatite intersticial sem coleções. No manejo inicial, qual a melhor conduta?",
     "options": [
@@ -347,6 +377,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-17",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Uma mulher de 26 anos, vítima de acidente automobilístico, chega no Hospital de Urgências de Sergipe trazida pelo SAMU, intubada, descorada, FC: 140bpm, PA: 85x50mmHg, em uso de droga vasoativa em alta dose. FAST foi positivo, porém com cerca de 15 mL na pelve. Raio-X de tórax sem alterações traumáticas. Sobre a abordagem desse paciente com choque após trauma assinale a opção incorreta:",
     "options": [
@@ -369,6 +401,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-18",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Paciente deu entrada no pronto socorro do Hospital de Urgências de Sergipe com queimaduras de segundo grau que atingem a metade posterior do couro cabeludo e da região cervical e a região posterior do tórax. O percentual total da área queimada de seu corpo é de aproximadamente:",
     "options": [
@@ -390,6 +424,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-19",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Um paciente chega ao pronto socorro do Hospital de Urgências de Sergipe com relato de colisão entre automóveis. A equipe do SAMU informa FC: 135bpm, PA: 80x40mmHg, FR: 26 incursões/min. A vítima encontra-se agitada, com via aérea pérvea e em protocolo de imobilização. Ausência de murmúrio vesicular no hemitórax direito e desvio da traqueia para a esquerda e SatO₂: 86% com uso de O₂. Diante do quadro apresentado, qual é a melhor conduta para resolução do quadro?",
     "options": [
@@ -411,6 +447,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-20",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 40 anos, foi submetida à colecistectomia aberta, sob anestesia geral, após conversão devido a dificuldade técnica (inicialmente estava programada para ser feita por videolaparoscopia). No primeiro dia de pós-operatório cursa com dor abdominal intensa, próximo à ferida operatória e apresenta episódio de febre. A alternativa que contém a etiologia mais provável desta febre é:",
     "options": [
@@ -433,6 +471,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-21",
+    "topography": "1.5",
+    "topic": "Hipotireoidismo",
     "module": "Clínica Médica",
     "text": "Uma paciente de 58 anos, mulher, procura atendimento com queixa de cansaço progressivo há 4 meses, ganho de peso de 6 kg, ressecamento de pele, constipação intestinal e letargia. Ao exame físico, apresenta bradicardia (frequência cardíaca 52 bpm) e reflexos aquilianos diminuídos. Realiza investigação laboratorial com TSH 12,5 mU/L (referência 0,4-4,0 mU/L) e T4 livre 0,6 ng/dL (referência 0,7-1,9 ng/dL). De acordo com as recomendações atuais para tratamento do hipotireoidismo primário, qual é a conduta mais apropriada?",
     "options": [
@@ -454,6 +494,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-22",
+    "topography": "1.1",
+    "topic": "Demências",
     "module": "Clínica Médica",
     "text": "O que caracteriza a Doença de Alzheimer (DA) de acordo com o conceito moderno baseado em biomarcadores?",
     "options": [
@@ -475,6 +517,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-23",
+    "topography": "12",
+    "topic": "Depressão no idoso",
     "module": "Clínica Médica",
     "text": "Idoso de 68 anos com história de 3 meses de humor deprimido, diminuição de energia, insônia inicial e precoce (acorda às 4 da manhã), perda de apetite com emagrecimento de 4 kg, anedonia, sentimentos de inutilidade e concentração reduzida. Antes deste episódio, tinha funcionamento adequado. Nega ideação suicida ativa, mas expressa que “seria melhor não acordar”. Medicações atuais: atenolol, sinvastatina. Score na escala de depressão geriátrica (GDS-30) = 22/30. De acordo com as recomendações atuais do DSM-5-TR e diretrizes de tratamento para depressão em idosos, qual é a conduta inicial mais apropriada?",
     "options": [
@@ -497,6 +541,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-24",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Clínica Médica",
     "text": "Mulher de 72 anos, em menopausa há 22 anos, procura avaliação preventiva. História familiar positiva de fratura de quadril em mãe aos 75 anos. Nega tabagismo, consome adequadamente cálcio e vitamina D, realiza atividade física regular. Realiza DXA com t-score em coluna lombar -2,6 e em fêmur proximal -1,8. De acordo com as recomendações para diagnóstico e tratamento de osteoporose, qual é a conduta mais apropriada?",
     "options": [
@@ -519,6 +565,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-25",
+    "topography": "6.2",
+    "topic": "Lombalgia",
     "module": "Clínica Médica",
     "text": "Paciente de 65 anos com dor crônica em coluna lombar por 5 anos, incapacitante, refratária a múltiplas terapêuticas. Relacionada a espondilartrose. Já utilizou: paracetamol, anti-inflamatórios não-esteroides (aines) com efeitos gastrointestinais; tramadol que não resolveu completamente o quadro. Paciente tem depressão associada (tratada com ISRS), insônia crônica e mal-estar generalizado. Realiza fisioterapia esporadicamente. De acordo com as recomendações atuais de manejo multimodal de dor crônica, qual seria a conduta mais apropriada?",
     "options": [
@@ -541,6 +589,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-26",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "Com relação à terapia antiplaquetária dupla adjuvante no tratamento das síndromes coronarianas agudas, escolha a alternativa com a sequência correta de resposta às seguintes perguntas:\n\nQual o inibidor dos receptores da P2Y12 de ação mais rápida após absorção intestinal (ação direta, desta forma, melhor indicado nas síndromes coronarianas com supra do segmento ST?\n\nQual o inibidor do receptor da P2Y12 que não deve ser o agente preferido (contraindicado) nos pacientes com AIT/AVC prévio, com idade maior ou igual a 75 anos e com baixo peso (<60 kg)?\n\nQual o tempo de terapia antiplaquetária dupla desejado após uma SCA com supra do segmento ST?",
     "options": [
@@ -563,6 +613,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-27",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Com relação a anticoagulação na fibrilação atrial, qual conduta é incorreta?",
     "options": [
@@ -585,6 +637,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-28",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "Com relação a indicação de diálise de urgência, qual é incorreta?",
     "options": [
@@ -606,6 +660,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-29",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "No manejo dos pacientes com AVC, assinale a alternativa incorreta:",
     "options": [
@@ -632,6 +688,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-30",
+    "topography": "7.1",
+    "topic": "Dissecção de aorta",
     "module": "Clínica Médica",
     "text": "Sobre emergências hipertensivas, está incorreto dizer que:",
     "options": [
@@ -653,6 +711,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-31",
+    "topography": "4.1",
+    "topic": "Nefrolitíase",
     "module": "Clínica Médica",
     "text": "Em relação ao manejo da urolitíase, qual a alternativa incorreta?",
     "options": [
@@ -674,6 +734,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-32",
+    "topography": "3.2",
+    "topic": "Icterícia",
     "module": "Clínica Médica",
     "text": "Com relação a icterícia, qual a alternativa incorreta?",
     "options": [
@@ -695,6 +757,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-33",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Qual dos achados abaixo não está comumente relacionada a farmacodermias?",
     "options": [
@@ -716,6 +779,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-34",
+    "topography": "7.1",
+    "topic": "Doença arterial periférica",
     "module": "Clínica Médica",
     "text": "Em relação ao diagnóstico e avaliação dos pacientes com DAOP, qual dessas ferramentas não está indicada:",
     "options": [
@@ -737,6 +802,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-35",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Clínica Médica",
     "text": "A Síndrome da Imunodeficiência Adquirida (AIDS) começou a ser reconhecida no início da década de 1980. É uma doença crônica que representa um problema de saúde pública. O HIV pode ser transmitido por via sexual, parenteral, vertical e pelo leite materno. Nas pessoas vivendo com HIV (PVHIV), as principais células infectadas são os linfócitos, que sofrem uma diminuição quantitativa progressiva ao longo da doença. Atualmente, é utilizada a Terapia Antirretroviral (TARV). Nesse sentido, é correto afirmar que:",
     "options": [
@@ -758,6 +825,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-36",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "De acordo com as recomendações internacionais mais recentes para o tratamento da tuberculose resistente, analise as afirmações abaixo:\n\nI. Em esquemas totalmente orais para tuberculose multirresistente (MDR-TB), a bedaquilina é recomendada como droga de primeira linha, devendo ser utilizada preferencialmente nos primeiros 6 meses, podendo ser estendida conforme resposta e tolerabilidade.\nII. A delamanida e a bedaquilina não devem ser associadas no mesmo esquema devido à ausência de evidências de segurança e aumento significativo do risco de prolongamento do QTc.\nIII. A linezolida, quando utilizada nos regimes de longo curso, demonstra forte impacto bactericida, porém seu uso prolongado está associado a neuropatia periférica e mielossupressão, frequentemente exigindo ajuste posológico.\nIV. Esquemas curtos padronizados (9-11 meses) só devem ser utilizados se houver confirmação de sensibilidade a fluoroquinolonas e ausência de resistência prévia a pirazinamida.\nV. Clofazimina pode ser incluída nos esquemas totalmente orais, porém sua eficácia é inferior à dos aminoglicosídeos injetáveis, motivo pelo qual deve ser reservada a casos refratários.\n\nAssinale a alternativa CORRETA:",
     "options": [
@@ -780,6 +849,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-37",
+    "topography": "2.1",
+    "topic": "SDRA",
     "module": "Clínica Médica",
     "text": "Um paciente de 62 anos, obeso (IMC 34), está em ventilação mecânica por pneumonia grave e evoluiu com SDRA moderada. Mantém driving pressure de 15 cmH₂O com volume corrente ajustado para 6 mL/Kg. A equipe considera recrutar o pulmão com uma manobra de PEEP alta e CPAP sustentado. Na avaliação pré-manobra, observa-se complacência estática muito baixa e provável consolidação dependente ao leito. Qual das situações abaixo torna a manobra de recrutamento menos eficaz e potencialmente prejudicial?",
     "options": [
@@ -802,6 +873,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-38",
+    "topography": "4.1",
+    "topic": "Distúrbios ácido-base",
     "module": "Clínica Médica",
     "text": "Paciente de 40 anos, lúpus eritematoso sistêmico, em uso de hidroxicloroquina, apresenta hipocalemia persistente, acidose metabólica hiperclorêmica com ânion gap normal e pH urinário de 6,2 apesar de acidemia. O sódio urinário é alto, e o ânion gap urinário é positivo. Qual é o diagnóstico mais provável?",
     "options": [
@@ -824,6 +897,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-39",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "Paciente com choque séptico mantém hipotensão refratária apesar de noradrenalina em dose alta. Lactato crescente. A equipe considera iniciar vasopressina. Em qual cenário abaixo o uso de vasopressina é mais justificado como estratégia de resgate?",
     "options": [
@@ -846,6 +921,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-40",
+    "topography": "3.2",
+    "topic": "Síndrome hepatorrenal",
     "module": "Clínica Médica",
     "text": "Paciente com cirrose alcoólica Child-Pugh C apresenta hiponatremia (na 123), ascite refratária e episódios recentes de confusão flutuante. Está em uso de diuréticos máximos. A equipe considera iniciar terlipressina, mas há debate entre os assistentes. Em qual situação o uso de terlipressina é mais claramente indicado?",
     "options": [
@@ -868,6 +945,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-41",
+    "topography": "1.3",
+    "topic": "Sinusite/rinossinusite",
     "module": "Pediatria",
     "text": "Analu, uma criança com 8 anos de idade, apresenta tosse há aproximadamente duas semanas. Há dois dias, a mãe relata piora da tosse ao deitar, além de secreção nasal purulenta e febre. O diagnóstico e o tratamento são, respectivamente:",
     "options": [
@@ -889,6 +968,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-42",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "As vacinas abaixo relacionadas são de vírus vivos atenuados, exceto.",
     "options": [
@@ -910,6 +991,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-43",
+    "topography": "11",
+    "topic": "ITU pediátrica",
     "module": "Pediatria",
     "text": "Menina em idade pré-escolar (3 anos) é levada ao pediatra por apresentar quadro, iniciado há\n\n5 dias, de disúria, retenção urinária, prurido anal e secreção vaginal sem odor característico e ausência de febre. Refere ter passado, há um dia, no pronto-socorro, onde foi diagnosticada infecção urinária, sem coleta de exames por 3 dias. A mãe não iniciou o tratamento prescrito e resolveu procurar o pediatra da criança, e foi orientada a iniciar tratamento com sulfametoxazol-trimetoprim por 5 dias. A conduta adequada a ser adotada para o caso em questão é:",
     "options": [
@@ -932,6 +1015,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-44",
+    "topography": "1.3",
+    "topic": "Laringite",
     "module": "Pediatria",
     "text": "Lorenzo tem 4 anos de idade e apresenta febre e dor de garganta há 6 horas. Nas últimas 3 horas, estridor inspiratório e a febre tornou-se mais elevada. Ao exame: toxemiado, com febre elevada, estridor inspiratório, sialorreia e tiragem intercostal, adotando a posição sentada, com o corpo dirigido para frente, boca semiaberta e pescoço em hiperextensão. O diagnóstico mais provável é:",
     "options": [
@@ -954,6 +1039,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-45",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 2 meses com história de ruído inspiratório de início aos 20 dias de idade após quadro de infecção viral. A mãe refere que o quadro piora com o choro e quando a criança se agita. Ao exame físico apresenta estridor inspiratório, bom estado geral, eutrófica. Qual o diagnóstico dessa criança?",
     "options": [
@@ -975,6 +1061,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-46",
+    "topography": "11",
+    "topic": "Desnutrição",
     "module": "Pediatria",
     "text": "Qual o diagnóstico nutricional de uma criança de quatro anos de idade que apresenta classificação de índice de massa corporal (IMC) de acordo com o escore Z da OMS de Escore Z < -3?",
     "options": [
@@ -997,6 +1085,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-47",
+    "topography": "11",
+    "topic": "Desnutrição",
     "module": "Pediatria",
     "text": "A Síndrome de Recuperação Nutricional é caracterizada por:",
     "options": [
@@ -1018,6 +1108,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-48",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Menina de 14 anos é atendida devido à dificuldade de desenvolvimento de estatura (P < 3) e sexual. Ao exame físico, apresenta fácies atípica, hidratada, corada e acianótica, genitália M1 P1. Nesse caso, a condição que deve sempre ser descartada é:",
     "options": [
@@ -1040,6 +1131,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-49",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Em relação ao desenvolvimento infantil normal, uma criança de três meses de idade deverá realizar adequadamente:",
     "options": [
@@ -1061,6 +1154,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-50",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "É considerado atraso do desenvolvimento neuropsicomotor para um lactente de 4 meses:",
     "options": [
@@ -1082,6 +1177,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-51",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Assinale a alternativa correta. O \"craniotabes ou craniomalácia\" é um sinal precoce de:",
     "options": [
@@ -1104,6 +1200,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-52",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Adolescente de 14 anos, sexo feminino, comparece à consulta com sua mãe preocupada por ela não ter apresentado a menarca. Nega antecedentes patológicos. A menarca materna ocorreu aos 12 anos. Exame físico: peso no percentil 50, altura no percentil 25, velocidade de crescimento: 5 cm/ano. Tanner: M1P1. A hipótese diagnóstica é:",
     "options": [
@@ -1125,6 +1222,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-53",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Doença infecciosa aguda, de natureza viral, transmissível e extremamente contagiosa. No início da doença surge febre, acompanhada de tosse produtiva, corrimento seromucoso do nariz, conjuntivite e fotofobia. Nas últimas 24 horas deste período surge, na altura dos pré-molares, o sinal de Koplik – pequenas manchas brancas com halo eritematoso, consideradas sinal patognomônico de:",
     "options": [
@@ -1147,6 +1245,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-54",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Doença exantemática típica da infância que tem evolução benigna nas crianças, mas que, quando atinge gestantes, pode determinar teratogenia:",
     "options": [
@@ -1168,6 +1267,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-55",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Todas as alternativas abaixo representam indicações de ventilação com pressão positiva com balão e máscara, exceto:",
     "options": [
@@ -1190,6 +1291,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-56",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Todas as estruturas abaixo podem ser visualizadas quando o laringoscópio estiver na posição ideal para a introdução da cânula traqueal, exceto:",
     "options": [
@@ -1211,6 +1314,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-57",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Na reanimação neonatal qual o sinal mais importante que indica que a ventilação com pressão positiva está sendo efetiva:",
     "options": [
@@ -1232,6 +1337,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-58",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Criança de 2 anos com febre, anorexia, apresentando vesículas nas mãos e nos pés e estomatite na cavidade oral. O agente etiológico mais provável é:",
     "options": [
@@ -1253,6 +1359,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-59",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Uma criança com 15 meses de idade é levada por sua mãe a uma unidade de pronto atendimento, com história de ter apresentado febre de 39°C por cinco dias, rinorreia, discreta recusa alimentar e presença de \"manchas vermelhas\" no corpo. Ao exame físico está ativa, bom estado geral, temperatura axilar de 36,8°C, discreta hiperemia de faringe e conjuntiva, presença de exantema róseo no tronco e se iniciando em pescoço. O diagnóstico provável é:",
     "options": [
@@ -1275,6 +1382,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-60",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Lactente de seis meses foi atendida no pronto socorro com história de febre, coriza e tosse há sete dias, tendo sido feito diagnóstico de pneumonia e medicada com amoxicilina. Após 48 horas, na revisão agendada, não apresentou melhora e foi encaminhada para internação. Exame físico: regular estado geral, acianótica, dispneica, FR: 52irpm e com tiragem subcostal. Radiografia de tórax: condensação em base de lobo inferior direito e derrame pleural à direita. O agente etiológico mais provável é:",
     "options": [
@@ -1297,6 +1406,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-61",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O Racismo Institucional em Saúde é um Determinante Social que afeta o processo saúde-doença e a qualidade da assistência prestada. A manifestação mais evidente do racismo institucional é:",
     "options": [
@@ -1319,6 +1430,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-62",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A saúde é um direito de todos e dever do Estado, sendo garantida a participação da iniciativa privada no SUS. Sobre a participação complementar da iniciativa privada, de acordo com o Art. 199 da Constituição Federal e a Lei 8.080/90, assinale a alternativa correta:",
     "options": [
@@ -1341,6 +1454,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-63",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre a composição dos Conselhos e Conferências de Saúde, o princípio da paridade assegura a representação dos diversos segmentos sociais. Qual a correta distribuição percentual de representação nesses colegiados, conforme a Lei 8.142/90?",
     "options": [
@@ -1364,6 +1479,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-64",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Atenção Primária à Saúde (APS) é definida por um conjunto de atributos essenciais e derivados, sendo a base do ordenamento do SUS. Dentre os atributos essenciais da APS definidos pela PNAB, o que se refere à construção de uma relação duradoura e de confiança entre a equipe de saúde e o indivíduo, acompanhando-o ao longo de sua vida, é a:",
     "options": [
@@ -1386,6 +1503,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-65",
+    "topography": "15",
+    "topic": "Estratégia Saúde da Família",
     "module": "Saúde Coletiva",
     "text": "A territorialização é um pressuposto fundamental da Estratégia Saúde da Família (ESF) e da APS. Em termos de planejamento e gestão, a territorialização significa:",
     "options": [
@@ -1407,6 +1526,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-66",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A escala A.P.G.A.R. Familiar é uma ferramenta rápida e de fácil aplicação utilizada para avaliação da funcionalidade familiar na APS. Os domínios avaliados por essa escala NÃO incluem:",
     "options": [
@@ -1428,6 +1549,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-67",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O Genograma é uma ferramenta essencial utilizada pela Medicina de Família e Comunidade (MFC) e pelas equipes de ESF. O principal objetivo da utilização do Genograma na prática clínica é:",
     "options": [
@@ -1449,6 +1572,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-68",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O cuidado centrado na pessoa e na família é um princípio que permeia a APS e a medicina de família e comunidade. Qual a principal diferença entre a abordagem do cuidado Centrado na Pessoa e a abordagem Centrada na Doença?",
     "options": [
@@ -1470,6 +1595,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-69",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Um pesquisador sergipano realizou um estudo em 2024 para determinar o número total de casos de Diabetes Mellitus tipo 2 em uma população adulta com 10 mil habitantes de um bairro de Aracaju. O resultado encontrado foi de 800 casos já existentes na data do estudo. Essa medida epidemiológica é um(a):",
     "options": [
@@ -1491,6 +1618,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-70",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um estudo foi realizado para investigar se o uso de adoçantes artificiais na juventude aumenta o risco de desenvolvimento de Doença Renal Crônica (DRC) na vida adulta. O pesquisador selecionou 300 pacientes que já tinham DRC (casos) e 300 indivíduos sem a doença (controles). Em seguida, investigou, retrospectivamente, o histórico de uso de adoçantes em ambos os grupos. O delineamento epidemiológico utilizado foi:",
     "options": [
@@ -1512,6 +1641,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-71",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um estudo de Coorte Prospectivo sobre a relação entre o tabagismo e o desenvolvimento de Infarto Agudo do Miocárdio (IAM), o Risco Relativo (RR) foi calculado como 3,4 (IC95%: 2,1 - 5,9). Qual a interpretação correta desse resultado?",
     "options": [
@@ -1534,6 +1665,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-72",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O Coeficiente de Mortalidade Infantil (CMI) é um dos indicadores mais sensíveis da qualidade de vida e desenvolvimento socioeconômico de uma população. O CMI é calculado pela razão entre:",
     "options": [
@@ -1555,6 +1688,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-73",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A análise do Coeficiente de Mortalidade Infantil (CMI) geralmente é segmentada em Mortalidade Neonatal e Mortalidade Pós-neonatal. A Mortalidade Neonatal está intimamente associada aos seguintes fatores:",
     "options": [
@@ -1576,6 +1711,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-74",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um novo teste rápido para detecção de Dengue está sendo avaliado. A Sensibilidade do teste é definida como:",
     "options": [
@@ -1597,6 +1734,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-75",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um estudo, verificou-se que a incidência de pneumonia em crianças não vacinadas foi de 10%, e em crianças vacinadas foi de 2%. A medida de associação que representa o risco adicional de ocorrência da doença que pode ser atribuído à falta da vacina (exposição) é o(a):",
     "options": [
@@ -1618,6 +1757,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-76",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A Vigilância em Saúde é um processo contínuo e sistemático de coleta, consolidação, análise e disseminação de dados sobre eventos relacionados à saúde. O objetivo final e primordial da Vigilância em Saúde é:",
     "options": [
@@ -1638,6 +1779,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-77",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A Notificação Compulsória é um componente central da Vigilância Epidemiológica. Uma das seguintes condições é de Notificação Compulsória Imediata no nível municipal, exigindo ação rápida e prioritária do gestor:",
     "options": [
@@ -1660,6 +1803,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-78",
+    "topography": "15",
     "module": "Saúde Coletiva",
     "text": "Os Determinantes Sociais da Saúde (DSS) são as condições sociais em que as pessoas vivem e trabalham, que influenciam sua saúde. Segundo o modelo de Dahlgren & Whitehead, os Determinantes Intermediários incluem:",
     "options": [
@@ -1681,6 +1825,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-79",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A integração da Saúde Mental na APS é essencial para garantir a integralidade do cuidado. O mecanismo técnico-assistencial e pedagógico que permite aos profissionais do Centro de Atenção Psicossocial (CAPS) oferecerem apoio, supervisão e retaguarda às equipes da\n\nEstratégia Saúde da Família, com o objetivo de qualificar o manejo dos casos mais complexos no próprio território e evitar o referenciamento desnecessário, é denominado:",
     "options": [
@@ -1703,6 +1849,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-80",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Saúde Coletiva",
     "text": "Uma criança de 8 anos é atendida em uma Unidade Básica de Saúde (UBS) com quadro de febre há 3 dias, mialgia, dor retroorbital e rash cutâneo discreto. No exame físico, está hemodinamicamente estável, sem sinais de choque ou sangramento ativo. O médico da UBS realiza o teste do laço (prova do torniquete), que resulta positivo. De acordo com o manejo clínico da Dengue preconizado pelo Ministério da Saúde (MS), a correta classificação de risco e a conduta imediata na UBS para este paciente são:",
     "options": [
@@ -1724,6 +1872,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-81",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 28 anos refere o surgimento de úlceras dolorosas, de bordas irregulares, no grande lábio direito, após ter tido relação sexual há 7 dias. Ao exame, observam-se linfonodos inguinais aumentados e dolorosos com formação de bubão. Qual é o provável agente etiológico?",
     "options": [
@@ -1746,6 +1896,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-82",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher com 20 anos procura um ginecologista para orientação sobre o método anticoncepcional comportamental de Ogino-Knaus. Refere que a duração dos ciclos menstruais nos últimos seis meses foi: 31 dias/30 dias/28 dias/27 dias/31 dias /29 dias. O casal deve evitar relações sexuais durante o período fértil, portanto, o ginecologista deve orientar que o 1º e o último dia do período fértil são, respectivamente:",
     "options": [
@@ -1768,6 +1920,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-83",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação à drenagem dos órgãos genitais femininos, os vasos linfáticos que drenam o corpo do útero se dirigem para os linfonodos:",
     "options": [
@@ -1789,6 +1942,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-84",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, 36 anos, tabagista, com histórico de enxaqueca com aura, procura serviço de urgência por apresentar sangramento genital em grande quantidade há 5 dias. Ao exame especular observa-se sangramento exteriorizando-se pelo orifício externo do colo do útero. Realizado B-HCG que deu negativo. Foi realizado acesso venoso para reposição hipovolêmica com infusão de cristaloides e ácido tranexâmico venoso. Após estabilização do quadro, dentre as opções listadas abaixo, qual a melhor opção terapêutica para a paciente utilizar após a alta?",
     "options": [
@@ -1811,6 +1966,7 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-85",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Genitora leva a filha à consulta ginecológica, referindo preocupação, pois sua filha tem 14\n\nanos e ainda não teve a primeira menstruação. A ausência da primeira menstruação espontânea deve ser investigada nas situações listadas abaixo, exceto:",
     "options": [
@@ -1832,6 +1988,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-86",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Com relação à etiopatogenia da endometriose, é correto afirmar, exceto:",
     "options": [
@@ -1853,6 +2011,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-87",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "De acordo com a European Society of Gynecological Endoscopy (ESGE), os miomas submucosos são classificados em:",
     "options": [
@@ -1875,6 +2035,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-88",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 63 anos, apresenta tumor em ambos os ovários, ausência de doença na superfície ovariana ou tubária ou no líquido ou lavado peritoneais. Qual o estadiamento do câncer de ovário da paciente?",
     "options": [
@@ -1896,6 +2058,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-89",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "É contraindicação ao estrogênio oral na pós-menopausa, exceto:",
     "options": [
@@ -1917,6 +2081,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-90",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "O trato urinário baixo feminino é inervado pelos três sistemas: o simpático, o parassimpático e o autônomo. Os nervos que representam cada um desses sistemas são, respectivamente:",
     "options": [
@@ -1938,6 +2104,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-91",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação às modificações que ocorrem no organismo materno devido à gravidez, podemos afirmar, exceto:",
     "options": [
@@ -1959,6 +2127,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-92",
+    "topography": "5.2",
+    "topic": "Diagnóstico de gravidez",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em torno da sexta à oitava semana é visualizado o aumento da coloração violácea da mucosa vaginal. Esse sinal é chamado de:",
     "options": [
@@ -1980,6 +2150,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-93",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em situações com risco de morte materna extremamente elevado, a gravidez é fortemente contraindicada. As condições listadas abaixo são contraindicações à gestação, exceto:",
     "options": [
@@ -2001,6 +2173,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-94",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na presença de positividade para anticorpos anti-Ro/SSA ou anti-La/SSB, há risco aumentado da seguinte condição:",
     "options": [
@@ -2023,6 +2197,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-95",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "O diagnóstico de pré-eclâmpsia ocorre com a PA ≥ 140 ou 90 mmHg aferida em duas ocasiões, com intervalo ≥ 4 horas, após a 20ª semana de gestação associada a relação proteinúria/creatininúria ≥ 0,3 ou ≥ 300 mg/24 horas ou ≥ 2+ em fita ou associada a disfunção de órgão-alvo. Assinale a alternativa que corresponde a uma disfunção de órgão-alvo presente no diagnóstico de pré-eclâmpsia:",
     "options": [
@@ -2044,6 +2220,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-96",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "São contraindicações da tocólise, exceto:",
     "options": [
@@ -2065,6 +2243,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-97",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "A anemia mais comum durante a gestação é:",
     "options": [
@@ -2086,6 +2266,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-98",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "O diagnóstico da Síndrome Antifosfolípide (SAF) é estabelecido quando há presença de um ou mais critérios clínicos associados a um ou mais critérios laboratoriais. Qual alternativa que não corresponde a um critério clínico ou laboratorial de SAF?",
     "options": [
@@ -2107,6 +2289,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-99",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "São fatores de risco para placenta prévia, exceto:",
     "options": [
@@ -2128,6 +2312,8 @@ export const HUSE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "huse2026-100",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação às alterações comportamentais no puerpério, pode-se afirmar, exceto:",
     "options": [

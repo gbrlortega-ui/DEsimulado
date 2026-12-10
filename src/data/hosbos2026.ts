@@ -5,6 +5,7 @@ import { Question } from '../types';
 export const HOSBOS_2026_QUESTIONS: Question[] = [
   {
     "id": "hosbos2026-1",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 61 anos, tabagista e etilista crônico, apresenta disfagia progressiva há 3 meses, inicialmente para sólidos e atualmente também para líquidos. Relata perda ponderal de 14 kg no período. Endoscopia digestiva alta mostra lesão vegetante e ulcerada no terço médio do esôfago, com estenose significativa. A biópsia confirmou carcinoma espinocelular.\n\nQual é a conduta inicial mais adequada nesse caso?",
     "options": [
@@ -27,6 +28,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-2",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Mulher de 75 anos apresenta há alguns meses dor epigástrica, plenitude pós-prandial e náuseas. Endoscopia digestiva alta mostra úlcera gástrica de 2,5 cm em pequena curvatura, bordas elevadas e friáveis. Biópsia revelou adenocarcinoma gástrico. Estadiamento inicial com TC mostra tumor restrito à parede gástrica, sem linfonodomegalias ou metástases.\n\nEm relação ao tratamento mais indicado, assinale a alternativa correta.",
     "options": [
@@ -49,6 +51,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-3",
+    "topography": "3.2",
+    "topic": "Hepatocarcinoma",
     "module": "Cirurgia",
     "text": "Homem de 63 anos, portador de hepatite C crônica e cirrose Child-Pugh A, apresenta nódulo hepático de 2,8 cm detectado em exame de imagem. Ressonância magnética mostra lesão hipervascular na fase arterial com washout na fase venosa. Alfa-fetoproteína: 480 ng/mL. Não há sinais de hipertensão portal significativa.\n\nDiante desse quadro, qual é a melhor opção terapêutica?",
     "options": [
@@ -71,6 +75,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-4",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Mulher de 42 anos, previamente hígida, procura pronto-socorro com dor intensa em hipocôndrio direito, febre (38,7 ºC) e icterícia progressiva. Ao exame: pressão arterial: 100 × 60 mmHg, FC: 110 bpm. Laboratório: leucocitose e bilirrubina total de 6 mg/dL. Ultrassonografia: vesícula com cálculos e dilatação de vias biliares intra e extra-hepáticas.\n\nQual é a conduta inicial mais apropriada nesse caso?",
     "options": [
@@ -93,6 +99,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-5",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Homem de 24 anos apresenta dor abdominal difusa há 24 horas, que migrou para fossa ilíaca direita. Relata febre baixa e anorexia. Ao exame: dor intensa à palpação profunda em FID, defesa muscular e sinal de Blumberg positivo. Leucócitos: 15.000/mm³. Ultrassonografia: apêndice não compressível, medindo 10 mm, com líquido periapendicular.\n\nQual é a conduta a ser seguida nesse caso?",
     "options": [
@@ -114,6 +122,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-6",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Um homem de 32 anos, vítima de colisão motociclística, chega ao pronto-socorro. Ele está consciente, pálido, sudorético, com PA: 90 × 60 mmHg, FC: 132 bpm, FR: 26 irpm e saturação periférica de O₂: 92% em ar ambiente. Durante a avaliação primária, não há sinais de exsanguinação, pneumotórax hipertensivo, tamponamento cardíaco ou suspeita de lesão da coluna cervical. Os acessos venosos periféricos calibrosos foram obtidos, e 1 L de solução cristaloide aquecida já foi administrado, sem resposta significativa.\n\nQual é a conduta mais adequada?",
     "options": [
@@ -136,6 +146,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-7",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Homem, 27 anos, vítima de ferimento contuso em hemitórax direito. Apresenta-se consciente, dispneico, com murmúrio vesicular abolido à direita, jugulares planas, sem desvio de traqueia, saturação de O₂: 86% em ar ambiente, hipotensão arterial e taquicardia. Radiografia de tórax evidencia imagem radiopaca em hemitórax direito. Escala de coma de Glasgow = 15.\n\nQual é a conduta mais apropriada para obter melhora da ventilação do paciente?",
     "options": [
@@ -158,6 +170,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-8",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Homem de 40 anos sofre acidente automobilístico de alta energia. Chega ao pronto-socorro em instabilidade hemodinâmica, com dor abdominal difusa e sinais de irritação peritoneal ao exame físico. FAST mostra líquido livre em foco hepatorrenal e esplenorrenal.\n\nQual é a conduta mais indicada para essa situação?",
     "options": [
@@ -180,6 +194,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-9",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Mulher de 25 anos, vítima de colisão automotiva frontal, apresenta rebaixamento do nível de consciência por trauma cranioencefálico grave (Escala de coma de Glasgow: 7), FR: 10 irpm e saturação de O₂: 82% em O₂ suplementar. Há suspeita de fratura de coluna cervical. Vias aéreas pérvias.\n\nNesse caso, qual é a conduta imediata correta?",
     "options": [
@@ -202,6 +218,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-10",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Homem de 36 anos sofreu ferimento por arma branca em zona II cervical, região ântero-lateral à esquerda. Apresenta instabilidade hemodinâmica por sangramento ativo, dispneia progressiva e enfisema subcutâneo cervical.\n\nAssinale a alternativa que contempla a abordagem correta para o paciente após avaliação inicial com estabelecimento de uma via aérea definitiva.",
     "options": [
@@ -224,6 +242,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-11",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Sobre o uso de drenos na prática cirúrgica, assinale a alternativa correta.",
     "options": [
@@ -245,6 +265,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-12",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Em relação às sondas utilizadas em cirurgia, é correto afirmar que",
     "options": [
@@ -266,6 +287,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-13",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Em relação aos fios de sutura e às agulhas cirúrgicas, assinale a alternativa correta.",
     "options": [
@@ -287,6 +310,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-14",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Assinale a alternativa correta sobre o instrumental cirúrgico.",
     "options": [
@@ -307,6 +331,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-15",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Sobre as técnicas de sutura, é correto afirmar que a sutura",
     "options": [
@@ -327,6 +353,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-16",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Sobre o abdome agudo, assinale a alternativa correta.",
     "options": [
@@ -348,6 +376,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-17",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Em relação à hemorragia digestiva alta (HDA), assinale a alternativa correta.",
     "options": [
@@ -369,6 +399,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-18",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Cirurgia",
     "text": "Sobre a hemorragia digestiva baixa (HDB), assinale a alternativa correta.",
     "options": [
@@ -389,6 +421,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-19",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Sobre as afecções cirúrgicas do pâncreas, assinale a alternativa correta.",
     "options": [
@@ -410,6 +444,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-20",
+    "topography": "2.1",
+    "topic": "Derrame pleural",
     "module": "Cirurgia",
     "text": "Sobre as afecções cirúrgicas do tórax, assinale a alternativa correta.",
     "options": [
@@ -431,6 +467,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-21",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino de 59 anos, portador de hipertensão arterial sistêmica, dislipidemia mista, com história de dor torácica opressiva há 70 minutos e com sudorese chega ao pronto atendimento de um hospital terciário e realiza o eletrocardiograma de repouso a seguir em menos de 10 minutos:\n\nA conduta indicada neste caso é",
     "options": [
@@ -455,6 +493,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-22",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Paciente do sexo feminino de 34 anos, portadora de asma e com história de episódios recorrentes de tosse não produtiva e cansaço aos esforços, fazendo uso de SABA inalatório, com melhora após 4 – 5 puffs, relata história de contato com perfume novo, evoluindo imediatamente com episódio de sibilos, aumento da intensidade da dispneia, fala com frases curtas e, na SatO₂ domiciliar, apresentação de 91% em ar ambiente, frequência cardíaca de 112 bpm, pressão arterial de 138 × 88 mmHg e frequência respiratória de 22 irpm. Quando da sua chegada ao pronto atendimento, a conduta inicial deve ser",
     "options": [
@@ -477,6 +517,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-23",
+    "topography": "2.1",
+    "topic": "SDRA",
     "module": "Clínica Médica",
     "text": "Em relação às estratégias de ventilação mecânica no paciente com síndrome do desconforto respiratório agudo (SDRA), é correto afirmar que",
     "options": [
@@ -499,6 +541,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-24",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "Paciente de 48 anos, portadora de diabetes mellitus tipo 2 há 5 anos, obesa (IMC 34 kg/m²), em uso de metformina 2 g/dia e semaglutida há 3 meses, apresenta dor epigástrica súbita irradiada para dorso, acompanhada de náuseas e vômitos há 12 horas. Refere etilismo ocasional. Ao exame físico, apresenta PA: 104 × 70 mmHg, FC: 118 bpm, T: 38,2 ºC, abdome com dor epigástrica, defesa moderada, sem icterícia. Exames complementares apresentam amilase sérica 1.200 U/L, lipase 1.850 U/L e tomografia de abdome com contraste: pancreatite intersticial sem necrose.\n\nQual é a conduta inicial a partir de agora?",
     "options": [
@@ -521,6 +565,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-25",
+    "topography": "2.2",
+    "topic": "Dislipidemia",
     "module": "Clínica Médica",
     "text": "Sobre a lipoproteína(a), assinale a alternativa correta.",
     "options": [
@@ -542,6 +588,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-26",
+    "topography": "9",
+    "topic": "Anemia ferropriva",
     "module": "Clínica Médica",
     "text": "Assinale a alternativa que descreve corretamente a fisiopatologia da anemia ferropriva.",
     "options": [
@@ -563,6 +611,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-27",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino de 56 anos, no terceiro dia do pós-artroplastia total de quadril esquerdo, tem como antecedentes nefropatia diabética, diabetes mellitus e hipertensão arterial e faz uso das medicações insulina NPH/regular, losartana 50 mg/dia, atorvastatina 40 mg/dia, enoxaparina 40 mg SC/dia (profilaxia). Durante a internação, apresenta queixa de dispneia súbita e dor torácica pleurítica há 8 horas. Ao exame físico, apresenta PA: 128 × 72 mmHg, FC: 108 bpm, FR: 22 irpm, SpO₂ 95% AA, turgência jugular ausente, ausculta pulmonar limpa, MMII com edema 2+/4 E, sinal de Homans positivo E. Exames complementares: Eletrocardiograma de repouso com taquicardia sinusal. Troponina 0,09 ng/mL (VN < 0,03), BNP 480 pg/mL. Ecocardiograma à beira-leito: VD dilatado, hipocinesia de parede livre. Angiotomografia de artérias pulmonares com presença de trombos septais inferiores.\n\nDiante do quadro atual, a conduta é",
     "options": [
@@ -585,6 +635,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-28",
+    "topography": "2.2",
+    "topic": "Arritmias",
     "module": "Clínica Médica",
     "text": "Assinale a alternativa correta sobre a conduta inicial no manejo da taquicardia ventricular (TV) sustentada monomórfica em paciente estável hemodinamicamente.",
     "options": [
@@ -607,6 +659,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-29",
+    "topography": "1.1",
+    "topic": "Cefaleias",
     "module": "Clínica Médica",
     "text": "Paciente do sexo feminino de 28 anos procura atendimento por crises recorrentes de cefaleia há 2 anos. Refere dor unilateral, pulsátil, de forte intensidade, acompanhada de náuseas, fotofobia e fonofobia. As crises duram entre 12 e 24 horas e ocorrem 4 a 5 vezes por mês, impactando suas atividades laborais. Ela relata que analgésicos simples e anti-inflamatórios aliviam parcialmente os sintomas, mas não previnem a recorrência. O exame neurológico está normal.\n\nConsiderando o caso descrito, assinale a alternativa correta.",
     "options": [
@@ -629,6 +683,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-30",
+    "topography": "6.2",
+    "topic": "Pé diabético",
     "module": "Clínica Médica",
     "text": "Paciente de 64 anos, portador de diabetes mellitus tipo 2 há 20 anos, hipertensão arterial e neuropatia periférica grave, apresenta úlcera plantar no hálux direito há 3 semanas, com aumento da secreção purulenta e odor fétido. Ao exame físico do pé direito, apresenta úlcera de 2,5 cm, fundo necrótico, bordas irregulares, eritema e calor perilesional, drenagem purulenta abundante, pulsos pediosos palpáveis. Exames complementares: glicemia capilar: 238 mg/dL, HbA1c: 9,2%. Radiografia do pé com suspeita de erosão da falange distal.\n\nA intervenção terapêutica neste caso é",
     "options": [
@@ -651,6 +707,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-31",
+    "topography": "2.1",
     "module": "Clínica Médica",
     "text": "Em relação à prova de função pulmonar completa, assinale a alternativa correta.",
     "options": [
@@ -672,6 +729,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-32",
+    "topography": "3.2",
+    "topic": "Peritonite bacteriana espontânea",
     "module": "Clínica Médica",
     "text": "Paciente etilista ativo, com cirrose alcoólica e ascite refratária, em acompanhamento ambulatorial, com uso de espironolactona 100 mg/d, furosemida 40 mg/d e propranolol, chega ao pronto atendimento por dor abdominal, febre de 38,2 ºC e confusão leve. Realizada a paracentese diagnóstica com aspecto turvo, contagem de polimorfonucleares de 320/mm³, proteínas: 1,0 g/dL; cultura pendente. Diante do quadro atual, a indicação terapêutica é",
     "options": [
@@ -694,6 +753,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-33",
+    "topography": "1.2",
+    "topic": "Catarata",
     "module": "Clínica Médica",
     "text": "Sobre a catarata, assinale a alternativa correta.",
     "options": [
@@ -715,6 +776,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-34",
+    "topography": "2.1",
+    "topic": "Derrame pleural",
     "module": "Clínica Médica",
     "text": "Sobre a diferenciação entre transudato e exsudato pleural, de acordo com os critérios de Light, assinale a alternativa correta.",
     "options": [
@@ -736,6 +799,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-35",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Paciente jovem, de 27 anos, previamente hígido, apresenta dor abdominal há 36 horas, iniciada em região periumbilical e migrada para fossa ilíaca direita, e refere febre baixa e anorexia. Ao exame físico: PA: 118 × 72 mmHg, FC: 104 bpm, T: 38,4 ºC, abdome: dor intensa em fossa ilíaca direita, defesa involuntária, sinal de Blumberg positivo, ruídos hipoativos. Exames complementares com hemograma: leucócitos 15.200/mm³ (neutrófilos 85%) e tomografia computadorizada de abdome: apêndice 12 mm, paredes espessadas, presença de líquido livre pericecal, sem abscesso.\n\nA conduta inicial deve ser",
     "options": [
@@ -758,6 +823,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-36",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Clínica Médica",
     "text": "Paciente de 23 anos, estudante de medicina, sofreu acidente perfurocortante com agulha usada em paciente com HIV internado na enfermaria. Imediatamente, lavou com água corrente e procurou atendimento em menos de 2 horas. Paciente-fonte está em avaliação, sem resultados disponíveis. Estudante é saudável, não gestante, vacinação em dia.\n\nA conduta inicial correta é",
     "options": [
@@ -780,6 +847,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-37",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Clínica Médica",
     "text": "Paciente de 61 anos do sexo feminino apresenta antecedente de diabetes mellitus controlado, sem imunossupressão ou uso de corticoides, nunca teve episódio de herpes zoster, chega à consulta de rotina perguntando sobre vacinas. Está com esquema atualizado para influenza, pneumococo e covid-19.\n\nAssinale a alternativa que apresenta a recomendação atual para este caso.",
     "options": [
@@ -802,6 +871,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-38",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Em relação ao tratamento da tuberculose pulmonar sensível, assinale a alternativa correta.",
     "options": [
@@ -824,6 +895,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-39",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "Paciente de 73 anos, previamente independente para as atividades de vida diária, apresenta início súbito de afasia e hemiparesia direita há 120 minutos. Tem antecedentes de hipertensão arterial e arritmia cardíaca e faz uso das medicações anlodipino 10 mg/d e hidroclorotiazida 25 mg/d. Na entrada da sala de emergência, apresenta PA de 168 × 96 mmHg e glicemia de 118 mg/dL. Realizada a avaliação de nível de consciência, linguagem, força muscular, coordenação, sensibilidade e função dos olhos, resultando em um NIHSS 18. Encaminhada para angiotomografia de crânio, que não evidenciou hemorragia intraparenquimatosa e oclusão de M1 esquerda conforme o corte tomográfico a seguir:\n\nA conduta a partir da sala de emergência é:",
     "options": [
@@ -847,6 +920,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-40",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Paciente de 68 anos, ex-tabagista, portador de hipertensão arterial e infarto prévio de parede anterior há 6 anos, é acompanhado em ambulatório de cardiologia. Apresenta dispneia progressiva aos esforços há 12 meses, atualmente para atividades leves (NYHA III). Refere ortopneia e episódios de dispneia paroxística noturna. Nega angina atual. Ao exame físico: PA: 108 × 70 mmHg, FC: 78 bpm, ritmo regular, estertores crepitantes em bases pulmonares, turgência jugular 2+/4, edema maleolar bilateral 2+/4. Exames complementares recentes: Ecocardiograma: fração de ejeção do VE: 28%, VE dilatado, disfunção sistólica difusa, valvas sem alterações significativas. Laboratório: creatinina: 1,2 mg/dL, K+: 4,5 mEq/L, BNP: 1.850 pg/mL. Medicações atuais: carvedilol 25 mg 12/12 h, enalapril 10 mg 12/12 h, furosemida 40 mg/dia.\n\nQual é o próximo passo terapêutico mais adequado para otimizar o tratamento desse paciente?",
     "options": [
@@ -869,6 +944,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-41",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "A vacinação contra o HPV foi incorporada ao SUS em 2014, como estratégia adicional de prevenção primária ao câncer de colo uterino. De acordo com o calendário nacional atual de imunização, como deve ser prescrita a vacina quadrivalente do HPV (4HPV) para uma criança hígida de 9 anos de idade que irá tomá-la pelo SUS?",
     "options": [
@@ -890,6 +967,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-42",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "No Brasil, estimam-se, para cada ano do triênio de 2023-2025, 17.010 casos novos de câncer de colo do útero, correspondendo a um risco calculado de 15,38 casos/100 mil mulheres. Desse modo, o câncer de colo do útero representa o terceiro câncer mais incidente em mulheres no país. O programa brasileiro de rastreamento do câncer do colo do útero foi implementado em 1984, e, desde então, o modelo adotado passou por diversas atualizações.\n\nQual a idade de início e o modelo de rastreamento recomendado, de acordo com a mais atual Diretriz Brasileira para o Rastreamento Câncer de Colo Uterino, publicada em agosto de 2025, para mulheres de risco padrão?",
     "options": [
@@ -912,6 +991,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-43",
+    "topography": "4.1",
+    "topic": "Cistite",
     "module": "Ginecologia e Obstetrícia",
     "text": "A infecção do trato urinário (ITU) é uma das infecções bacterianas mais incidentes em adultos. Cerca de 60% das mulheres apresentarão um episódio de ITU durante a vida e, dessas, pelo menos 25% terão uma ou mais recorrências e de 2% a 5% desenvolverão ITU de repetição. Considerando esse cenário, assinale a alternativa que apresenta a medida, demonstrada em meta-análises, recomendada para diminuir a incidência de ITU de repetição na pós-menopausa.",
     "options": [
@@ -934,6 +1015,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-44",
+    "topography": "4.1",
+    "topic": "Cistite",
     "module": "Ginecologia e Obstetrícia",
     "text": "De acordo com a Diretriz da Sociedade Americana de Urologia de infecções recorrentes do trato urinário, o antibiótico que pode ser administrado a cada 10 dias para prevenção de infecção urinária de repetição é",
     "options": [
@@ -956,6 +1039,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-45",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "O momento ideal para o congelamento de óvulos é entre 25 e 35 anos de idade, com base na combinação de quantidade e qualidade dos óvulos. Procedimentos realizados após os 38 anos, embora possam ser feitos, apresentam taxas mais baixas de sucesso em razão da maior prevalência de aneuploidias. Nesse contexto, assinale a alternativa que indica o marcador mais adequado para avaliação de reserva ovariana.",
     "options": [
@@ -978,6 +1063,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-46",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "As malformações mullerianas são anormalidades congênitas do sistema reprodutor feminino. Sobre essas malformações, é correto afirmar que",
     "options": [
@@ -999,6 +1085,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-47",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Ginecologia e Obstetrícia",
     "text": "As mulheres, de maneira geral, têm risco aumentado e sofrimento psicossocial após o diagnóstico de câncer. Isso se deve, em parte, não apenas à doença e à terapia agressiva associada, mas também à etapa de vida no momento do diagnóstico e pelas especificidades do gênero feminino. Nesse momento, a postura de cuidado recomendada para o médico ou ginecologista, ao lidar com pacientes diagnosticados com câncer ginecológico, é a de",
     "options": [
@@ -1021,6 +1109,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-48",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 51 anos vem ao consultório ginecológico queixando-se de sudorese noturna, irritabilidade, falha de memória e irregularidade menstrual nos últimos 2 anos. Trouxe exames recentes: imagens, incluindo mamografia, sem alterações, exceto por densitometria óssea com diagnóstico de osteopenia em colo de fêmur. Ultrassom transvaginal: eco endometrial homogêneo, medindo 4 mm. Exames laboratoriais: FSH: 60 UI/L, estradiol: < 5; glicemia 90, Hb glicada: 5,7 g/dL, colesterol total: 190, HDL: 50, LDL: 135. Outros exames sem alterações. Paciente nega comorbidades. Considerando essas informações, assinale a alternativa que representa o tratamento mais adequado.",
     "options": [
@@ -1043,6 +1133,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-49",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "O câncer de ovário é a neoplasia ginecológica mais letal e é a quinta causa mais comum de câncer em mulheres. A incidência é mais alta na Europa e nos Estados Unidos e mais baixa no Japão e em países em desenvolvimento. A respeito dessa doença, assinale a alternativa correta.",
     "options": [
@@ -1064,6 +1156,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-50",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "De acordo com a Organização Mundial de Saúde (OMS), a prematuridade é a maior causa de morbidade e mortalidade neonatal no mundo e a principal causa de morte de crianças abaixo de 5 anos de idade. Em relação à predição de riscos e a abordagem do paciente na profilaxia da prematuridade, assinale a alternativa correta.",
     "options": [
@@ -1086,6 +1180,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-51",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a alternativa que apresenta a condição conhecida como vasa prévia na gestação.",
     "options": [
@@ -1107,6 +1202,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-52",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, idade gestacional de 9 semanas, veio à primeira consulta de pré-natal já com resultado de glicemia de jejum colhida nesta gestação de 92 mg/dL. Com base nesse caso clínico, assinale a alternativa correta.",
     "options": [
@@ -1128,6 +1225,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-53",
+    "topography": "14",
+    "topic": "Emergências obstétricas",
     "module": "Ginecologia e Obstetrícia",
     "text": "B.N.V., 32 anos, GIII PII 2C A0, idade gestacional de 30 semanas, deu entrada no Pronto-Socorro Ginecológico e Obstétrico (PSGO) referindo dor de início subido em região de hipogástrio, além de mínimo sangramento vaginal. No exame físico: PA: 90 x 60 mmHg, FC: 100 bpm, paciente hipocorada +/4+, BCF: 110 bpm. Abdome: dor à descompressão brusca positiva, tônus uterino normal. Considerando o exposto, assinale a alternativa que apresenta o diagnóstico provável.",
     "options": [
@@ -1150,6 +1249,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-54",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "T.B.C., 40 anos, veio à medicina fetal para exame morfológico de primeiro trimestre da gestação. À ecografia, identificado CCN de 90 mm e transluscência nucal (TN) de 2 mm, ducto venoso com onda A positiva e regurgitação de tricúspide ausente. Com base nos dados apresentados, assinale a alternativa correta.",
     "options": [
@@ -1172,6 +1273,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-55",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "D.B.V., primigesta, idade gestacional cronológica de 8 semanas, deu entrada no Pronto-Socorro Ginecológico e Obstétrico (PSGO) com queixa de sangramento vaginal escuro, de início há 1 dia. Nega dor tipo cólica. No exame ginecológico: Especular: mínima quantidade de sangue escuro coletado em fundo de saco posterior, sem sangramento ativo. Toque vaginal: colo impérvio. Sem dor à mobilização. Fundo uterino intrapélvico. De acordo com as informações apresentadas, trata-se de",
     "options": [
@@ -1193,6 +1296,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-56",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "O lúpus eritematoso sistêmico (LES) é a doença autoimune mais frequente na mulher em idade fértil. Nas pacientes portadoras da doença, a gestação é de alto risco, apesar da redução importante da morbidade e mortalidade materna e fetal nos últimos anos. Nesse contexto, assinale a alternativa que representa a melhor conduta em relação às pacientes gestantes portadoras de anticorpo anti-Ro.",
     "options": [
@@ -1215,6 +1319,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-57",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "A pré-eclâmpsia é responsável por 15% dos partos prematuros e por 20% de todos os recém-nascidos com muito baixo peso ao nascer (< 1.500 g), com altos custos à saúde pública. Desse modo, saber diagnosticar e conduzir esses casos de gestação de alto risco é de extrema importância. Frente a isso, o exame mais adequado para avaliar a vitalidade fetal diante uma paciente com pré-eclâmpsia, com idade gestacional de 34 semanas, associada à restrição de crescimento intrauterino grave é",
     "options": [
@@ -1237,6 +1343,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-58",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "As doenças hipertensivas representam a segunda causa de mortalidade materna obstétrica direta no mundo e, no Brasil, a hipertensão é a principal causa de óbitos maternos por complicações obstétricas. Por esse motivo é importante saber diagnosticar de forma adequada essa doença. Nesse quadro, assinale a alternativa correta com relação à pré-eclâmpsia.",
     "options": [
@@ -1258,6 +1366,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-59",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "S.P.T., 33 anos, GII PI1N A0, idade gestacional de 37 semanas e 1 dia, veio à medicina fetal para ultrassom obstétrico com doppler. No exame: peso fetal no percentil 9, circunferência abdominal no percentil 2, doppler de artéria umbilical normal. Placenta anterior, grau II de Grannum, MBV (maior bolsão vertical): 45 mm, BCF: 133 bpm. No exame físico: AU: 32 cm, dinâmica uterina ausente; ao toque vaginal: colo impérvio, grosso e posterior. De acordo com o caso relatado, assinale a alternativa que apresenta o diagnóstico correto e conduta mais adequada.",
     "options": [
@@ -1279,6 +1389,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-60",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "T.V.N., 35 anos, GIV PII 1N 1C (há 4 anos) AI, idade gestacional de 37 semanas, deu entrada no Pronto-Socorro Ginecológico e Obstétrico (PSGO) com queixa de perda de líquido em moderada quantidade há cerca de 30 minutos. Refere pesquisa de Streptococco beta hemolítico do grupo B desconhecida. Nega dor tipo contração uterina. Nega comorbidades. No exame físico: AU: 36 cm, DU ausente, BCF: 140 bpm; exame especular: colo uterino sem lesões. Colo impérvio, grosso e posterior. Saída de pequena quantidade de líquido claro com grumos pelo orifício externo do colo uterino. Com relação ao caso clínico apresentado, assinale a conduta correta.",
     "options": [
@@ -1305,6 +1417,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-61",
+    "topography": "13",
     "module": "Pediatria",
     "text": "Mateus, escolar, sexo masculino, com 9 anos, é levado ao ambulatório com queixas de dificuldade de concentração e inquietação excessiva desde os primeiros anos escolares. A mãe relata que ele frequentemente começa atividades, mas não as conclui, facilmente se distrai com estímulos externos e demonstra dificuldade em permanecer sentado por longos períodos, tanto em casa quanto na escola. Os professores relatam que ele frequentemente interrompe as aulas falando fora de hora, perde objetos escolares com frequência e apresenta dificuldades significativas para seguir instruções, embora não demonstre déficit intelectual. Além disso, a mãe refere que Mateus tem dificuldade em organizar tarefas e esquece com frequência compromissos, como levar livros para a escola ou fazer os deveres de casa. No exame clínico, não há alterações significativas, e o desenvolvimento global de Mateus é compatível com sua idade. Questionada sobre outros aspectos, a mãe informa que essas características influenciam negativamente o desempenho escolar e as relações dele tanto em casa quanto com amigos. Com base no quadro descrito, é correto afirmar que",
     "options": [
@@ -1326,6 +1439,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-62",
+    "topography": "1.4",
+    "topic": "Herpes simples",
     "module": "Pediatria",
     "text": "Lactente, sexo feminino, com 2 anos, é levada ao pronto atendimento com queixa de febre alta há 4 dias, acompanhada de irritabilidade intensa, recusa alimentar e lesões dolorosas na boca. A mãe relata que a menina começou a apresentar hiperemia gengival e pequenos pontos avermelhados na mucosa oral que evoluíram para úlceras dolorosas, além de halitose. Nega sintomas respiratórios ou diarreia. Na consulta, observam-se múltiplas vesículas e úlceras em lábios, língua, palato e gengiva, além de gengivite difusa com sangramento gengival espontâneo. A paciente está febril (T: 38,8 ºC), em regular estado geral, hipoativa, hidratada, com discreta adenomegalia submandibular bilateral. Não há outras alterações ao exame sistêmico. Com base na principal hipótese diagnóstica, assinale a alternativa é correta.",
     "options": [
@@ -1347,6 +1462,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-63",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Lactente, sexo feminino, com 40 dias de idade, é trazida ao ambulatório para consulta de rotina. Nascida a termo, com peso adequado, ela recebeu a vacina BCG com 4 dias de vida. Durante a consulta, a mãe aponta que há um pequeno nódulo indolor na região de aplicação da vacina, no braço direito, que evoluiu com uma úlcera de aproximadamente 6 mm, sem sinais de inflamação ao redor. Relata que o achado surgiu há cerca de 10 dias e tem evoluído lentamente. A mãe está preocupada e pergunta se é necessário tratar a lesão. A lactente encontra-se em bom estado geral, sem febre ou comprometimento sistêmico. Com base no caso apresentado, qual é a conduta mais apropriada em relação à lesão apontada pela mãe?",
     "options": [
@@ -1368,6 +1485,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-64",
+    "topography": "10",
+    "topic": "Raiva",
     "module": "Pediatria",
     "text": "Escolar, sexo masculino, de 9 anos, é levado à Unidade Básica de Saúde (UBS) após ter sofrido uma mordida superficial na região do antebraço esquerdo enquanto brincava com um gato desconhecido que apareceu na propriedade rural onde reside com a família. A mãe relata que o animal fugiu logo após o incidente, impossibilitando sua captura para observação. O exame físico revela uma lesão única, superficial, em região dorsal do pé esquerdo, próxima ao tornozelo, sem sinais de infecção inicial ou edema. A família informa que a criança nunca foi vacinada contra a raiva. A equipe médica discute a implementação das medidas de profilaxia antirrábica. Com base no quadro descrito e nas orientações atuais do Ministério da Saúde sobre profilaxia antirrábica, qual é a conduta mais adequada para este caso?",
     "options": [
@@ -1390,6 +1509,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-65",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Lactente, sexo feminino, de 2 meses de idade, nascida a termo (39 semanas) com peso ao nascimento de 3.200 g, comparece à consulta de puericultura para acompanhamento. A mãe relata está exclusivamente em aleitamento materno, apresenta bom ganho de peso (peso atual 5.100 g) e está ativa, sem intercorrências. A história pré-natal foi adequada, a mãe realizou suplementação com sulfato ferroso durante a gestação, e não há antecedentes familiares ou pessoais importantes. O parto ocorreu sem intercorrências. Na consulta, a mãe questiona sobre o momento adequado para a profilaxia com ferro e como realizar essa suplementação de maneira eficaz para prevenir anemia. Com base no caso apresentado e nas recomendações atuais da Sociedade Brasileira de Pediatria (SBP) sobre profilaxia com ferro, qual é a conduta correta?",
     "options": [
@@ -1412,6 +1533,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-66",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Lactente de 2 meses, sexo masculino, é trazido ao ambulatório com queixa de lesões cutâneas desde o segundo mês de vida. A mãe relata o aparecimento de áreas avermelhadas com descamação fina no couro cabeludo e sobrancelhas. Nos últimos dias, surgiram lesões semelhantes em regiões retroauriculares e nas dobras axilares e inguinais, algumas associadas a crostas amareladas e aderentes. O bebê não apresenta febre, mantém bom estado geral e está em aleitamento materno exclusivo, sem antecedentes relevantes. Ao exame físico, nota-se, no couro cabeludo, áreas de placas eritematosas com descamação oleosa e crostas amareladas e, nas regiões retroauriculares e de dobras, placas eritematosas brilhantes, com descamação fina e discreto aspecto úmido. Com base no quadro clínico descrito, qual é o diagnóstico mais provável?",
     "options": [
@@ -1432,6 +1554,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-67",
+    "topography": "11",
+    "topic": "Desnutrição",
     "module": "Pediatria",
     "text": "Pré-escolar, sexo masculino, com 4 anos é trazido ao ambulatório para avaliação devido a “fraqueza” e “queda de cabelo”, referidas pela mãe ao longo dos últimos meses. A mãe relata que perdeu o hábito de levar a filha às consultas de rotina em razão de dificuldades financeiras e que, em casa, a alimentação predominante é baseada em arroz, macarrão e café com leite, com consumo muito restrito de frutas, legumes e proteínas. A criança tem apresentado infecções respiratórias frequentes e cansaço durante brincadeiras. Ao exame físico, a criança encontra-se em regular estado geral, hipoativa, com palidez cutânea e mucosa evidente, além de cabelos quebradiços e finos, unhas com descamação e edema frio de membros inferiores ++/4+ com cacifo. A avaliação antropométrica mostra: Peso para a Idade (P/I): abaixo do escore Z –3; Estatura para a Idade (E/I): entre os escores Z –2 e –3; Peso para a Estatura (P/E): abaixo do escore Z –3; IMC para a Idade (IMC/I): abaixo do escore Z –3. Com base no quadro descrito, qual é a classificação nutricional dessa criança de acordo com os critérios da Organização Mundial da Saúde (OMS)?",
     "options": [
@@ -1454,6 +1578,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-68",
+    "topography": "15",
+    "topic": "Saúde da criança",
     "module": "Pediatria",
     "text": "Adolescente, sexo masculino, 14 anos, é trazido à consulta pelos pais devido a uma mudança abrupta de comportamento nas últimas semanas. Eles relatam que o menino, anteriormente sociável e com bom desempenho escolar, tornou-se retraído, evitou atividades em grupo, demonstrou resistência a ir à escola e passou a apresentar episódios de choro frequente. A mãe menciona que o filho parece estar constantemente checando o celular, com expressões de ansiedade, mas evita compartilhar o que está acontecendo. Após muita insistência, ele revelou que está sendo alvo de mensagens ofensivas e humilhantes em redes sociais, por parte de colegas de classe, que começaram há dois meses e intensificaram-se após ele postar uma foto em um perfil privado. As mensagens incluem insultos sobre sua aparência, ameaças veladas e uso de imagens editadas para ridicularizá-lo. A família está muito preocupada com sinais de fadiga extrema, insônia e uma diminuição no interesse por atividades que João antes apreciava. Com base no caso apresentado, assinale a alternativa correta.",
     "options": [
@@ -1475,6 +1601,7 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-69",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente do sexo feminino, 3 meses de idade, é trazida ao pronto-socorro com queixa de tosse há 10 dias, que piorou nos últimos 3 dias. A mãe relata múltiplos episódios de tosse paroxística, seguidos de esforço respiratório intenso e cianose facial, com duração de 30 a 60 segundos. Não houve febre, mas a criança evoluiu com dificuldade alimentar e engasgos devido aos episódios frequentes de tosse. Antecedentes perinatais sem intercorrências, sendo a gestação a termo com parto vaginal. Ao exame físico, a paciente está ativa, porém apresenta taquipneia (FR: 60 irpm), cianose perioral intermitente e dessaturação durante um episódio de tosse observado (SpO₂: 88%). Ausculta pulmonar com murmúrio vesicular preservado, sem sibilos ou estertores. Exame cardiovascular sem alterações. Exames laboratoriais revelam hemoglobina de 10,2 g/dL, hematócrito de 32%, leucocitose com 18.500/mm³ (80% linfócitos). Assinale a alternativa correta sobre a doença mais provável dessa criança.",
     "options": [
@@ -1496,6 +1623,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-70",
+    "topography": "3.1",
+    "topic": "Constipação intestinal",
     "module": "Pediatria",
     "text": "Escolar, sexo feminino, com 7 anos é trazida ao ambulatório pelos pais com queixa de “diarreia constante” há cerca de 6 meses. Os responsáveis relatam que a criança frequentemente evacua pequenas quantidades de fezes pastosas, com odor muito forte, aproximadamente 3 a 4 vezes ao dia, sendo a maioria dos episódios observada nas roupas íntimas. Relatam que antes do início dessa “diarreia”, a paciente frequentemente se queixava de dor abdominal esporádica e dificuldade para evacuar. Negam febre, emagrecimento ou mudança na dieta. No histórico alimentar, a família menciona baixa ingestão de fibras e de líquidos. Ao exame físico, a paciente apresenta bom estado geral, está corada e hidratada. Peso e estatura adequados para a idade. Abdome levemente distendido, com massa palpável em fossa ilíaca esquerda, móvel e indolor. Ausculta abdominal revela peristalse normal. Exame retal demonstra fezes ressecadas no canal anal. Com base no quadro apresentado e no diagnóstico mais provável, qual a conduta inicial mais apropriada?",
     "options": [
@@ -1517,6 +1646,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-71",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Lactente do sexo masculino, com 5 meses de idade, previamente saudável, é levado ao pronto-socorro após dois dias de evolução com aumento progressivo de esforço respiratório, tosse seca e febre baixa (37,8 ºC). Os pais relatam que ele tem ingerido menor volume de leite nas últimas 24 horas e está mais sonolento. Ao exame físico, a criança apresenta taquipneia (FR: 70 irpm), tiragem subcostal, batimento de asa de nariz e cianose perioral. A ausculta pulmonar revela sibilos e estertores difusos. Saturação periférica de oxigênio: 86% em ar ambiente. Gasometria arterial: pH: 7,25; PaCO₂: 58 mmHg; HCO₃⁻: 22 mmol/L. A radiografia de tórax mostra discreta hiperinsuflação pulmonar. Com base no caso descrito, qual a conduta mais apropriada?",
     "options": [
@@ -1539,6 +1670,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-72",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Lactente de 25 dias, sexo masculino, é trazido ao pronto-socorro devido à persistência de icterícia desde alta da maternidade com 48 horas de vida. A mãe relata que as fezes estão mais claras do que as eliminadas na primeira semana de vida e que a urina tem apresentado coloração intensa, amarelada, desde o nascimento. O bebê encontra-se em aleitamento materno exclusivo, mas a mãe apresenta muitas dúvidas e insegurança sobre a amamentação exclusiva. A história gestacional e obstétrica foi sem alterações, com parto vaginal a termo e peso ao nascimento de 3.200 g. Ao exame, o lactente apresenta bom estado geral, peso de 3.650 g, icterícia em pele e escleróticas e fígado palpável a 2 cm do rebordo costal direito, com borda lisa e indolor. Não há esplenomegalia ou outros achados. Exames laboratoriais da emergência revelam bilirrubina total de 8,5 mg/dL (com 7,0 mg/dL de bilirrubina direta) e hemograma sem sinais de hemólise. Com base no quadro clínico apresentado, assinale a alternativa correta.",
     "options": [
@@ -1560,6 +1693,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-73",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Adolescente, sexo feminino, de 14 anos, portadora de anemia falciforme, é trazida ao pronto-socorro devido a fadiga intensa, sonolência e palidez progressiva nos últimos dois dias. Os pais relatam que ela não apresenta dores, febre ou outros sintomas associados no momento, mas destacam que há cerca de uma semana a paciente apresentou um quadro viral leve, com febre baixa e coriza, que se resolveu espontaneamente. No exame físico, observa-se palidez acentuada, frequência cardíaca de 124 bpm e pressão arterial de 95 x 60 mmHg, sem sinais de icterícia ou hepatoesplenomegalia. Hemograma inicial demonstra hemoglobina de 4,5 g/dL (valor prévio basal 8,0 g/dL), reticulócitos de 0,1% e ausência de outras alterações significativas. Com base no caso clínico apresentado, qual condição associada à infecção por parvovírus B19 é a mais provável no contexto desta paciente?",
     "options": [
@@ -1582,6 +1717,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-74",
+    "topography": "14",
+    "topic": "Anafilaxia",
     "module": "Pediatria",
     "text": "Durante um plantão, uma criança, sexo feminino, com 7 anos, é trazida pela mãe após o início súbito de sintomas após a ingestão de um bolo contendo amendoim durante uma festa escolar. A mãe relata que a criança rapidamente apresentou vômito, coceira intensa no corpo, dificuldade para respirar e confusão mental. O exame físico inicial revela uma criança agitada, com extensas placas eritematosas e urticária difusa, edema de lábios e língua, estridor respiratório audível, além de sibilos difusos à ausculta pulmonar. Os sinais vitais incluem: frequência cardíaca de 158 bpm, frequência respiratória de 38 irpm, pressão arterial de 78 x 56 mmHg, saturação de oxigênio de 88% em ar ambiente. Com base no caso clínico apresentado e nas recomendações atuais, qual conduta é mais apropriada como prioridade inicial?",
     "options": [
@@ -1603,6 +1740,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-75",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Pediatria",
     "text": "Escolar, sexo masculino, com 7 anos é rapidamente levado ao pronto-socorro após ser encontrado inconsciente na piscina de casa. Familiares informam que ele foi observado submerso por cerca de 5 minutos até ser resgatado, com coloração pálida e ausência de movimento respiratório espontâneo. No local, a equipe de socorristas iniciou as compressões torácicas e a ventilação assistida com ambu. Ao chegar ao hospital, em um trajeto de cerca de 5 minutos, o paciente permanece em parada cardiorrespiratória (PCR). A equipe de atendimento inicia imediatamente o protocolo de ressuscitação, enquanto prepara os medicamentos e os dispositivos necessários para o manejo avançado.\n\nCom base nas recomendações mais atuais sobre o manejo da parada cardiorrespiratória em pediatria, assinale a alternativa correta.",
     "options": [
@@ -1625,6 +1764,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-76",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Pediatria",
     "text": "Lactente, sexo feminino, com 18 meses, sexo feminino, sem doenças prévias, apresenta quadro febril de até 39,5 ºC, tosse e prostração, há dois dias. Há 1 dia apresenta-se letárgica e apresentou episódio de crise convulsiva tônico-clônica generalizada com duração de cerca de 5 minutos quando chegou ao pronto-socorro. Na sala de emergência, após administração de uma dose de diazepan, por via retal, houve cessação da crise convulsiva e foi possível obter um acesso venoso periférico. Na avaliação sistematizada em sala de emergência, a paciente apresentava os seguintes dados de exame físico e monitorização: A: via aérea pérvia. B: murmúrio vesicular presente sem ruídos adventícios, boa expansibilidade, FR: 48 ipm. C: FC 158 bpm, BRNF sem sopros, tempo perfusão periférica de 5 segundos, pulsos finos e PA 68 x 40 mmHg. D: alterna sonolência e chama pela mãe, abre os olhos quando chamada, e retira o membro ao toque e estímulo doloroso. Pupilas isofotorreagentes. Glicemia capilar de 70 mg/dL. E: sem anormalidades percebidas na exposição. A criança é rapidamente encaminhada à Unidade de Terapia Intensiva. Assinale a alternativa que apresenta a conduta mais apropriada e urgente nesse momento.",
     "options": [
@@ -1646,6 +1787,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-77",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Após realizar a recepção de um recém-nascido do sexo masculino, nascido de uma mãe com 32 anos, primípara, após um pré-natal sem intercorrências, que foi termo (38 semanas e 5 dias), peso de nascimento de 3.400 g, com Apgar de primeiro minuto de 9, e quinto minuto de 10, o médico encaminhou para o alojamento conjunto. Cerca de 8 horas após o nascimento, a equipe de enfermagem informa que o bebê apresentou cansaço excessivo e cianose central intensa durante a mamada, sem melhora após posicionamento ou pausa para repouso. A oximetria de pulso revelou saturação de oxigênio de 75% no membro superior direito (pré-ductal) e 73% nos membros inferiores (pós-ductal). Exame físico revelou bulhas rítmicas normofonéticas, sem sopros evidentes, murmúrio vesicular bilateral preservado e frequência cardíaca de 160 bpm. A criança não apresenta tiragem, nem retração subdiafragmática. Qual a sua conduta e a hipótese diagnóstica mais provável?",
     "options": [
@@ -1668,6 +1811,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-78",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Médico recebe, na sala de parto, RN com 41 semanas de idade gestacional, após uma gestação sem intercorrências; bolsa rota há 3 horas, com líquido amniótico com aspecto meconial. Imediatamente após o nascimento, o recém-nascido apresentava choro forte, tônus em flexão, cianose generalizada e superfície corporal coberta por mecônio em moderada quantidade. Dentre as condutas apresentadas, quais obrigatoriamente deverão ser realizadas para essa criança de acordo com as atuais recomendações da reanimação neonatal da Sociedade Brasileira de Pediatria?",
     "options": [
@@ -1690,6 +1835,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-79",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "O médico examina um recém-nascido (RN) a termo, saudável, nascido de parto vaginal, com 6 horas de vida, que ainda apresenta vérnix caseoso. A mãe, primípara, manifesta grande preocupação com a higiene do bebê e solicita orientações sobre os primeiros cuidados. Ela menciona ter ouvido de familiares que o bebê precisa de um banho imediato “para ficar limpo de verdade”, que o coto umbilical deve ser limpo com solução antisséptica e que será importante “banho de sol” para prevenir icterícia. Considerando as evidências científicas e as recomendações da Sociedade Brasileira de Pediatria (SBP), assinale a alternativa que apresenta a orientação mais adequada ao atender a mãe.",
     "options": [
@@ -1711,6 +1858,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-80",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Pediatria",
     "text": "Lactente com 2 meses de idade é encaminhado ao atendimento especializado por apresentar microcefalia e crises convulsivas de difícil controle. A mãe, adolescente e sem acompanhamento pré-natal, não relatou intercorrências relevantes durante a gestação, mas refere episódio de febre baixa e sintomas gripais no primeiro trimestre da gravidez. No exame de imagem, foram identificadas calcificações periventriculares ao redor dos ventrículos laterais, microcefalia e atraso no desenvolvimento neuropsicomotor. Nos exames complementares, o teste de triagem auditiva neonatal revelou perda auditiva neurossensorial bilateral. Estas alterações são mais compatíveis com infecção congênita causada por:",
     "options": [
@@ -1733,6 +1882,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-81",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Uma empresa fabricante de agrotóxicos desenvolveu suas atividades em uma cidade de porte médio durante aproximadamente 20 anos até 2020. Após denúncias feitas pelo sindicato de trabalhadores e pela associação de moradores de um dos condomínios próximo, foram realizadas investigações que revelaram contaminações do solo e do lençol freático por várias substâncias químicas, entre as quais organoclorados. Pretende-se identificar as repercussões sobre a saúde da população e dos trabalhadores da empresa decorrentes dessa exposição. Assinale a alternativa correta sobre o caso.",
     "options": [
@@ -1755,6 +1906,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-82",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Saúde Coletiva",
     "text": "A AIDS é uma das doenças que representa um dos maiores problemas de saúde pública da atualidade, em função de seu caráter pandêmico e de suas gravidades. Assinale a alternativa correta sobre essa doença.",
     "options": [
@@ -1777,6 +1930,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-83",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Em uma cadeia, quatro presos foram diagnosticados com catapora ou varicela. Para conter o surto, foram tomadas algumas medidas. Assinale a alternativa correta sobre a varicela e sobre esse surto.",
     "options": [
@@ -1799,6 +1954,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-84",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Uma unidade de emergência do SUS recebe durante um período de uma hora os seguintes casos: 1. Joel, que estava descansando em sua casa após o trabalho no campo e havia sido picado por uma cobra. 2. Dina, empregada doméstica, que voltava para a sua casa após o trabalho e torceu o pé ao descer do ônibus. 3. O motorista de taxi Sérgio, que havia colidido com outro carro no dia anterior, quando levava um passageiro ao aeroporto, começou a sentir dor no pescoço. 4. Luciana, estudante de 14 anos de idade, que voltava da escola e caiu, contundindo o joelho. 5. Leda, atendente de telemarketing, que havia caído no banheiro da empresa e torcido o pé. Assinale a alternativa correta sobre os casos a serem notificados ao SINAN.",
     "options": [
@@ -1821,6 +1978,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-85",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Uma usuária de 57 anos de idade procura uma Unidade Básica de Saúde (UBS) com queixas de perda súbita de força, formigamento do lado esquerdo do corpo e certa dificuldade de falar desde que acordou, uma hora antes. Não tem antecedentes pessoais e nem familiares com hipertensão arterial ou outras doenças cardiovasculares. É acompanhada pela UBS por depressão após a morte de seu irmão, que ocorrera há 3 meses. Assinale a alternativa correta sobre alguns dos procedimentos corretos.",
     "options": [
@@ -1842,6 +2001,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-86",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "No III Plano Nacional de Segurança Alimentar e Nutricional (2025-2027), o Ministério da Saúde, como membro do Conselho Nacional de Segurança Alimentar e Nutricional (Consea) e da Câmara Interministerial de Segurança Alimentar e Nutricional (Caisan), estabeleceu metas crescentes nesse período referentes a domicílios com risco de insegurança alimentar avaliado. Assinale a alternativa correta sobre essa ação.",
     "options": [
@@ -1863,6 +2024,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-87",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O Brasil Sorridente é um programa de assistência odontológica, criado em 2004, que apresenta diretrizes nacionais de saúde bucal, integradas na Política Nacional de Saúde Bucal. Um de seus componentes é o Serviço de Especialidades em Saúde Bucal – SESB. Assinale a alternativa correta no que se refere a um dos parâmetros mínimos de funcionamento do SESB.",
     "options": [
@@ -1884,6 +2047,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-88",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O diabetes mellitus (DM) é uma das doenças crônicas mais prevalentes no mundo e um dos maiores desafios de saúde pública do século XXI. Assinale a alternativa correta sobre esse problema de saúde.",
     "options": [
@@ -1905,6 +2070,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-89",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A valorização dos diferentes sujeitos implicados no processo de produção de saúde é a base da Política Nacional de Humanização (PNH). A respeito da PNH, assinale a alternativa correta.",
     "options": [
@@ -1925,6 +2092,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-90",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Durante a manutenção de um aparelho refrigerador, um tubo de oxigênio explodiu e acertou a cabeça do mecânico de manutenção Wilson, de 38 anos de idade. Ele foi socorrido com trauma craniano. Internado, acabou evoluindo com infecção pulmonar e septicemia, indo a óbito após 10 dias de internação. Para fins de declaração de óbito, assinale a alternativa que apresenta a causa básica do óbito.",
     "options": [
@@ -1947,6 +2116,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-91",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa que apresenta duas vacinas obrigatórias para recém-nascido.",
     "options": [
@@ -1968,6 +2139,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-92",
+    "topography": "15",
+    "topic": "Saúde do idoso",
     "module": "Saúde Coletiva",
     "text": "Pessoa idosa, no Brasil, é quem tem 60 ou mais anos de vida. O número de pessoas idosas vem aumentando de forma acelerada. É importante destacar que, atualmente, entre os idosos, a população que mais cresce é a dos mais idosos, isto é, as pessoas de 80 anos e mais. O direto à saúde prevê a atenção integral por meio do SUS, assegurando o acesso universal e gratuito aos serviços de prevenção, promoção, proteção, recuperação da saúde e cuidados paliativos. Assinale a alternativa correta sobre essa questão.",
     "options": [
@@ -1989,6 +2162,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-93",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Liliane, 67 anos de idade, usuária de uma UBS, em avaliação da saúde de rotina, recebeu a categoria BI-RADS 2 como resultado de mamografia. A respeito do caso, assinale a alternativa correta.",
     "options": [
@@ -2011,6 +2186,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-94",
+    "topography": "2.1",
+    "topic": "Tabagismo",
     "module": "Saúde Coletiva",
     "text": "O tabagismo é uma doença crônica, de caráter epidêmico, decorrente da dependência à nicotina, a principal, mas não única substância causadora da adicção. O cigarro convencional contém milhares de substâncias químicas, sendo fator de risco para múltiplas doenças graves, como doenças cardiovasculares, respiratórias crônicas e diversas neoplasias, dentre outras. Trata-se de um problema relevante de saúde pública, objeto de diferentes iniciativas do poder público. Assinale a alternativa correta sobre o tabagismo.",
     "options": [
@@ -2032,6 +2209,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-95",
+    "topography": "15",
+    "topic": "Saúde da criança",
     "module": "Saúde Coletiva",
     "text": "A adultização tem sido um tema recorrente na mídia, na política, nos movimentos sociais e em diferentes esferas governamentais. Esse fenômeno diz respeito à exposição de crianças e adolescentes a comportamentos e situações inadequados para sua idade, como o trabalho precoce e o acesso a conteúdos impróprios. A esse respeito, assinale a alternativa correta.",
     "options": [
@@ -2053,6 +2232,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-96",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Em uma determinada região, a equipe de saúde de uma UBS detecta várias crianças em situação de trabalho, fabricando bijuterias nos domicílios. O trabalho é comandado pelas mães, que em situação de pobreza, veem nessa atividade econômica uma maneira de sobreviver. A UBS atende MB, de 14 anos de idade, que desde os 9 anos trabalha em diferentes etapas do processo, tendo contato com fumos de solda, sofrendo queimaduras e dores nas mãos pelos movimentos finos que realiza repetitivamente. Assinale a alternativa correta sobre essa situação.",
     "options": [
@@ -2074,6 +2255,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-97",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre o Subsistema de Atenção à Saúde Indígena, assinale a alternativa correta.",
     "options": [
@@ -2095,6 +2278,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-98",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa correta em relação à atenção à saúde da mulher, segundo a Lei nº 8.080/90.",
     "options": [
@@ -2117,6 +2302,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-99",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A telessaúde é prevista na Lei nº 8.080/90. Sobre essa modalidade de serviço, assinale a alternativa correta.",
     "options": [
@@ -2138,6 +2325,8 @@ export const HOSBOS_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2026-100",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Um município define seu plano de industrialização para 4 anos, com previsão de produtividade, sustentabilidade, respeito à diversidade racial. No entanto, não prevê qualquer programa de promoção de saúde e prevenção de acidentes e doenças relacionadas ao trabalho nas empresas. Diante desse caso, assinale a alternativa correta.",
     "options": [

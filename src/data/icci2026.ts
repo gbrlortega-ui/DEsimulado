@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const ICCI_2026_QUESTIONS: Question[] = [
   {
     "id": "icci2026-1",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre a saúde durante o Brasil colônia, é correto afirmar que os primeiros hospitais foram",
     "options": [
@@ -27,6 +29,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-2",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "As epidemias que assolavam as cidades, principalmente a de peste bubônica, em 1899, no Porto de Santos, estimularam a criação, em 1900, de duas das principais instituições de saúde pública no País, dessa época. Tais instituições foram",
     "options": [
@@ -49,6 +53,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-3",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A história natural da doença tem desenvolvimento em dois períodos sequenciados. Esses períodos são, respectivamente, denominados de",
     "options": [
@@ -71,6 +77,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-4",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A mortalidade infantil é a terminologia para designar todos os óbitos de uma determinada população num período de tempo ocorridos em crianças",
     "options": [
@@ -93,6 +101,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-5",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Trata-se de um tipo de estudo observacional em que um grupo de indivíduos é acompanhado ao longo do tempo para verificar se a incidência de uma doença ou evento adverso à saúde difere entre indivíduos expostos e não expostos a um determinado fator de risco. Esses estudos podem ser prospectivos, onde a exposição e o desfecho acontecem após o início da pesquisa, ou retrospectivos, onde os dados de exposição e desfecho já ocorreram no passado. Estamos falando do estudo",
     "options": [
@@ -115,6 +125,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-6",
+    "topography": "10",
+    "topic": "Doença de Chagas",
     "module": "Saúde Coletiva",
     "text": "A transmissão habitual da doença de Chagas ocorre intradomiciliarmente, por via cutânea ou mucosa, com a contaminação por fezes de vetores infectados, insetos dos gêneros",
     "options": [
@@ -137,6 +149,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-7",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Saúde Coletiva",
     "text": "Trata-se de uma doença de transmissão sexual cujo agente etiológico é a bactéria Haemophilus ducreyi. Incide preferencialmente em pessoas de baixo poder aquisitivo e sexo masculino – 20 a 30 homens para cada mulher – na faixa etária de 15 a 30 anos de idade. Os primeiros sintomas surgem aproximadamente de 3 a 5 dias após contato sexual com parceiro infectado e se caracterizam por ulcerações necrosantes, de bordos moles, extremamente dolorosas. Estamos falando de",
     "options": [
@@ -159,6 +173,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-8",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Saúde Coletiva",
     "text": "A transmissão vertical de doenças ocorre durante o processo de reprodução, desenvolvimento fetal ou parto. Esse tipo de transmissão pode ocorrer em casos de AIDS, encefelalite herpética, rubéola e citomegalovirose, entre outras. No caso específico dessa transmissão na sífilis, tem-se que",
     "options": [
@@ -181,6 +197,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-9",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O mundo foi acometido por uma epidemia, que atingiu risco máximo, denominado “Fase 6” na classificação de risco pandêmico da OMS, ou seja, essa fase é declarada quando existe uma transmissão crescente e continuada na população geral. Esta epidemia foi a de",
     "options": [
@@ -203,6 +221,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-10",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Segundo Rouquayrol (Epidemiologia & Saúde, 2018), é uma medida de ordem individual importante para prevenção e controle da cólera",
     "options": [
@@ -225,6 +245,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-11",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Mesmo com diversas formas de apresentação, diabetes mellitus é hoje classificada em tipo 1 e tipo 2. Diabetes tipo 1 tem como uma das características universais",
     "options": [
@@ -247,6 +269,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-12",
+    "topography": "6.1",
+    "topic": "Artrite reumatoide",
     "module": "Clínica Médica",
     "text": "Mulher de 32 anos, solteira, procurou assistência médica porque há cerca de seis meses vem apresentando rigidez matinal, dor edema e calor nas articulações metacarpo falangeanas e nas articulações interfalangeanas proximais em ambas as mãos. Logo depois do início da sintomatologia nas mãos, passou a perceber sinais e sintomas semelhantes em ambos os pés. Nega traumatismos. Refere que mais recentemente passou a sentir dor nos punhos. Associados a esse quadro vem sentindo adinamia, fadiga fácil e algumas vezes se sente febril. Qual a principal hipótese diagnóstica para o quadro dessa paciente?",
     "options": [
@@ -269,6 +293,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-13",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Qual dos itens citados a seguir é fator de risco para aquisição de infecção pelo bacilo da tuberculose e também para a progressão da infecção para doença?",
     "options": [
@@ -291,6 +317,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-14",
+    "topography": "9",
+    "topic": "Anemia ferropriva",
     "module": "Clínica Médica",
     "text": "Qual a causa mais frequente de anemia microcítica e hipocrômica?",
     "options": [
@@ -313,6 +341,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-15",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Clínica Médica",
     "text": "Paciente de 36 anos, feminino, procura assistência médica por ter apresentado fezes negras, inicialmente bem formadas, seguidas de fezes amolecidas também enegrecidas e de odor fétido. Ao tentar levantar sentiu tontura e foi obrigada a sentar novamente para não cair. Encontrava-se pálida (2+/4+), PA sentada de 120 X 70 mmHg e em pé de 90 X 50 mmHg. Solicitados hemograma e exames bioquímicos séricos que evidenciaram anemia. Qual o exame mais indicado para a evidenciação da origem dessas manifestações clínicas?",
     "options": [
@@ -335,6 +365,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-16",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Clínica Médica",
     "text": "Paciente de 23 anos, sexo masculino, procurou assistência médica porque há cerca de um mês vem sentindo dor à deglutição, que tem piorado e contribuído para que não se alimente. Já perdeu cerca de 6 quilos nesse período. O exame endoscópico do esôfago evidenciou úlceras e mucosa friável, predominantemente na porção distal do esôfago. A biopsia da mucosa demonstrou inclusões intranucleares. Considerando esse quadro, qual seria o tratamento de escolha?",
     "options": [
@@ -357,6 +389,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-17",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "O paciente com insuficiência cardíaca e seus familiares devem tomar conhecimento de alguns comportamentos em relação a seu tratamento para ter maior adesão e melhor qualidade de vida. Qual informação é verdadeira?",
     "options": [
@@ -379,6 +413,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-18",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Homem, 72 anos de idade, procurou atendimento médico com edema de membros inferiores que compromete apenas os tornozelos á é percebido até o joelho. Paciente diz saber ser hipertensa há anos e que faz uso irregular de anti-hipertensivo. Informa ainda que tem “cansaço” quando sobe escadas ou caminha muito. Nega alcoolismo e tabagismo. Ao exame, apresenta discretas subcrepitações nas bases pulmonares e edema de membros inferiores, bilateralmente, sem sinais inflamatórios e circunferência abdominal de 120 cm. Qual o medicamento de escolha para iniciar o tratamento desse paciente?",
     "options": [
@@ -402,6 +438,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-19",
+    "topography": "2.2",
+    "topic": "Valvopatias",
     "module": "Clínica Médica",
     "text": "Paciente de 42 anos, do sexo feminino, procurou atendimento com queixa dor no peito, palpitações, tontura, sensação de fraqueza generalizada e dispneia após atividades físicas mais intensas. Ao exame, apresenta-se com bom estado geral, cooperativa. Ausculta pulmonar sem alterações. Ausculta cardíaca com ritmo regular em dois tempos, percebe-se um clique mesosistólico e um discreto sopro ao final da sístole mais audível no foco mitral. Diante desse quadro, qual a melhor intervenção terapêutica?",
     "options": [
@@ -424,6 +462,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-20",
+    "topography": "2.1",
+    "topic": "Pneumotórax",
     "module": "Clínica Médica",
     "text": "Paciente de 23 anos procurou a UPA com história de dispneia que se associou à dor intensa no hemitórax esquerdo enquanto estava jogando futebol com os seus amigos. Paciente longilíneo, francamente taquidispneico. Acianótico. Apresenta murmúrio vesicular abolido à esquerda, Frêmito toracovocal reduzido à esquerda e som timpânico à percussão do hemitórax esquerdo. Qual a principal hipótese diagnóstica para esse caso?",
     "options": [
@@ -446,6 +486,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-21",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Sobre o processo de cicatrização de feridas, assinale a alternativa correta.",
     "options": [
@@ -468,6 +510,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-22",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Sobre cirurgia limpa, assinale a alternativa correta.",
     "options": [
@@ -490,6 +534,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-23",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Sobre o uso da radiografia de tórax no pré-operatório, qual a recomendação atual?",
     "options": [
@@ -512,6 +558,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-24",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "O qSOFA é utilizado para identificação rápida de pacientes com risco de evolução desfavorável na sepse. Quais critérios compõem esse escore?",
     "options": [
@@ -534,6 +582,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-25",
+    "topography": "2.1",
+    "topic": "Pneumotórax",
     "module": "Cirurgia",
     "text": "Sobre o pneumotórax espontâneo primário, é correto afirmar que",
     "options": [
@@ -556,6 +606,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-26",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente de 50 anos, 65kg, vítima de ferimento por projétil de arma de fogo, com orifício de entrada em epigástrio, chega ao pronto socorro, trazido pelo SAMU, com as seguintes alterações no exame físico: pele fria e pálida, FC: 120 bpm, PA: 80X50 mmHg, dor abdominal intensa. A respeito do caso clínico acima, é correto afirmar que",
     "options": [
@@ -579,6 +631,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-27",
+    "topography": "6.2",
+    "topic": "Fraturas",
     "module": "Cirurgia",
     "text": "Uma fratura é considerada exposta quando uma ferida sobrejacente produz comunicação entre o local da fratura e o ambiente externo. A respeito do manejo de fraturas expostas, assinale a alternativa INCORRETA.",
     "options": [
@@ -601,6 +655,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-28",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Dentre os possíveis fatores de risco para o desenvolvimento de infecções de sítio cirúrgico seguintes: I- ligados ao paciente: obesidade, diabetes, extremos de idade. II- ligados ao ambiente: esterilização ou desinfecção inadequada. III- ligados ao tratamento: drenos, cirurgia de emergência, hipotermia. IV- ligados ao tratamento: tempo operatório prolongado, antissepsia cutânea inadequada.\n\nEstão corretos",
     "options": [
@@ -623,6 +679,7 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-29",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "A cirurgia ginecológica envolve o tratamento cirúrgico das condições benignas do trato genital feminino. A respeito da anatomia dessa região, é verdadeiro o que se diz em",
     "options": [
@@ -645,6 +702,7 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-30",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "O carcinoma gástrico hereditário difuso está relacionado à",
     "options": [
@@ -667,6 +725,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-31",
+    "topography": "11",
+    "topic": "Maus-tratos infantis",
     "module": "Pediatria",
     "text": "A incidência de queimaduras vinha diminuindo nas últimas décadas, em virtude das medidas de prevenção; porém, com o aparecimento da pandemia de Covid-19, voltou a apresentar um crescimento, devido ao isolamento domiciliar. A partir disso, é correto afirmar com mais precisão que",
     "options": [
@@ -689,6 +749,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-32",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Pediatria",
     "text": "Escolar, 5 anos e 3 meses, sexo feminino, comparece ao seu pronto atendimento apresentando quadro de febre, cefaleia, mal-estar, lassidão, linfonodomegalia cervical anterior direita muito proeminente, hepatoesplenomegalia e edema de amigdalas com presença de exsudato purulento. Quadro iniciado há 4 dias, com piora progressiva. Você rapidamente fez o diagnóstico, e a partir dele, é correto afirmar que provavelmente",
     "options": [
@@ -711,6 +773,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-33",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Pediatria",
     "text": "Paciente adolescente, 14 anos, sexo masculino, previamente hígido, comparece ao seu pronto atendimento com os seguintes sintomas: polidipsia, poliúria, noctúria, polifagia, anorexia, náuseas e vômitos, dor abdominal e perda ponderal. Na admissão ao serviço de urgência, as principais alterações presentes no exame físico foram hálito cetônico, rubor facial, desidratação, taquicardia, hipotensão, redução da perfusão periférica, hiperventilação e dor abdominal, além de intensa sonolência e rebaixamento do nível de consciência. Após as medidas dos sinais vitais, a enfermeira avisa que, ao medir a glicemia capilar do paciente, apareceu a sigla HI no glicosímetro. Desta forma, é correto afirmar que",
     "options": [
@@ -733,6 +797,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-34",
+    "topography": "8",
+    "topic": "Dislipidemia",
     "module": "Pediatria",
     "text": "A história natural da arteriosclerose inicia-se na infância, cabendo ao pediatra sua prevenção, em razão do risco de morbidade e mortalidade na fase adulta, acarretando alto custo à sociedade. Desta forma, a melhor resposta sobre o assunto é",
     "options": [
@@ -756,6 +822,7 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-35",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Os tumores abdominais em crianças apresentam etiologia variada, cujo comportamento depende de sua histogênese, localização e relações com órgãos vizinhos. Sabendo disso, marque a alternativa mais viável.",
     "options": [
@@ -778,6 +845,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-36",
+    "topography": "1.1",
+    "topic": "TCE",
     "module": "Pediatria",
     "text": "Os cuidados básicos ou iniciais serão oferecidos a todos os pacientes com traumatismo crânio encefálico (TCE) grave e devem ser realizados independentemente de já ter ocorrido hipertensão intracraniana. A melhor alternativa que versa sobre parte desses cuidados é",
     "options": [
@@ -800,6 +869,7 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-37",
+    "topography": "1.2",
     "module": "Pediatria",
     "text": "Embora a obstrução congênita das vias lacrimais excretoras (OCVLE) seja significativamente mais frequente que outras causas de acúmulo da lágrima nos lactentes, sinais e sintomas associados podem sugerir outros diagnósticos. Sobre essa temática, tão comum no consultório pediátrico, é mais correto afirmar que",
     "options": [
@@ -822,6 +892,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-38",
+    "topography": "11",
+    "topic": "Síndrome do desconforto respiratório neonatal",
     "module": "Pediatria",
     "text": "A taquipneia transitória do recém-nascido (TTRN) é uma condição benigna que ocorre em cerca de 1% a 2% de todos os nascimentos, acometendo RNT precoce e RNPT tardio que apresentam dificuldade respiratória logo após o nascimento e, em muitos dos casos, existe associação com realização de cesárea eletiva sem trabalho de parto prévio. Sobre este assunto, é correto afirmar, de forma mais assertiva, que",
     "options": [
@@ -844,6 +916,7 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-39",
+    "topography": "11",
     "module": "Pediatria",
     "text": "RN, sexo masculino, nascido de parto vaginal, com gravidez e parto sem intercorrências, IG de 38 semanas, peso ao nascimento de 3.125g e comprimento de 41 cm, apresentou, ainda na maternidade, retardo na eliminação de mecônio espontaneamente nas primeiras 48 horas de vida, além de distensão abdominal e vômitos. Observa-se ainda a deflação explosiva de gases e presença de fezes apenas diante do toque retal. Sobre este caso, é correto afirmar que",
     "options": [
@@ -866,6 +939,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-40",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "No primeiro semestre de 2025, foi observado em Fortaleza um importante surto de bronquiolite viral aguda (BVA) em crianças menores de 2 anos, inclusive com grande gravidade e inúmeros desfechos negativos. Sobre a BVA, sabe-se que",
     "options": [
@@ -888,6 +963,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-41",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Durante a fase folicular do ciclo menstrual, existem mudanças hormonais que desencadeiam a ovulação. Qual das alternativas abaixo melhor explica o mecanismo hormonal que leva à ovulação?",
     "options": [
@@ -910,6 +987,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-42",
+    "topography": "5.1",
+    "topic": "Candidíase vaginal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação às características diagnósticas da candidíase, avalie as afirmativas abaixo: I- Teste das aminas positivo. II- O pH da vagina < 4,5. III- Conteúdo vaginal com odor fétido. IV- Presença de irritação vulvar.\n\nSão corretas apenas",
     "options": [
@@ -932,6 +1011,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-43",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "Avalie as seguintes condições: I- Obesidade. II- Histerectomia. III- Nuliparidade. IV- Idade avançada.\n\nQuais delas são consideradas fatores de risco para o prolapso de órgãos pélvicos?",
     "options": [
@@ -954,6 +1035,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-44",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual das situações abaixo está mais fortemente associada ao risco de câncer epitelial de ovário?",
     "options": [
@@ -976,6 +1059,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-45",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "O ligamento utilizado para a realização da colpossuspensão de Burch no tratamento da incontinência urinária é o",
     "options": [
@@ -998,6 +1083,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-46",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "A principal complicação de pacientes com polidrâmnio no pós-parto é a",
     "options": [
@@ -1020,6 +1107,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-47",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "O fator predisponente mais consistente para um descolamento prematuro de placenta (DPP) é a(o)",
     "options": [
@@ -1042,6 +1131,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-48",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em apresentações cefálicas defletidas de 1º, 2º e 3º graus, os pontos de referência fetais são respectivamente:",
     "options": [
@@ -1064,6 +1155,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-49",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante com 34 semanas, apresentando à avaliação ultrassonográfica presença de oligoidrâmnia moderada e centralização fetal. Qual o diagnóstico mais provável para o caso?",
     "options": [
@@ -1086,6 +1179,8 @@ export const ICCI_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "icci2026-50",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "O principal objetivo da monitorização fetal intraparto é",
     "options": [

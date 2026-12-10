@@ -6,6 +6,8 @@ import { Question } from '../types';
 export const HABM_2026_QUESTIONS: Question[] = [
   {
     "id": "habm2026-1",
+    "topography": "14",
+    "topic": "Crise hipertensiva",
     "module": "Clínica Médica",
     "text": "Você, Médico, está atendendo na emergência psiquiátrica do Hospital Dr Adolfo Bezerra de Menezes (HABM) quando a enfermeira da triagem te chama para avaliar uma paciente. L.A.F., sexo feminino de 42 anos, sem comorbidades prévias conhecidas além do diagnóstico psiquiátrico de depressão. A paciente procurou o atendimento assintomática, apenas para renovar a receita do seu medicamento antidepressivo. Na triagem foi aferida a pressão arterial de 190x120 mmHg. A pressão foi aferida nos 4 membros não apresentando diferença nas aferições. Considerando a nova diretriz brasileira de hipertensão arterial, atualizada em 2025, qual das seguintes alternativas classifica melhor esse evento e qual seria a conduta adequada:",
     "options": [
@@ -26,6 +28,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-2",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "E.N.S., 24 anos, está em observação na emergência do Hospital Psiquiátrico Dr. Adolfo Bezerra de Menezes, há 6 horas, devido a transtornos mentais e comportamentais devido ao uso de múltiplas drogas e ao uso de outras substâncias psicoativas (Cid.10 F19). Não apresenta nenhuma comorbidade clínica, não faz uso de nenhuma medicação de uso contínuo, queixa-se de tosse produtiva e febre com início dos sintomas há 6 dias. Ao exame físico apresenta-se febril 38ºC, em regular estado geral. A ausculta pulmonar apresenta murmúrio vesicular presente bilateral, diminuído com base direita com a presença de crepitações. Sinais vitais estão estáveis com pressão arterial de 110x80 mmHg; Frequência cardíaca de 82 bpm, Saturação de 96% em ar ambiente. Considerando a hipótese diagnóstica de pneumonia bacteriana adquirida na comunidade, qual o principal agente etiológico:",
     "options": [
@@ -46,6 +50,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-3",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Devido ao número elevado de pacientes internados com diagnóstico de diabetes melitus tipo 2 (DM2) internados no Hospital Psiquiátrico Dr. Adolfo Bezerra de Menezes, foi solicitado pela diretoria clínica que o tratamento para diabetes desses pacientes fosse revisado, pelo médico assistente desses pacientes. Com base nas diretrizes da Sociedade Brasileira de Diabetes julgue as afirmativas abaixo em verdadeiro e falso e assinale a alternativa correta:\n\nI- Paciente diabético, sem sobrepeso, com risco cardiovascular baixo e hemoglobina glicada (HBA1C) menor que 7,5% está indicado o tratamento com metformina.\nII- Paciente diabético, obeso, com risco cardiovascular baixo e hemoglobina glicada (HBA1C) menor que 7,5% está indicado o tratamento com Tirzepatida e Análogo de GLP-1.\nIII- Não é indicada a estratificação de risco cardiovascular para iniciar o tratamento de pacientes com DM2.\nIV- Os medicamentos da classe dos Inibidores de SGLT-2 e dos Análogos de GLP-1, além de serem usados no tratamento da diabetes atuam diminuindo risco de eventos cardiovasculares.\nV- Para pacientes obesos e com alto risco cardiovascular está contra-indicado o uso isolado de apenas um medicamento antidiabético.",
     "options": [
@@ -67,6 +73,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-4",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Clínica Médica",
     "text": "Durante o processo de internação hospitalar psiquiátrica em nosso serviço são solicitados exames laboratoriais admissionais. Você, médico de plantão, recebe os exames da paciente M.R.B., 23 anos, sexo feminino, com diagnóstico de HIV há 2 anos, em tratamento regular com o esquema antirretroviral habitual (Tenofovir, Lamivudina e Dolutegravir), sem outras comorbidades. A paciente foi internada devido ao diagnóstico recente de transtorno afetivo bipolar (CID10 - F31.9), sem tratamento até o momento. Você recebe os exames dessa paciente que apresenta alteração apenas no valor da creatinina plasmática (Cr) 1,4 mg/dl (Valor de referência: 0,6 a 1,2mg/dl). Em relação ao aumento da creatinina e o uso TARV da paciente é correto afirmar:",
     "options": [
@@ -89,6 +97,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-5",
+    "topography": "13",
+    "topic": "TEPT",
     "module": "Clínica Médica",
     "text": "Um paciente de 32 anos, vítima de assalto há 4 meses, apresenta pesadelos recorrentes com o evento, evita sair de casa, tem hipervigilância e irritabilidade. Qual das opções abaixo é critérios diagnósticos obrigatórios segundo o DSM-5 para o diagnóstico de TEPT?",
     "options": [
@@ -109,6 +119,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-6",
+    "topography": "13",
     "module": "Clínica Médica",
     "text": "Sobre a Síndrome de Tourette, assinale a alternativa correta:",
     "options": [
@@ -129,6 +140,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-7",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Durante uma entrevista, o paciente afirma: “Eu sei que as pessoas estão falando de mim pelas cores das roupas que vestem”. Esse fenômeno é melhor classificado como:",
     "options": [
@@ -149,6 +162,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-8",
+    "topography": "13",
+    "topic": "Risco de suicídio",
     "module": "Clínica Médica",
     "text": "Um homem de 28 anos é levado ao pronto-socorro por familiares após apresentar comportamento desorganizado, agitação psicomotora e discurso incoerente. Ele tenta agredir a equipe e recusa qualquer contato. Qual é a conduta mais adequada e imediata?",
     "options": [
@@ -170,6 +185,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-9",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Uma paciente de 26 anos previamente higida apresenta, há 10 dias, delírios persecutórios e alucinações auditivas. Os sintomas começaram após intensa situação de estresse familiar. O\n\nexame físico é normal, e não há uso de substâncias psicoativas. Qual é o diagnóstico mais provável?",
     "options": [
@@ -190,6 +207,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-10",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Mulher, 45 anos, recém-diagnosticada com vírus da imunodeficiência humana, com contagem de células CD4 de 80. Apresenta tosse seca, febre baixa e emagrecimento. Radiografia de tórax mostra infiltrado com cavitação em lobo superior direito. Duas baciloscopias de escarro foram negativas. Qual exame é mais indicado para confirmar o provável diagnóstico?",
     "options": [
@@ -211,6 +230,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-11",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Homem, 29 anos, usuário de cocaína, álcool e crack, morador de áreas livres, em tratamento para TB pulmonar, apresenta melhora inicial. Após 4 meses em uso regular do tratamento supervisionado pela equipe do “Consultório na Rua”, apresentou nova positivação de bacilo álcool ácido resistente no escarro 3+/4+. O achado sugere:",
     "options": [
@@ -232,6 +253,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-12",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Homem, 40 anos, tabagista, usuário e com dependência ao álcool, apresenta tosse perda de peso e sudorese noturna. Baciloscopia positiva. Inicia tratamento com RHZE. Após 2 semanas, houve melhora parcial dos sintomas iniciais e iniciou quadro sugestivo de neuropatia periférica. Qual medida deve ser instituída para o tratamento deste quadro?",
     "options": [
@@ -253,6 +276,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-13",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Paciente de 30 anos, PVHIV diagnosticado concomitante com tuberculose pulmonar. Após 4 semanas de tratamento para TB e início da TARV, evolui com febre, linfonodomegalias e piora radiológica. O quadro é sugestivo de:",
     "options": [
@@ -274,6 +299,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-14",
+    "topography": "2.1",
+    "topic": "Pneumonia hospitalar",
     "module": "Clínica Médica",
     "text": "Homem, 68 anos, com DPOC, diabetes mellitus e insuficiência renal crônica (ClCr 35 mL/min), interna por pneumonia associada à ventilação mecânica (PAV). No terceiro dia de internação, apresenta febre, secreção purulenta abundante no tubo orotraqueal e leucocitose. A gasometria mostra hipoxemia moderada. Foi iniciada terapia empírica com meropenem e vancomicina. Após 48h, o resultado de cultura de aspirado traqueal identificou Klebsiella pneumoniae, ESBL + e com sensibilidade plena aos carbapenêmicos, e hemoculturas negativas. O paciente apresenta melhora clínica e estabilidade hemodinâmica. Com base nos princípios de Stewardship Antimicrobiano, qual deve ser a conduta mais adequada?",
     "options": [
@@ -295,6 +322,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-15",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "Homem, 67 anos, hipertenso e diabético, chega ao pronto-socorro com história de febre, tosse produtiva e dispneia há 3 dias. Exame físico: PA 85/50 mmHg, FC 118 bpm, FR 32 irpm, SpO₂ 86% em ar ambiente, Glasgow 13. Lactato sérico: 3,2 mmol/L. Exames laboratoriais iniciais mostram leucocitose com desvio à esquerda e creatinina elevada (2,1 mg/dL, basal 1,0 mg/dL). Foram colhidas hemoculturas e iniciado oxigênio suplementar. Com base nas recomendações mais recentes do Surviving Sepsis Campaign, qual a sequência de condutas prioritárias?",
     "options": [
@@ -315,6 +344,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-16",
+    "topography": "13",
+    "topic": "Abstinência alcoólica",
     "module": "Clínica Médica",
     "text": "Um homem de 54 anos procura o pronto-atendimento com queixa de insônia, ansiedade intensa, palpitações e tremores nas mãos há 3 dias. Refere histórico de etilismo crônico (1 litro de destilado/dia por 10 anos) e nega uso de outras substâncias. Está em abstinência há 48 horas por orientação médica após internação por gastrite erosiva. Ao exame, encontra-se agitado, sudoreico, taquicárdico (FC 118 bpm) e com pressão arterial 150x95 mmHg. Não há sinais neurológicos focais nem delirium. Com base no quadro descrito, qual é a conduta inicial mais adequada?",
     "options": [
@@ -336,6 +367,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-17",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Considerando-se as hérnias inguinais oblíquas externas em crianças e adultos, pode-se dizer que:",
     "options": [
@@ -360,6 +393,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-18",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Cirurgia",
     "text": "Ao entrar na Cavidade Abdominal, para execução de Vagotomias, a relação habitual dos dois Nervos Vagos é:",
     "options": [
@@ -381,6 +416,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-19",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "O tumor carcinóide do apêndice cecal:",
     "options": [
@@ -401,6 +438,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-20",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Hérnia que tem um divertículo de Meckel no seu saco herniário é:",
     "options": [
@@ -422,6 +461,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-21",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "A lei de Goodsall-Salmon é importante para localização de:",
     "options": [
@@ -442,6 +482,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-22",
+    "topography": "1.5",
     "module": "Cirurgia",
     "text": "Durante uma Tireoidectomia devemos ter atenção cuidadosa com um nervo específico. Qual seu nome?",
     "options": [
@@ -462,6 +503,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-23",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "A obstrução intestinal funcional corresponde ao chamado íleo paralítico porque nessas circunstâncias o intestino perde sua capacidade contrátil.",
     "options": [
@@ -482,6 +525,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-24",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Diante da suspeita de obstrução intestinal, na análise do Rx simples de abdome, devemos ter em mente que:",
     "options": [
@@ -506,6 +551,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-25",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Cirurgia",
     "text": "Quais as estruturas que compõe o Tronco Celíaco?",
     "options": [
@@ -526,6 +573,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-26",
+    "topography": "3.3",
+    "topic": "Colelitíase",
     "module": "Cirurgia",
     "text": "Existe um Triângulo Anatômico, referência em uma Colecistectomia Videolaparoscópica. Qual seu nome?",
     "options": [
@@ -546,6 +595,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-27",
+    "topography": "3.3",
+    "topic": "Colelitíase",
     "module": "Cirurgia",
     "text": "No Triângulo citado acima, quais são as estruturas anatômicas?",
     "options": [
@@ -567,6 +618,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-28",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Cirurgia",
     "text": "A Síndrome de Zollinger-Ellison é caracterizada por:",
     "options": [
@@ -591,6 +644,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-29",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "A Tríade de Charcot é composta por:",
     "options": [
@@ -611,6 +666,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-30",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "A síndrome de teleangiectasia dos lábios, da língua e da mucosa bucal, associada a sangramento gastrointestinal é:",
     "options": [
@@ -631,6 +688,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-31",
+    "topography": "3.3",
+    "topic": "Colelitíase",
     "module": "Cirurgia",
     "text": "Quais são as patologias envolvidas na Tríade de Saint?",
     "options": [
@@ -651,6 +710,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-32",
+    "topography": "3.2",
+    "topic": "Hipertensão portal",
     "module": "Cirurgia",
     "text": "A Veia Porta é formada por quais estruturas anatômicas?",
     "options": [
@@ -672,6 +733,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-33",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Menina de 7 anos é avaliada por dificuldades escolares persistentes e atraso na coordenação motora fina. A mãe relata que desde o nascimento a criança apresenta múltiplas manchas hiperpigmentadas na pele. Ao exame físico, observam-se 10 manchas café-com-leite medindo entre 0,6 e 1,5 cm, distribuídas no tronco e membros, além de efélides em regiões axilares e inguinais. A mãe apresenta lesões semelhantes e tumorações cutâneas indolores. Não há linfadenomegalia, hepatoesplenomegalia ou sinais de doença sistêmica. Qual a hipótese diagnóstica mais provável?",
     "options": [
@@ -692,6 +754,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-34",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Menino de 2 anos, previamente saudável, é levado ao pronto atendimento com febre moderada há 3 dias, associada a recusa alimentar, irritabilidade e lesões vesiculares dolorosas na mucosa oral. Apresenta exantema maculopapular nas palmas das mãos, plantas dos pés e região glútea. Está hidratado, aceita líquidos e não apresenta sinais de toxemia. A mãe relata que há outros casos semelhantes na creche. Considerando o quadro clínico, a epidemiologia e a principal hipótese diagnóstica, qual é a conduta mais adequada?",
     "options": [
@@ -713,6 +776,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-35",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "Uma lactante vem à consulta com seu bebê de 2 meses, exclusivamente amamentado. O bebê tem episódio isolado de cólica há algumas semanas, mas está ganhando peso adequadamente e sem sinais dermatológicos, respiratórios ou gastrointestinais significativos. A mãe lê na internet que deve eliminar da dieta o leite de vaca e ovo para prevenir alergias no filho. Qual a conduta mais apropriada?",
     "options": [
@@ -734,6 +799,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-36",
+    "topography": "2.2",
+    "topic": "Miocardite",
     "module": "Pediatria",
     "text": "Um menino de 4 anos é levado à emergência com quadro de fadiga progressiva, inapetência, taquipneia aos mínimos esforços e tosse seca há cerca de três semanas. Os pais relatam episódios frequentes de sudorese noturna, palidez cutânea e redução significativa da atividade lúdica habitual. Ao exame físico: frequência cardíaca de 138 bpm, bulhas cardíacas hipofonéticas, crepitações bibasais, hepatomegalia de 4 cm abaixo do rebordo costal e pulsos periféricos diminuídos. Saturação de oxigênio em ar ambiente: 94%. Radiografia de tórax revela aumento da área cardíaca com congestão vascular pulmonar. O ECG mostra ritmo sinusal, sobrecarga de câmaras esquerdas e inversão da onda T em derivações precordiais. Qual é o diagnóstico mais provável?",
     "options": [
@@ -754,6 +821,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-37",
+    "topography": "11",
+    "topic": "Refluxo gastroesofágico",
     "module": "Pediatria",
     "text": "Um lactente de 3 meses apresenta regurgitações frequentes (mais de 2 vezes ao dia, há pelo menos 3 semanas), sem sinais de alerta como recusa alimentar, hematoquezia, dificuldade para ganhar peso ou apneias. O exame físico está normal. Os pais relatam que o bebê está bem, com bom ganho de peso e sem desconforto significativo. Não há suspeita de doença associada. O diagnóstico mais provável e conduta inicial mais adequada nesse caso são:",
     "options": [
@@ -774,6 +843,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-38",
+    "topography": "11",
+    "topic": "Obesidade infantil",
     "module": "Pediatria",
     "text": "João, 12 anos, comparece à consulta pediátrica com queixa de cansaço aos esforços. Tem histórico familiar de diabetes tipo 2, hipertensão arterial e dislipidemia. Ao exame físico, apresenta circunferência abdominal no percentil 95 para idade e sexo, IMC no percentil 97, acantose nigricans em região cervical e pressão arterial de 132/86 mmHg (percentil >95 para idade, sexo e estatura). Os exames laboratoriais revelam: triglicérides = 160 mg/dL, HDL = 38 mg/dL, glicemia de jejum = 102 mg/dL, insulina de jejum = 22 µU/mL e HOMA-IR = 5,5. Com base nas diretrizes da SBP para obesidade infantil e nos critérios da International Diabetes Federation (IDF) para diagnóstico de síndrome metabólica em crianças ≥10 anos, qual é a conduta diagnóstica mais adequada?",
     "options": [
@@ -794,6 +865,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-39",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Miguel, 2 anos, é avaliado por atraso na marcha e deformidades ósseas progressivas. Os pais relatam que ele foi alimentado exclusivamente com leite materno até os 12 meses, sem suplementação vitamínica, e que raramente é exposto ao sol. Ao exame físico, observam-se arqueamento bilateral dos membros inferiores, alargamento dos punhos, craniotabes e atraso na erupção dentária. Radiografia de joelhos mostra desorganização da placa de crescimento e rarefação óssea. Os exames laboratoriais revelam: 25(OH) vitamina D = 10 ng/mL, hipocalcemia, hipofosfatemia, fosfatase alcalina elevada e PTH elevado. Considerando os achados clínicos, laboratoriais e radiológicos, qual o diagnóstico mais provável?",
     "options": [
@@ -815,6 +887,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-40",
+    "topography": "9",
+    "topic": "Trombocitopenias",
     "module": "Pediatria",
     "text": "Criança de 4 anos, previamente saudável, é levada ao pronto atendimento com história de surgimento súbito de petéquias em membros inferiores, equimoses espontâneas e sangramento gengival leve. A mãe relata quadro viral de vias aéreas superiores há cerca de duas semanas, sem uso de medicamentos recentes. Ao exame físico, a criança está ativa, sem febre, com exame neurológico normal, sem linfadenomegalia ou hepatoesplenomegalia. O hemograma revela: plaquetas = 18.000/mm³, hemoglobina = 12,4 g/dL, leucócitos = 7.800/mm³. Coagulograma e função renal normais. Não há evidência de esquizócitos no esfregaço periférico. Qual a hipótese diagnóstica mais provável?",
     "options": [
@@ -835,6 +909,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-41",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 3 meses, é levado ao pronto atendimento com história de tosse intensa há 10 dias, que evoluiu para crises paroxísticas com cianose e vômitos pós-tosse. A mãe relata que ele ainda não completou o esquema vacinal primário. Ao exame, o lactente encontra-se em bom estado geral entre as crises, sem febre, mas com episódios de apneia durante a tosse. O restante do exame físico é normal. Com base no quadro clínico e nas recomendações da SBP, qual é a principal hipótese diagnóstica?",
     "options": [
@@ -855,6 +930,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-42",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Helena, 9 meses, foi vacinada com BCG, hepatite B, pentavalente, VIP, rotavírus e pneumocócica 10V. Ainda não recebeu a vacina meningocócica C. Segundo o calendário da SBP e o PNI (Programa Nacional de Imunização), qual é a conduta correta?",
     "options": [
@@ -876,6 +953,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-43",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Menino de 2 anos é levado ao pronto atendimento com febre que varia de 38,5° C a 39,2°C há 24 horas, sem sintomas associados. Está ativo, hidratado, responsivo e com exame físico normal. Tem vacinação completa pelo PNI. A mãe está muito preocupada, pois teme convulsões febris, já que um primo teve esse diagnóstico. Ela administrou uma dose de antitérmico (paracetamol) com melhora temporária, mas a febre retornou. A criança não apresenta sinais de toxemia, e não há história de convulsão prévia. Qual é a conduta mais adequada?",
     "options": [
@@ -897,6 +976,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-44",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Adolescente de 13 anos, com diagnóstico de TDAH tipo predominantemente desatento, apresenta dificuldade de concentração, esquecimento frequente e baixo desempenho escolar, mas sem hiperatividade ou impulsividade. Está em acompanhamento regular. Qual é a abordagem terapêutica recomendada?",
     "options": [
@@ -917,6 +998,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-45",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "Um menino de 3 anos apresenta episódios recorrentes de sibilância e tosse seca, especialmente durante infecções virais. Os sintomas ocorrem cerca de 4 vezes por mês, inclusive à noite, e já houve duas idas ao pronto-socorro nos últimos 6 meses por dificuldade respiratória. A mãe relata que ele também tosse ao correr, rir ou chorar. Não há história familiar de asma ou alergias, e o exame físico está normal fora das crises. Após um ciclo terapêutico de 4 semanas com corticosteroide inalatório de baixa dose, houve melhora significativa dos sintomas. Segundo os critérios do GINA 2025 para crianças menores de 5 anos, qual é a conduta mais apropriada?",
     "options": [
@@ -938,6 +1021,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-46",
+    "topography": "9",
     "module": "Pediatria",
     "text": "Adolescente de 14 anos, previamente saudável, apresenta dor persistente no joelho direito há 3 semanas, de padrão noturno, progressivo, sem melhora com analgésicos comuns. Refere também episódios de febre baixa vespertina. Ao exame físico, observa-se leve edema local, sem sinais inflamatórios evidentes, e limitação funcional do membro. Radiografia mostra lesão osteolítica em metáfise distal do fêmur com reação periosteal com reação periosteal em “raios de sol” e áreas de esclerose adjacente. Exames laboratoriais revelam elevação discreta de DHL e fosfatase alcalina. Qual é a principal hipótese diagnóstica?",
     "options": [
@@ -958,6 +1042,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-47",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Lívia, 5 anos, previamente hígida, é admitida com febre alta há 12 horas, taquicardia, sonolência e extremidades frias. Apresenta tempo de enchimento capilar de 5 segundos, oligúria, pulsos filiformes e necessidade de oxigênio suplementar com FiO₂ de 40% para manter saturação acima de 92%. O lactato sérico está em 7,8 mmol/L. Após 40 ml/kg de reposição volêmica em 1 hora, mantém hipotensão (PA sistólica de 70 mmHg), má perfusão periférica e necessidade de suporte respiratório. Não há sinais de sangramento ou plaquetopenia. Segundo os critérios de Phoenix para sepse pediátrica, qual é a classificação mais adequada para este caso?",
     "options": [
@@ -979,6 +1065,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-48",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Uma criança de 2 anos, previamente saudável, é admitida no pronto-socorro com quadro de bronquiolite viral. Apresenta desconforto respiratório moderado, com taquipneia, retrações subcostais e saturação de oxigênio de 91% em ar ambiente. Após tentativa com oxigênio de baixo fluxo por cateter nasal, a saturação permanece abaixo de 92% e o esforço respiratório não melhora. A equipe decide iniciar oxigenoterapia por cânula nasal de alto fluxo (CNAF)\n\ncom 10 L/min e FiO₂ de 40%. Qual é a justificativa mais adequada para o uso da CNAF nesse caso?",
     "options": [
@@ -999,6 +1087,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-49",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 53 anos, veio para consulta ginecológica com queixa de fogachos, irritabilidade, labilidade emocional e secura vaginal. A data da última menstruação foi há 18 meses e ela acredita ser um problema hormonal. Sobre as alterações hormonais características do climatério, assinale a alternativa correta:",
     "options": [
@@ -1020,6 +1110,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-50",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "O Ministério da Saúde iniciou recentemente a implementação de mudanças no rastreamento e prevenção do Câncer de Colo de Útero no Sistema Único de Saúde (SUS). Nesse sentido, Dona Maria comparece na unidade básica de saúde (UBS) com seus 3 filhos, um menino de 8 anos, uma menina de 12 anos e uma menina de 13 anos, buscando orientações quanto à vacinação contra o HPV. Diante desse quadro, qual a orientação correta?",
     "options": [
@@ -1041,6 +1133,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-51",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Ana, 37 anos, G2P1, está gestante com idade gestacional de 35 semanas e diagnóstico de diabetes gestacional desde a 25ª semana de gestação quando fez o teste oral de tolerância a glicose e o mesmo apresentou-se com 2 valores alterados. Ela vem em acompanhamento com uso de insulina NPH e regular, em doses elevadas, com controle glicêmico satisfatório até então. Relata nas últimas 48 horas episódios de sudorese fria, tremores e confusão mental, com verificação de glicemias capilares em torno de 40 mg/dL. Não houve mudanças no esquema de insulina, dieta ou atividade física. Ao exame físico, apresenta-se normotensa, normocárdica, sem edemas, com ausculta fetal presente e rítmica. Diante do quadro clínico descrito, qual a principal hipótese diagnóstica?",
     "options": [
@@ -1062,6 +1156,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-52",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente apresentou-se na consulta de pré natal com glicemia de jejum de 95 no terceiro trimestre. Sobre o acompanhamento da diabetes gestacional (DMG) e os cuidados associados ao parto, assinale a alternativa correta:",
     "options": [
@@ -1082,6 +1178,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-53",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Joana, 36 anos, gestante com idade gestacional de 12 semanas apresenta-se na unidade básica de saúde para iniciar a rotina pré natal. Sobre o atendimento pré natal adequado, assinale a alternativa correta:",
     "options": [
@@ -1103,6 +1201,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-54",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Marina, 31 anos G3 PC2C A0, em pós-parto imediato, em uso de sulfato de magnésio por sintomas de iminência de eclâmpsia alega HAC prévia. Submetida a parto cesáreo com 35 semanas de gestação devido a aumento dos níveis pressóricos associado a descolamento prematuro de placenta, sofrimento fetal agudo e iminência de eclampsia. Nos exames laboratoriais de entrada ao PSO: Hb 11; ht 33; plaquetas 120.000; TGO 40; TGP 30; DHL 900; Ur 1,0; ácido úrico: 8; relação proteína na urina/ creatinina na urina: 0,4. Com relação ao diagnóstico da paciente, assinale a alternativa correta.",
     "options": [
@@ -1124,6 +1224,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-55",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Apresenta-se em consulta pré natal, uma gestante , 19 anos, G1, 10 semanas de idade gestacional, com VDRL 1:64 e demais sorologias negativas. Seu parceiro obteve resultado negativo para sífilis. Ao ser questionada, a paciente nega percepção de úlcera genital e nega tratamento anterior para sífilis. Diante desse quadro, qual a conduta correta no seguimento pré-natal?",
     "options": [
@@ -1145,6 +1247,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-56",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Ananda, 22 anos, inicia o pré-natal de maneira tardia com 24 semanas de gestação, apresentando sorologia colhida nesta semana com IgG e IgM reagentes para toxoplasmose. Segundo o manual de pré-natal de alto risco do Ministério da Saúde 2022, qual deve ser a conduta mais adequada neste caso?",
     "options": [
@@ -1165,6 +1269,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-57",
+    "topography": "5.2",
+    "topic": "Gravidez ectópica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 30 anos de idade chega ao pronto-socorro com história de dor em baixo ventre associada a sangramento vaginal em pequena quantidade. Não lembra a data da última menstruação e não usa método contraceptivo. Ao exame: PA: 90 × 60 mmHg. P: 120bpm, corada, com descompressão brusca positiva em baixo ventre. Ao exame especular apresenta discreto sangramento vaginal, o colo está amolecido e impérvio. A dosagem de beta HCG è alta, e o ultrassom mostra líquido livre na cavidade pélvica, formação heterogénea vascularizada de 5 cm em anexo direito. Dentre as opções abaixo, a melhor indicação é:",
     "options": [
@@ -1185,6 +1291,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-58",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Kamila, 30 anos, G3PC2 idade gestacional de 37 semanas, deu entrada no pronto-socorro obstétrico com queixa de sangramento vaginal vermelho-vivo, sem outras queixas. Ao exame físico: PA = 110 x 70 mmHg, AU = 36 cm, BCF = 130 bpm, dinâmica uterina ausente, especular: sangramento vermelho-vivo exteriorizando-se pelo orifício externo do colo uterino. Baseando-se na principal hipótese diagnóstica, qual a conduta mais adequada para esse caso?",
     "options": [
@@ -1205,6 +1313,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-59",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 24 anos de idade, apresenta -se em ambulatório de ginecologia com queixa de prurido e dor vaginais, associados a secreção abundante com aspecto grumoso branco. Ao exame clínico, observa-se o conteúdo vaginal aumentado com aspecto em grumos aderente às paredes vaginais. O exame do material apresenta: pH de 4; bacterioscopia (Gram) com aumento excessivo de Lactobacillus sp.; raros leucócitos; restos celulares (lise das células epiteliais). Não são identificados hifas ou esporos. Sobre o caso, assinale a alternativa que contém o tratamento vaginal mais adequado.",
     "options": [
@@ -1225,6 +1334,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-60",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 26 anos agenda consulta com ginecologista devido à dor pélvica há 10 dias. Não tem parceiro fixo e não faz uso de métodos contraceptivos. Ao exame especular, apresenta secreção purulenta proveniente do colo do útero e, no toque vaginal, dor à mobilização do colo do útero e anexos. O ultrassom ginecológico não mostrou anormalidades. Sobre o caso apresentado, qual esquema antibiótico recomendado pelo Protocolo do Ministério da Saúde de 2022?",
     "options": [
@@ -1245,6 +1356,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-61",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Aline, 36 anos, obesa, comparece à consulta para método de escolha contraceptiva. Encontra se em novo relacionamento sexual, e não pretende engravidar nos próximos 3 anos. Refere ter esteatose hepática não alcoólica, e encontra-se em acompanhamento com hepatologista, sem necessidade de medicações. Apresenta ciclos menstruais irregulares e acne, e preferiria ter ciclos regulares. Têm medo de engordar com o uso do método. Assinale a opção contraceptiva mais adequada para paciente:",
     "options": [
@@ -1266,6 +1379,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-62",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Betina, 24 anos de idade , vem para consulta ginecológica com ausência de menstruação há 6 meses. Relata que vem passando por momentos muito estressantes em sua vida pessoal e apresenta insônia/ irritabilidade. Realiza provas de triátlon e há 3 meses perdeu algumas competições importantes. Nega comorbidades e o exame físico e ginecológico foram normais. As dosagens hormonais resultaram FSH 4,26 mUI/mL (normal 7,7 – 21,5 mUI/mL), LH 5,68 mUI/mL (normal 11,4 – 95,6 mUI/mL) e Estradiol 3,28 pg/mL (normal 166 – 498 pg/mL). Sobre este caso, assinale a alternativa correta:",
     "options": [
@@ -1287,6 +1401,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-63",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 30 anos de idade, nuligesta, apresenta-se em ambulatório de ginecologia e relata que há 1 ano está tentando engravidar sem sucesso. Nega comorbidades. Ciclos regulares com 21 dias de duração, 5 dias de fluxo e dismenorreia moderada. Vida sexual ativa. Realizou investigação para infertilidade com FSH: 3 mUl/mL (normal), Prolactina: 5 ng/ml. (normal), TSH: 1,9 microUl/mL (normal), ultrassonografia endovaginal: útero 35 mL, espessura endometrial: 7mm, ovário direito e ovário esquerdo sem alterações, espessamento dos ligamentos útero-sacrais e lesão hipoecoica irregular no sigmoide medindo 7mm. O espermograma do parceiro estava dentro dos parâmetros da normalidade. A conduta mais adequada para paciente é:",
     "options": [
@@ -1308,6 +1424,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-64",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, 28 anos, realiza ultrassonografias seriadas para investigação da infertilidade, há 2 anos sem sucesso e o espermograma do parceiro apresenta-se normal. O laudo da ultrassonografia realizada na data do atendimento: mostra no ovário esquerdo, 1 imagem de bordas irregulares, com conteúdo heterogêneo, parcialmente hipoecogênico, presença de halo vascular ao Doppler sugerindo corpo amarelo, endométrio de aspecto hiperecogênico, homogêneo, medindo 9,5mm de espessura; fundo de saco posterior com pequena quantidade de líquido livre. Sobre a ovulação e fase do ciclo menstrual, pode-se afirmar, que essa paciente:",
     "options": [
@@ -1329,6 +1447,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-65",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um novo teste rápido para diagnóstico de tuberculose surgiu e apresentou sensibilidade de 95% em um estudo. O que significa esse valor?",
     "options": [
@@ -1349,6 +1469,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-66",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um teste rápido para influenza apresenta valor preditivo positivo (VPP) de 70% em uma população com alta prevalência da doença. Qual a melhor interpretação?",
     "options": [
@@ -1369,6 +1491,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-67",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Sobre sensibilidade, especificidade, VPP e VPN, assinale a alternativa correta:",
     "options": [
@@ -1390,6 +1514,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-68",
+    "topography": "7.2",
+    "topic": "Escabiose",
     "module": "Saúde Coletiva",
     "text": "Homem de 28 anos apresenta prurido intenso de início noturno há 3 semanas. No exame físico, observam-se pápulas eritematosas e trajetos lineares em regiões interdigitais e punhos. Raspado de pele identifica grande quantidade de ectoparasitose. O diagnóstico de escabiose é confirmado. Assinale a alternativa correta:",
     "options": [
@@ -1411,6 +1537,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-69",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente de 72 anos, masculino, portador de valvopatia reumática, em uso crônico de anticoagulante oral, será submetido a colectomia por adenocarcinoma de cólon. Segundo as recomendações mais atuais, qual a profilaxia antimicrobiana mais adequada?",
     "options": [
@@ -1431,6 +1559,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-70",
+    "topography": "6.2",
     "module": "Cirurgia",
     "text": "Mulher, 72 anos, portadora de artrite reumatoide em uso crônico de metotrexato e prednisona, será submetida a artroplastia total de quadril. Sobre os fatores de risco para infecção peri-protética (IPP) nesse caso, assinale a correta:",
     "options": [
@@ -1452,6 +1581,7 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-71",
+    "topography": "6.2",
     "module": "Cirurgia",
     "text": "Homem, 68 anos, obeso (IMC 37), com insuficiência renal crônica em diálise peritoneal, foi submetido a artroplastia total de joelho. Evoluiu com infecção periprotética em 3 semanas. Qual dos fatores abaixo não é considerado de risco para infecção periprotética nesta situação?",
     "options": [
@@ -1472,6 +1602,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-72",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O Sistema Único de Saúde (SUS), criado pela Constituição de 1988 e regulamentado pela Lei 8.080/1990, garante a saúde como direito universal. Baseia-se nos princípios de universalidade, integralidade e equidade, e organiza-se por diretrizes como descentralização, regionalização, hierarquização e participação social. Sobre a hierarquização assinale a alternativa correta:",
     "options": [
@@ -1493,6 +1625,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-73",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Além de assegurar ações de promoção, prevenção, diagnóstico, tratamento e reabilitação, o SUS é responsável por programas estratégicos como imunizações, transplantes e fornecimento de medicamentos de alto custo. Também desempenha papel central no enfrentamento de epidemias e na vigilância sanitária, epidemiológica e ambiental. Sua estrutura, financiada de forma tripartite (União, estados e municípios), busca reduzir desigualdades regionais e sociais, consolidando-se como um dos maiores sistemas públicos de saúde do mundo em cobertura e complexidade. Em relação ao princípio da equidade, assinale a alternativa correta:",
     "options": [
@@ -1514,6 +1648,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-74",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A Vigilância Sanitária é uma das áreas estratégicas do Sistema Único de Saúde (SUS). De acordo com a Lei nº 8.080/1990, qual das alternativas representa corretamente sua definição?",
     "options": [
@@ -1534,6 +1670,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-75",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Qual das situações abaixo não corresponde a uma atribuição típica da Vigilância Sanitária?",
     "options": [
@@ -1554,6 +1692,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-76",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Entre as atribuições da Vigilância Epidemiológica no SUS, qual das alternativas abaixo está correta?",
     "options": [
@@ -1574,6 +1714,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-77",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Um homem de 55 anos, hipertenso controlado, comparece à consulta anual de rotina em posto de saúde. Apesar de estar assintomático e com todos os exames dentro da normalidade, ele já realizou diversos check-ups em clínicas privadas, incluindo tomografias, ressonâncias magnéticas e marcadores tumorais sem indicação formal. Refere ansiedade diante da possibilidade de “descobrir doenças ocultas” e relata uso de polivitamínicos prescritos em consultas rápidas de caráter preventivo. O médico da ESF, ao avaliá-lo, discute sobre a necessidade de racionalizar intervenções médicas, explicando que nem todo exame traz benefícios e que algumas condutas podem causar danos desnecessários, como radiação, achados falso-positivos e sobretratamento. Esse cenário exemplifica a aplicação de qual conceito da Medicina Preventiva?",
     "options": [
@@ -1595,6 +1737,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-78",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Gestante de 28 anos, 24 semanas, comparece à consulta de pré-natal. Refere ter recebido todas as vacinas da infância, incluindo hepatite B. Não lembra de reforço de dT nos últimos anos. Não recebeu nenhuma vacina durante a gestação atual. De acordo com as recomendações do PNI, quais vacinas devem ser aplicadas neste momento?",
     "options": [
@@ -1616,6 +1760,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-79",
+    "topography": "10",
+    "topic": "HIV/AIDS",
     "module": "Saúde Coletiva",
     "text": "Mulher, 24 anos de idade, tatuadora, comparece em um serviço de atendimento especializado em um ambulatório de doenças crônicas transmissíveis com a informação de um acidente ocupacional há três horas do atendimento. Relata que equivocadamente perfurou com instrumental do procedimento e o cliente que estava sendo tatuado se declarou uma pessoa que vive com o vírus da imunodeficiência humana (PVHIV) e está mostra indetectabilidade da carga viral. Além disso, a tatuadora relata que faz uso recreativo de cocaína e que possui vida sexual ativa sem proteção de preservativo com parceiro ocasional, sendo a última exposição há cerca de 46 horas antes do atendimento. Diante das informações, assinale a alternativa correta:",
     "options": [
@@ -1637,6 +1783,8 @@ export const HABM_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "habm2026-80",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Homem de 68 anos, portador de diabetes mellitus e DPOC, comparece à UBS para revisão de seu esquema vacinal. Relata já ter recebido duas doses de Coronavac contra COVID-19 em 2021, mas não realizou doses subsequentes. Nunca recebeu vacina pneumocócica e desconhece histórico de vacinação contra influenza nos últimos anos. Segundo recomendações atuais do PNI e sociedades médicas, quais vacinas devem ser priorizadas para este paciente?",
     "options": [

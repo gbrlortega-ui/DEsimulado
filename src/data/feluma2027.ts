@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const FELUMA_2027_QUESTIONS: Question[] = [
   {
     "id": "feluma2027-1",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 52 anos de idade, com história de dispepsia crônica e uso intermitente de anti-inflamatórios, procura atendimento com dor abdominal súbita iniciada há 12 horas, inicialmente em epigástrio e evoluindo para difusa. Refere piora progressiva da dor. Ao exame físico, apresenta abdome em tábua, dor à palpação difusa com defesa involuntária e sinal de descompressão brusca positivo. Encontra-se hemodinamicamente estável. A radiografia de tórax evidencia pneumoperitônio.\n\nCom relação ao quadro clínico descrito acima, é CORRETO afirmar que a abordagem terapêutica é",
     "options": [
@@ -27,6 +29,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-2",
+    "topography": "3.2",
+    "topic": "Hepatocarcinoma",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 58 anos de idade, portador de cirrose hepática por vírus da hepatite C (Child-Pugh A5), em programa de rastreamento semestral com ultrassonografia. A última ultrassonografia revelou nódulo hepático de 18 mm, não identificado previamente.\n\nTomografia Computadorizada (TC) com contraste evidencia realce arterial e washout na fase portal. Alfa-fetoproteína = 380 ng/mL. Estadiamento Barcelona Clinic Liver Cancer (BCLC) 0.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta a conduta mais adequada.",
     "options": [
@@ -50,6 +54,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-3",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Paciente do sexo feminino, 42 anos de idade, é resgatada de incêndio em ambiente fechado. Apresenta queimaduras na face, pelos nasais chamuscados e expectoração com fuligem. Na admissão, encontra-se consciente, orientada, com frequência respiratória de 24 irpm, saturação de 94% em oxigênio suplementar. Ao exame clínico, apresenta rouquidão, estridor inspiratório leve e edema de orofaringe à inspeção.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA em relação à via aérea.",
     "options": [
@@ -73,6 +79,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-4",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Paciente do sexo feminino, vítima de acidente motociclístico, é admitida em pronto-socorro com dispneia intensa e dor torácica esquerda. Ao exame físico, ausência de murmúrio vesicular à esquerda, hipertimpanismo à percussão, taquicardia (FC = 128 bpm), hipotensão (PA = 80×50 mmHg), turgência jugular e desvio de traqueia para a direita.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta a conduta imediata mais adequada.",
     "options": [
@@ -95,6 +103,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-5",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "A cicatrização das feridas cirúrgicas envolve fases bem definidas e pode ser influenciada por fatores locais e sistêmicos que alteram seu curso fisiológico.\n\nCom relação às fases da cicatrização e suas características, assinale a alternativa CORRETA.",
     "options": [
@@ -116,6 +126,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-6",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Paciente, 60 anos de idade, hipertenso e diabético em tratamento regular, será submetido a hernioplastia inguinal eletiva. Refere boa capacidade funcional, realizando atividades físicas leves sem limitação. Nega sintomas cardiovasculares. Ao exame físico, não apresenta alterações relevantes.\n\nCom relação ao quadro clínico descrito acima, é CORRETO afirmar que a solicitação de exames complementares inclui",
     "options": [
@@ -138,6 +150,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-7",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 32 anos de idade, com diagnóstico de doença de Crohn há cinco anos, em uso de azatioprina 2,5 mg/kg/dia, apresenta dor em fossa ilíaca direita há duas semanas, febre baixa e massa palpável dolorosa. Tomografia Computadorizada (TC) de abdome: espessamento da parede do ileo terminal com abscesso pericólico de 4 cm, sem fístulas evidentes.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta a conduta inicial mais adequada para o paciente.",
     "options": [
@@ -160,6 +174,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-8",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente do sexo feminino, 47 anos de idade, encontra-se no 1º dia de pós-operatório de colecistectomia videolaparoscópica sem intercorrências. Está consciente, hemodinamicamente estável, sem náuseas, com dor leve controlada e aceitando líquidos por via oral. Apresenta débito seroso discreto em dreno sub-hepático. Diurese adequada.\n\nCom relação ao quadro clínico descrito acima, é CORRETO afirmar que a prescrição pós-operatória deve",
     "options": [
@@ -183,6 +199,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-9",
+    "topography": "14",
+    "topic": "Choque",
     "module": "Cirurgia",
     "text": "Paciente, 54 anos de idade, será submetido a gastrectomia subtotal eletiva. No início do ato operatório, a equipe solicita um acesso venoso que permita a infusão rápida de volume, caso necessário, durante a indução anestésica e a fase inicial da cirurgia.\n\nCom relação ao quadro clínico descrito acima, é CORRETO afirmar que, para esse tipo de acesso, a opção mais adequada é o",
     "options": [
@@ -205,6 +223,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-10",
+    "topography": "4.2",
+    "topic": "Torção testicular",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 15 anos de idade, adolescente, é trazido ao pronto-socorro com dor testicular direita de início súbito há 4 horas, de forte intensidade. Ao exame: testículo direito elevado e horizontalizado, com apagamento do sulco epididimo-testicular. Ausência de febre. Doppler escrotal revela ausência de fluxo vascular no testículo direito.\n\nCom relação ao quadro clínico descrito acima, é CORRETO afirmar que a conduta mais adequada é",
     "options": [
@@ -227,6 +247,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-11",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente, 72 anos de idade, submetido a laparotomia por abdome agudo séptico, evolui no pós-operatório imediato em unidade de terapia intensiva com necessidade de suporte vasopressor. Apresenta sangramento discreto por dreno abdominal nas primeiras horas, sem instabilidade hemodinâmica, com hemoglobina estável após reposição inicial. Trata-se de paciente com múltiplos fatores de risco tromboembólico.\n\nCom relação ao quadro clínico descrito acima, é CORRETO afirmar que a estratégia de tromboprofilaxia inclui",
     "options": [
@@ -250,6 +272,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-12",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 36 anos de idade, vítima de colisão automobilística em alta velocidade, admitido com dor torácica intensa e dispneia progressiva. Evolui rapidamente com piora do padrão respiratório. Ao exame físico, apresenta frequência respiratória de 32 irpm, murmúrio vesicular abolido à direita, hipertimpanismo à percussão no hemitórax direito, distensão de veias jugulares, desvio traqueal para a esquerda e pressão arterial de 80/50 mmHg. A saturação de oxigênio é de 85% com oxigênio suplementar.\n\nCom relação ao quadro clínico descrito acima, é CORRETO afirmar que a abordagem inicial adequada é",
     "options": [
@@ -271,6 +295,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-13",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Cirurgia",
     "text": "A hemorragia digestiva pode ser classificada em alta, baixa ou obscura, sendo fundamental a correta abordagem diagnóstica conforme a apresentação clínica e os exames iniciais.\n\nConsidera-se hemorragia digestiva obscura como o sangramento gastrointestinal persistente ou recorrente que permanece sem causa identificada após a realização inicial de Endoscopia Digestiva Alta (EDA) e colonoscopia.\n\nCom relação à investigação da hemorragia digestiva obscura, é CORRETO afirmar que a conduta diagnóstica inicial inclui",
     "options": [
@@ -293,6 +319,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-14",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Durante uma herniorrafia inguinal aberta (técnica de Shouldice), o cirurgião identifica uma hérnia que protrai medialmente aos vasos epigástricos inferiores, por meio do triângulo de Hesselbach.\n\nCom relação à anatomia da região inguinal, assinale a alternativa CORRETA sobre as estruturas limítrofes do triângulo de Hesselbach.",
     "options": [
@@ -314,6 +342,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-15",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, 52 anos de idade, assintomático, solicitou exames preventivos durante uma consulta de clínica médica. Ele informa ter pai falecido por câncer de próstata aos 68 anos de idade e nega outras comorbidades. Ao exame físico, toque retal sem alterações. O médico discute as possibilidades de rastreio.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta a conduta mais adequada conforme as diretrizes atuais da Sociedade Brasileira de Urologia (SBU).",
     "options": [
@@ -337,6 +367,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-16",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 32 anos de idade, 14 semanas de gestação (gesta 2, para 1), comparece à consulta de pré-natal sem queixas urinárias. Nega disúria, polaciúria, urgência miccional ou febre. Antecedentes sem comorbidades. Exame físico sem alterações. Exames laboratoriais mostram exame de urina rotina com leucocitúria discreta e urocultura com crescimento de Escherichia coli ≥10⁵ unidades formadoras de colônia/mililitro. Função renal normal. Não há alergias medicamentosas conhecidas.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA.",
     "options": [
@@ -359,6 +391,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-17",
+    "topography": "3.1",
+    "topic": "Gastrite",
     "module": "Clínica Médica",
     "text": "Paciente, 52 anos de idade, é submetido a endoscopia digestiva alta por dispepsia. Biópsias gástricas são realizadas conforme o protocolo do Sistema de Sydney atualizado. O laudo histopatológico descreve infiltrado linfoplasmocitário na lâmina própria, associado à presença de neutrófilos no epitélio foveolar e glandular, sem identificação de Helicobacter pylori na coloração de rotina.\n\nCom relação ao quadro clínico descrito acima, quanto à interpretação histopatológica do caso, assinale a alternativa CORRETA.",
     "options": [
@@ -382,6 +416,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-18",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 56 anos de idade, com diagnóstico recente de hipertensão arterial, comparece para avaliação inicial. Nega comorbidades conhecidas. Apresenta medidas pressóricas repetidas em consultório entre 158/94 e 162/98 mmHg. A monitorização ambulatorial da pressão arterial confirma média de 24 horas de 150/92 mmHg. Exames laboratoriais sem alterações, função renal e potássio normais e ausência de albuminúria. Eletrocardiograma sem sinais de hipertrofia ventricular esquerda. Índice de Massa Corporal de 29 kg/m².\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a estratégia terapêutica inicial CORRETA para esse paciente.",
     "options": [
@@ -404,6 +440,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-19",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 70 anos de idade, com antecedente de infarto do miocárdio há 2 anos, apresenta dispneia classe funcional II da New York Heart Association, apesar de uso regular de enalapril, carvedilol, espironolactona, dapagliflozina, ácido acetilsalicilico e rosuvastatina em doses otimizadas. Nega angina. Ecocardiograma mostra fração de ejeção de 30%. Eletrocardiograma evidencia ritmo sinusal, QRS de 160 ms com morfologia de bloqueio de ramo esquerdo. Função renal estável e potássio dentro da normalidade.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta estratégia adicional CORRETA para redução do risco de mortalidade desse paciente.",
     "options": [
@@ -427,6 +465,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-20",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Clínica Médica",
     "text": "Paciente, 24 anos de idade, com diagnóstico recente de doença de Crohn, apresenta acometimento ileocolônico, úlceras profundas à colonoscopia, fístula perianal e necessidade de corticoide sistêmico no primeiro surto.\n\nCom relação ao quadro clínico descrito acima, sobre a estratificação de risco na doença de Crohn, assinale a alternativa CORRETA.",
     "options": [
@@ -449,6 +489,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-21",
+    "topography": "4.1",
+    "topic": "Distúrbios hidroeletrolíticos",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 67 anos de idade, apresenta insuficiência cardíaca, fração de ejeção reduzida, doença renal crônica estágio 3b, e procura atendimento por fraqueza muscular progressiva há dois dias. Está em uso de enalapril, carvedilol, dapagliflozina, espironolactona e furosemida. Ao exame, encontra-se hemodinamicamente estável, com força muscular discretamente reduzida em membros inferiores. Eletrocardiograma mostra ondas T apiculadas difusas. Exames laboratoriais revelam potássio sérico de 6,6 mEq/L; creatinina de 2,1 mg/dL; e pH de 7,36.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta inicial CORRETA para esse paciente.",
     "options": [
@@ -472,6 +514,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-22",
+    "topography": "9",
+    "topic": "Leucemias",
     "module": "Clínica Médica",
     "text": "Paciente do sexo feminino, 34 anos de idade, procura atendimento por fadiga, sangramentos gengivais e equimoses espontâneas há 2 semanas. Ao exame, apresenta palidez de mucosas e petéquias em membros inferiores, sem febre. Hemograma revela: hemoglobina 7,8 g/dL, leucocitos 2.100/mm³; e plaquetas 18.000/mm³. Esfregaço de sangue periférico evidencia blastos com bastonetes de Auer. Coagulograma mostra tempo de protrombina alargado, tempo de tromboplastina parcial ativada discretamente prolongado e fibrinogênio reduzido.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA para essa paciente.",
     "options": [
@@ -495,6 +539,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-23",
+    "topography": "6.1",
+    "topic": "Lúpus eritematoso sistêmico",
     "module": "Clínica Médica",
     "text": "Paciente do sexo feminino, 28 anos de idade, com diagnóstico de lúpus eritematoso sistêmico há 2 anos, comparece para seguimento ambulatorial. Apresenta artralgias leves, fadiga e lesões cutâneas fotossensíveis. Nega sintomas renais, neurológicos ou hematológicos.\n\nExames mostram anti-DNA de dupla hélice discretamente elevado, complemento reduzido (C3 e C4) e função renal normal, sem proteinúria. Atualmente, não faz uso regular de medicações.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a estratégia terapêutica CORRETA para o manejo ambulatorial dessa paciente.",
     "options": [
@@ -517,6 +563,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-24",
+    "topography": "1.5",
+    "topic": "Hipotireoidismo",
     "module": "Clínica Médica",
     "text": "Paciente, 38 anos de idade, apresenta fadiga, ganho de peso e constipação. Exames laboratoriais mostram TSH de 12 mUI/L (elevado) e T4 livre reduzido. Nega uso de medicações e não possui história prévia de doença tireoidiana.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta o próximo passo na investigação etiológica.",
     "options": [
@@ -539,6 +587,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-25",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 49 anos de idade, com diabetes tipo 2, há oito anos, e obesidade (Índice de Massa Corporal de 34 kg/m²). Estava em monoterapia com metformina, sendo associada semaglutida há seis semanas (dose atual 0,5 mg, uma vez por semana). Evoluiu com melhora parcial do controle glicêmico (hemoglobina glicada de 8,7% para 7,9%) e perda ponderal de 3 kg no período. Referia náuseas frequentes nas primeiras semanas, mas atualmente o sintoma encontra-se em regressão, sem outros efeitos adversos. Função renal e hepática normais. Nega história de pancreatite.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA, visando ao controle glicêmico e ponderal.",
     "options": [
@@ -562,6 +612,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-26",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Clínica Médica",
     "text": "Paciente, 58 anos de idade, com esôfago de Barrett confirmado com segmento de 2 cm e sem displasia em duas endoscopias de alta qualidade, com biópsias conforme protocolo de Seattle. Assintomático em uso de inibidor de bomba de prótons.\n\nCom relação ao quadro clínico descrito acima e ao seguimento endoscópico do esôfago de Barrett, assinale a alternativa CORRETA.",
     "options": [
@@ -584,6 +636,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-27",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 46 anos de idade, profissional de saúde, completou esquema vacinal para hepatite B (3 doses) há 2 meses. Anti-HBs atual: 6 mUI/mL; HBsAg e anti-HBc negativos. Sem imunossupressão conhecida.\n\nCom relação ao quadro clínico descrito acima, sobre a estratégia de revacinação nesse caso, assinale a alternativa CORRETA.",
     "options": [
@@ -607,6 +661,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-28",
+    "topography": "2.1",
+    "topic": "SDRA",
     "module": "Clínica Médica",
     "text": "Paciente, 64 anos de idade, internado por pneumonia, evolui com Insuficiência Respiratória Aguda (IRA). Gasometria Arterial (GA) em máscara com Fração Inspirada de Oxigênio (FiO₂) de 0,6 mostra: pressão arterial de oxigênio (PaO₂) de 72mmHg e pressão arterial de dióxido de carbono (PaCO₂) de 35 mmHg. Radiografia de tórax com opacidades bilaterais difusas, sem sinais de sobrecarga volêmica. Início do quadro há três dias.\n\nCom relação ao quadro clínico descrito acima, quanto à classificação e estratificação da Insuficiência Respiratória Aguda (IRA) e da Síndrome do Desconforto Respiratório Agudo (SDRA), assinale a alternativa CORRETA.",
     "options": [
@@ -630,6 +686,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-29",
+    "topography": "4.1",
+    "topic": "Nefropatia diabética",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 58 anos de idade, com histórico de Diabetes Mellitus tipo 2, há 15 anos, e hipertensão arterial sistêmica, comparece à consulta para avaliação de função renal. Está em uso de metformina 2.000 mg/dia, losartana 100 mg/dia e anlodipino 10 mg/dia. Nega edema, dispneia ou sintomas urinários. Exames laboratoriais mostram: creatinina sérica de 1,8 mg/dL (taxa de filtração glomerular estimada: 47 mL/min/1,73 m²); relação albumina/creatinina urinária de 420 mg/g; potássio sérico de 4,5 mEq/L; e pressão arterial: 128/78 mmHg.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA para reduzir a progressão da doença renal nesse paciente.",
     "options": [
@@ -653,6 +711,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-30",
+    "topography": "8",
+    "topic": "Síndrome de Cushing",
     "module": "Clínica Médica",
     "text": "Paciente, 38 anos de idade, apresenta diagnóstico confirmado de síndrome de Cushing endógena ACTH-dependente por adenoma hipofisário. Foi submetido a cirurgia transesfenoidal, porém mantém hipercortisolismo persistente no pós-operatório.\n\nCom relação ao quadro clínico descrito acima, sobre o tratamento da síndrome de Cushing nesse cenário, assinale a alternativa CORRETA.",
     "options": [
@@ -675,6 +735,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-31",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "A contracepção cirúrgica feminina tradicionalmente é realizada por meio da ligadura tubária. considerada método definitivo de esterilização. Entretanto, evidências recentes e consensos internacionais, como os da FIGO (Federação Internacional de Ginecologia e Obstetrícia) e da European Society of Gynaecological Oncology (JAMA, 2026), têm destacado a salpingectomia oportunística (SO), definida como a remoção profilática das tubas uterinas durante procedimentos cirúrgicos indicados por outras razões, incluindo a esterilização cirúrgica. Nesse contexto, recomenda-se o aconselhamento de mulheres com risco populacional quanto aos riscos e benefícios da SO, com tomada de decisão compartilhada.\n\nCom relação ao exposto e diante das evidencias cientificas atuais, assinale a alternativa CORRETA sobre a salpingectomia oportunística (SO).",
     "options": [
@@ -697,6 +759,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-32",
+    "topography": "5.1",
+    "topic": "Câncer de endométrio",
     "module": "Ginecologia e Obstetrícia",
     "text": "O câncer de endométrio representa a principal neoplasia maligna do corpo uterino, correspondendo a mais de 90% dos casos. No Brasil, para o triênio 2026-2028, o Instituto Nacional de Câncer (INCA) estima cerca de 9.650 novos casos anuais, o que o torna atualmente o segundo câncer ginecológico mais frequente e o sexto tipo de câncer mais comum entre as mulheres. A ocorrência dessa neoplasia está associada a múltiplos fatores clínicos, metabólicos, reprodutivos e genéticos, que influenciam o risco individual ao longo da vida.\n\nCom base nas evidências cientificas atuais, assinale a alternativa CORRETA que apresenta a associação adequada entre fatores de risco e fatores de proteção para o câncer de endométrio.",
     "options": [
@@ -718,6 +782,7 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-33",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 29 anos de idade, secundigesta, 11 semanas de gestação, é admitida com vômitos persistentes há 3 semanas, sem melhora com uso ambulatorial de piridoxina, doxilamina e ondansetrona. Apresenta perda de 7% do peso pré-gestacional. Ao exame: desidratada; prostrada; FC: 112 bpm; PA: 90/60 mmHg. Nota-se nistagmo horizontal e marcha atáxica. Exames: K: 2,7 mEq/L; Na: 130 mEq/L; Cetonúria (+++); TSH: 0,04 mUI/L com T4 livre normal.\n\nCom relação ao quadro clínico descrito acima, sobre o manejo imediato nessa paciente, assinale a alternativa CORRETA.",
     "options": [
@@ -741,6 +806,7 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-34",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 32 anos de idade, nuligesta, com atraso menstrual de 15 dias e estabilidade hemodinâmica, apresenta β-hCG quantitativo de 3.800 mUI/mL. A ultrassonografia transvaginal revela saco gestacional intrauterino de diâmetro médio de 18 mm, presença de vesícula vitelínica, sem polo embrionário visível. Não há líquido livre ou massas anexiais.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta prováveis diagnóstico e conduta para o caso, respectivamente.",
     "options": [
@@ -763,6 +829,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-35",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, secundigesta, com 28 semanas de gestação, apresenta episódios recorrentes de sangramento vaginal indolor. A ultrassonografia evidencia placenta delgada medindo 8 mm de espessura, recobrindo grande parte da cavidade uterina, inclusive o orifício interno do colo uterino. O feto apresenta peso estimado abaixo do percentil 3 para a idade gestacional. Após cesariana de urgência por hemorragia intensa, observa-se dificuldade importante na dequitação placentária, acompanhada de sangramento puerperal volumoso.\n\nCom relação ao quadro clínico descrito acima, considerando a alteração morfológica placentária predominante, assinale a alternativa que descreve CORRETAMENTE seu mecanismo fisiopatológico.",
     "options": [
@@ -786,6 +854,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-36",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 50 anos de idade, casada há 20 anos, refere última menstruação aos 48 anos de idade. Procura atendimento por fogachos moderados, sono não reparador e ausência de desejo sexual. Nega dispareunia ou outras queixas ginecológicas. Relata bom relacionamento conjugal. Nega comorbidades, uso de medicações e cirurgias prévias. Pratica atividade física regularmente e mantém alimentação equilibrada. Ao exame físico: IMC (Índice de Massa Corporal) de 22,8 kg/m², pressão arterial de 120/70 mmHg e frequência cardíaca de 72 bpm. Exame físico geral e ginecológico sem alterações. Citologia oncótica recente negativa para neoplasia e mamografia BI-RADS 1.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta a melhor opção terapêutica para os sintomas climatéricos associados à redução do desejo sexual.",
     "options": [
@@ -809,6 +879,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-37",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 48 anos de idade, assintomática, é atendida em unidade de atenção primária à saúde. Refere preocupação quanto ao risco de câncer de mama, pois uma prima foi diagnosticada com câncer de mama aos 38 anos de idade. Nega outras alterações e não apresenta queixas mamárias. Ao exame físico das mamas, não são identificadas alterações.\n\nCom relação ao quadro clínico descrito acima e às recomendações atuais do Ministério da Saúde, assinale a alternativa CORRETA quanto à conduta de rastreamento adequada.",
     "options": [
@@ -831,6 +903,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-38",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 32 anos de idade, quartigesta, com histórico de três perdas gestacionais consecutivas (entre 9 e 14 semanas), com fetos morfologicamente normais. Não possui antecedente de trombose. Na investigação pré-gestacional, apresentou anticoagulante lúpico positivo em duas ocasiões, com intervalo de 13 semanas. Atualmente, apresenta gestação tópica de seis semanas, confirmada por ultrassonografia.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta conduta CORRETA.",
     "options": [
@@ -854,6 +928,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-39",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, secundigesta de 38 semanas, com diagnóstico de HIV no pré-natal e histórico de adesão irregular à terapia antirretroviral, é admitida em fase inicial de trabalho de parto (2 cm de dilatação e membranas íntegras). Última carga viral foi realizada com 32 semanas de gestação, com resultado indetectável.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA.",
     "options": [
@@ -877,6 +953,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-40",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, primigesta de 28 semanas e 4 dias, com pré-eclampsia, apresenta ultrassonografia com peso fetal estimado abaixo do percentil 3. Dopplerfluxometria revela artéria umbilical com fluxo diastólico reverso; artéria cerebral média com sinal de centralização; ducto venoso com onda A positiva e índice de pulsatilidade acima do percentil 95.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA.",
     "options": [
@@ -900,6 +978,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-41",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 33 anos de idade, nuligesta, sem comorbidades, com desejo de engravidar, refere tentativa de concepção há dois anos. Apresenta ciclos menstruais regulares (28/28 dias), com fluxo de cinco dias, associados à dismenorreia leve a moderada, controlada com analgésicos, sem impacto funcional significativo. Ao exame físico, apresenta discreta dor à palpação de fundo de saco posterior. Ultrassonografia transvaginal com preparo intestinal evidencia imagem sugestiva de endometrioma ovariano esquerdo de 3,2 cm, sem sinais de malignidade. Apresenta Hormônio Folículo Estimulante (FSH) do 3º dia de 8,4 mUI/mL; Hormônio Antimülleriano (AMH) de 1,4 ng/mL; e CA-125 de 12,2 U/mL.\n\nHisterossalpingografia prévia sem alterações tubárias. Espermograma do parceiro normal.\n\nNunca realizou cirurgia prévia.\n\nCom relação ao quadro clínico descrito acima e considerando o objetivo reprodutivo da paciente, assinale a alternativa CORRETA quanto à conduta terapêutica adequada.",
     "options": [
@@ -923,6 +1003,7 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-42",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, primigesta de 12 semanas, realiza ultrassonografia transvaginal que revela gestação gemelar com placenta única. Observa-se membrana interamniótica fina com inserção perpendicular no disco placentário, sem a presença de tecido trofoblástico em sua base. Os fetos apresentam desenvolvimento morfológico normal.\n\nCom relação ao quadro clínico descrito acima, considerando a correlação entre a cronologia da divisão embrionária e a placentação, assinale a alternativa CORRETA.",
     "options": [
@@ -946,6 +1027,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-43",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, gestante de 35 semanas, com diagnóstico prévio de pré-eclampsia, é admitida com dor abdominal súbita e intensa há duas horas e sangramento vaginal escuro. Ao exame: útero hipertônico e doloroso, dificultando a palpação das partes fetais; PA: 155/105 mmHg; e FC: 112 bpm. A cardiotocografia revela frequência cardíaca fetal basal de 100 bpm e variabilidade mínima.\n\nCom relação ao quadro clínico descrito acima, considerando a principal hipótese diagnóstica, assinale a alternativa que apresenta a conduta CORRETA.",
     "options": [
@@ -968,6 +1051,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-44",
+    "topography": "4.1",
+    "topic": "Cistite",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 52 anos de idade, nuligesta, sem comorbidades e com vida sexual ativa, pós-menopausa há 2 anos, em uso de terapia hormonal com estrogênio transdérmico e sistema intrauterino liberador de levonorgestrel (SIU-LNG), refere episódios recorrentes de infecção urinária nos últimos 12 meses (4 episódios documentados por urocultura). Relata sintomas típicos de cistite, com melhora após antibioticoterapia. Ao exame ginecológico, normal. Nega incontinência urinária ou sintomas de esvaziamento incompleto. Exames laboratoriais e de imagem sem alterações anatômicas do trato urinário. Já realizou medidas comportamentais e de higiene pessoal, sem redução da recorrência dos episódios.\n\nCom relação ao quadro clínico descrito acima e à sequência terapêutica recomendada pelas diretrizes atuais, assinale a alternativa CORRETA quanto à conduta profilática adequada nesse momento.",
     "options": [
@@ -991,6 +1076,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-45",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente do sexo feminino, 25 anos de idade, nuligesta, com vida sexual ativa desde os 18 anos de idade, em relacionamento estável há 2 anos, comparece à unidade básica de saúde para consulta de rotina. Nega queixas ginecológicas e apresenta exame físico sem alterações. Durante a consulta, a médica assistente informa sobre a atualização das diretrizes nacionais, com incorporação do teste de DNA-HPV oncogênico com genotipagem como método de rastreamento primário do câncer do colo do útero no SUS.\n\nCom relação ao quadro clínico descrito acima e às recomendações mais recentes do Ministério da Saúde (2025) para rastreamento do câncer do colo do útero, assinale a alternativa CORRETA.",
     "options": [
@@ -1014,6 +1101,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-46",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 9 meses de vida, é trazido pela mãe a uma Unidade de Pronto Atendimento (UPA) com queixa de febre baixa (37,8 °C) e episódios de diarreia aquosa iniciados há 24 horas. Durante a anamnese, a mãe do paciente, que trabalha remotamente (home office), relata que a diarreia está controlada, mas demonstra preocupação com o desenvolvimento do filho: “ele é muito quieto, não tenta engatinhar e não balbucia como o primo da mesma idade\". Para conseguir trabalhar, a mãe relata que o lactente passa aproximadamente quatro horas diárias assistindo a vídeos infantis educacionais em um tablet e permanece a maior parte da tarde em um andador tradicional (\"de sentar no meio\"), a fim de evitar acidentes pela casa. Antecedentes patológicos: nascido a termo (39 semanas), parto vaginal, sem intercorrências perinatais. Triagens neonatais normais. Calendário vacinal atualizado. Exame físico: bom estado geral, eupneico, corado, hidratado (mucosas úmidas, choro com lágrimas, tempo de enchimento capilar < 2s). Dados vitais: Frequência Cardíaca (FC): 128 bpm; Frequência Respiratória (FR): 32 irpm; Temperatura axilar: 37,2 °C; Saturação de O₂: 98% em ar ambiente. Segmentar: Oroscopia, otoscopia e ausculta cardiopulmonar sem alterações. Abdome flácido, ruídos hidroaéreos aumentados, sem visceromegalias. Semiologia neurológica e do desenvolvimento: tônus apendicular preservado, porém nota-se leve hipotonia de musculatura axial. Senta-se sem apoio, mas com cifose lombar; não realiza transição para a postura de gatas (prono) e apresenta reflexo de paraquedas incompleto. Do ponto de vista cognitivo-comportamental, apresenta escasso contato visual e ausência de responsividade vocal bidirecional (falha no mecanismo fisiológico de serve-and-return ou \"ação e reação\") quando interagido pelo examinador, focando o olhar no tablet da mãe.\n\nCom relação ao quadro clínico descrito acima, considerando a neurofisiologia da aprendizagem e a influência do ambiente na poda sináptica e mielinização nos primeiros anos de vida, assinale a alternativa que apresenta a CORRETA estratificação dos fatores ambientais desse caso e a conduta primária adequada a ser orientada à família para otimizar o neurodesenvolvimento.",
     "options": [
@@ -1036,6 +1125,7 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-47",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 6 anos de idade, é trazido pela mãe a uma Unidade de Pronto Atendimento (UPA) referenciada. A mãe relata que, há cerca de uma semana, o filho apresentou quadro de febre baixa (máx. 37,8 °C), coriza leve e mal-estar, sendo medicado apenas com dipirona em gotas. Três dias depois, a febre cessou espontaneamente. Contudo, na tarde de ontem, a criança apresentou vermelhidão intensa e calor nas bochechas. Na manhã de hoje, surgiram manchas avermelhadas nos braços e pernas, que parecem formar um \"desenho de renda\" e que ficaram significativamente mais nítidas e hiperemiadas após o banho quente. A mãe está muito ansiosa, pois acredita tratar-se de uma reação alérgica grave e tardia à dipirona. Antecedentes patológicos: nascido a termo, sem intercorrências neonatais. Cartão de vacinas em dia (PNI). Nega histórico de alergias, uso contínuo de medicamentos, cirurgias ou internações prévias. Exame físico: Paciente em bom estado geral, corado, hidratado, eupneico e ativo. Sinais vitais: Frequência Cardíaca (FC) 92 bpm; Frequência Respiratória (FR) 20 irpm; Pressão Arterial (PA) 95 x 60 mmHg; Temperatura 36,4 °C; SatO₂ 98% em ar ambiente. Pele: eritema intenso, simétrico e confluente nas regiões malares, contrastando com nítida palidez perioral. No tronco e, principalmente, nas superfícies extensoras dos membros superiores e inferiores, nota-se exantema maculopapular de aspecto reticulado (rendilhado), não pruriginoso e que desaparece à digitopressão.\n\nAusência de lesões bolhosas, descamação ou comprometimento de mucosas. Segmentar:\n\nOroscopia normal, sem manchas de Koplik ou hiperemia de orofaringe; Ausência de linfadenopatias cervicais ou occipitais palpáveis; Otoscopia bilateral sem alterações; Aparelhos respiratório e cardiovascular sem anormalidades; Abdome flácido, indolor, sem visceromegalias; Neurológico preservado.\n\nCom relação ao quadro clínico descrito acima, à estratificação de risco e aos principais diagnósticos diferenciais, assinale a alternativa CORRETA que apresenta o diagnóstico mais provável e a conduta adequada a ser transmitida à família.",
     "options": [
@@ -1058,6 +1148,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-48",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 12 dias de vida, é levado pela mãe a uma Unidade de Pronto Atendimento (UPA) com queixa de \"nariz entupido e espirros frequentes\" há dois dias. Nega febre, tosse ou dificuldade para mamar. Antecedentes: nascido a termo (39 semanas), parto vaginal sem intercorrências, Apgar 9/10, peso de nascimento: 3.350 g. Alta com 48 horas em aleitamento materno exclusivo. Após o exame físico, o pediatra plantonista tranquiliza a mãe do paciente quanto ao quadro de congestão nasal fisiológica do recém-nascido. Aproveitando a consulta, a mãe apresenta o comprovante de coleta do \"Teste do Pezinho\" realizada no 5º dia de vida na Unidade Básica de Saúde, processado pelo Núcleo de Ações e Pesquisa em Apoio Diagnóstico (NUPAD-MG). Ela relata intensa ansiedade, pois possui dois sobrinhos paternos com diagnósticos graves e precoces na infância: um com Síndrome Nefrótica Congênita (SNC tipo Finlandês) e outro com deficiência de G6PD. A mãe questiona o pediatra se o exame coletado no SUS garantirá o rastreio para essas duas doenças específicas de sua história familiar, ou qual é a cobertura real do exame que o filho realizou.\n\nCom relação ao quadro clínico descrito acima, com base na epidemiologia, nas diretrizes do Sistema Único de Saúde (SUS) e no escopo de atuação atual do Programa de Triagem Neonatal de Minas Gerais (PTN-MG/NUPAD), assinale a alternativa que apresenta a orientação técnica e prática CORRETA a ser fornecida à genitora.",
     "options": [
@@ -1080,6 +1172,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-49",
+    "topography": "1.1",
+    "topic": "Epilepsia",
     "module": "Pediatria",
     "text": "Paciente do sexo feminino, 6 anos de idade, durante a aula, apresenta episódio único de perda de consciência associado a movimentos tônico-clônicos generalizados com duração de dois minutos, sem febre associada. Após o evento, evoluiu sonolenta por cerca de 20 minutos e depois retornou ao estado habitual. Criança previamente hígida e sem antecedentes neurológicos.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA.",
     "options": [
@@ -1102,6 +1196,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-50",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 18 meses de vida, é trazido pela mãe a uma Unidade de Pronto Atendimento (UPA) durante o plantão noturno. Na recepção, a mãe, extremamente angustiada, relata à enfermeira do Acolhimento com Classificação de Risco que o filho \"parou de comer, não quis almoçar nem jantar hoje e está definhando\". A criança é classificada como risco azul (não urgente) e encaminhada ao consultório pediátrico. Durante a anamnese, a mãe do paciente relata que o apetite da criança vem diminuindo progressivamente nos últimos seis meses, tornando o momento das refeições uma batalha diária. A mãe confessa que tentou forçá-lo a comer a mesma quantidade que ele ingeria quando tinha 10 meses de vida. Antecedentes patológicos: nascido a termo, sem intercorrências neonatais. Cartão de vacinas em dia (PNI). Nega histórico de alergias, infecções de repetição ou internações prévias. Exame físico: paciente em excelente estado geral, ativo, sorridente e explorando o consultório. Corado, hidratado, acianótico e anictérico. Sinais vitais: Frequência Cardíaca (FC) 110 bpm; Frequência Respiratória (FR) 26 irpm; Pressão Arterial (PA) 90 x 60 mmHg; Temperatura axilar 36,4 °C; Saturação de O₂ 98% em ar ambiente. Antropometria (avaliada na Caderneta da Criança trazida pela mãe): peso atual: 11 kg (Escore Z = 0); estatura: 82 cm (Escore Z = 0). A análise do gráfico demonstra que o crescimento ponderoestatural tem sido contínuo, ascendente e estritamente paralelo à linha do Escore Z 0 desde o nascimento, sem qualquer inflexão (queda) nas curvas. Segmentar: oroscopia e otoscopia sem alterações.\n\nAparelhos respiratório e cardiovascular sem anormalidades. Abdome flácido, indolor, sem visceromegalias. Tecido celular subcutâneo com turgor e elasticidade preservados.\n\nCom relação ao quadro clínico descrito acima, considerando as bases fisiológicas do desenvolvimento na fase de lactente/pré-escolar e a semiologia do crescimento, assinale a alternativa CORRETA que apresenta a conduta para esse atendimento na UPA.",
     "options": [
@@ -1124,6 +1220,7 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-51",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 8 anos de idade, previamente hígido, é admitido na Sala Vermelha de uma Unidade de Pronto Atendimento (UPA), trazido pelo Serviço de Atendimento Móvel de Urgência (SAMU). A mãe relata que a criança iniciou quadro de febre alta e persistente (39,5 °C) há cinco dias, associada a adinamia progressiva, dor abdominal difusa intensa, vômitos e episódios de diarreia aquosa. Há 24 horas, evoluiu com prostração severa, recusa alimentar e o aparecimento de manchas vermelhas pelo corpo. História epidemiológica: os pais relatam que a família toda apresentou quadro gripal leve com RT-PCR positivo para SARS-CoV-2 há cerca de três semanas; na ocasião, a criança teve apenas coriza e febre baixa por dois dias. Exame físico: paciente em mau estado geral, toxêmico, hipoativo, letárgico, com perfusão periférica lentificada (tempo de enchimento capilar de 5 segundos) e extremidades frias. Sinais vitais: Frequência Cardíaca (FC): 155 bpm; Frequência Respiratória (FR): 36 irpm; Pressão Arterial (PA): 75 x 40 mmHg; Temperatura: 39,2 °C; SatO₂: 94% em ar ambiente. Pele e mucosas: exantema polimórfico maculopapular difuso, hiperemia conjuntival bilateral não purulenta, lábios fissurados e eritematosos, língua em framboesa. Presença de edema não cacifo em mãos e pés. Aparelho cardiovascular: taquicárdico, ritmo de galope (presença de B3), pulsos periféricos filiformes. Aparelho respiratório: taquipneico, sem tiragens severas, murmúrio vesicular universalmente audível, sem ruídos adventícios.\n\nAbdome: flácido, doloroso à palpação difusa, sem sinais de irritação peritoneal franca, ruídos hidroaéreos diminuídos.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta a justificativa fisiopatológica e a conduta terapêutica específica inicial recomendada.",
     "options": [
@@ -1147,6 +1244,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-52",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Paciente do sexo feminino, 6 anos de idade, previamente hígida e com calendário vacinal completo, está internada no setor de observação pediátrica de uma Unidade de Pronto Atendimento (UPA) há 6 dias. Foi admitida inicialmente com quadro de febre alta, tosse produtiva e taquipneia, sendo diagnosticada com Pneumonia Adquirida na Comunidade (PAC)\n\ngrave e iniciada antibioticoterapia venosa com ampicilina (200 mg/kg/dia). Na visita diária de hoje (6º dia de tratamento), a mãe da paciente mostra-se extremamente ansiosa. Relata que a filha ainda apresenta picos febris diários (temperatura axilar de 38,5 °C). Exame físico atual: a criança encontra-se em bom estado geral, ativa, corada, hidratada e alimentando-se bem nos períodos afebris. Não apresenta sinais de toxemia ou prostração. Dados vitais: Frequência Cardíaca (FC) 105 bpm; Frequência Respiratória (FR) 24 irpm (ausência de tiragens ou esforço respiratório); Saturação de O₂ 97% em ar ambiente. Exame segmentar: aparelho respiratório: murmúrio vesicular globalmente reduzido no terço inferior do hemitórax direito, com presença de estertores crepitantes localizados; sem macicez importante à percussão. Restante do exame físico sem alterações. Exames complementares: diante da febre prolongada, foi solicitada uma Tomografia Computadorizada (TC) de tórax que evidenciou: consolidação extensa no lobo inferior direito, permeada por múltiplas pequenas imagens radiolucentes (císticas), de paredes finas, sem níveis hidroaéreos no seu interior. Não há derrame pleural significativo.\n\nCom relação ao quadro clínico descrito acima, considerando o achado tomográfico associado à evolução clínica, assinale a alternativa que descreve CORRETAMENTE o diagnóstico, sua base fisiopatológica e a conduta terapêutica mais segura e assertiva baseada em evidências.",
     "options": [
@@ -1168,6 +1267,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-53",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 4 anos de idade, é trazido pela mãe à Unidade de Pronto Atendimento (UPA) com queixa de febre alta (aferida em 39 °C) há 48 horas e queixa de dor de garganta, o que tem dificultado a aceitação de alimentos sólidos. A mãe refere que o quadro iniciou um dia antes com congestão nasal, coriza hialina fluida e tosse seca esporádica. Hoje pela manhã, notou que os olhos da criança amanheceram \"vermelhos\", porém sem secreção purulenta ou fotofobia. Antecedentes patológicos: nascido a termo, hígido, sem internações prévias. Cartão de vacinas em dia (PNI). Frequenta creche em período integral. Exame físico: paciente em bom estado geral, corado, hidratado, eupneico e ativo no consultório. Sinais vitais: Frequência Cardíaca: 115 bpm; Frequência Respiratória: 22 irpm; Pressão Arterial: 90 x 60 mmHg; Temperatura axilar: 38,5 °C; SatO₂: 98% em ar ambiente. - Segmentar: Rinoscopia revela mucosa nasal hiperemiada com secreção hialina.\n\nInspeção ocular evidencia hiperemia conjuntival bilateral (injetada), sem secreção; Oroscopia mostra orofaringe e amígdalas palatinas hiperemiadas e hipertrofiadas, com presença de ralo exsudato esbranquiçado bilateral; ausência de petéquias no palato; Presença de linfonodos cervicais anteriores palpáveis, fibroelásticos, móveis e levemente dolorosos (cerca de 1 cm de diâmetro); Ausculta cardiopulmonar sem alterações; -- Abdome inocente.\n\nCom relação ao quadro clínico descrito acima, com base na integração da semiologia clínica respiratória com a fisiopatologia das infecções de vias aéreas superiores, assinale a alternativa CORRETA que apresenta o diagnóstico etiológico mais coerente e a conduta adequada para esse atendimento.",
     "options": [
@@ -1190,6 +1291,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-54",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "Paciente do sexo feminino, 22 anos de idade, primípara, comparece à Unidade de Pronto Atendimento (UPA) referenciada no 6º dia pós-parto, acompanhada de seu recém-nascido. A paciente queixa-se de dor intensa em ambas as mamas há cerca de 24 horas, associada à dificuldade para amamentar e choro persistente do bebê. Relata que \"o leite desceu de uma vez\" e que hoje percebeu uma elevação leve da temperatura corporal (37,7 °C em domicílio). Antecedentes patológicos: parto vaginal a termo, sem intercorrências, com alta hospitalar no 2º dia de vida. Nega comorbidades prévias ou alergias. Recém-nascido hígido, com eliminações fisiológicas presentes. Exame físico materno: paciente em bom estado geral, fácies de dor. Dados vitais: Frequência Cardíaca (FC) 88 bpm; Frequência Respiratória (FR) 18 irpm; Pressão Arterial (PA) 110 x 70 mmHg; Temperatura axilar 37,6 °C. Ao exame das mamas, ambas apresentam-se difusamente ingurgitadas, pesadas, quentes e dolorosas à palpação, com a pele tensa e brilhante. Não há áreas de hiperemia localizada ou flutuação. A região areolar encontra-se muito edemaciada, o que resultou no apagamento (achatamento)\n\ndos mamilos. Exame físico do recém-nascido: bom estado geral, corado, hidratado, afebril (36,6 °C), reativo e choroso. Reflexo de busca e sucção presentes. Observação da mamada: durante o teste na UPA, nota-se que o recém-nascido tenta abocanhar a mama, mas escorrega devido à tensão da aréola, conseguindo prender apenas o mamilo, o que causa dor imediata na mãe e sucção ineficaz.\n\nCom relação ao quadro clínico descrito acima, considerando a fisiopatologia do quadro apresentado e as diretrizes de manejo clínico em aleitamento materno, assinale a alternativa CORRETA que apresenta a conduta mais adequada para garantir o alívio materno e a manutenção da amamentação.",
     "options": [
@@ -1212,6 +1315,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-55",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Paciente pré-escolar, 3 anos de idade, é levado à consulta por palidez e redução do apetite. O médico pediatra solicita hemograma, que vem com o seguinte resultado: hemoglobina 9,2 g/dL; Volume Corpuscular Médio (VCM) 68 fL; Hemoglobina Corpuscular Média (HCM)\n\nreduzido; Amplitude de Distribuição dos Glóbulos Vermelhos (RDW) aumentado; leucócitos e plaquetas normais para a idade.\n\nCom relação ao quadro clínico descrito acima, quanto ao hemograma apresentado, assinale a alternativa CORRETA.",
     "options": [
@@ -1234,6 +1339,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-56",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 10 meses de vida, lactente, iniciou quadro de choro súbito intenso com flexão das pernas, intercalado por periodos de prostração. Evoluiu com vomitos e evacuação com sangue e muco há poucas horas. Ao exame fisico, encontra-se hidratado no limiar, afebril, irritado e com massa palpável em quadrante superior direito do abdome.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA.",
     "options": [
@@ -1256,6 +1363,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-57",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 11 meses de vida, lactente, previamente hígido, estava sendo alimentado quando iniciou episódio súbito de tosse intensa, engasgo e dificuldade respiratória. Foi levado imediatamente ao pronto atendimento. Ao exame, encontra-se consciente, agitado, cianótico, com esforço respiratório importante e incapaz de emitir sons ou chorar.\n\nCom relação ao quadro clínico descrito acima, quanto à conduta inicial diante do caso, assinale a alternativa CORRETA.",
     "options": [
@@ -1278,6 +1387,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-58",
+    "topography": "4.1",
+    "topic": "Síndrome nefrítica",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 8 anos de idade, escolar, é levado ao pronto atendimento por quadro de urina avermelhada iniciado há 24 horas. A família também observou edema palpebral matinal e redução do volume urinário. Há antecedente de infecção de garganta há cerca de duas semanas. Ao exame físico, apresenta pressão arterial elevada para a idade.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA.",
     "options": [
@@ -1300,6 +1411,7 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-59",
+    "topography": "6.2",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, recém-nascido a termo, sem intercorrências perinatais, apresenta, ao primeiro exame físico, deformidade bilateral dos pés, com antepé em adução, retropé em varo e equino, sem correção passiva completa à manipulação. O restante do exame físico é normal.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA.",
     "options": [
@@ -1322,6 +1434,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-60",
+    "topography": "7.2",
+    "topic": "Dermatite atópica",
     "module": "Pediatria",
     "text": "Paciente do sexo masculino, 5 meses de vida, lactente, é levado pela família para consulta de puericultura com queixa de lesões eritematosas pruriginosas em face extensora dos membros e bochechas, com períodos de melhora e piora desde os 3 meses de vida. O lactente está em aleitamento materno exclusivo, sem intercorrências clínicas até então. A mãe refere história pessoal de rinite alérgica. Ao exame, observam-se placas eritematodescamativas com escoriações nas bochechas no momento da consulta.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA.",
     "options": [
@@ -1344,6 +1458,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-61",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A Política Nacional de Educação Popular em Saúde, no âmbito do Sistema Único de Saúde (PNEPS-SUS), foi instituída pela Portaria Ministerial nº 2.761, de 19 de novembro de 2013.\n\nCom relação ao exposto acima, assinale a alternativa que apresenta CORRETAMENTE os objetivos específicos da PNEPS-SUS.",
     "options": [
@@ -1366,6 +1482,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-62",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente do sexo feminino, 46 anos de idade, sem sintomas e sem antecedentes pessoais relevantes, procura o Centro de Saúde solicitando a realização de diversos exames para \"garantir que está tudo bem\". Relata ter recebido recomendações de conhecidos para fazer check-up completo anualmente. Após anamnese, avaliação clínica e revisão do histórico, o médico de família conclui que não há indicação de investigação adicional além das ações preventivas recomendadas para a idade e o perfil da paciente.\n\nCom relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que apresenta a conduta mais apropriada.",
     "options": [
@@ -1388,6 +1506,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-63",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente do sexo feminino, 52 anos de idade, procura a Unidade Básica de Saúde por dor lombar há 3 semanas. Após avaliação clínica sem sinais de gravidade, a médica pergunta como a dor tem interferido em sua rotina. A paciente relata medo de perder o emprego, dificuldade para cuidar da mãe idosa e receio de que o problema \"piore de vez\". A profissional explora essas preocupações, discute possibilidades de manejo e define, junto com a paciente, um plano terapêutico compatível com sua rotina e prioridades.\n\nCom relação ao quadro clínico descrito acima e considerando a abordagem clínica mais adequada na Medicina de Família e Comunidade, assinale a alternativa CORRETA.",
     "options": [
@@ -1410,6 +1530,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-64",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Em uma Unidade de Saúde da Família, a equipe analisa os resultados de seus indicadores e identifica desempenho satisfatório na cobertura vacinal e no acompanhamento de pessoas com hipertensão arterial sistêmica. Em contrapartida, observa-se a baixa proporção de usuários com Diabetes Mellitus com registro atualizado de avaliação clínica periódica além de inconsistências entre os registros das consultas médicas, de enfermagem e de saúde bucal. Durante a reunião, os profissionais discutem diferentes estratégias para responder aos achados.\n\nCom relação ao uso dos resultados da avaliação da qualidade na Atenção Primária à Saúde, assinale a alternativa CORRETA.",
     "options": [
@@ -1432,6 +1554,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-65",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "De acordo com o Artigo 198 da Constituição Federal de 1988, as ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único.\n\nCom relação ao exposto acima, é CORRETO afirmar que o Sistema Único de Saúde (SUS) é organizado de acordo com a seguinte diretriz:",
     "options": [
@@ -1454,6 +1578,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-66",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente do sexo masculino, 49 anos de idade, procura uma unidade de atenção primária por episódios recorrentes de tontura, palpitações e sensação de mal-estar há cerca de 3 meses. Já realizou atendimentos esporádicos em diferentes serviços, com exames sem alterações relevantes. Na consulta atual, relata medo de estar com “um problema grave no coração”, piora dos sintomas em períodos de sobrecarga no trabalho e dificuldade para manter suas atividades diárias. A médica revisa os registros disponíveis, recupera informações de atendimentos prévios, explora a experiência do paciente com os sintomas e pactua acompanhamento sequencial, com reavaliações programadas e plano de cuidado progressivo.\n\nCom relação ao quadro clínico descrito acima e considerando a condução mais adequada para o caso, assinale a alternativa CORRETA.",
     "options": [
@@ -1476,6 +1602,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-67",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A Lei nº 8.142, de 28 de dezembro de 1990, dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS). De acordo com a Lei nº 8.142/1990, o Sistema Único de Saúde (SUS) contará, em cada esfera de governo, sem prejuízo das funções do Poder Legislativo, com instâncias colegiadas específicas para garantir a participação da comunidade.\n\nCom relação a essas instâncias, assinale a alternativa CORRETA.",
     "options": [
@@ -1499,6 +1627,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-68",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Em uma determinada região, usuários com insuficiência cardíaca eram acompanhados de forma desarticulada; profissionais da atenção primária desconheciam os atendimentos realizados em outros serviços, exames eram repetidos e o retorno após as internações ocorria sem plano assistencial compartilhado. Após a revisão do processo de trabalho, passou-se a adotar uma comunicação sistemática entre os serviços, com definição de fluxos assistenciais e acompanhamento longitudinal do usuário pela rede regionalizada.\n\nCom relação ao exposto acima, assinale a alternativa CORRETA que apresenta a mudança que ocorreu na organização do cuidado.",
     "options": [
@@ -1521,6 +1651,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-69",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Em uma Unidade Básica de Saúde, a equipe identifica que pessoas idosas restritas ao domicílio e usuários com maior vulnerabilidade social enfrentam barreiras para acesso às ações ofertadas pela unidade. Diante dessa situação, a equipe passa a adotar ofertas diferenciadas de cuidado, com priorização de visitas domiciliares e adequação da agenda segundo grau de vulnerabilidade e barreiras de acesso.\n\nCom relação ao exposto acima e com base nos princípios da Atenção Primária à Saúde, assinale a alternativa CORRETA que corresponde diretamente ao princípio expresso nessa organização do cuidado.",
     "options": [
@@ -1543,6 +1675,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-70",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Os sistemas de saúde podem ser organizados segundo diferentes combinações entre financiamento, cobertura populacional, papel do Estado e participação do setor privado. No Brasil, o Sistema Único de Saúde (SUS) foi instituído com base constitucional universal, em coexistência com setor suplementar destinado à assistência por planos e seguros de saúde e com a possibilidade de contratação de prestadores privados pelo poder público.\n\nCom relação aos modelos de sistema de saúde e à organização do Sistema Único de Saúde (SUS)\n\nbrasileiro, assinale a alternativa CORRETA.",
     "options": [
@@ -1565,6 +1699,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-71",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Uma equipe de Saúde da Família passou a atuar em um território que, nos últimos dois anos, teve crescimento populacional acelerado, surgimento de novos loteamentos, aumento da circulação diária de trabalhadores e expansão de áreas de ocupação precária. Apesar de manter atualizado o cadastro da população residente, a equipe identificou dificuldade para acompanhar parte dos usuários, concentração de ações nas áreas mais próximas da unidade e baixa efetividade de visitas domiciliares em segmentos específicos do território. Em reunião de planejamento, os profissionais concluíram que o cadastro territorial, isoladamente, não explicava a dinâmica local nem orientava de modo suficiente a organização do cuidado.\n\nCom relação ao exposto acima e ao conceito de territorialização na Atenção Primária à Saúde, assinale a alternativa CORRETA.",
     "options": [
@@ -1587,6 +1723,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-72",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Em um território adscrito à Atenção Primária à Saúde, a equipe identifica aumento do consumo de alimentos ultraprocessados entre adolescentes, redução do uso de espaços públicos para atividade física e crescimento de episódios de violência no entorno escolar. Em reunião com a gestão local, foram propostas diferentes estratégias para enfrentamento do problema.\n\nCom relação à promoção da saúde no âmbito do Sistema Único de Saúde, assinale a alternativa CORRETA.",
     "options": [
@@ -1609,6 +1747,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-73",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente do sexo feminino, 14 anos de idade, é levada à consulta pela mãe devido a queixas recorrentes de dor abdominal e cefaleia, sem alterações em avaliações clínicas anteriores. Durante o atendimento, a médica de família observa que a adolescente responde pouco, evita contato visual e permanece em silêncio quando a mãe relata conflitos frequentes em casa após a separação dos pais.\n\nCom relação ao quadro clínico descrito acima, considerando a abordagem da Medicina de Família e Comunidade, assinale a alternativa CORRETA que apresenta a conduta mais apropriada.",
     "options": [
@@ -1631,6 +1771,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-74",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Em uma Unidade de Saúde da Família, a equipe observa um aumento de usuários com dor crônica, sofrimento psíquico comum e limitações funcionais leves a moderadas, com repetidas consultas individuais e baixa adesão às condutas propostas. Após a implantação das Equipes Multiprofissionais na Atenção Primária à Saúde (eMulti) no município, a gestão local propõe que a equipe multiprofissional passe a receber, em agenda própria, os usuários encaminhados pela equipe de referência, com redução da participação em reuniões de caso e nas ações coletivas do território. Parte da equipe argumenta que essa reorganização tende a aumentar o número de atendimentos individuais, mas pode fragmentar o cuidado e enfraquecer a corresponsabilização pelos usuários acompanhados.\n\nCom relação à atuação da eMulti na Atenção Primária à Saúde, assinale a alternativa CORRETA.",
     "options": [
@@ -1653,6 +1795,8 @@ export const FELUMA_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "feluma2027-75",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "A Portaria do Gabinete do Ministro da Saúde, GM/MS nº 1.999/2023, atualizou a Lista de Doenças Relacionadas ao Trabalho (LDRT).\n\nCom relação às principais mudanças e às inclusões trazidas pela normativa no âmbito do Sistema Único de Saúde (SUS), assinale a alternativa CORRETA.",
     "options": [

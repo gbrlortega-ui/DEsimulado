@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const IAMSPE_2025_QUESTIONS: Question[] = [
   {
     "id": "iamspe2025-1",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Um paciente de 28 anos procura atendimento com queixas de dispneia aos esforços, sibilos e tosse seca. Ao exame físico, não há alterações relevantes. Qual o exame complementar mais indicado para confirmar o diagnóstico de asma nesse caso?",
     "options": [
@@ -28,6 +30,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-2",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "Qual das seguintes afirmações descreve corretamente o Sinal de Fox e sua relevância no exame físico para diagnóstico diferencial em emergência?",
     "options": [
@@ -51,6 +55,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-3",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Clínica Médica",
     "text": "Um homem de 55 anos sofre uma parada cardiorrespiratória durante esforço físico. Após o atendimento inicial, o eletrocardiograma mostra fibrilação ventricular como ritmo inicial. Qual é a causa cardíaca mais provável dessa parada cardiorrespiratória?",
     "options": [
@@ -97,6 +103,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-5",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "O BNP é um biomarcador amplamente utilizado na prática clínica para o diagnóstico e manejo da insuficiência cardíaca. Qual das seguintes afirmações sobre o uso do BNP é correta?",
     "options": [
@@ -120,6 +128,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-6",
+    "topography": "2.2",
     "module": "Ciências Básicas",
     "text": "O mecanismo de ação da nitroglicerina como vasodilatador em doenças vasculares, incluindo sua aplicação clínica, é descrito corretamente por:",
     "options": [
@@ -143,6 +152,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-7",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Ciências Básicas",
     "text": "O efeito anti-hipertensivo da Candesartana é mediado por:",
     "options": [
@@ -166,6 +177,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-8",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Na fisiopatogenia do Diabetes Tipo 2, qual das seguintes afirmações descreve corretamente os mecanismos que levam à resistência à insulina?",
     "options": [
@@ -189,6 +202,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-9",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "No diagnóstico da Doença Pulmonar Obstrutiva Crônica (DPOC), a espirometria é considerada o exame padrão-ouro porque:",
     "options": [
@@ -212,6 +227,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-10",
+    "topography": "2.1",
     "module": "Clínica Médica",
     "text": "Paciente de 50 anos, com histórico de dispneia progressiva aos esforços, apresenta pressão arterial pulmonar média de 35 mmHg em repouso, medida por cateterismo cardíaco direito. Após investigação, é diagnosticada com Hipertensão Arterial Pulmonar (HAP) idiopática. Qual dos seguintes mecanismos fisiopatológicos é o principal responsável pela elevação da pressão arterial pulmonar na HAP?",
     "options": [
@@ -235,6 +251,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-11",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "Paciente masculino, 45 anos, portador de pneumonia adquirida na comunidade com isolamento de Streptococcus pneumoniae resistente à penicilina (MIC >2μg/mL) em hemocultura, inicia tratamento com levofloxacino 750mg/dia. Após 72 horas, evolui com piora clínica e nova hemocultura evidencia aumento da MIC para levofloxacino de 0,5 para 4μg/mL. Na análise dos mecanismos moleculares de resistência às fluoroquinolonas e suas implicações terapêuticas, selecione a afirmativa correta:",
     "options": [
@@ -259,6 +277,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-12",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "No tratamento de infecção do trato urinário em gestantes, o antibiótico de escolha é considerado seguro em boa parte da gestação, mas deve ser evitado próximo ao termo devido ao risco de anemia hemolítica neonatal é:",
     "options": [
@@ -282,6 +302,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-13",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Clínica Médica",
     "text": "Na abordagem clínica da gonorreia em adultos jovens, preencha corretamente as lacunas com os métodos diagnósticos e tratamentos indicados: _____ 1: O diagnóstico da infecção por Neisseria gonorrhoeae é confirmado principalmente pelo método laboratorial que utiliza amplificação de ácidos nucleicos. ______ 2: O tratamento de primeira linha para gonorreia não complicada é realizado com o uso de um antibiótico de terceira geração, administrado por via intramuscular em dose única. As lacunas são corretamente preenchidas, respectivamente, por:",
     "options": [
@@ -305,6 +327,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-14",
+    "topography": "13",
+    "topic": "Depressão maior",
     "module": "Clínica Médica",
     "text": "Paciente feminina, 25 anos, com diagnóstico de Transtorno Depressivo Maior, inicia tratamento com Fluoxetina 20mg/dia. Qual o principal mecanismo de ação da Fluoxetina na melhora dos sintomas depressivos?",
     "options": [
@@ -328,6 +352,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-15",
+    "topography": "6.1",
+    "topic": "Gota",
     "module": "Ciências Básicas",
     "text": "Preencha corretamente as lacunas com os nomes dos fármacos associados às seguintes descrições: _____ 1: Este medicamento é um potente inibidor da ciclooxigenase-1 (COX-1), reduzindo a síntese de prostaglandinas, sendo especialmente indicado em crises agudas de gota devido à sua ação anti-inflamatória de rápida resposta. ______ 2: Este fármaco inibe ambas as isoformas da ciclooxigenase (COX-1 e COX-2) de forma não seletiva, possuindo uma longa meia-vida que o torna ideal para condições inflamatórias crônicas como artrite reumatoide e osteoartrite. As lacunas são corretamente preenchidas, respectivamente, por:",
     "options": [
@@ -351,6 +377,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-16",
+    "topography": "3.2",
+    "topic": "Insuficiência hepática aguda",
     "module": "Clínica Médica",
     "text": "No diagnóstico de insuficiência hepática aguda, o exame laboratorial que fornece uma medida direta da capacidade sintética do fígado e é fundamental para avaliar o prognóstico é:",
     "options": [
@@ -374,6 +402,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-17",
+    "topography": "3.1",
+    "topic": "Gastrite",
     "module": "Clínica Médica",
     "text": "O paciente de 35 anos apresenta gastrite crônica associada à infecção por Helicobacter pylori. Qual é o regime terapêutico recomendado?",
     "options": [
@@ -397,6 +427,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-18",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Na administração de insulina Lantus (glargina) em pacientes com Diabetes Tipo 1, qual das seguintes afirmações descreve corretamente seu mecanismo de ação e aplicação clínica?",
     "options": [
@@ -420,6 +452,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-19",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Na avaliação clínica de um paciente com doença renal crônica, a presença de anemia está associada à/ao:",
     "options": [
@@ -443,6 +477,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-20",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Na fisiopatogenia da asma brônquica, diversos mecanismos imunológicos e inflamatórios contribuem para a obstrução das vias aéreas. Qual das seguintes afirmações melhor descreve um dos principais mecanismos envolvidos na resposta asmática?",
     "options": [
@@ -466,6 +502,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-21",
+    "topography": "3.3",
+    "topic": "Coledocolitíase",
     "module": "Cirurgia",
     "text": "Uma paciente de 73 anos apresentou dor abdominal no hipocôndrio direito há seis dias, associada a mudança no padrão alimentar e perda de peso. Ao dar entrada no pronto-socorro, os exames laboratoriais mostraram os seguintes resultados: Hemoglobina 12,3 g/dL, leucócitos 12.630/mm³, bilirrubina total 1,3 mg/dL, bilirrubina direta 0,94 mg/dL, INR 1,0, fosfatase alcalina 215 U/L, GGT 748 U/L, amilase 97 U/L, ALT (TGP) 676 U/L, AST (TGO) 349 U/L, PCR 13,7 mg/L (VR<1,0), ureia 50 mg/dL e creatinina 1,25 mg/dL. Foi submetida à colecistectomia videolaparoscópica e optou-se por realizar uma colangiografia intraoperatória que resultou na imagem a seguir. Assinale a alternativa que corresponde ao diagnóstico encontrado:",
     "options": [
@@ -490,6 +528,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-22",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Conhecimento da anatomia da região inguinal é crucial para a realização de uma cirurgia segura e efetiva. Reconhecer e evitar lesão de estruturas nervosas no canal inguinal é a chave para evitar as chamadas inguinodínias. Qual nervo que, após cruzar o músculo oblíquo interno, passa pelo canal inguinal ao lado do cordão emergindo normalmente pelo orifício interno e terminando no orifício externo onde distribui fibras para inervação sensorial de raiz do pênis e escroto no homem e grandes lábios nas mulheres?",
     "options": [
@@ -514,6 +554,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-23",
+    "topography": "1.1",
+    "topic": "TCE",
     "module": "Cirurgia",
     "text": "Paciente masculino, 88 anos, portador de hipertensão e diabetes, com histórico de cateterismo e colocação de stent há 2 anos, em uso de anticoagulante oral, foi trazido pelo cuidador após queda da própria altura em casa. Não apresentou perda de consciência desde a queda até a chegada ao hospital. Ao exame físico, apresenta hematoma subgaleal frontal à esquerda, sem alterações no exame respiratório e sem dor abdominal. Qual deve ser a conduta inicial?",
     "options": [
@@ -537,6 +579,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-24",
+    "topography": "3.3",
+    "topic": "Coledocolitíase",
     "module": "Cirurgia",
     "text": "Um paciente masculino de 85 anos deu entrada no pronto atendimento com queixa de icterícia há cerca de 5 dias e queda do estado geral. Relata perda ponderal de 1 kg na última semana, nega alteração das fezes, mas refere urina mais escura. Ao exame físico, o paciente está lúcido, orientado, ictérico (2+/4+), desidratado (1+/4+), com frequência cardíaca de 64 bpm. O abdome é globoso, flácido e indolor à palpação profunda, e o sinal de Murphy é negativo. Os exames laboratoriais mostraram os seguintes resultados: hemoglobina 15,1 g/dL, leucócitos 6040/mm³, plaquetas 175000/mm³, GGT 225 U/L, amilase 61 U/L, TGP 252 U/L, TGO 147 U/L, bilirrubina total 10,01 mg/dL, bilirrubina direta 7,68 mg/dL, bilirrubina indireta 2,33 mg/dL, PCR 0,9 mg/dL, ureia 36 mg/dL, potássio 4,2 mEq/L, creatinina 0,91 mg/dL e fosatase alcalina 189 U/L. A ultrassonografia abdominal revelou vesícula biliar de forma e dimensões normais, paredes finas e regulares, com imagens calculosas em seu interior, móveis a mudança de decúbito medindo 0,6 a 0,9cm e discreta dilatação da vias biliares intra-hepáticas, sem visualização do fator obstrutivo. Com base nas informações acima, qual exame de imagem deve ser solicitado na sequência para melhor avaliação do quadro clínico do paciente?",
     "options": [
@@ -560,6 +604,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-25",
+    "topography": "16",
+    "topic": "Nutrição cirúrgica",
     "module": "Cirurgia",
     "text": "Paciente feminino de 72 anos com queixa de perda ponderal de 7% do seu peso em 2 meses sem mudança do padrão alimentar, dor abdominal, adinamia, deu entrada no pronto atendimento com quadro obstrutivo agudo e foi diagnosticada com tumor de sigmóide. Foi submetida a retossigmoidectomia na urgência com anastomose primária e durante pós operatório evoluiu com quadro de íleo mais prolongado. Considerando a doença de base, o porte da cirurgia e o quadro atual, assinale a alternativa incorreta:",
     "options": [
@@ -583,6 +629,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-26",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Paciente masculino, 54 anos, apresenta dor abdominal intensa irradiada para o tórax e dorso, com intensidade 10/10, associada a náuseas, porém sem vômitos. Ao exame físico, encontra-se afebril, anictérico, com PA 166x121 mmHg, FC 78 bpm, abdome globoso, tenso, doloroso difusamente, com ruídos hidroaéreos diminuídos. Exames laboratoriais: Hb19,4 g/dL, leucócitos 21.930/mm³, creatinina 2,81 mg/dL, ureia 92 mg/dL; bilirrubina total 1,45 mg/dL, bilirrubina direta 0,38 mg/dL, fosfatase alcalina 49 U/L, GGT 37 U/L, amilase 2234 U/L, lipase 2984 U/L, PCR 44 mg/L (VR<1,0). Aferida pressão intrabdominal 17mmHg. Realizada tomografia computadorizada para diagnóstico diferencial e obtida a imagem abaixo:\n\nConsiderando o diagnóstico do paciente, a conduta imediata deve ser:",
     "options": [
@@ -607,6 +655,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-27",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "Paciente masculino, 68 anos, chega ao pronto-socorro com dor abdominal epigástrica intensa e súbita, associada a distensão abdominal há 1 dia. Relata um episódio de vômito, mas nega sangramentos, febre ou perda ponderal. Relata histórico de AVC hemorrágico há 10 anos e hipertensão, em uso de losartana. Ao exame físico apresentava abdome distendido, doloroso difusamente, DB positivo. Exames laboratoriais: Hemoglobina: 10,7 g/dL, Leucócitos: 8.880/mm³, Plaquetas: 197.000/mm³, Creatinina: 1,9 mg/dL, Ureia: 64 mg/dL, Sódio: 134 mEq/L, Potássio: 3,7 mEq/L, TGO: 28 U/L, TGP: 29 U/L, Amilase: 96 U/L, PCR: 13,4 mg/L (VR<1,0), Magnésio: 1,7 mg/dL. Realizou RX de abdome agudo com a imagem abaixo:\n\nQual deve ser a conduta imediata?",
     "options": [
@@ -631,6 +681,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-28",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Durante uma hemicolectomia direita, existe a demanda por ligadura vascular, anastomose intestinal, e fechamento da aponeurose da parede abdominal. Aponte a alternativa que contém os fios de sutura mais adequados para esses tempos cirúrgicos, respectivamente:",
     "options": [
@@ -654,6 +706,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-29",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Paciente feminina, 18 anos, procurou atendimento em UPA com queixa de dor abdominal em baixo ventre há 2 dias e recebeu antibioticoterapia com ciprofloxacina para infecção do trato urinário. Sem melhora dos sintomas após 3 dias de tratamento, procurou um hospital de referência apresentando piora da dor abdominal, além de náuseas e vômitos. Ao exame físico, a paciente estava descorada (1+/4+), desidratada (2+/4+), afebril ao toque, com abdome tenso e doloroso à palpação em flanco e fossa ilíaca direita, com sinal de Giordano negativo. Exames laboratoriais: Hemoglobina: 12,6 g/dL, Leucócitos: 16.260/mm³, Plaquetas: 260.000/mm³, Creatinina: 1,01 mg/dL, Ureia: 21,8 mg/dL, INR: 1,15, PCR: 23,9 mg/L (VR<1,0). Realizou tomografia computadorizada de abdome com contraste venoso para investigação que apresentou o seguinte achado. Dentre os diagnósticos diferenciais para esse caso, qual dos seguintes é o mais provável?",
     "options": [
@@ -678,6 +732,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-30",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Paciente feminina, 21 anos, após confraternização de fim de ano, apresenta sensação de alimento preso na garganta, odinofagia, sialorréia, regurgitação e náuseas (sem vômito). Compareceu ao pronto socorro onde realizou exames laboratoriais e de imagem. Exames laboratoriais: Hemoglobina 11,1 g/dL, Leucócitos 6.730/mm³, Plaquetas 151.000/mm³, PCR 1,23 mg/L (VR<1,0), Creatinina 0,65 mg/dL, Ureia 24 mg/dL, Sódio 139 mEq/L, Potássio 4,0 mEq/L, Bilirrubina Total 0,23 mg/dL, Amilase 62 U/L, INR 1,14. Endoscopia laudava esôfago com mucosa conservada até 20cm da ADS com laceração profunda onde encontra-se corpo estranho impactado. Retirado com auxílio de Roth Net sem intercorrências. Realizada também tomografia computadorizada de pescoço. Vide imagens abaixo. Qual deve ser a conduta imediata?",
     "options": [
@@ -702,6 +757,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-31",
+    "topography": "16",
+    "topic": "Abdome agudo",
     "module": "Cirurgia",
     "text": "Homem, 47 anos, se apresenta ao Pronto Socorro com dor em fossa ilíaca esquerda há 1 dia sem febre ou demais sintomas. Nega episódios semelhantes ou cirurgias prévias. No exame físico, está em bom estado geral, normocárdico, afebril, abdome flácido, com dor localizada em fossa ilíaca esquerda, sem dor à descompressão brusca. Hemoglobina 14,8 g/dL (normal 12-16g/dL), Leucócitos 8750 s/ desvio (normal 6-10 mil), Proteína C Reativa 9 mg/L (normal até 5 mg/L). Realizada Tomografia, que observou a seguinte imagem. Aponte o tratamento mais adequado:",
     "options": [
@@ -726,6 +783,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-32",
+    "topography": "7.1",
+    "topic": "Trombose venosa profunda",
     "module": "Cirurgia",
     "text": "Mulher, 67 anos, deu entrada no Pronto Socorro com dor e edema de membro inferior direito associada a leve dispnéia. Tem antecedente de histerectomia com salpingo-ooforectomia bilateral videolaparoscópica por neoplasia de ovário há 6 dias, com alta hospitalar há 3 com medicação sintomática. À admissão, estava eupneica em ar ambiente, Sat O2 97%, PA 130 x 80 mmHg, Pulso 82 bpm. Ausculta pulmonar e cardíaca limpas. Abdome flácido, indolor, cicatrizes de bom aspecto. Edema de perna direita com dor à palpação dessa panturrilha, sem outras peculiaridades. Qual a primeira medida mais adequada para realização ainda no Pronto Socorro?",
     "options": [
@@ -750,6 +809,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-33",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Mulher, 52 anos, com dor abdominal e tumefação epigástrica há 4 horas, associada a náusea sem vômitos. Histórico de histerectomia laparotômica, herniorrafias umbilical e incisional suprapúbica. Ao exame físico, Regular estado geral, normocárdica, normotensa, desidratada 2+/4+. Abdome pouco distendido, com nodulação subcutânea dolorosa à meia distância entre cicatriz umbilical e apêndice xifóide, sem edema ou hiperemia, com alguma mobilidade sobre seu eixo em linha média da parede abdominal, compatível com hérnia não redutível. Com tal achado, assinale o tipo da hérnia referida, a complicação apresentada por sua clínica e sua respectiva conduta no Pronto Socorro:",
     "options": [
@@ -773,6 +834,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-34",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Sobre as herniorrafias inguinais não-laparoscópicas, assinale a alternativa que aponte a técnica cirúrgica com seu respectivo nome:",
     "options": [
@@ -796,6 +859,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-35",
+    "topography": "3.3",
+    "topic": "Colecistite aguda",
     "module": "Cirurgia",
     "text": "Sexo feminino, 86 anos, hipertensa, diabética insulinodependente e com histórico de coronariopatia, é admitida no Pronto Socorro com história de dor em hipocôndrio direito há 4 dias, com piora progressiva associada a febre. À entrada, estava anictérica, hidratada, contactuante, plastrão doloroso em hipocôndrio direito, sinal de Murphy positivo. Ultrassonografia mostrou vesícula hiperdistendida, com cálculo impactado no infundíbulo e paredes delaminadas, e líquido pericolecístico, sem coleções ou dilatação de vias biliares. Exames laboratoriais com 21 mil leucócitos sem desvio, Plaquetas 95 mil, Proteína C Reativa 40mg/dL (VR<1,0). Bilirrubinas totais 1,5, Creatinina 1,8 mg/dL. Aponte o fator mais importante para considerar como Colecistite Aguda Grave segundo critérios de Tokyo 2018, e a conduta preconizada neste caso:",
     "options": [
@@ -819,6 +884,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-36",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "A respeito das hemorragias gastrintestinais, aponte a alternativa correta:",
     "options": [
@@ -843,6 +910,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-37",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Mulher de 87 anos é trazida por cuidadora à UPA onde você está de plantão após escorregar em tapete e cair com sua bengala sobre mesa de centro da sala de sua casa. A profissional nega trauma de crânio, porém a paciente tem dor intensa sobre parede torácica direita à inspiração. Ao exame físico, ela se apresenta em bom estado geral, fascies dolorosa, eupneica em ar ambiente, acianótica, PA 130 x 90 mmHg, pulso 82 bpm, frequência respiratória 14 incursões/minuto, Sat O2 94%. Inspeção do tórax mostra hematoma em linha axilar anterior direita, à altura do 6º arco costal, com mobilização adequada do arcabouço aos movimentos respiratórios; palpando, a paciente tem dor intensa e crepitação nesse osso. Ausculta pulmonar sem alterações. Diante do quadro apresentado, aponte a alternativa mais adequada no momento:",
     "options": [
@@ -866,6 +935,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-38",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Eviscerações e eventrações são complicações potencialmente graves de procedimentos cirúrgicos por via laparotômica. Assinale a alternativa correta sobre esses eventos:",
     "options": [
@@ -889,6 +960,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-39",
+    "topography": "4.1",
+    "topic": "Nefrolitíase",
     "module": "Cirurgia",
     "text": "Homem, 42 anos, queixa de dor em fossa ilíaca direita de forte intensidade de início súbito associada a náusea sem vômitos há 2 horas, com irradiação para região inguinal ipsilateral, sem fatores de piora ou melhora. Ao exame físico, abdome flácido, leve desconforto à palpação de fossa ilíaca direita, sem plastrão palpável ou tumefações subcutâneas. Sinais de Blumberg e Giordano negativos. Foi medicado e apresentou alívio da dor. Hemograma com Hb 14,3 g/dL, Leucócitos 9580 s/ desvio. Proteína C Reativa 1,2 g/dL (normal <1,0). Urina I com hemácias 12 mil (normal <10 mil) e leucócitos 11 mil (normal < 10 mil), sem outros achados. Após ver a tomografia e confirmar a hipótese diagnóstica mais provável para este caso, cite o próximo passo para o tratamento:",
     "options": [
@@ -914,6 +987,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-40",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Paciente masculino de 56 anos, sabidamente portador de doença diverticular dos cólons, apresenta dor abdominal tipo cólica há 5 dias, com diminuição do apetite e procurou atendimento para investigação. Ao exame físico apresentava dor à palpação profunda em fossa ilíaca esquerda, sem massas palpáveis, com DB negativo. Foram realizados exames laboratoriais: Hemoglobina: 12,6 g/dL, Leucócitos: 16.260/mm³, Plaquetas: 260.000/mm³, Creatinina: 1,2 mg/dL, Ureia: 21,8 mg/dL, PCR: 23,9 mg/L (VR: <1,0 mg/L). Realizada tomografia computadorizada de abdome com contraste, mostrando imagem de coleção de 5,6cm de tamanho justa-cólico, sem pneumoperitônio livre, conforme imagem abaixo: Qual deve ser a conduta inicial para esse paciente?",
     "options": [
@@ -938,6 +1013,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-41",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 34 anos, nuligesta com desejo reprodutivo, apresenta sangramento uterino anormal há 3 anos, refratário ao tratamento clínico medicamentoso. Realizou ressonância nuclear magnética de pelve e histeroscopia diagnóstica evidenciando: útero pouco aumentado de volume, com mioma submucoso classificação da FIGO tipo 1, medindo 3,5cm, manto externo até a serosa com 1,5cm de espessura. A base do nódulo ocupa 2/3 da cavidade endometrial e está localizada na parede fúndica anterior. Segundo a classificação proposta por Lasmar conhecida como STEP - W (Size, Topography, Extension, Penetration - lateral Wall), qual é a melhor conduta para essa paciente:",
     "options": [
@@ -961,6 +1038,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-42",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 16 anos apresenta caracteres sexuais secundários externos normais associados à amenorréia primária. Realizou RNM de pelve que demonstra agenesia do terço superior da vagina e ausência da imagem do útero, ovários sem alterações. Qual a principal hipótese diagnóstica?",
     "options": [
@@ -984,6 +1062,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-43",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com queixa de corrimento vaginal amarelado, de odor fétido e prurido vaginal. Referia ainda que o odor piorava após manter relações sexuais. O exame bacterioscópico do conteúdo vaginal revelou a presença de “clue cells”. Qual o provável agente etiológico desta vaginite?",
     "options": [
@@ -1007,6 +1087,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-44",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 43 anos com 3 filhos vivos foi submetida a colposcopia e biópsia de colo uterino por colpocitologia oncótica NIC 3. A biópsia revelou carcinoma epidermóide in situ. O exame ginecológico era normal e os paramétrios livres. Foi submetida a histerectomia total abdominal. O exame anatomopatológico revelou corpo uterino normal e colo com carcinoma epidermóide invasivo com mais de 5mm de profundidade. Pode-se concluir que:",
     "options": [
@@ -1030,6 +1112,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-45",
+    "topography": "5.1",
+    "topic": "Câncer de endométrio",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 58 anos, apresentou sangramento pós menopausa e procurou seu ginecologista. Ao exame clínico foi observado pequeno sangramento escuro exteriorizando-se pelo orifício externo do colo, sem outras alterações. Qual a principal hipótese diagnóstica e qual exame complementar deve ser solicitado?",
     "options": [
@@ -1054,6 +1138,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-46",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 55 anos, assintomática, sem histórico familiar de câncer de mama e sem outros fatores de risco, procura atendimento para realizar seu check-up anual. Sobre o rastreamento mamográfico no Brasil, segundo o protocolo do Ministério da Saúde, assinale a alternativa correta:",
     "options": [
@@ -1077,6 +1163,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-47",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 46 anos previamente hígida procura assistência médica devido à aumento do volume abdominal, associado à dor e constipação há 1 mês. Nega febre ou outros sintomas. Ao exame físico apresenta abdômen distendido, endurecido, doloroso à palpação difusa, sinal de piparote positivo. USG transvaginal com complementação abdominal evidenciando grande quantidade de líquido livre na cavidade, tumorações complexas bilateralmente em região de anexos, medindo 7cm à direita e 11cm à esquerda, septos grosseiros com vascularização com baixo índice de resistência, exibindo vegetações parietais no seu interior, útero de tamanho e morfologia dentro da normalidade. Traz exames de rotina ginecológica realizada 6 meses antes, sem alterações. Qual a hipótese diagnóstica e a conduta mais adequada?",
     "options": [
@@ -1100,6 +1188,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-48",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "O câncer do colo do útero é o segundo tipo de câncer mais frequente em mulheres que vivem em regiões em desenvolvimento. Como prevenção a Organização Mundial de Saúde (OMS) recomenda a prática sexual segura, incluindo educação para jovens e promoção do uso e fornecimento de preservativos para pessoas que já iniciaram atividade sexual. Contudo, a prevenção mais eficaz eficiente – indicada pela OMS – é a vacinação contra o HPV. A recomendação do Programa Nacional de Imunizações é:",
     "options": [
@@ -1123,6 +1213,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-49",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual dos exames abaixo não faz parte da rotina de exames laboratoriais solicitados na primeira consulta, realizada no primeiro trimestre do pré natal?",
     "options": [
@@ -1146,6 +1238,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-50",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 33 anos com dor pélvica cíclica limitante, associada à dispareunia de profundidade, tentando engravidar há 2 anos sem sucesso. Investigação de infertilidade do parceiro sem alterações. Procurou o ginecologista que solicitou RNM de pelve evidenciando sinais de endometriose profunda em ligamentos útero sacros e fundo de saco posterior, aderências fixas entre útero e ovários na face posterior da pelve (“kissing ovaries”), além de imagens sugestivas de hidrossalpinge bilateralmente. Histerossalpingografia com teste de Cottè negativo. Dosagens hormonais dentro da normalidade, sugerindo manutenção da ovulação. A melhor conduta no caso seria:",
     "options": [
@@ -1169,6 +1263,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-51",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "A síndrome de transfusão feto-fetal é evento raro em gestações gemelares e pode ser letal para ambos os fetos, tanto para o dito receptor, como para o chamado de doador. Essa condição pode ocorrer:",
     "options": [
@@ -1192,6 +1288,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-52",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre a estática fetal, assinale a alternativa verdadeira:",
     "options": [
@@ -1215,6 +1313,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-53",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Não é considerado fator de risco para trabalho de parto prematuro:",
     "options": [
@@ -1238,6 +1338,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-54",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação à sífilis na gestação, está correto afirmar:",
     "options": [
@@ -1261,6 +1363,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-55",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual das associações abaixo caracteriza melhor o fenômeno da centralização no feto à dopplervelocimetria?",
     "options": [
@@ -1284,6 +1388,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-56",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "O partograma abaixo evidencia:",
     "options": [
@@ -1312,6 +1418,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-57",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 23 anos, dá entrada no PS de Ginecologia com quadro de dor em baixo ventre de forte intensidade associada a um pico febril de 38,5˚ hoje. Última menstruação há 2 semanas, não utiliza método anticoncepcional no momento, vida sexual ativa. Sinais vitais normais na admissão, ao exame físico apresenta no toque bimanual dor à mobilização de colo uterino e ao especular cervicite mucopurulenta. USG transvaginal assim como exames laboratoriais realizados não mostraram alterações significativas, exceto leucocitúria de 30.000 na urina tipo 1. Qual a principal hipótese diagnóstica e a melhor conduta nesse caso?",
     "options": [
@@ -1335,6 +1443,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-58",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre a cardiotocografia ante parto abaixo, pode-se afirmar:",
     "options": [
@@ -1359,6 +1469,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-59",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "A ligadura bilateral de artéria hipogástrica é um método seguro e eficaz para controlar hemorragias em pacientes com alto risco de sangramento obstétrico, podendo ser definitiva não só para a preservação uterina, mas também para controle efetivo de sangramento em pacientes já histerectomizadas. Sua realização deve ser feita 2cm abaixo da bifurcação das artérias ilíacas comuns, com o objetivo de preservar 3 ramos posteriores importantes desses vasos. Quais são esses ramos?",
     "options": [
@@ -1382,6 +1494,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-60",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "As recentes diretrizes da Organização Mundial da Saúde (OMS) e dos principais protocolos de manejo de Diabetes Mellitus (DM) recomendam que a hiperglicemia inicialmente detectada em qualquer momento da gravidez deve ser categorizada e diferenciada em DM diagnosticado na gestação (do inglês Overt Diabetes) ou em Diabetes Mellitus Gestacional. Assinale a alternativa correta:",
     "options": [
@@ -1405,6 +1519,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-61",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "O reflexo de Moro é avaliado rotineiramente no exame neurológico do recém-nascido. Qual achado observado durante a avaliação desse reflexo sugere anormalidade neurológica?",
     "options": [
@@ -1429,6 +1545,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-62",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Em relação ao uso de ambroxol em pediatria, a indicação clínica mais fundamentada pelo seu mecanismo de ação é:",
     "options": [
@@ -1452,6 +1569,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-63",
+    "topography": "1.3",
+    "topic": "Rinite alérgica",
     "module": "Pediatria",
     "text": "A característica que justifica a escolha da técnica de lavagem nasal com baixo volume e alta pressão em crianças está relacionada a/à:",
     "options": [
@@ -1475,6 +1594,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-64",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "No Brasil, a vacina contra o rotavírus faz parte do Programa Nacional de Imunizações (PNI). Considerando as diretrizes do Ministério da Saúde, qual das seguintes afirmações sobre a vacinação contra o rotavírus em crianças está CORRETA?",
     "options": [
@@ -1502,6 +1623,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-65",
+    "topography": "11",
     "module": "Pediatria",
     "text": "No contexto do diagnóstico de sarampo em pediatria, a característica que melhor descreve os sinais de Koplik é:",
     "options": [
@@ -1525,6 +1647,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-66",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "O vírus sincicial respiratório (VSR) é uma causa frequente de infecções respiratórias em crianças, especialmente nos primeiros anos de vida. Considerando as características clínicas e epidemiológicas da infecção pelo VSR em pediatria, qual das seguintes afirmações está INCORRETA?",
     "options": [
@@ -1548,6 +1672,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-67",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A característica clínica dos guinchos respiratórios (\"whoop\") na coqueluche em crianças está relacionada:",
     "options": [
@@ -1571,6 +1696,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-68",
+    "topography": "7.2",
+    "topic": "Escabiose",
     "module": "Pediatria",
     "text": "A escabiose é uma infestação cutânea causada pelo ácaro Sarcoptes scabiei, que pode acometer pessoas de todas as idades, incluindo crianças. Em relação ao tratamento da escabiose em crianças menores de 6 meses, qual das seguintes alternativas está CORRETA, de acordo com as recomendações do Ministério da Saúde do Brasil?",
     "options": [
@@ -1594,6 +1721,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-69",
+    "topography": "9",
+    "topic": "Leucemias",
     "module": "Pediatria",
     "text": "A leucemia linfoide aguda (LLA) é a neoplasia maligna mais comum na infância. Qual dos seguintes achados clínicos NÃO é frequentemente encontrado em crianças com LLA na fase inicial da doença?",
     "options": [
@@ -1617,6 +1746,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-70",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "O Ministério da Saúde do Brasil preconiza o aleitamento materno exclusivo até os seis meses de idade. Considerando as recomendações do Ministério da Saúde sobre amamentação, qual das seguintes afirmações está INCORRETA?",
     "options": [
@@ -1640,6 +1771,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-71",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Entre os marcos do desenvolvimento infantil até os 6 meses de idade, qual característica é esperada e indicativa de desenvolvimento neuropsicomotor adequado?",
     "options": [
@@ -1664,6 +1797,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-72",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Sopros cardíacos são frequentemente auscultados em crianças, sendo a maioria deles inocentes (funcionais). Qual das seguintes características NÃO é típica de um sopro inocente em crianças?",
     "options": [
@@ -1687,6 +1822,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-73",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "A síndrome do lactente chiador é uma condição comum em crianças pequenas, caracterizada por episódios recorrentes de sibilância. A avaliação radiológica pode auxiliar no diagnóstico diferencial e no manejo dessa síndrome. Qual das seguintes afirmações sobre o papel da radiografia de tórax na síndrome do lactente chiador está CORRETA?",
     "options": [
@@ -1710,6 +1847,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-74",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Os achados semiológicos característicos na síndrome do bebê azul em neonatos estão associados principalmente à/ao:",
     "options": [
@@ -1733,6 +1872,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-75",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Entre os achados laboratoriais no hemograma sugestivos de anemia ferropriva em crianças, qual é característico dessa condição?",
     "options": [
@@ -1756,6 +1897,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-76",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Entre as indicações para o uso de ibuprofeno em pediatria, aquela respaldada por sua ação farmacológica é:",
     "options": [
@@ -1779,6 +1921,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-77",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Pediatria",
     "text": "O tratamento da tuberculose pulmonar em crianças apresenta particularidades em relação ao tratamento em adultos. Considerando as diretrizes do Ministério da Saúde do Brasil, qual das seguintes afirmações sobre o tratamento da tuberculose pulmonar em crianças está INCORRETA?",
     "options": [
@@ -1803,6 +1947,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-78",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A síndrome mão-pé-boca é uma doença viral comum na infância, caracterizada por lesões cutâneas e mucosas. Qual das seguintes alternativas NÃO descreve um achado típico da síndrome mão-pé-boca?",
     "options": [
@@ -1826,6 +1971,7 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-79",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Os parâmetros avaliados no índice de Apgar ao nascimento incluem:",
     "options": [
@@ -1849,6 +1995,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-80",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "No Programa Nacional de Imunizações (PNI), a substituição da vacina oral poliomielite (VOP) pela vacina inativada poliomielite (VIP) no esquema básico infantil foi baseada principalmente na justificativa de:",
     "options": [
@@ -1872,6 +2020,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-81",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Na aplicação prática da Teoria da Hierarquia das Necessidades de Abraham Maslow em saúde pública, qual das seguintes afirmações descreve corretamente a relação entre as necessidades básicas e a promoção da saúde?",
     "options": [
@@ -1895,6 +2045,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-82",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Determinantes sociais da saúde, conforme proposto por Thomas McKeown, são mais bem caracterizados por:",
     "options": [
@@ -1918,6 +2070,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-83",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Hans Rosling, em suas análises sobre saúde global e desenvolvimento sustentável, enfatiza a importância de dados estatísticos na compreensão das desigualdades sociais. Qual das seguintes afirmações reflete corretamente um princípio central da teoria de Rosling sobre saúde global?",
     "options": [
@@ -1941,6 +2095,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-84",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "No modelo teórico proposto por Hugh Leavell e Edwin Clark, o foco da Medicina Preventiva é dividido em níveis de prevenção. O nível de prevenção que inclui a detecção precoce de doenças e a aplicação de medidas para limitar a progressão do agravo é denominado:",
     "options": [
@@ -1964,6 +2120,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-85",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Segundo a teoria do Modelo de Crenças em Saúde, proposta por Rosenstock, Hochbaum e Becker, o principal fator que influencia a adoção de hábitos saudáveis e a prevenção de doenças é:",
     "options": [
@@ -1988,6 +2146,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-86",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Sir Geoffrey Rose, renomado epidemiologista e estatístico britânico, desenvolveu a teoria da \"estratégia de alto risco\" e a \"estratégia populacional\" para prevenção de doenças. Qual das alternativas abaixo descreve o princípio fundamental da estratégia populacional proposta por Geoffrey Rose?",
     "options": [
@@ -2011,6 +2171,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-87",
+    "topography": "2.1",
+    "topic": "Tabagismo",
     "module": "Clínica Médica",
     "text": "Paciente feminina, 52 anos, tabagista de 30 anos-maço, sem comorbidades, apresenta score de Fagerström 8 (dependência elevada), três tentativas prévias de cessação com recaída em até 60 dias, último cigarro há 12 horas. Refere forte fissura, irritabilidade e ansiedade. Estágio motivacional de ação, CO exalado de 18ppm, sem contraindicações medicamentosas. Na estratégia terapêutica baseada em evidências para cessação do tabagismo, considerando características individuais e preditores de resposta, selecione a afirmativa correta:",
     "options": [
@@ -2035,6 +2197,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-88",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Na saúde coletiva, o estudo epidemiológico que avalia a relação entre exposição e desfecho em um único momento, fornecendo uma fotografia da frequência e distribuição das condições de saúde em uma população, é denominado:",
     "options": [
@@ -2058,6 +2222,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-89",
+    "topography": "7.2",
+    "topic": "Hanseníase",
     "module": "Clínica Médica",
     "text": "Paciente masculino, 43 anos, apresenta mancha hipocrômica em face posterior do antebraço direito com 8cm de diâmetro, bordas mal definidas e alteração de sensibilidade térmica à avaliação com tubos de água quente/fria, sem alteração de sensibilidade dolorosa ou tátil. Teste de histamina evidencia resposta ausente na lesão e presente na pele normal. Baciloscopia de raspado dérmico negativa nos 6 sítios. Na avaliação diagnóstica complementar e classificação operacional da hanseníase, selecione a afirmativa correta:",
     "options": [
@@ -2082,6 +2248,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-90",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente masculino, 45 anos, procura a Unidade Básica de Saúde queixando-se de desânimo, fadiga e dificuldade de concentração há cerca de 2 meses. Ele relata perda de interesse em atividades que antes lhe davam prazer, além de insônia e perda de apetite. Para auxiliar no diagnóstico e avaliação da gravidade dos sintomas, o médico de família e comunidade decide aplicar a escala PHQ-9. O paciente obtém escore 12 na escala. Qual da interpretação deste resultado e a conduta mais adequada?",
     "options": [
@@ -2105,6 +2273,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-91",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O princípio da longitudinalidade, essencial para a efetividade da Estratégia Saúde da Família, compreende:",
     "options": [
@@ -2128,6 +2298,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-92",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O método PRACTICE é uma abordagem sistemática que visa facilitar a avaliação das famílias em contextos de saúde. Qual das seguintes opções descreve corretamente os componentes do acrônimo PRACTICE e suas respectivas funções na avaliação familiar?",
     "options": [
@@ -2151,6 +2323,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-93",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Saúde Coletiva",
     "text": "Na atenção primária em saúde, o método diagnóstico de escolha para confirmar a tuberculose pulmonar em pacientes com suspeita clínica é:",
     "options": [
@@ -2174,6 +2348,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-94",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Na prática da medicina de família, qual das seguintes afirmações descreve corretamente o conceito de \"notificação compulsória\" em vigilância epidemiológica?",
     "options": [
@@ -2197,6 +2373,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-95",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O Projeto Terapêutico Singular (PTS) na Medicina da Família é composto por:",
     "options": [
@@ -2220,6 +2398,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-96",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Na Saúde Coletiva, diferentes teóricos contribuíram com abordagens teóricas específicas que influenciaram a compreensão do processo saúde-doença. Preencha corretamente as lacunas com os nomes dos autores associados às seguintes descrições: ________ 1: Este autor é conhecido por abordar o habitus e os capitais (cultural, social, econômico e simbólico), evidenciando como as estruturas sociais influenciam o acesso à saúde e os determinantes sociais do adoecimento. ________ 2: Este teórico propõe a análise das práticas de saúde como práticas sociais, destacando a interdisciplinaridade e a interação entre saberes biomédicos e sociais. ________ 3: Este autor destaca a importância da abordagem crítica na Saúde Coletiva, enfatizando o papel das desigualdades estruturais e da determinação social da saúde no Brasil. As lacunas são corretamente preenchidas, respectivamente, por:",
     "options": [
@@ -2243,6 +2423,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-97",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Uma das estratégias preventivas mais eficazes para reduzir a incidência de gravidez na adolescência, recomendada pela Organização Mundial da Saúde, é:",
     "options": [
@@ -2266,6 +2448,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-98",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Em estudo ecológico realizado em município de grande porte, analisou-se a distribuição espacial da mortalidade infantil e seus determinantes sociais utilizando dados do último censo demográfico e sistemas de informação em saúde. Na análise multinível por setores censitários, controlada por variáveis individuais (idade materna, escolaridade e paridade), observou-se associação independente entre mortalidade infantil pós-neonatal e índice de privação social composto (IPS). Na interpretação da análise hierarquizada dos determinantes sociais e suas implicações para políticas públicas, selecione a afirmativa correta:",
     "options": [
@@ -2289,6 +2473,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-99",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Um estudo epidemiológico buscou analisar a prevalência de transtornos mentais comuns, como depressão e ansiedade, em diferentes grupos populacionais. Os resultados evidenciaram maior prevalência desses transtornos em indivíduos com baixa renda, menor escolaridade e em situação de desemprego. Considerando os determinantes sociais da saúde mental, qual a principal conclusão que pode ser inferida a partir desses resultados?",
     "options": [
@@ -2312,6 +2498,8 @@ export const IAMSPE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "iamspe2025-100",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Na saúde pública, a análise de bases de dados para o diagnóstico de saúde da comunidade utiliza indicadores epidemiológicos para identificar padrões e necessidades. Um exemplo de indicador derivado de bases de dados que permite mensurar a carga de doenças e avaliar o impacto de intervenções é:",
     "options": [

@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const PSUGO_2025_QUESTIONS: Question[] = [
   {
     "id": "psugo2025-1",
+    "topography": "11",
+    "topic": "Diarreia aguda",
     "module": "Pediatria",
     "text": "O Ministério da Saúde define diarreia aguda como uma síndrome na qual ocorre três ou mais episódios diários de evacuações com fezes diarreicas e que apresenta evolução autolimitada com duração máxima de 14 dias. No manejo da diarreia aguda em crianças, sabe-se que:",
     "options": [
@@ -25,6 +27,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-2",
+    "topography": "11",
+    "topic": "Maus-tratos infantis",
     "module": "Pediatria",
     "text": "Segundo o documento \"Panorama da violência letal e sexual contra crianças e adolescentes no Brasil (2021-2023), 2ª edição, 2024\", as mortes violentas contra crianças de até 9 anos cresceram no país: foram 520 vitimas de violência letal nesses três anos. O aumento foi mais sensível entre aqueles de até 4 anos, o que acende um alerta sobre os riscos a que estão submetidas as crianças na fase inicial de vida. Considerando o contexto apresentado, na abordagem de suspeita de violência contra crianças, deve ser observado que:",
     "options": [
@@ -46,6 +50,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-3",
+    "topography": "14",
+    "topic": "Anafilaxia",
     "module": "Pediatria",
     "text": "O médico, na unidade básica de urgência, atende a uma criança de 9 anos com relato de ter iniciado vômitos e manchas no corpo cerca de 30 minutos após a participação em uma festa de aniversário na escola. A professora não sabe informar detalhes. Ao exame, observa-se: REG, dispneia leve, corado, hidratada, afebril, acianótica; ACV: RCR 2T. FC: 120; PA: 80/50 mmHg, presença de sibilos difusos; placas urticariformes generalizadas. Sat de oxigênio: 94%.\n\nA prescrição imediata e essencial deve ser:",
     "options": [
@@ -66,6 +72,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-4",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "O risco de aspiração de corpo estranho é maior em crianças entre 1 e 3 anos de idade, quando houver suspeita de aspiração de corpo estranho, deve se observar que:",
     "options": [
@@ -87,6 +95,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-5",
+    "topography": "11",
     "module": "Pediatria",
     "text": "S. J., sexo masculino, 14 anos de idade, veio para consulta apresentando aumento bilateral do volume das mamas, com 3 cm de diâmetro. Relata que notou esta alteração desde os 13 anos de idade. Nega uso prolongado de medicamentos. Está preocupado com a persistência desta alteração, sentindo-se envergonhado ao retirar a blusa na frente dos colegas que fazem brincadeiras desagradáveis. Apresenta IMC entre Z-escore +2 e +3. De acordo com o relato, o diagnóstico e a conduta recomendada são, respectivamente:",
     "options": [
@@ -107,6 +116,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-6",
+    "topography": "15",
     "module": "Pediatria",
     "text": "Os pais e muitos profissionais que trabalham com jovens têm dificuldade de compreender e saber lidar com os adolescentes. Torna-se difícil estabelecer o limite entre o normal e o patológico em relação ao comportamento, Como, nesta fase da vida, estão passando por muitos desafios devido às transformações biopsicossociais, observa-se uma situação de desestabilidade. Neste contexto, o comportamento do adolescente considerado \"normal\" pelos profissionais de saúde envolve:",
     "options": [
@@ -127,6 +137,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-7",
+    "topography": "11",
     "module": "Pediatria",
     "text": "J.P.O, sexo feminino, de 14 anos de idade, veio para avaliação por ainda não apresentar nenhuma mudança puberal. Apresenta estatura abaixo do Z escore -2 (z < -2) e idade óssea igual à idade cronológica. A paciente pratica ginástica olímpica e treina 6 horas por dia, pois quer participar de um campeonato. De acordo com o relato deste caso, o retardo puberal da paciente pode ser secundário ao",
     "options": [
@@ -148,6 +159,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-8",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Lactente, 65 dias de vida, vêm a consulta com história de icterícia desde a segunda semana de vida. Nasceu de parto normal, pesando 3,150 Kg e medindo 50 cm. Faz uso exclusivo de leite materno. As fezes estão esbranquiçadas e a urina encontra-se amarela. Lactente vem fazendo banhos de sol desde o inicio sem melhora. Ao exame, encontra-se bem nutrida, ictérica ++/++++ e fígado medindo 3,5cm do RDC na linha hemiclavicular direita. O pediatra, preocupado, coletou bilirrubinas totais e frações, hemograma e reticulócitos que vieram com os seguintes resultados: bilirrubina total = 7,1; bilirrubina direta = 4,1; hemograma normal e reticulócitos normais. A investigação e o diagnóstico inicial mais provável são, respectivamente,",
     "options": [
@@ -169,6 +182,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-9",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "O desenvolvimento infantil e a plasticidade cerebral são maiores nos primeiros anos de vida, período onde diversos fatores podem agir de forma positiva ou negativa. Assim, os programas voltados para o desenvolvimento na primeira infância, particularmente os primeiros 1000 dias, priorizando a saúde, nutrição e estimulação precoce, trazem grandes benefícios em termos de saúde pública e desenvolvimento global. Dentre os benefícios diretos da intervenção precoce encontram-se-se:",
     "options": [
@@ -190,6 +205,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-10",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "B.V.S., 6 meses de vida, nascido a termo, sem intercorrências, vem sendo acompanhado na Unidade Básica de Saúde e é encaminhado para primeira consulta com pediatra. Na consulta a mãe do paciente traz a queixa que seu filho quase não emite sons e não atende pelo nome. Questiona se o filho pode ter algum problema de audição apesar do teste da orelhinha normal. Ao avaliar o paciente observa-se que o mesmo faz contato visual e interage aos estímulos após algumas tentativas.\n\nQual é a conduta adequada?",
     "options": [
@@ -210,6 +227,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-11",
+    "topography": "11",
+    "topic": "Alimentação complementar",
     "module": "Pediatria",
     "text": "A alimentação complementar consiste no fornecimento de alimentos quando o leite materno ou a fórmula infantil por si só não são mais adequados para atender as necessidades nutricionais da criança e, geralmente, inicia aos 6 meses de idade. Durante a semana dedicada à primeira infância um profissional de saúde é convidado para participar de uma roda de conversa com mães de bebês de uma creche do município. Após alguns minutos de conversa com as mães o profissional constata que as mesmas apresentam muitas dúvidas sobre a alimentação complementar. Sobre este assunto específico, o profissional orienta:",
     "options": [
@@ -230,6 +249,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-12",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Num lactente de 10 meses de idade com baixa aceitação da alimentação complementar o hemograma revela hemoglobina de 9.2 g/dL, VCM de 65 fL, anisocitose e nivel de ferritina 9 ng/mL. É iniciado tratamento com ferro na dose de 4 mg/Kg/dia. Qual é o parâmetro considerado o indicador mais precoce de resposta a este tratamento?",
     "options": [
@@ -250,6 +271,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-13",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Na Caderneta da Criança, disponibilizada pelo Ministério da Saúde aos familiares após a alta hospitalar do RN, encontra-se uma página que tem como titulo: Alerta Amarelo. A página explica aos pais que, caso o RN ou o lactente apresente icterícia clínica deve ser observada a coloração das fezes. A caderneta traz fotografia de fezes normais e fezes suspeitas. Esse Alerta Amarelo tem como finalidade a abordagem diagnóstica rápida de:",
     "options": [
@@ -270,6 +293,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-14",
+    "topography": "11",
+    "topic": "Prematuridade",
     "module": "Pediatria",
     "text": "Os problemas neonatais associados à prematuridade, geralmente aumentam de gravidade na mesma proporção em que o RN seja mais prematuro. A alimentação em RNs prematuros moderados e extremos é um desafio para o Neonatologista. Quanto mais precoce for o início da nutrição enteral (alimentação trófica) para o RN de muito baixo peso, maiores serão as vantagens, dentre elas,",
     "options": [
@@ -290,6 +315,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-15",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "Em relação ao aleitamento materno exclusivo em RN a termo, sabe-se que",
     "options": [
@@ -310,6 +337,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-16",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Criança, 10 anos de idade, previamente hígida, chega ao pronto socorro com história de febre há três dias, tosse produtiva e prostração. Ao exame físico foram observados estertores finos e taquidispneia. A radiografia de tórax é mostrada na imagem a seguir. Diante do quadro clínico relatado e da análise da imagem, qual é a principal hipótese diagnóstica?",
     "options": [
@@ -331,6 +360,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-17",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Criança, sexo masculino, 7 anos de idade, apresenta hematúria macroscópica. Exames laboratoriais mostram proteinúria leve e função renal normal. O histórico familiar revela que o pai também teve hematúria e evoluiu com perda de função renal. Qual é o diagnóstico provável?",
     "options": [
@@ -351,6 +381,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-18",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Pediatria",
     "text": "Um menino de 1 ano é levado ao pronto-socorro com dor abdominal, vômitos e diarreia. Os exames laboratoriais revelaram anemia hemolítica microangiopática, trombocitopenia e insuficiência renal aguda. Qual é o diagnóstico mais provável?",
     "options": [
@@ -371,6 +403,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-19",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Uma gestante com pré-natal inadequado chega na maternidade em período expulsivo e, após o rompimento da bolsa amniótica, observa-se um grande volume de líquido amniótico (polidrâmnio). O neonato não apresenta alterações aparentes ao nascimento e é liberado para o ALCON. Com aproximadamente 6 horas de vida, o bebê começa a vomitar em moderada quantidade. Ao exame físico, não há achados significativos. Uma radiografia abdominal é obtida e a imagem é mostrada a seguir. De acordo com o relato e a imagem, qual é o diagnóstico mais provável?",
     "options": [
@@ -393,6 +426,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-20",
+    "topography": "11",
     "module": "Pediatria",
     "text": "L., menino, 2 anos de idade é uma criança saudável. Ele foi visitar seu primo, A., de 3 anos de idade. Brincaram juntos por cerca de 60 minutos. No dia seguinte, A. amanheceu com catapora. A mãe de L. refere que ele não fez a vacina de varicela porque na época estava doente e depois a aplicação da vacina ficou esquecida. De acordo com o relato, a melhor profilaxia para o L. é:",
     "options": [
@@ -413,6 +447,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-21",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 28 anos de idade, diagnosticada com Síndrome dos Ovários Policísticos (SOP) e resistência insulínica, está em tratamento com metformina para melhorar sua sensibilidade à insulina e regular seus ciclos menstruais. Apesar do tratamento, ela ainda apresenta dificuldades para engravidar e deseja conceber em breve. Parceiro com avaliação seminal normal. De acordo com os consensos de 2018 e 2023, qual outra medicação pode ser indicada para melhoria da fertilidade?",
     "options": [
@@ -433,6 +469,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-22",
+    "topography": "5.1",
+    "topic": "Câncer de endométrio",
     "module": "Ginecologia e Obstetrícia",
     "text": "Pactente de 60 anos de idade, com histórico de menopausa há 12 anos, comparece a clínica com queixa de sangramento vaginal inesperado e persistente. Ela relata que o sangramento ocorreu duas vezes nos últimos três meses, descrevendo-o como leve a moderado. Não apresenta dor ou outros sintomas associados, como perda de peso ou alterações no apetite. A paciente também menciona que teve uma conização para lesão intraepitelial escamosa de alto grau (LIEAG) aos 40 anos. Considerando a situação clínica relatada, qual é a conduta inicial apropriada para investigar a causa do sangramento?",
     "options": [
@@ -453,6 +491,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-23",
+    "topography": "5.2",
+    "topic": "Isoimunização Rh",
     "module": "Ginecologia e Obstetrícia",
     "text": "A imunoglobulina anti-RH é indicada em qual situação?",
     "options": [
@@ -473,6 +513,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-24",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Um casal de 32 anos tenta engravidar há seis meses, sem obter sucesso. Durante a avaliação da infertilidade, a mulher apresenta ciclos regulares e tubas obstruídas, na histerossalpingografia. Tem como relato, infecção de clamídia não tratada há 3 anos, enquanto o exame do parceiro revela um espermograma normal. Com base nos relatos, qual é a próxima etapa no tratamento da infertilidade?",
     "options": [
@@ -493,6 +535,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-25",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma menina de 12 anos, que teve sua menarca há 6 meses, apresenta queixas de dismenorreia moderada, descrevendo dor no abdômen inferior que se inicia no primeiro dia da menstruação e dura cerca de 2 a 3 dias. Ultrassonografia sem alterações. Qual é a abordagem inicial adequada para o manejo dessa paciente?",
     "options": [
@@ -513,6 +556,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-26",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, 20 anos de idade, G1P1N, sem comorbidades, procurou o ambulatório de ginecologia referindo estar 6 meses sem menstruar. Faz parte da propedêutica inicial:",
     "options": [
@@ -533,6 +577,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-27",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "L., 26 anos, GIIPIN, 32 semanas pela ultrassonografia de 1º trimestre, vem à consulta de pré-natal de baixo risco. No exame físico, foi realizada a segunda manobra de Leopold com o objetivo de",
     "options": [
@@ -553,6 +599,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-28",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "A realização do Teste oral de tolerância à glicose 75 g (TOTG) é o teste diagnóstico para diabetes mellitus gestacional, por todas as gestantes que apresentem resultado de glicemia em jejum solicitada na primeira consulta de pré-natal inferior a 92 mg/dL, de forma universal, no periodo:",
     "options": [
@@ -573,6 +621,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-29",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "O climatério é caracterizado como a fase de transição entre a menacme e a senectude. Dentre as transformações que ocorrem nesta fase, observa-se que nas mulheres:",
     "options": [
@@ -593,6 +643,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-30",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "O aparelho de suspensão dos órgãos pélvicos femininos é constituído por tecido conjuntivo elástico e musculatura lisa, localizados entre o assoalho pélvico e assoalho perineal. São estruturas que constituem este aparelho:",
     "options": [
@@ -613,6 +665,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-31",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, 24 anos de idade, hígida, primigesta, compareceu ao ambulatório de obstetrícia para realização da primeira consulta de pré-natal com 11 semanas de gestação. Sem queixas e exame físico sem alterações. Segundo o Ministério da Saúde, os exames complementares a serem solicitados na primeira consulta de pré-natal de baixo risco são",
     "options": [
@@ -633,6 +687,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-32",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na gestação, durante o exame físico materno, o aparecimento de coloração violácea na vulva, caracteriza o sinal de:",
     "options": [
@@ -653,6 +709,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-33",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação às modificações do organismo materno, em uma gestação sem comorbidade, deve-se observar que:",
     "options": [
@@ -673,6 +730,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-34",
+    "topography": "5.2",
+    "topic": "Rotura prematura de membranas",
     "module": "Ginecologia e Obstetrícia",
     "text": "A rotura prematura das membranas amnióticas ou amniorrexe prematura é definida quando ocorre:",
     "options": [
@@ -693,6 +752,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-35",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "São vacinas que podem ser utilizadas na gestação:",
     "options": [
@@ -713,6 +774,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-36",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Analise o gráfico a seguir, que representa a variação das concentrações hormonais, no ciclo menstrual normal. No gráfico, os números 1, 2, 3 e 4 representam, respectivamente:",
     "options": [
@@ -735,6 +798,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-37",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "A mensuração da transluscência nucal (TN) marcador de doenças cromossomiais, deve ser realizada por meio de ultrassonografia",
     "options": [
@@ -755,6 +819,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-38",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Durante avaliação de risco, nas pacientes com história prévia de parto prematuro, a medida do comprimento do colo uterino deve ser realizada:",
     "options": [
@@ -775,6 +841,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-39",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Nas últimas décadas, em todo o mundo, houve um significativo aumento de câncer de mama. Para prevenção desse câncer, o médico deve:",
     "options": [
@@ -796,6 +864,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-40",
+    "topography": "8",
     "module": "Ginecologia e Obstetrícia",
     "text": "A denominação hiperplasia adrenal congênita (HAC), engloba um conjunto de síndromes transmitidas de forma autossômica recessiva que se caracterizam por diferentes deficiências enzimáticas na síntese dos esteroides. Dessa forma, qual é a enzima recorrente, e qual hormônio é quantificado para fins diagnósticos, respectivamente?",
     "options": [
@@ -816,6 +885,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-41",
+    "topography": "6.2",
+    "topic": "Lesões do manguito rotador",
     "module": "Clínica Médica",
     "text": "Paciente de 55 anos de idade, comparece à consulta com queixa de dor no ombro direito há cerca de 3 meses associada à sensação de fraqueza no braço ipsilateral. Nega traumas recentes, e relata que a dor piora ao longo do dia, particularmente após esforços repetitivos. Ao exame físico, o paciente apresenta fraqueza e dor na abdução ativa do ombro à 80°. O teste de elevação do braço a 90° em abdução com o polegar para baixo e resistência aplicada pelo médico é positivo, com dor e perda de força. Além disso, a elevação passiva do braço com o cotovelo em flexão e rotação interna e a elevação passiva do braço em rotação interna também provocam dor. O paciente não tem dificuldade de realizar o movimento de afastar a mão das costas, ao tentar levantar a mão enquanto ela está posicionada atrás do tronco. A ultrassonografia revelou espessamento do tendão da estrutura acometida, sem evidências de ruptura completa. Considerando o caso, qual é o provável músculo lesado e qual é a conduta terapêutica, respectivamente?",
     "options": [
@@ -837,6 +908,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-42",
+    "topography": "7.2",
+    "topic": "Escabiose",
     "module": "Clínica Médica",
     "text": "J.S.S, 32 anos de idade, sexo masculino, apresenta queixa de prurido intenso há cerca de 3 semanas, que piora à noite. Relata que o desconforto se iniciou nas regiões interdigitais das mãos e, posteriormente, se espalhou para os punhos, região periumbilical e genitália. No exame físico, observam-se linhas acinzentadas onduladas semelhantes a fios na superfície da pele, micropapulas com crostas em algumas áreas, além de erupções nas regiões mencionadas. J.S.S. é casado, e sua esposa também apresenta sintomas semelhantes. Ele nega febre ou outros sintomas sistêmicos. Considerando o diagnóstico mais provável e o tratamento, a conduta terapêutica adequada é prescrever:",
     "options": [
@@ -857,6 +930,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-43",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Um paciente com baixa escolaridade e dificuldades em entender informações médicas apresenta queixas relacionadas a diabetes. O médico decide usar aplicativos de suporte à decisão clínica e explicar o processo de tomada de decisão de forma acessível. O próximo passo para facilitar a decisão compartilhada com esse paciente é",
     "options": [
@@ -877,6 +952,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-44",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Clínica Médica",
     "text": "A.L.C., 28 anos de idade, sexo feminino, comparece à consulta com queixa de dor de garganta há 3 dias, associada a febrícula intermitente (temperatura axilar máxima relatada de 37.7°C), tosse seca e dificuldade para engolir. Nega coriza, obstrução nasal ou outros sintomas respiratórios. Ao exame físico, observa-se tonsilas palatinas de tamanho habitual com exsudato purulento abundante, sem adenomegalia cervical palpável. A conduta adequada e sua justificativa para este caso é:",
     "options": [
@@ -897,6 +974,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-45",
+    "topography": "1.3",
+    "topic": "Vertigem",
     "module": "Clínica Médica",
     "text": "Paciente comparece à consulta relatando vertigem objetiva há três meses, de caráter episódico e remissão espontânea, com duração de segundos. Informa que os sintomas são desencadeados ao deitar-se ou levantar-se da cama. Refere que há dois anos teve um quadro similar. Nega uso de quaisquer medicamentos e outras queixas. Ao exame físico, apresenta pressão arterial de 152 x 96 mmHg deitado e 140 x 92 mmHg em pé. Considerando o quadro apresentado, qual conduta o médico assistente deve adotar?",
     "options": [
@@ -917,6 +996,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-46",
+    "topography": "12",
+    "topic": "Cuidados paliativos",
     "module": "Clínica Médica",
     "text": "F.A.N., 72 anos de idade, sexo masculino, é portador de insuficiência cardíaca com fração de ejeção reduzida (classe funcional IV da NYHA), DPOC avançada, e doença renal crônica, estágio 4. Nos últimos 12 meses, ele foi internado quatro vezes por descompensações da insuficiência cardíaca e exacerbações da DPOC, o que resultou em aumento progressivo de sua terapia medicamentosa. Relata efeitos colaterais dos medicamentos, como hipotensão frequente e episódios de tontura, além de perda de peso significativa (15 Kg em 6 meses). Seu último clearance de creatinina foi de 18 mL/min. O paciente está em oxigenoterapia contínua e, mesmo com o uso de diuréticos de alça e broncodilatadores, refere dispneia progressiva mesmo em repouso. Sua pressão arterial é de 92x60 mmHg. O paciente e sua família estão emocionalmente esgotados pelas frequentes hospitalizações e questionam se vale a pena continuar com tratamentos agressivos. A família também relatou preocupações sobre a situação financeira devido aos custos dos tratamentos e hospitalizações frequentes. Seu médico de família, gerente de sua saúde, questiona se as abordagens terapêuticas atuais estão melhorando a qualidade de vida de F.A.N. e considera ajustes na estratégia de tratamento. Com base nos indicadores gerais de saúde, qual é a conduta para o manejo deste paciente?",
     "options": [
@@ -937,6 +1018,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-47",
+    "topography": "7.1",
+    "topic": "Insuficiência venosa crônica",
     "module": "Cirurgia",
     "text": "M.LP. 58 anos de idade, sexo feminino, comparece à consulta com queixa de dor e sensação de peso nas pernas, principalmente no final do dia, há aproximadamente 5 anos. Refere que os sintomas pioram com o calor e após longos períodos em pé, aliviando com a elevação das pernas. Ao exame físico, observa-se edema maleolar bilateral, mais pronunciado à direita, presença de veias varicosas calibrosas e hiperpigmentação na região de tornozelos. Os pulsos periféricos são palpáveis. Não há úlceras ativas, mas nota-se uma área cicatrizada de úlcera venosa prévia, tratada há 1 um ano, na perna direita. Com base no quadro clínico e no exame físico, qual é a classe clinica (C) na classificação CEAP e qual é o tratamento sintomático, respectivamente, para este caso?",
     "options": [
@@ -957,6 +1040,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-48",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O Método Clínico Centrado na Pessoa (MCCP) é uma abordagem que valoriza o entendimento integral do paciente e a construção conjunta de planos de cuidado, levando em consideração não apenas a doença, mas também as experiências pessoais e sociais associadas ao paciente, em suas diferentes fases de vida. Um dos princípios do MCCP é:",
     "options": [
@@ -977,6 +1062,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-49",
+    "topography": "6.1",
+    "topic": "Gota",
     "module": "Clínica Médica",
     "text": "Homem de 65 anos de idade, com diagnóstico de gota é trazido à consulta por seu filho, que está preocupado com o estado de saúde do pai e relata não saber como cuidar adequadamente da doença. O filho deseja mais informações sobre a condição e como pode ajudar a prevenir novas crises e cuidar das complicações. Qual é a orientação a ser fornecida ao filho sobre esta doença e sobre os cuidados necessários?",
     "options": [
@@ -997,6 +1084,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-50",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Uma paciente de 32 anos de idade, comparece à clinica com queixa de dor, edema e eritema na base da unha do dedo anelar da mão esquerda, iniciado há 3 dias, após remover as cuticulas durante um procedimento de manicure. No exame fisico, observa-se discreto edema periungueal, calor local e presença de uma pequena coleção purulenta ao longo da borda lateral da unha. A paciente está afebril e não há sinais de linfadenopatia regional ou distorção anatômica do dedo. Diante deste quadro, qual é o diagnóstico provável e a conduta terapêutica apropriada, respectivamente?",
     "options": [
@@ -1017,6 +1105,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-51",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Em 05 de julho de 2024, a Sociedade Brasileira de Diabetes (SBD) divulgou um novo capitulo, denominado \"Diagnóstico de diabetes mellitus\". Esse adendo à diretriz atual de 2024 apresenta novos conceitos diagnósticos que caracterizam como portadores de",
     "options": [
@@ -1037,6 +1127,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-52",
+    "topography": "7.2",
+    "topic": "Herpes-zóster",
     "module": "Clínica Médica",
     "text": "Leia o relato do caso clinico a seguir. Paciente J.C.M., masculino, 63 anos de idade, casado, pedreiro, sedentário, nega comorbidades, nega alergia a medicamentos, nega etilismo, nega tabagismo e nega consumo de outras drogas. S1. Paciente relata há 3 dias (menos de 72 horas de evolução) dor moderada e ardor no lado direito do tórax, seguido de eritema e posterior alteração de relevo na pele da região dolorosa, acompanhada de cefaleia e mal estar. Refere ainda, na localização afetada, prurido pra leve ora moderado. Não teve episódios parecidos na vida. O1. Observa-se eritema e múltiplas vesículas agrupadas sobre uma base eritematosa, com distribuição dermatomal em topografia torácica direita, sem cruzar a linha média. Algumas lesões com evoluções para pústulas, não se observam crostas. Com base nas informações apresentadas, qual é o complemento do registro do \"A\" e \"P\" neste modelo?",
     "options": [
@@ -1057,6 +1149,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-53",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A tabela a seguir apresenta o Número Necessário para Dano (NNH), do inglês number needed to harm, e a eficácia do fármaco sumatriptana em relação ao placebo.\n\n• Sumatriptana subcutânea 6 mg: NNH 3; ganho terapêutico em relação ao placebo 51%\n• Sumatriptana oral 100 mg: NNH 6; ganho terapêutico em relação ao placebo 31%\n\nUtilizando os dados da tabela e considerando um cenário no qual se valorizem a aplicabilidade da Medicina Baseada em Evidências (MBE) no tópico do Tratamento, os aspectos do Método Clínico Centrado na Pessoa (MCCP), bem como do tratamento da enxaqueca, a conduta do médico é",
     "options": [
@@ -1078,6 +1172,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-54",
+    "topography": "6.1",
     "module": "Clínica Médica",
     "text": "A sindrome dolorosa miofascial é, provavelmente, a principal causa de dor musculoesquelética. Nessa condição, a dor muscular regional está associada à presença de um ou mais pontos de gatilho definidos por três critérios fundamentais, que são:",
     "options": [
@@ -1098,6 +1193,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-55",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Segundo a Diretriz Brasileira de Hipertensão (2020), para o hipertenso estágio 1 de alto risco cardiovascular, a farmacoterapia inicial e o alvo pressórico são, respectivamente,",
     "options": [
@@ -1118,6 +1215,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-56",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Segundo o \"Standards of Care in Diabetes-2024\" da American Diabetes Association, pode-se objetivar metas diferentes de hemoglobina glicada no diabético a depender de suas caracteristicas. No diabético",
     "options": [
@@ -1138,6 +1237,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-57",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um médico de família aplica raciocínio bayesiano e o diagnóstico probabilistico em situações potencialmente não letais e de baixo risco de sequelaridade. Em atendimento a um paciente apresentando corrimento vaginal, coletou a informação de um corrimento branco grumoso, com prurido e ausência de odor fétido. Ao checar no tratado de sua especialidade, observou um Likelihood Ratio positivo (LR+) de 23,1 para candidiase vulvovaginal, mediante esses achados. Considerando a prevalência de 26% da doença na comunidade e utilizando o normograma de Fagan, qual foi, aproximadamente, a probabilidade pós-teste encontrada?",
     "options": [
@@ -1160,6 +1261,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-58",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "A rotina de exames de análises clinicas para o hipertenso, segundo a Diretriz Brasileira de Hipertensão (2020), constitui-se de:",
     "options": [
@@ -1180,6 +1283,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-59",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Saúde Coletiva",
     "text": "Paciente se apresentou em consulta com quadro de epigastralgia, queimação epigástrica, empachamento pós-prandial desconfortável saciedade precoce. Negou pirose e regurgitação; embora apresentara perda de peso não intencional recente. Ao ser submetido à endoscopia digestiva alta (EDA) apresentou úlcera gástrica, sem mais alterações. Teste respiratório com ureia negativo. De acordo com essas informações, o diagnóstico e o nível de prevenção, segundo Leavell e Clark (1976), aplicado ao fazer a EDA são, respectivamente,",
     "options": [
@@ -1200,6 +1305,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-60",
+    "topography": "6.1",
+    "topic": "Fibromialgia",
     "module": "Clínica Médica",
     "text": "O tratamento farmacológico da fibromialgia inclui diferentes classes de fármacos, tais como, anticonvulsivantes, antidepressivos e relaxantes musculares, como opções primárias e secundárias. Para o tratamento desta doença, quais são as opções que correspondem, respectivamente, a essas classes?",
     "options": [
@@ -1221,6 +1328,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-61",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Paciente, 56 anos de idade, feminino, aposentada, queixa de dispneia e tosse produtiva há muito tempo. Relata piora da dispneia e sensação de abafamento torácico há 8 dias e da tosse produtiva (escarro mucoide) há 30 dias. Negou febre. Negou queixas de outros sistemas. Negou antecedente de doença pulmonar pessoal ou familiar. A paciente é tabagista 40a/maço e traz espirometria realizada há 6 meses com laudo de distúrbio ventilatório obstrutivo moderado e prova broncodilatadora negativa. Ao exame físico observou-se murmúrio vesicular diminuído e roncos discretos inspiratórios e expiratórios, ausência de outros achados pertinentes. Sinais vitais: frequência respiratória = 22 ipm, FC = 85 bpm, PA = 128/84 mmHg, oximetria de pulso em ar ambiente = 94%. Relata uso de tiotrópio e formoterol há 6 meses. Qual é o diagnóstico dessa paciente?",
     "options": [
@@ -1242,6 +1351,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-62",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Paciente, 56 anos de idade, feminino, aposentada, queixa de dispneia e tosse produtiva há muito tempo. Relata piora da dispneia e sensação de abafamento torácico há 8 dias e da tosse produtiva (escarro mucoide) há 30 dias. Negou febre. Negou queixas de outros sistemas. Negou antecedente de doença pulmonar pessoal ou familiar. A paciente é tabagista 40a/maço e traz espirometria realizada há 6 meses com laudo de distúrbio ventilatório obstrutivo moderado e prova broncodilatadora negativa. Ao exame físico observou-se murmúrio vesicular diminuído e roncos discretos inspiratórios e expiratórios, ausência de outros achados pertinentes. Sinais vitais: frequência respiratória = 22 ipm, FC = 85 bpm, PA = 128/84 mmHg, oximetria de pulso em ar ambiente = 94%. Relata uso de tiotrópio e formoterol há 6 meses. Qual conduta médica deve ser orientada para essa paciente?",
     "options": [
@@ -1263,6 +1374,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-63",
+    "topography": "6.1",
+    "topic": "Síndrome de Sjögren",
     "module": "Clínica Médica",
     "text": "Paciente, sexo feminino, 35 anos de idade, apresenta púrpura de membros inferiores associada à mononeurite múltipla e pneumopatia intersticial não especifica (PINE). Na investigação foi encontrado fator reumatoide 88 UI (VR<14UI), anti-Ro 240 UI (reagente), anti-La, anti-Sm, anti-RNP e anti-DNA não são reagentes e hipergamaglobulinemia policional. Biopsia de glândula sublingual mostra sialoadenite linfocitica focal, com focus score = 2. Qual é o diagnóstico?",
     "options": [
@@ -1283,6 +1396,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-64",
+    "topography": "6.1",
+    "topic": "Esclerose sistêmica",
     "module": "Clínica Médica",
     "text": "Paciente, sexo feminino, 45 anos de idade, há 1 ano vem apresentando tosse seca, sendo que há 6 meses houve piora, evoluindo com dispneia aos esforços. Nega comorbidades como hipertensão arterial sistêmica, diabetes e dislipidemia. Ao exame apresenta edema difuso nas mãos, presença de fenômeno de Raynaud, telangiectasias em face e microcicatrizes em polpas digitais. Ausculta pulmonar apresenta estertores crepitantes em bases pulmonares. Qual é o anticorpo associado ao caso clínico?",
     "options": [
@@ -1303,6 +1418,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-65",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Clínica Médica",
     "text": "Paciente, sexo feminino, 56 anos de idade, tem diagnóstico de lúpus eritematoso sistêmico com envolvimento cutâneo-articular-renal há 40 anos. Fez uso de pulso de metilprednisolona e ciclofosfamida. Atualmente em uso de hidroxicloroquina 400 mg/dia e prednisona 5 mg/dia (faz uso desde o diagnóstico). É tabagista 36 anos/maço, nega exercício físico. Os resultados dos exames complementares mostram:\n\n• Hemoglobina: 12 g/dL (VR: 11,5–15,5)\n• Leucócitos: 4.400/mm³ (VR: 3.600–11.000)\n• Plaquetas: 150.000/mm³ (VR: 150.000–400.000)\n• Creatinina: 1,8 mg/dL (VR: 0,6–1,1)\n• Taxa de filtração glomerular estimada: 28 mL/min (VR: > 90)\n• Cálcio: 10,0 mg/dL (VR: 8,4–10,6)\n• 25(OH)vitamina D: 20,0 ng/mL (VR: 20–60)\n\nDensitometria óssea:\n• Coluna lombar L1-L4: DMO 0,844 g/cm²; T-score −3,0; Z-score −2,0\n• Colo do fêmur: DMO 0,860 g/cm²; T-score −1,3; Z-score −1,1\n• Fêmur total: DMO 0,863 g/cm²; T-score −1,2; Z-score −1,0\n\nDe acordo com o relato do caso e com os dados apresentados, qual é a recomendação para o caso?",
     "options": [
@@ -1324,6 +1441,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-66",
+    "topography": "1.1",
+    "topic": "Demências",
     "module": "Clínica Médica",
     "text": "É uma Red Flag (bandeira vermelha) no diagnóstico de Doença de Alzheimer.",
     "options": [
@@ -1344,6 +1463,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-67",
+    "topography": "1.1",
+    "topic": "Esclerose múltipla",
     "module": "Clínica Médica",
     "text": "Qual vírus é, reconhecidamente, envolvido com a gênese da Esclerose Múltipla?",
     "options": [
@@ -1364,6 +1485,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-68",
+    "topography": "1.1",
     "module": "Clínica Médica",
     "text": "Dentre as doenças renais cisticas de caráter genético, a presença de cistos renais múltiplos, angiomiolipomas renais, angiofibromas de fronte, rabdomioma cardiaco, linfangioleiomiomatose e lesões cutâneas em confete são critérios diagnóstico para qual doença?",
     "options": [
@@ -1384,6 +1506,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-69",
+    "topography": "4.1",
+    "topic": "Pielonefrite",
     "module": "Clínica Médica",
     "text": "Mulher, 24 anos de idade, estudante universitária, vida sexual ativa. Desenvolveu febre (39°C), dor lombar direita, apesar de ter tomado nitrofurantoina por três dias, prescrita empiricamente pelo profissional do pronto-socorro devido à sintomas de cistite. Foi solicitado urocultura enquanto aguarda o resultado. Recomenda-se, para o tratamento empirico de pielonefrite aguda,",
     "options": [
@@ -1404,6 +1528,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-70",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Paciente com doença renal crônica por doença renal diabética, estágio G3bA2, apresenta deficiência de ferro. Esta deficiência, nesse paciente, pode ser explicada por:",
     "options": [
@@ -1425,6 +1551,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-71",
+    "topography": "3.2",
+    "topic": "Ascite",
     "module": "Clínica Médica",
     "text": "Paciente portador de cirrose por hepatite C vem ao ambulatório para consulta de rotina relatando aumento do volume abdominal nos últimos 15 dias, associado a edema de MMII, além de insônia e lentificação dos pensamentos. Encontra-se lúcido, orientado no tempo e espaço, sem flapping, levemente ictérico. Presença de ascite detectada por macicez móvel, sinal do piparote negativo. Os exames laboratoriais mostram:\n\n• AST: 43\n• ALT: 30\n• GGT: 57\n• Bilirrubina total: 3,5 (BD 2,9; BI 0,6)\n• INR: 1,4\n• Albumina sérica: 3,1\n\nDe acordo com a escala de Child-Pugh, esse paciente se classifica como",
     "options": [
@@ -1446,6 +1574,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-72",
+    "topography": "3.2",
+    "topic": "Peritonite bacteriana espontânea",
     "module": "Clínica Médica",
     "text": "Paciente portador de cirrose chega ao pronto-socorro com dor abdominal há 2 dias, aumento do volume abdominal, oligúria e confusão mental. Ao exame apresenta flapping, desorientação no tempo, ascite tensa, com dor à palpação superficial e profunda, descompressão brusca negativa. Realizada paracentese, com os seguintes resultados na análise do líquido ascítico:\n\n• Albumina: 0,9\n• Celularidade: 740 células, com 81% de polimorfonucleares\n• Cultura: negativa\n\nDe acordo com o relato e com os resultados da análise do líquido ascítico, qual é o diagnóstico para este paciente?",
     "options": [
@@ -1467,6 +1597,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-73",
+    "topography": "3.2",
+    "topic": "Hepatocarcinoma",
     "module": "Clínica Médica",
     "text": "Paciente portador de cirrose de etiologia metabólica, diabetes tipo 2 e obesidade, retorna na consulta assintomático, compensado, trazendo consigo uma tomografia computadorizada onde se evidencia uma lesão nodular medindo 2,3 cm no lobo direito, com captação precoce do contraste na fase arterial e lavagem rápida na fase portal e tardia, apresentando pseudocápsula. De acordo com o relato apresentado, qual é o provável diagnóstico para este paciente?",
     "options": [
@@ -1487,6 +1619,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-74",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Clínica Médica",
     "text": "A sífilis é uma infecção sexualmente transmissível (IST) de grande relevância, pois além da possibilidade de transmissão vertical com morbimortalidade fetal, durante a infecção adquirida, pode curar com sequelas neurológicas incapacitantes. Na avaliação dos casas é indicado:",
     "options": [
@@ -1508,6 +1642,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-75",
+    "topography": "9",
+    "topic": "Leucemias",
     "module": "Clínica Médica",
     "text": "São critérios para início de tratamento de pacientes com leucemia linfocitica crônica (LLC):",
     "options": [
@@ -1528,6 +1664,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-76",
+    "topography": "9",
+    "topic": "CIVD",
     "module": "Cirurgia",
     "text": "Paciente submetido a laparotomia exploratória de urgência após quadro de abdome agudo perfurativo, evoluiu em pós-operatório com plaquetopenia progressiva, alargamento de tempo de protrombina (TP) e tempo de tromboplastina parcial ativado (TTPA) e fibrinogênio consumido < 85 mg/dL, sem sangramento ativo. Qual é a conduta hemoterápica adequada para este caso?",
     "options": [
@@ -1548,6 +1686,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-77",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Clínica Médica",
     "text": "Sobre o tratamento farmacológico crônico da obesidade, é indicado",
     "options": [
@@ -1569,6 +1709,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-78",
+    "topography": "1.5",
+    "topic": "Hipertireoidismo",
     "module": "Clínica Médica",
     "text": "Homem, 71 anos de idade, após diagnóstico de fibrilação atrial, iniciou uso de amiodarona. Após três meses, retorna para reavaliação com o cardiologista. Ao exame fisico: PA 120 x 70 mmHg, FC 116 bpm com ritmo cardiaco irregular. Tireoide com volume levemente aumentado e sem nódulos palpáveis. Ausência de alterações oculares e presença de leve tremores de extremidades. Exames laboratoriais: TSH < 0,031 mUI/L (VR: 0,4 a 4,0); T4 livre 3,8 ng/dL (VR: 0,8 a 1,9); TRAb 4,5 U/L (VR: < 1,0). A ecografia da tireoide mostrou aumento difuso da vascularização, com pico sistólico de artérias tireoidianas > 60 cm/s. Na impossibilidade da suspensão da amiodarona, qual é a conduta inicial recomendada?",
     "options": [
@@ -1590,6 +1732,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-79",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "A troponina I cardíaca (TnIc) tem sensibilidade e especificidade clínica para o diagnóstico de infarto agudo do miocárdio (IAM), respectivamente, na ordem de:",
     "options": [
@@ -1610,6 +1754,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-80",
+    "topography": "13",
+    "topic": "Depressão maior",
     "module": "Clínica Médica",
     "text": "Qual é o medicamento considerado como de primeira linha para o tratamento de uma paciente de 32 anos portadora de transtorno depressivo maior (TDM), sem comorbidades clínicas?",
     "options": [
@@ -1631,6 +1777,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-81",
+    "topography": "7.1",
+    "topic": "Insuficiência venosa crônica",
     "module": "Cirurgia",
     "text": "A insuficiência venosa crônica é considerada uma doença muito prevalente cujo tratamento farmacológico possibilita a melhora de sua sintomologia. Qual fármaco apresenta como mecanismos de ação a diminuição da distensibilidade venosa e a redução da estase venosa?",
     "options": [
@@ -1651,6 +1799,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-82",
+    "topography": "7.1",
+    "topic": "Trombose venosa profunda",
     "module": "Cirurgia",
     "text": "Paciente procura atendimento médico para quadro de edema em membro inferior esquerdo, sendo diagnosticada com a síndrome de May-Thurner. Esta síndrome tem como característica anatômica a:",
     "options": [
@@ -1671,6 +1821,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-83",
+    "topography": "7.1",
+    "topic": "Trombose venosa profunda",
     "module": "Clínica Médica",
     "text": "Dentre os tratamentos farmacológicos para a trombose venosa profunda destacam-se os anticoagulantes orais diretos (DOACs). Qual é o principal mecanismo de ação dos DOACs?",
     "options": [
@@ -1691,6 +1843,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-84",
+    "topography": "6.1",
+    "topic": "Vasculites",
     "module": "Clínica Médica",
     "text": "As vasculites podem ser caracterizadas conforme o calibre do vaso acometido. De acordo com o Consenso de Chapel Hill (2012), um exemplo de vasculite de grande vaso é:",
     "options": [
@@ -1711,6 +1865,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-85",
+    "topography": "7.1",
+    "topic": "Doença arterial periférica",
     "module": "Cirurgia",
     "text": "A classificação de Rutherford é utilizada para avaliar a gravidade da doença arterial obstrutiva periférica (DAOP) e divide-se em duas classificações, avaliando separadamente isquemia crônica ameaçadora de membro (ICAM) e isquemia de membro aguda (IMA). Ao se considerar a ICAM, o que caracteriza a classificação Rutherford estágio 3?",
     "options": [
@@ -1753,6 +1909,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-87",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Paciente do sexo feminino, 66 anos de idade, cursando há 2 dias com quadro de dor intensa em abdome superior, principalmente à direita, associado a febre aferida e icterícia discreta de início há 1 dia. Apresenta também calafrios e leve confusão mental. O diagnóstico e a conduta no momento são, respectivamente,",
     "options": [
@@ -1773,6 +1931,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-88",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Após uma cirurgia abdominal, o paciente desenvolveu uma fístula com débito aproximado de 400 a 500 mL por dia. Esse líquido foi enviado para análise e em sua composição consta:\n\n• Cloro: 95 mEq/L\n• Sódio: 140 mEq/L\n• Potássio: 8 mEq/L\n• HCO₃⁻: 30 mEq/L\n\nPelo relato, qual é a provável origem desta fístula?",
     "options": [
@@ -1793,6 +1953,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-89",
+    "topography": "3.4",
+    "topic": "Câncer de pâncreas",
     "module": "Cirurgia",
     "text": "Paciente JSG, sexo feminino, 57 anos de idade, com diagnóstico de câncer de pâncreas avançado com dor abdominal intensa, foi submetida a bloqueio transcrusral para analgesia. Qual é a complicação mais prevalente decorrente desse procedimento?",
     "options": [
@@ -1814,6 +1976,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-90",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Clínica Médica",
     "text": "No obeso, qual é o tecido responsável por produzir o inibidor do ativador do plasminogênio tecidual característico da hipofibrinólise?",
     "options": [
@@ -1855,6 +2019,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-92",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "A fistula anorretal de etiologia criptoglandular mais frequente é a:",
     "options": [
@@ -1875,6 +2040,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-93",
+    "topography": "3.1",
+    "topic": "Constipação intestinal",
     "module": "Cirurgia",
     "text": "O reflexo inibitório anorretal, em pacientes constipados com sorologia reagente para a Doença de Chagas, evidencia o diagnóstico de megacólon chagásico por meio do exame de:",
     "options": [
@@ -1895,6 +2062,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-94",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Clínica Médica",
     "text": "A bacteriúria assintomática é definida por uma amostra de jato médio de urina mostrando crescimento bacteriano ≥ 100.000 unidades formadoras de colônia/mL em duas amostras consecutivas em mulheres e em uma única amostra em homens, ambos sem sintomas do trato urinário. A triagem ou tratamento da bacteriúria assintomática deve ocorrer nas seguintes condições:",
     "options": [
@@ -1915,6 +2084,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-95",
+    "topography": "4.1",
+    "topic": "Cistite",
     "module": "Clínica Médica",
     "text": "As infecções do trato urinário (ITUs) recorrentes não complicadas e/ou complicadas, são aquelas com frequência de pelo menos três/ano ou duas nos últimos seis meses. Para o seu tratamento/profilaxia é importante usar de",
     "options": [
@@ -1935,6 +2106,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-96",
+    "topography": "10",
+    "topic": "Infecções relacionadas à assistência",
     "module": "Clínica Médica",
     "text": "A infecção do trato urinário (ITU) associada à cateter vesical é aquela que ocorre em pessoas cujo trato urinário está atualmente cateterizado ou foi cateterizado nas últimas 48 horas; para prevenção recomenda-se que seja",
     "options": [
@@ -1955,6 +2128,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-97",
+    "topography": "4.2",
+    "topic": "Câncer renal",
     "module": "Cirurgia",
     "text": "O carcinoma de células renais (CCR) é o tipo mais comum de neoplasia renal no adulto. Para a maioria dos pacientes com doença metastática e CCR avançado/metastático, deve-se realizar nefrectomia citorredutora (NC) é paliativa e tratamentos sistêmicos são necessários. A NC para terapia local de CCR avançado/metastático deve ser realizada em pacientes:",
     "options": [
@@ -1975,6 +2150,7 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-98",
+    "topography": "4.2",
     "module": "Cirurgia",
     "text": "O angiomiolipoma é um tumor benigno composto de tecido vascular, muscular e adiposo, pode acometer o parênquima renal e ser reconhecido na tomografia de abdome como lesão sólida com baixa densidade, a maioria das vezes podendo ser diferenciada radiologicamente de lenções malignas renais. A embolização arterial seletiva ou a cirurgia preservada de néfrons é indicada no tratamento de angiomiolipomas renais em",
     "options": [
@@ -1996,6 +2172,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-99",
+    "topography": "4.2",
+    "topic": "Câncer renal",
     "module": "Cirurgia",
     "text": "As biopsias percutâneas de tumores renais são eventualmente indicadas; a maioria dos pacientes com tumores renais é tratada sem o conhecimento prévio histológico destas lesões. Entretanto, essas biópsias podem ser indicadas para",
     "options": [
@@ -2016,6 +2194,8 @@ export const PSUGO_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "psugo2025-100",
+    "topography": "4.2",
+    "topic": "Câncer de próstata",
     "module": "Cirurgia",
     "text": "A biópsia de próstata é o método que, definitivamente, diagnostica o câncer deste órgão. Sua realização requer cuidados para obter os melhores resultados e evitar complicações. Para realizar este procedimento é recomendado que se use",
     "options": [

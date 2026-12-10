@@ -584,6 +584,7 @@ export const FAMEMA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "famema2025-26",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 62 anos, tabagista crônico, apresenta odinofagia, disfagia progressiva e perda de peso significativa nos últimos 4 meses. A endoscopia digestiva alta revela uma lesão irregular e ulcerada no terço médio do esôfago. O principal fator prognóstico para essa condição é:",
     "options": [
@@ -628,6 +629,7 @@ export const FAMEMA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "famema2025-28",
+    "topography": "3.2",
     "module": "Cirurgia",
     "text": "Uma mulher de 45 anos apresenta dor moderada e persistente no quadrante superior direito há algumas semanas, e o ultrassom abdominal diagnostica um hemangioma hepático periférico de 12,0 cm, com restante do fígado e vias biliares sem alterações.\n\nA abordagem mais indicada para a paciente deverá ser:",
     "options": [
@@ -952,6 +954,7 @@ export const FAMEMA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "famema2025-42",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Sobre o diagnóstico diferencial das principais doenças exantemáticas em Pediatria, assinale a alternativa correta.",
     "options": [

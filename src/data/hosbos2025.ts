@@ -218,6 +218,8 @@ export const HOSBOS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2025-10",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "O agente anestésico inalatório não indicado em presença de espaços aéreos fechados, como procedimentos laparoscópicos, pneumotórax, obstrução intestinal, operações do ouvido médio ou retina, é o",
     "options": [
@@ -332,6 +334,7 @@ export const HOSBOS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2025-15",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 69 anos apresentou-se em consulta médica referindo tosse irritativa, salivação excessiva, disfagia, regurgitação constante, halitose e disfonia há 6 meses. Na investigação diagnóstica, solicitou-se um esofagograma, encontrando-se uma \"bolsa\" ao nível da cartilagem cricotireóidea preenchida com bário de aproximadamente 2,5 cm, que repousava posteriormente ao longo do esôfago (\"barra cricofaríngea\"). A conduta correta a ser adotada com este paciente deverá ser:",
     "options": [
@@ -449,6 +452,7 @@ export const HOSBOS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2025-20",
+    "topography": "3.2",
     "module": "Cirurgia",
     "text": "Com relação aos abscessos hepáticos, assinale a alternativa correta.",
     "options": [
@@ -1600,6 +1604,7 @@ export const HOSBOS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2025-69",
+    "topography": "1.1",
     "module": "Pediatria",
     "text": "Um adolescente, sexo masculino, com 14 anos de idade é atendido no serviço de emergência por apresentar \"perda de força nas pernas\". Segundo a família, o adolescente está \"doente\" há cerca de 20 dias; na primeira semana teve febre que durou 4 dias, dor de garganta, dores no corpo e fadiga. Procurou atendimento, quando foi diagnosticado com amigdalite, por apresentar \"pus\" na orofaringe, recebendo amoxicilina por 7 dias. Durante esse tratamento apresentou manchas vermelhas levemente pruriginosas no corpo. Após o desaparecimento da febre, ele persistiu com desânimo e cansaço e, há 2 dias, começou a queixar-se de dor e formigamento nos pés e pernas, com dificuldade progressiva para caminhar. Hoje não havia conseguido levantar-se da cama. Ao exame físico, o paciente apresenta paraparesia simétrica e leve diminuição de força muscular em membros superiores, reflexos osteotendinosos abolidos nos membros inferiores. Com relação a esse quadro clínico, quais são as principais hipóteses diagnósticas?",
     "options": [
@@ -1720,6 +1725,7 @@ export const HOSBOS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2025-74",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Adolescente, sexo masculino, 13 anos, com febre há 6 dias, associada à irritabilidade, dor abdominal e diarreia aquosa nos últimos 3 dias, além de erupção cutânea escarlatiniforme e eritema labial. O adolescente foi internado e, cerca de 12 horas após admissão, evoluiu com choque cardiogênico, edema em face, extremidades e parede abdominal com rebaixamento do fígado. Os exames revelam hemograma com leucócitose e neutrofilia, sem alteração dos eritrócitos ou das plaquetas. VHS 60 mm/h, PCR 120 mg/dL, troponina 17397 ng/mL, ferritina 1956 mcg/L, D-dímero 1045 ng/mL, fibrinogênio 475 mg/dL. Sorologia para dengue IgM (-) e IgG (+), para SarsCov-2, IgM (-) e IgG (+), com RT-PCR para Sars-Cov-2 (-). Tomografia de tórax normal. Ecocardiograma com importante disfunção de ventrículo esquerdo e discreto derrame pericárdico, sem alterações na morfologia das artérias coronárias para a idade. Qual a hipótese diagnóstica mais provável?",
     "options": [

@@ -6,6 +6,7 @@ import { Question } from '../types';
 export const IPSEMG_2026_QUESTIONS: Question[] = [
   {
     "id": "ipsemg2026-1",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "A esterilização de materiais cirúrgicos críticos termossensíveis exige métodos que garantam a eliminação de toda vida microbiana, incluindo esporos, sem danificar o instrumental. Considere um cenário onde se deve escolher o método para esterilizar endoscópios flexíveis e componentes óticos sensíveis.\n\nAssinale a opção que descreve corretamente o agente físico-químico e seu mecanismo de ação principal para este fim.",
     "options": [
@@ -28,6 +29,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-2",
+    "topography": "9",
+    "topic": "Transfusão sanguínea",
     "module": "Cirurgia",
     "text": "Durante uma cirurgia de aneurisma de aorta abdominal, um paciente recebe múltiplas unidades de hemácias e desenvolve sangramento microvascular difuso (nappe) em todo o campo cirúrgico, apesar da hemostasia mecânica adequada. O coagulograma intraoperatório revela alargamento do INR e do aPTT, com fibrinogênio < 100 mg/dL.\n\nDiante deste quadro de Coagulopatia Dilucional e consumo de fatores, o hemocomponente mais específico para repor o fibrinogênio e corrigir a hemostasia é:",
     "options": [
@@ -51,6 +54,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-3",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Cirurgia",
     "text": "A Norma Regulamentadora 32 (NR-32) estabelece diretrizes para a segurança e saúde dos trabalhadores em serviços de saúde, impactando diretamente a rotina do centro cirúrgico.\n\nEm relação à prevenção de acidentes com materiais perfurocortantes e exposição a material biológico, a conduta mandatória é:",
     "options": [
@@ -73,6 +78,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-4",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "A escolha do fio de sutura adequado é vital para o sucesso da cirurgia, dependendo do tempo de absorção e da reação tecidual. Analise as afirmativas sobre as propriedades dos fios cirúrgicos:\n\nI. O Poliglecaprone 25 (Monocryl) é um fio monofilamentar absorvível de rápida absorção (perda de força tênsil em 14-21 dias), ideal para fechamento de pele subcuticular e tecidos que cicatrizam rapidamente.\nII. A Polidioxanona (PDS) é um fio monofilamentar absorvível de longa duração, mantendo força tênsil por até 6 semanas ou mais, sendo indicado para fechamento de aponeuroses em pacientes com risco de cicatrização lenta (ex: oncológicos, desnutridos).\nIII. O Algodão e a Seda são fios inabsorvíveis multifilamentares que provocam intensa reação inflamatória tecidual e têm maior capilaridade, aumentando o risco de infecção e formação de granulomas em feridas contaminadas.\n\nEstá correto o que se afirma em:",
     "options": [
@@ -94,6 +101,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-5",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "A escolha da incisão cirúrgica deve respeitar as linhas de força da pele (Linhas de Langer) para melhor resultado estético e funcional, além de garantir exposição adequada. Sobre as incisões abdominais, registre V, para as afirmativas verdadeiras, e F, para as falsas:\n\n( ) A incisão de Pfannenstiel é uma incisão transversal suprapúbica que oferece excelente resultado estético e menor risco de hérnia incisional em comparação à incisão mediana infraumbilical, sendo amplamente usada em ginecologia e urologia.\n( ) A incisão de Kocher (subcostal direita) é classicamente utilizada para colecistectomias abertas e cirurgias do trato biliar, porém secciona o músculo reto abdominal e pode lesionar nervos intercostais, resultando em maior dor pós-operatória e atrofia muscular.\n( ) A incisão mediana oferece a vantagem de ser rápida, pouco sangrante (pois passa pela linha alba avascular) e extensível proximal ou distalmente, sendo a escolha padrão para laparotomias exploradoras de trauma e emergência.\n( ) A incisão de McBurney, utilizada para apendicectomia, é uma incisão oblíqua no quadrante inferior direito que envolve a secção transversal ampla dos músculos oblíquos e transverso, o que aumenta o risco de eventração.\n\nApós análise, assinale a alternativa que apresenta a sequência correta dos itens acima, de cima para baixo:",
     "options": [
@@ -115,6 +123,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-6",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "O protocolo ATLS (Advanced Trauma Life Support) estabelece prioridades de tratamento baseadas na gravidade das lesões e na fisiologia do trauma.\n\nConsiderando as atualizações recentes e as particularidades fisiopatológicas em populações específicas (gestantes e trauma raquimedular), assinale a alternativa que descreve corretamente a conduta e os mecanismos envolvidos:",
     "options": [
@@ -137,6 +147,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-7",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Em uma cirurgia de ressecção pancreática (duodenopancreatectomia), opta-se pela colocação de drenos junto à anastomose pancreato-jejunal para monitorar fístulas.\n\nA escolha do tipo de dreno e o cuidado pós-operatório correto são:",
     "options": [
@@ -159,6 +171,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-8",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "A reanimação de controle de danos (Damage Control Resuscitation) preconiza estratégias específicas para evitar a tríade letal no trauma grave. Analise as afirmativas a seguir sobre os protocolos atuais de transfusão maciça e reanimação:\n\nI. A transfusão maciça deve almejar uma proporção de 1:1:1 entre concentrado de hemácias, plasma fresco congelado e plaquetas, mimetizando o sangue total para prevenir coagulopatia dilucional.\nII. A hipotensão permissiva (alvo de PAS 80-90 mmHg) é indicada em traumas penetrantes sem lesão cerebral traumática (TCE), para minimizar o rompimento de coágulos formados até o controle cirúrgico da hemorragia.\nIII. O uso de ácido tranexâmico deve ser iniciado preferencialmente nas primeiras 3 horas após o trauma, na dose de 1g em 10 minutos seguido de 1g em 8 horas, conforme estudo CRASH-2.\n\nEstá correto o que se afirma em:",
     "options": [
@@ -182,6 +196,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-9",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "O pneumoperitônio com dióxido de carbono (CO2) é essencial para a cirurgia laparoscópica, mas causa alterações fisiológicas sistêmicas. Em um paciente idoso com Doença Pulmonar Obstrutiva Crônica (DPOC) grave, a insuflação abdominal com pressão intra-abdominal de 15 mmHg pode precipitar descompensação respiratória.\n\nO mecanismo fisiopatológico principal e a alteração gasométrica esperada são:",
     "options": [
@@ -205,6 +220,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-10",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Um paciente vítima de acidente automobilístico dá entrada na emergência hipotenso (PA 70/40 mmHg), com pele quente e seca, bradicárdico (FC 50 bpm) e sem resposta motora nos membros inferiores. A reposição volêmica inicial não elevou a pressão arterial significativamente.\n\nO padrão hemodinâmico descrito e a droga vasoativa de primeira linha para o manejo desta condição, após a otimização volêmica, são:",
     "options": [
@@ -227,6 +244,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-11",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "O uso de tecnologias de energia para hemostasia e dissecção é onipresente na cirurgia moderna. Sobre os mecanismos de ação e riscos associados ao bisturi harmônico (ultrassônico) e ao eletrocautério monopolar, registre V, para as afirmativas verdadeiras, e F, para as falsas:\n\n( ) O bisturi harmônico realiza corte e coagulação através da vibração mecânica de alta frequência (55.500 Hz), desnaturando proteínas por transferência de energia mecânica para térmica, operando em temperaturas menores que o eletrocautério, o que reduz o dano térmico lateral.\n( ) No eletrocautério monopolar, a corrente elétrica flui do gerador para o instrumento ativo, atravessa o corpo do paciente e retorna ao gerador através da placa de dispersão; o risco de queimadura na placa ocorre se houver descolamento parcial, aumentando a densidade de corrente naquele ponto.\n( ) O efeito de \"acoplamento capacitivo\" (capacitive coupling) é um risco exclusivo do bisturi bipolar, onde a corrente é induzida em outros condutores próximos, podendo causar queimaduras viscerais inadvertidas fora do campo de visão.\n( ) O bisturi harmônico não interfere em marca-passos cardíacos pois não utiliza corrente elétrica para atravessar o tecido, diferentemente do monopolar, que exige cuidados como uso no modo bipolar ou colocação da placa longe do dispositivo cardíaco.\n\nApós análise, assinale a alternativa que apresenta a sequência correta dos itens acima, de cima para baixo:",
     "options": [
@@ -249,6 +267,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-12",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Paciente chega com ferimento por arma branca no hemitórax esquerdo, 5º espaço intercostal. A drenagem torácica inicial revela saída imediata de 1.600 mL de sangue. O paciente apresenta taquicardia e hipotensão transitória.\n\nA conduta cirúrgica imediata indicada para este caso de hemotórax maciço é:",
     "options": [
@@ -271,6 +291,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-13",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Durante a fase proliferativa da cicatrização de uma anastomose intestinal, a integridade da linha de sutura depende crucialmente da síntese e deposição de colágeno.\n\nO fator bioquímico que atua como cofator essencial para a enzima lisil-hidroxilase, permitindo a hidroxilação da prolina e lisina e, consequentemente, a formação das ligações cruzadas (cross-linking) que conferem força tênsil ao colágeno, é:",
     "options": [
@@ -293,6 +315,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-14",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "A deiscência da aponeurose abdominal (evisceração coberta ou exposta) é uma complicação grave que ocorre geralmente entre o 5º e 10º dia pós-operatório.\n\nAssinale a alternativa que apresenta o sinal clínico premonitório clássico (\"sinal sentinela\") que antecede a visualização da deiscência fascial completa.",
     "options": [
@@ -315,6 +339,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-15",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Durante a laparotomia exploradora por trauma abdominal contuso, o cirurgião encontra um hematoma retroperitoneal não expansivo na Zona II (flancos/loja renal). O paciente está hemodinamicamente estável após a reanimação inicial.\n\nA conduta recomendada para este achado específico, segundo as diretrizes clássicas de trauma, é:",
     "options": [
@@ -337,6 +363,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-16",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Um paciente de 45 anos, sem comorbidades prévias, apresenta-se com hérnia inguinal encarcerada há 6 horas, irredutível, com dor local intensa, mas sem sinais sistêmicos de toxemia, febre ou irritação peritoneal. A pele sobre a hérnia está normal. Analise as afirmativas sobre a classificação da urgência e a conduta indicada:\n\nI. Trata-se de uma emergência cirúrgica imediata, exigindo operação dentro de minutos, pois o encarceramento equivale funcionalmente ao estrangulamento vascular desde o início.\nII. Pode-se tentar manobras de redução manual (táxis) sob analgesia/sedação; se houver sucesso na redução, a cirurgia pode ser convertida para um procedimento eletivo ou de urgência diferida.\nIII. Se a redução manual falhar ou houver suspeita de sofrimento de alça (estrangulamento), a cirurgia torna-se uma urgência, devendo ser realizada prontamente para evitar necrose intestinal.\n\nEstá correto o que se afirma em:",
     "options": [
@@ -358,6 +386,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-17",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "As diretrizes modernas de jejum pré-operatório, consubstanciadas nos protocolos ERAS (Enhanced Recovery After Surgery) e ACERTO, desafiam o dogma tradicional do \"nada pela boca após a meia-noite\".\n\nConsiderando a resposta metabólica ao trauma e a fisiologia do esvaziamento gástrico em cirurgias eletivas sem contraindicações específicas (como obstrução ou gastroparesia grave), a conduta correta é:",
     "options": [
@@ -380,6 +410,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-18",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Um paciente submetido a uma retossigmoidectomia com anastomose colorretal baixa recebe uma ileostomia em alça de proteção. No pós-operatório tardio, apresenta prolapso da alça eferente do estoma, causando dificuldade no acoplamento da bolsa e ulcerações.\n\nA técnica cirúrgica original que, se negligenciada, predispõe mais fortemente a essa complicação (prolapso) e também à hérnia paracolostômica é:",
     "options": [
@@ -402,6 +434,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-19",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "A classificação da American Society of Anesthesiologists (ASA) é amplamente utilizada para estratificar o risco pré-operatório. Considere um paciente de 65 anos, hipertenso e diabético tipo 2 bem controlados com medicação oral, sem limitações funcionais significativas, escalado para uma colecistectomia videolaparoscópica eletiva.\n\nQual é a classificação ASA correta e o impacto na mortalidade perioperatória esperada?",
     "options": [
@@ -424,6 +458,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-20",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "No pós-operatório imediato de cirurgias abdominais altas, a atelectasia é uma complicação respiratória frequente.\n\nA principal estratégia fisioterapêutica e analgésica para prevenir essa complicação, baseada na fisiopatologia da disfunção diafragmática e dor, é:",
     "options": [
@@ -446,6 +482,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-21",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "O uso de Anti-inflamatórios Não Esteroidais (AINEs) é comum no manejo da dor aguda, mas apresenta riscos significativos em populações vulneráveis. O mecanismo de nefrotoxicidade aguda dos AINEs envolve a alteração da hemodinâmica intraglomerular. Em pacientes com volume circulante efetivo reduzido (ex: desidratação, insuficiência cardíaca, cirrose), a manutenção da filtração glomerular depende da ação vasodilatadora das prostaglandinas na arteríola aferente.\n\nCom base nesse mecanismo fisiopatológico de nefrotoxicidade aguda pelos AINEs, assinale a alternativa correta.",
     "options": [
@@ -468,6 +506,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-22",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "A monitorização da perfusão tecidual e a avaliação da resposta à ressuscitação no choque circulatório vão além da normalização da pressão arterial. O lactato sérico é um biomarcador tradicional, mas a Saturação Venosa Central de Oxigênio (SvcO2), coletada através de um cateter venoso central na veia cava superior, oferece informações dinâmicas sobre o balanço entre oferta e consumo de oxigênio global. Em um paciente em choque séptico, a interpretação de uma SvcO2 baixa (< 70%) após a estabilização da pressão arterial média e da saturação arterial de oxigênio indica uma alteração hemodinâmica persistente.\n\nÀ luz da interpretação da saturação venosa central de oxigênio (SvcO2) no contexto do choque séptico, assinale a alternativa correta.",
     "options": [
@@ -490,6 +530,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-23",
+    "topography": "8",
+    "topic": "Distúrbios do cálcio",
     "module": "Clínica Médica",
     "text": "A hipercalcemia severa (Cálcio > 14 mg/dL) é uma emergência metabólica que pode causar coma e arritmias. Ocorre frequentemente em neoplasias. O tratamento agudo visa reduzir a calcemia rapidamente e promover a excreção renal.\n\nQual é a sequência terapêutica inicial recomendada?",
     "options": [
@@ -512,6 +554,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-24",
+    "topography": "13",
+    "topic": "Dependência química",
     "module": "Clínica Médica",
     "text": "A Encefalopatia de Wernicke é uma emergência neurológica causada pela deficiência de tiamina (Vitamina B1), comum em alcoólatras. A administração de glicose intravenosa em pacientes desnutridos e alcoolistas requer um cuidado específico para evitar a precipitação iatrogênica desta encefalopatia.\n\nSobre os cuidados na administração de glicose em pacientes desnutridos e alcoolistas, assinale a alternativa correta.",
     "options": [
@@ -534,6 +578,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-25",
+    "topography": "4.1",
+    "topic": "Distúrbios hidroeletrolíticos",
     "module": "Clínica Médica",
     "text": "A hipercalemia grave (K+ > 6,5 mEq/L ou com alterações no ECG) é uma emergência frequente em pacientes anúricos em diálise. O tratamento definitivo é a hemodiálise, mas medidas temporárias de desvio (shift) e estabilização de membrana são necessárias enquanto se prepara a diálise.\n\nQual medida é prioritária se houver alterações eletrocardiográficas (ondas T apiculadas, alargamento de QRS) e qual seu objetivo?",
     "options": [
@@ -556,6 +602,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-26",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "A utilização de vasopressores é fundamental no manejo do choque séptico refratário à reposição volêmica adequada. A escolha do agente vasoativo inicial e das terapias de resgate baseia-se na fisiopatologia da vasodilatação e na necessidade de manter a perfusão tecidual. A Norepinefrina é recomendada como vasopressor de primeira linha. Em situações de choque refratário, onde doses crescentes de norepinefrina são necessárias para manter a Pressão Arterial Média (PAM) alvo, a adição de um segundo agente com mecanismo de ação distinto é indicada para poupar catecolaminas e restaurar o tônus vascular.\n\nConsiderando as recomendações atuais para o uso de vasopressores no choque séptico refratário, assinale a alternativa correta.",
     "options": [
@@ -579,6 +627,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-27",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "A Síndrome Hemolítico-Urêmica (SHU) típica é uma complicação grave de infecções gastrointestinais, caracterizada pela tríade de anemia hemolítica microangiopática, trombocitopenia e lesão renal aguda. O agente etiológico bacteriano mais frequentemente associado a esta síndrome, especialmente em crianças e surtos alimentares, é um sorotipo específico de Escherichia coli produtor de toxina Shiga (STEC).\n\nConsiderando a etiologia e a fisiopatologia da síndrome hemolítico-urêmica típica, assinale a alternativa correta.",
     "options": [
@@ -601,6 +651,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-28",
+    "topography": "4.1",
+    "topic": "Nefrolitíase",
     "module": "Clínica Médica",
     "text": "Os cálculos de ácido úrico representam cerca de 5-10% das nefrolitíases e possuem características físico-químicas únicas que permitem uma abordagem terapêutica específica (dissolução medicamentosa) em alguns casos.\n\nQuais são as características clássicas (imagem e pH urinário) e o tratamento clínico para dissolução desses cálculos?",
     "options": [
@@ -624,6 +676,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-29",
+    "topography": "14",
+    "topic": "Intoxicações",
     "module": "Clínica Médica",
     "text": "A intoxicação por organofosforados (inibidores da colinesterase) gera uma síndrome colinérgica aguda. Os sinais clínicos dividem-se em efeitos muscarínicos e nicotínicos. Sobre o reconhecimento e tratamento, analise as afirmativas.\n\nI. Os sinais muscarínicos incluem miose, bradicardia, broncorreia, sialorreia, lacrimejamento, vômitos e diarreia (síndrome \"úmida\").\nII. Os sinais nicotínicos resultam da estimulação da placa motora e gânglios simpáticos, manifestando-se como fasciculações musculares, fraqueza, taquicardia e hipertensão (que podem mascarar a bradicardia muscarínica).\nIII. A atropina é o antídoto para os efeitos muscarínicos e nicotínicos, revertendo tanto a broncorreia quanto a fraqueza muscular e as fasciculações.\n\nEstá correto o que se afirma em:",
     "options": [
@@ -646,6 +700,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-30",
+    "topography": "3.3",
+    "topic": "Colecistite aguda",
     "module": "Clínica Médica",
     "text": "A Colecistite Aguda Aitiásica (sem cálculos) é uma forma grave de inflamação da vesícula biliar que ocorre em pacientes críticos.\n\nSobre os fatores de risco e apresentação clínica, assinale a alternativa correta.",
     "options": [
@@ -667,6 +723,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-31",
+    "topography": "14",
+    "topic": "Intoxicações",
     "module": "Clínica Médica",
     "text": "A intoxicação por salicilatos (aspirina) provoca um distúrbio do equilíbrio ácido-base complexo e característico, que evolui com o tempo. Em um adulto com intoxicação moderada a grave, a gasometria arterial tipicamente revela um distúrbio misto.\n\nQual é esse padrão gasométrico clássico?",
     "options": [
@@ -689,6 +747,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-32",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Clínica Médica",
     "text": "A Hemorragia Digestiva Baixa (HDB) em idosos tem etiologias distintas. A Doença Diverticular dos Cólons e a Angiodysplasia são as causas mais comuns.\n\nSobre as características clínicas do sangramento diverticular na hemorragia digestiva baixa em idosos, assinale a alternativa correta.",
     "options": [
@@ -710,6 +770,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-33",
+    "topography": "3.2",
+    "topic": "Insuficiência hepática aguda",
     "module": "Clínica Médica",
     "text": "A Insuficiência Hepática Aguda (Hepatite Fulminante) é uma síndrome de rápida deterioração da função hepática. O reconhecimento precoce e a transferência para um centro de transplante são vitais. Os Critérios do King's College são amplamente utilizados para indicar o transplante hepático de emergência.\n\nPara casos de insuficiência hepática aguda de etiologia NÃO associada ao paracetamol (ex: viral, autoimune, drogas idiossincráticas), o critério que indica transplante imediato, independentemente do grau de encefalopatia, é:",
     "options": [
@@ -732,6 +794,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-34",
+    "topography": "13",
+    "topic": "Risco de suicídio",
     "module": "Clínica Médica",
     "text": "A avaliação médica (\"medical clearance\") de um paciente que chega ao pronto-socorro após tentativa de suicídio ou com ideação suicida é fundamental antes do encaminhamento para a psiquiatria. O objetivo é identificar causas orgânicas, intoxicações ou traumas ocultos.\n\nQual das seguintes situações exige estabilização clínica prioritária e impede a transferência imediata para a unidade psiquiátrica?",
     "options": [
@@ -755,6 +819,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-35",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "A Nefropatia Induzida por Contraste (NIC) é uma causa iatrogênica comum de Lesão Renal Aguda em ambiente hospitalar. A prevenção é a estratégia mais eficaz.\n\nDentre as medidas preventivas listadas, qual possui a evidência mais robusta e é universalmente recomendada para pacientes de risco (ex: DRC prévia, diabéticos) que serão submetidos a exames contrastados?",
     "options": [
@@ -776,6 +842,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-36",
+    "topography": "12",
+    "topic": "Delirium",
     "module": "Clínica Médica",
     "text": "O Delirium (estado confusional agudo) em idosos é frequentemente multifatorial e precipitado por medicamentos.\n\nDentre as classes farmacológicas abaixo, qual apresenta o maior potencial deliriogênico (risco de causar delirium) devido à sua ação nos neurotransmissores envolvidos na cognição e atenção, devendo ser evitada ou suspensa em pacientes de risco?",
     "options": [
@@ -798,6 +866,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-37",
+    "topography": "2.2",
+    "topic": "Endocardite infecciosa",
     "module": "Clínica Médica",
     "text": "A indicação cirúrgica na fase ativa da Endocardite Infecciosa (EI) é necessária em uma parcela significativa dos pacientes para reduzir a mortalidade. As diretrizes estabelecem critérios precisos para a intervenção cirúrgica de urgência (dentro de dias) ou emergência (dentro de 24 horas). Uma das indicações classe I para cirurgia precoce na EI de valva nativa esquerda está relacionada à evolução hemodinâmica e às complicações locais da infecção.\n\nCom base nas diretrizes atuais sobre endocardite infecciosa, assinale a alternativa correta.",
     "options": [
@@ -820,6 +890,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-38",
+    "topography": "3.2",
+    "topic": "Encefalopatia hepática",
     "module": "Clínica Médica",
     "text": "A Encefalopatia Hepática (EH) é uma complicação neuropsiquiátrica da cirrose, mediada principalmente pela amônia e neurotoxinas que não são depuradas pelo fígado. A lactulose é o tratamento farmacológico de primeira linha. O mecanismo de ação principal da lactulose no tratamento da encefalopatia hepática envolve a acidificação do lúmen intestinal.\n\nCom base no mecanismo de ação da lactulose, assinale a alternativa correta.",
     "options": [
@@ -842,6 +914,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-39",
+    "topography": "2.2",
+    "topic": "Pericardite",
     "module": "Clínica Médica",
     "text": "A distinção entre Pericardite Constritiva e Miocardiopatia Restritiva é um desafio diagnóstico, pois ambas cursam com insuficiência cardíaca diastólica e sinais de congestão sistêmica predominante. No entanto, a fisiopatologia subjacente difere: a constrição é um problema pericárdico, enquanto a restrição é miocárdica. Um achado hemodinâmico ou ecocardiográfico que favorece fortemente o diagnóstico de Pericardite Constritiva é a interdependência ventricular exagerada.\n\nSobre os achados que auxiliam na diferenciação entre pericardite constritiva e miocardiopatia restritiva, assinale a alternativa correta.",
     "options": [
@@ -864,6 +938,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-40",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "O escore BISAP (Bedside Index for Severity in Acute Pancreatitis) é uma ferramenta simples e útil para estratificação de risco precoce (nas primeiras 24h) de mortalidade na pancreatite aguda. Marque V para os critérios que compõem o escore BISAP e F para os que não compõem.\n\n( ) Ureia sérica (BUN) > 25 mg/dL.\n( ) Alteração do estado mental (Glasgow < 15).\n( ) Síndrome da Resposta Inflamatória Sistêmica (SIRS).\n( ) Idade > 60 anos.\n( ) Derrame pleural evidenciado em exame de imagem.\n\nAssinale a sequência correta:",
     "options": [
@@ -885,6 +961,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-41",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "O derrame papilar é uma queixa frequente nos consultórios de ginecologia, podendo ser fisiológico ou patológico. A distinção entre as duas formas é essencial para a conduta adequada. O derrame papilar patológico, que exige investigação histológica ou cirúrgica, apresenta características semiológicas específicas.\n\nAssinale a alternativa que apresenta a descrição correta das características de um derrame papilar suspeito e sua causa benigna mais frequente.",
     "options": [
@@ -906,6 +983,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-42",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 17 anos, nuligesta, procura atendimento ginecológico devido a amenorreia primária. Ao exame físico, apresenta desenvolvimento mamário adequado (Estádio M4 de Tanner) e escassez de pelos pubianos e axilares (Estádio P1/P2 de Tanner). O exame ginecológico revela vagina em fundo cego encurtada e ausência de colo uterino visível. A ultrassonografia pélvica não identifica útero ou ovários na topografia habitual, mas nota-se a presença de estruturas compatíveis com testículos no canal inguinal. O cariótipo realizado é 46,XY.\n\nAssinale a alternativa que apresenta o diagnóstico correto para este quadro clínico e a fisiopatologia associada.",
     "options": [
@@ -928,6 +1006,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-43",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "O rastreamento do câncer do colo do útero no Brasil segue diretrizes específicas quanto à idade de início, periodicidade e população-alvo. A estratégia visa maximizar os benefícios da detecção de lesões precursoras e minimizar os danos do sobrediagnóstico e sobretratamento.\n\nAssinale a alternativa que apresenta a recomendação correta do Ministério da Saúde para o início do rastreamento com citologia oncótica (Papanicolau).",
     "options": [
@@ -949,6 +1029,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-44",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "A sífilis na gestação representa um grave problema de saúde pública devido ao risco de transmissão vertical e sífilis congênita. O tratamento adequado da gestante é a única forma eficaz de prevenção. Uma gestante de 24 semanas, com diagnóstico de sífilis latente tardia e histórico comprovado de anafilaxia grave à penicilina (reação IgE mediada), necessita de tratamento.\n\nAssinale a alternativa que apresenta a conduta preconizada pelo Ministério da Saúde do Brasil para este caso.",
     "options": [
@@ -971,6 +1053,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-45",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "A endometriose é uma doença inflamatória crônica estrogênio-dependente, caracterizada pela presença de tecido endometrial fora da cavidade uterina. O manejo clínico da endometriose visa principalmente o controle da dor pélvica. Sobre as opções terapêuticas farmacológicas e seus mecanismos de ação, a alternativa correta que fundamenta o uso empírico de medicações é apresentada abaixo.",
     "options": [
@@ -993,6 +1077,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-46",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O sistema de classificação PALM-COEIN, desenvolvido pela FIGO (Federação Internacional de Ginecologia e Obstetrícia), padroniza as etiologias do Sangramento Uterino Anormal (SUA) em componentes estruturais (PALM) e não estruturais (COEIN). Sobre a correta categorização das causas de sangramento neste sistema, registre V para verdadeiro e F para falso nas afirmativas a seguir.\n\n( ) A Coagulopatia (C) é uma causa classificada como não estrutural, sendo a Doença de von Willebrand uma das etiologias mais prevalentes em adolescentes com sangramento menstrual intenso desde a menarca.\n( ) A Adenomiose (A) é classificada como uma causa estrutural (PALM), caracterizada pela presença de glândulas e estroma endometrial no miométrio, cujo diagnóstico pode ser sugerido por critérios ultrassonográficos ou de ressonância magnética.\n( ) Os Pólipos endometriais (P) são classificados no grupo das causas não estruturais (COEIN), pois representam um crescimento funcional do endométrio que não altera a anatomia da cavidade uterina.\n( ) O Leiomioma (L) é subdividido em submucoso e outros, sendo que os leiomiomas subserosos são os principais responsáveis pelo sangramento uterino anormal devido à sua grande superfície de contato com o endométrio.\n\nAssinale a alternativa que apresenta a sequência correta, de cima para baixo.",
     "options": [
@@ -1015,6 +1101,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-47",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "A Síndrome dos Ovários Policísticos (SOP) é uma das principais causas de anovulação crônica e hiperandrogenismo em mulheres em idade reprodutiva. O diagnóstico é baseado nos Critérios de Rotterdam, exigindo a exclusão de outras etiologias. Além das repercussões reprodutivas, a SOP está associada a distúrbios metabólicos significativos.\n\nAssinale a alternativa que apresenta a definição diagnóstica correta e as implicações metabólicas desta síndrome.",
     "options": [
@@ -1037,6 +1125,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-48",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "O câncer de ovário epitelial é frequentemente diagnosticado em estádios avançados devido à ausência de sintomas específicos iniciais. O estadiamento cirúrgico adequado é o pilar fundamental para o prognóstico e definição da terapia adjuvante.\n\nAssinale a alternativa que apresenta a descrição correta dos procedimentos obrigatórios para o estadiamento cirúrgico completo de um câncer de ovário aparentemente inicial.",
     "options": [
@@ -1058,6 +1148,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-49",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "A fisiologia do ciclo menstrual envolve uma regulação neuroendócrina complexa, onde a fase folicular é determinante para a seleção do oócito a ser ovulado. Durante a transição da fase lútea para a fase folicular, ocorrem alterações hormonais específicas que permitem o recrutamento de uma nova coorte folicular. A dinâmica das gonadotrofinas e dos esteroides sexuais nesse período é caracterizada por um padrão de retroalimentação que garante a ciclicidade. O evento hormonal que marca o início do recrutamento folicular e a justificativa fisiológica para sua ocorrência estão corretamente descritos a seguir.\n\nAssinale a alternativa com a descrição correta.",
     "options": [
@@ -1080,6 +1172,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-50",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "A avaliação urodinâmica é um exame complementar importante na investigação da incontinência urinária complexa ou antes de procedimentos cirúrgicos. A interpretação correta dos parâmetros urodinâmicos permite diferenciar os tipos de incontinência e guiar o tratamento. Um achado específico durante a fase de enchimento ou manobra de esforço define o diagnóstico funcional.\n\nA correlação correta entre o achado urodinâmico e o diagnóstico clínico é:",
     "options": [
@@ -1102,6 +1196,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-51",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "A Terapia Hormonal (TH) no climatério é indicada para o alívio dos sintomas vasomotores e da síndrome geniturinária da menopausa, devendo ser individualizada. O conceito de \"janela de oportunidade\" é fundamental para a segurança cardiovascular do tratamento.\n\nAnalise a recomendação correta sobre a prescrição da TH sistêmica considerando os riscos e benefícios cardiovasculares e assinale a alternativa correta:",
     "options": [
@@ -1124,6 +1220,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-52",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 28 anos, nuligesta, portadora de Lúpus Eritematoso Sistêmico (LES) com presença de anticorpos antifosfolípides positivos e história pregressa de trombose venosa profunda, deseja iniciar um método contraceptivo. Ela não apresenta atividade de doença lúpica no momento. Segundo os Critérios de Elegibilidade Médica da Organização Mundial da Saúde (OMS), a escolha do método contraceptivo deve considerar o risco trombótico e a doença de base.\n\nA opção contraceptiva mais adequada, classificada como Categoria 1 ou 2 para esta paciente, é:",
     "options": [
@@ -1147,6 +1245,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-53",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "Os teratomas císticos maduros (cistos dermoides) são os tumores germinativos mais comuns do ovário, ocorrendo frequentemente em mulheres jovens. Apresentam características clínicas e de imagem peculiares.\n\nA alternativa que descreve corretamente uma característica ou complicação associada a este tipo de tumor é:",
     "options": [
@@ -1169,6 +1269,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-54",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "As vulvovaginites constituem a queixa ginecológica mais comum na infância. A anatomia e a fisiologia da região genital pré-puberal predispõem a infecções e inflamações.\n\nDiante de uma criança de 5 anos com queixa de corrimento vaginal, prurido e hiperemia vulvar, a etiologia mais frequente e a abordagem inicial correta são:",
     "options": [
@@ -1190,6 +1291,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-55",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 26 anos, nuligesta, apresenta citologia oncótica com resultado de Lesão Intraepitelial de Alto Grau (HSIL). A colposcopia é satisfatória (junção escamocolunar visível) e identifica uma lesão acetobranca densa com pontilhado grosseiro no lábio anterior. A biópsia dirigida confirma Neoplasia Intraepitelial Cervical grau 3 (NIC 3).\n\nConsiderando a idade da paciente e o desejo reprodutivo futuro, a conduta terapêutica adequada é:",
     "options": [
@@ -1213,6 +1316,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-56",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "O câncer de mama é uma doença heterogênea, e a classificação molecular baseada na imuno-histoquímica é fundamental para o prognóstico e a definição terapêutica. Os subtipos intrínsecos (Luminal A, Luminal B, HER2 superexpresso e Triplo-negativo) apresentam comportamentos biológicos distintos.\n\nA alternativa que descreve corretamente o perfil imuno-histoquímico e a abordagem terapêutica sistêmica preferencial para o subtipo Luminal A é:",
     "options": [
@@ -1236,6 +1340,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-57",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "O período pós-parto é uma oportunidade estratégica para o início da contracepção, visando o espaçamento adequado entre gestações. O uso de métodos contraceptivos reversíveis de longa duração (LARC), como os dispositivos intrauterinos (DIU), é encorajado.\n\nAssinale a alternativa que apresenta a recomendação correta sobre a inserção de DIU (cobre ou levonorgestrel) no pós-parto.",
     "options": [
@@ -1258,6 +1364,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-58",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "A Doença Inflamatória Pélvica (DIP) é uma infecção polimicrobiana do trato genital superior que exige tratamento imediato para prevenir sequelas como infertilidade e dor pélvica crônica. O tratamento deve cobrir os principais agentes etiológicos, incluindo Neisseria gonorrhoeae, Chlamydia trachomatis e anaeróbios.\n\nPara o tratamento ambulatorial de pacientes com DIP leve a moderada, o esquema antibiótico recomendado pelas diretrizes brasileiras e pelo CDC (Centers for Disease Control and Prevention) é:",
     "options": [
@@ -1280,6 +1388,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-59",
+    "topography": "11",
     "module": "Ginecologia e Obstetrícia",
     "text": "A puberdade precoce é definida pelo surgimento de caracteres sexuais secundários antes dos 8 anos em meninas. A distinção entre Puberdade Precoce Central (PPC ou dependente de gonadotrofinas) e Periférica (PPP ou independente) é fundamental para o tratamento. O teste de estímulo com GnRH é o padrão-ouro para esse diagnóstico diferencial.\n\nAssinale a alternativa que apresenta o resultado que confirma o diagnóstico de Puberdade Precoce Central.",
     "options": [
@@ -1302,6 +1411,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-60",
+    "topography": "15",
+    "topic": "Saúde da mulher",
     "module": "Ginecologia e Obstetrícia",
     "text": "O atendimento integral à mulher vítima de violência sexual é uma urgência médica e legal. A equipe de saúde deve proceder com acolhimento, profilaxias e orientações legais. Analise as afirmativas a seguir sobre os protocolos assistenciais e legais vigentes no Brasil.\n\nI. A notificação compulsória do caso à autoridade sanitária (vigilância epidemiológica) é obrigatória para todos os casos de violência sexual atendidos nos serviços de saúde, independentemente da vontade da vítima em realizar o registro policial (Boletim de Ocorrência).\nII. A profilaxia de emergência contra infecções sexualmente transmissíveis não virais não deve incluir cobertura para sífilis, gonorreia e clamídia, sendo desnecessária a administração de antibióticos como Penicilina Benzatina, Ceftriaxone, Azitromicina ou Doxiciclina em situações de exposição de risco.\nIII. A contracepção de emergência com Levonorgestrel 1,5 mg deve ser oferecida a todas as mulheres em idade fértil expostas a risco de gravidez, sendo mais eficaz se administrada nas primeiras 72 horas, agindo pela inibição ou atraso da ovulação, sem efeito abortivo após a implantação.\n\nEstá correto o que se afirma em:",
     "options": [
@@ -1324,6 +1435,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-61",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Saúde Coletiva",
     "text": "No controle da Tuberculose, o Tratamento Diretamente Observado (TDO/DOTS) é a estratégia prioritária recomendada pelo Ministério da Saúde e pela OMS.\n\nA implementação correta do TDO na Atenção Básica implica que:",
     "options": [
@@ -1346,6 +1459,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-62",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Um médico de família atende um paciente assintomático de 35 anos, sem fatores de risco cardiovascular, que solicita um \"check-up\" completo, incluindo teste ergométrico e dosagem de PSA. O médico, baseando-se em evidências científicas que demonstram que o rastreamento nessas condições pode gerar falsos-positivos, ansiedade e procedimentos invasivos desnecessários, opta por não solicitar os exames e explica os motivos ao paciente.\n\nEssa conduta médica exemplifica a aplicação do conceito de:",
     "options": [
@@ -1368,6 +1483,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-63",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Carta de Ottawa (1986) é um documento fundante para a Promoção da Saúde moderna, definindo-a como o processo de capacitação da comunidade para atuar na melhoria da sua qualidade de vida e saúde.\n\nDentre os cinco campos de ação propostos pela Carta, a \"criação de ambientes favoráveis à saúde\" implica:",
     "options": [
@@ -1388,6 +1505,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-64",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O princípio da Justiça (ou Equidade) na Bioética, quando aplicado à Saúde Coletiva, difere da ética clínica individual por focar na distribuição de recursos escassos. A teoria utilitarista e a teoria igualitária oferecem perspectivas distintas para dilemas de alocação de recursos.\n\nNo contexto do SUS, a equidade se manifesta na prática de:",
     "options": [
@@ -1410,6 +1529,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-65",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Política Nacional de Atenção Básica (PNAB) define os atributos essenciais e derivados da Atenção Primária à Saúde (APS). A longitudinalidade do cuidado (ou vínculo longitudinal) é um atributo central que se diferencia da continuidade do cuidado.\n\nA aplicação correta do conceito de longitudinalidade na prática da Estratégia Saúde da Família (eSF) ocorre quando:",
     "options": [
@@ -1432,6 +1553,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-66",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A Educação Permanente em Saúde (EPS) é uma estratégia político-pedagógica adotada pelo SUS para a formação e desenvolvimento dos trabalhadores.\n\nDiferentemente da Educação Continuada tradicional, a EPS baseia-se na:",
     "options": [
@@ -1453,6 +1576,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-67",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Medicina Preventiva e Social distingue-se da prática clínica tradicional ao deslocar o foco do indivíduo doente para as coletividades e os fatores de risco, incorporando conhecimentos das ciências sociais. No contexto da história natural da doença, o modelo de Leavell e Clark estrutura as ações preventivas em níveis.\n\nA aplicação correta desse conceito em uma estratégia de saúde pública para doenças crônicas não transmissíveis, considerando o período pré-patogênico, envolve:",
     "options": [
@@ -1475,6 +1600,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-68",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um grupo de pesquisadores deseja investigar a associação entre a exposição crônica a agrotóxicos e o desenvolvimento de linfoma não-Hodgkin.\n\nComo a doença é rara na população geral e tem um longo período de latência, o desenho de estudo observacional mais eficiente (custo-benefício e tempo) para testar essa hipótese é:",
     "options": [
@@ -1496,6 +1623,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-69",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A Curva de Nelson Moraes é uma representação gráfica da mortalidade proporcional por grupos de idade, utilizada para avaliar o nível de saúde de uma população.\n\nUma curva com formato em \"J\" ou \"Jota invertido\" (alta mortalidade em idosos e baixa nos demais grupos) indica:",
     "options": [
@@ -1518,6 +1647,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-70",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um ensaio clínico randomizado que testou a eficácia de uma nova vacina, o Risco Relativo (RR) de adoecer no grupo vacinado em comparação com o grupo placebo foi de 0,40, com um Intervalo de Confiança de 95% (IC95%) de 0,30 a 0,55.\n\nA interpretação correta desses resultados estatísticos é:",
     "options": [
@@ -1540,6 +1671,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-71",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A Rede de Atenção Psicossocial (RAPS), instituída pela Portaria nº 3.088/2011, organiza o cuidado em saúde mental no SUS. Dentro da RAPS, os Centros de Atenção Psicossocial (CAPS) operam em diferentes modalidades.\n\nO CAPS III diferencia-se das demais modalidades (CAPS I e II) fundamentalmente por:",
     "options": [
@@ -1562,6 +1695,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-72",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "O Levantamento Rápido de Índices para Aedes aegypti (LIRAa) é uma metodologia utilizada para monitorar a infestação predial pelo vetor da Dengue, Zika e Chikungunya.\n\nPara um município ser classificado como em situação de \"Risco de Surto\", o Índice de Infestação Predial (IIP) deve ser:",
     "options": [
@@ -1583,6 +1718,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-73",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A Vigilância Epidemiológica utiliza diferentes fontes de dados e critérios para desencadear ações de controle. Sobre a notificação compulsória de doenças, agravos e eventos de saúde pública, analise as afirmativas a seguir.\n\nI. A notificação compulsória imediata (realizada em até 24 horas) é obrigatória para doenças que apresentam alto potencial de disseminação, risco de gravidade ou que exigem medidas de controle urgentes, como o Sarampo e a Doença Meningocócica.\nII. A ausência de casos de doenças de notificação compulsória na unidade de saúde durante a semana epidemiológica dispensa o envio da ficha de notificação, devendo-se reportar apenas quando houver casos positivos.\nIII. A notificação pode ser realizada por qualquer cidadão, mas é obrigatória para médicos e outros profissionais de saúde no exercício da profissão, bem como para os responsáveis por estabelecimentos de saúde públicos ou privados.\n\nEstá correto o que se afirma em:",
     "options": [
@@ -1604,6 +1741,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-74",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O Decreto nº 7.508, de 28 de junho de 2011, regulamenta a Lei nº 8.080/1990 e dispõe sobre a organização do SUS, o planejamento da saúde, a assistência à saúde e a articulação interfederativa. Acerca deste decreto, registre V, para as afirmativas verdadeiras, e F, para as falsas:\n\n( ) As Regiões de Saúde são espaços geográficos contínuos constituídos por agrupamentos de municípios limítrofes, delimitados com a finalidade de integrar a organização, o planejamento e a execução de ações e serviços de saúde.\n( ) O Mapa da Saúde é a descrição geográfica da distribuição de recursos humanos e de ações e serviços de saúde ofertados pelo SUS e pela iniciativa privada, considerando a capacidade instalada existente, os investimentos e o desempenho aferido.\n( ) O Contrato Organizativo da Ação Pública da Saúde (COAP) é um instrumento voluntário e facultativo, utilizado apenas quando os municípios desejam compartilhar a gestão de hospitais universitários, não sendo obrigatório para a constituição da Região de Saúde.\n( ) Para ser instituída, a Região de Saúde deve conter, no mínimo, ações e serviços de atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar e vigilância em saúde.\n\nApós análise, assinale a alternativa que apresenta a sequência correta dos itens acima, de cima para baixo:",
     "options": [
@@ -1630,6 +1769,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-75",
+    "topography": "15",
     "module": "Saúde Coletiva",
     "text": "O modelo de determinação social da saúde de Dahlgren e Whitehead organiza os determinantes em camadas concêntricas.\n\nNa camada mais externa, que exerce influência sobre todas as demais camadas (estilo de vida, redes sociais, condições de vida e trabalho), encontram-se:",
     "options": [
@@ -1651,6 +1791,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-76",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Em um estudo epidemiológico para avaliar a velocidade de disseminação de uma nova variante viral em uma comunidade fechada, os pesquisadores optaram por calcular a taxa de incidência, considerando que os indivíduos entraram no estudo em momentos diferentes e alguns foram perdidos de seguimento.\n\nA medida adequada para estimar a força de morbidade neste cenário dinâmico é:",
     "options": [
@@ -1673,6 +1815,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-77",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O Planejamento Estratégico Situacional (PES), proposto por Carlos Matus, contrapõe-se ao planejamento normativo tradicional ao reconhecer que o planejador não detém o controle de todas as variáveis e que existem outros atores sociais com poder de influência. O PES estrutura-se em quatro \"momentos\" que não seguem uma ordem linear rígida, mas interagem continuamente.\n\nO momento em que se desenha o \"cenário objetivo\" (a imagem-objetivo), analisa-se a viabilidade política das ações e constroem-se estratégias para vencer as resistências é denominado:",
     "options": [
@@ -1693,6 +1837,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-78",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Um trabalhador de uma indústria de jateamento de areia apresenta quadro de dispneia progressiva e tosse seca. A radiografia de tórax evidencia opacidades nodulares nos campos superiores dos pulmões e linfonodos com calcificação em \"casca de ovo\".\n\nConsiderando a classificação de Schilling para as doenças relacionadas ao trabalho, essa condição (Silicose) enquadra-se no:",
     "options": [
@@ -1715,6 +1861,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-79",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A evolução da Medicina Preventiva passou por diversas fases, desde o higienismo até a \"Nova Saúde Pública\". O Relatório Lalonde (1974) foi um marco ao propor o conceito de \"Campo da Saúde\", que expandiu a compreensão sobre os fatores que influenciam a saúde para além da assistência médica.\n\nSegundo esse relatório, os componentes do Campo da Saúde que possuem maior impacto na morbimortalidade moderna são:",
     "options": [
@@ -1736,6 +1884,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-80",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Durante a investigação de um surto de gastroenterite em um navio de cruzeiro, a equipe de vigilância epidemiológica construiu a curva epidêmica e identificou que todos os casos surgiram em um intervalo de tempo muito curto (dentro de 24 horas), sugerindo uma exposição simultânea a uma fonte comum.\n\nPara confirmar a hipótese e identificar o alimento contaminado, a medida de associação epidemiológica adequada a ser calculada entre os passageiros (expostos e não expostos a cada alimento servido) é:",
     "options": [
@@ -1758,6 +1908,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-81",
+    "topography": "1.1",
     "module": "Pediatria",
     "text": "A Síndrome de Guillain-Barré (SGB) é a causa mais comum de paralisia flácida aguda na infância pós-erradicação da pólio. Uma criança de 6 anos apresenta fraqueza muscular ascendente e simétrica, iniciada nas pernas há 3 dias, evoluindo com dificuldade para deambular. O exame neurológico revela arreflexia global. A análise do líquido cefalorraquidiano (LCR) é fundamental para o diagnóstico.\n\nConsiderando as alterações típicas do líquor na Síndrome de Guillain-Barré, assinale a alternativa correta.",
     "options": [
@@ -1780,6 +1931,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-82",
+    "topography": "11",
     "module": "Pediatria",
     "text": "O Hipotireoidismo Congênito (HC) é uma das causas mais comuns de deficiência intelectual evitável. A etiologia pode ser classificada em disgenesia (defeito na formação da glândula) ou disormonogênese (defeito na síntese hormonal). Um recém-nascido é diagnosticado com HC pelo teste do pezinho (TSH elevado, T4 baixo). A ultrassonografia de tireoide revela uma glândula tópica e aumentada de volume (bócio).\n\nConsiderando a etiologia do hipotireoidismo congênito descrito, assinale a alternativa correta.",
     "options": [
@@ -1802,6 +1954,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-83",
+    "topography": "9",
+    "topic": "Anemia hemolítica",
     "module": "Pediatria",
     "text": "A Esferocitose Hereditária é a anemia hemolítica congênita mais comum por defeito de membrana. Um escolar de 8 anos apresenta anemia crônica, icterícia flutuante e esplenomegalia palpável a 4 cm do rebordo costal. O teste de Coombs direto é negativo. O hemograma mostra microesferócitos.\n\nQual parâmetro hematimétrico do hemograma automatizado é altamente sugestivo desta condição e qual a complicação que pode exigir colecistectomia?",
     "options": [
@@ -1824,6 +1978,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-84",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A Síndrome da Pele Escaldada Estafilocócica é uma dermatose bolhosa grave mediada por toxinas. Um lactente de 2 meses apresenta febre, irritabilidade e um eritema difuso e doloroso, seguido pelo surgimento de bolhas flácidas que se rompem facilmente à fricção (Sinal de Nikolsky positivo), deixando áreas extensas de exulceração. A fisiopatologia específica diferencia esta condição de outras farmacodermias graves.\n\nSobre a fisiopatologia da síndrome da pele escaldada estafilocócica, assinale a alternativa correta.",
     "options": [
@@ -1844,6 +1999,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-85",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A Válvula de Uretra Posterior (VUP) é a causa mais comum de obstrução infravesical grave em meninos. O diagnóstico pode ser suspeitado ainda no pré-natal ou ao nascimento. Um recém-nascido do sexo masculino apresenta globo vesical palpável, jato urinário fraco (gotejamento) e ultrassonografia evidenciando hidronefrose bilateral e bexiga de paredes espessadas. A complicação renal associada a esta condição deve ser prevenida.\n\nCom base nas informações apresentadas, assinale a alternativa correta.",
     "options": [
@@ -1866,6 +2022,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-86",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Um recém-nascido com 10 dias de vida chega ao pronto-socorro em choque cardiogênico grave (má perfusão, pulsos femorais ausentes, acidose metabólica severa), mas com saturação de oxigênio diferencial (maior no membro superior direito do que nos membros inferiores). O bebê teve alta da maternidade saudável. O quadro clínico súbito na segunda semana de vida sugere o fechamento de uma estrutura fetal.\n\nConsiderando o quadro clínico e hemodinâmico apresentado, assinale a alternativa correta.",
     "options": [
@@ -1889,6 +2047,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-87",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Pediatria",
     "text": "A Febre Reumática (FR) é uma complicação tardia e não supurativa da infecção estreptocócica. As estratégias de prevenção são divididas em níveis. Um paciente de 12 anos com diagnóstico prévio de Febre Reumática e cardite curada (sem sequelas valvares residuais) deve ser submetido a uma estratégia específica para evitar novos surtos.\n\nCom base nas estratégias de prevenção da febre reumática, assinale a alternativa correta.",
     "options": [
@@ -1911,6 +2071,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-88",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "A avaliação do crescimento requer a distinção entre variantes normais e patológicas. Analise as afirmativas a seguir sobre a Baixa Estatura.\n\nI. A deficiência do gene SHOX (Short Stature Homeobox), localizado na região pseudoautossômica dos cromossomos sexuais, é a causa da baixa estatura na Discondrosteose de Léri-Weill e contribui significativamente para o déficit estatural na Síndrome de Turner.\nII. O hipotireoidismo adquirido na infância manifesta-se tipicamente com parada ou desaceleração importante da velocidade de crescimento, associada a um avanço da idade óssea em relação à idade cronológica.\nIII. Na Puberdade Precoce Verdadeira (Central), a criança apresenta aceleração inicial do crescimento e avanço da idade óssea, o que paradoxalmente resulta em baixa estatura final devido ao fechamento epifisário prematuro.\n\nEstá correto o que se afirma em:",
     "options": [
@@ -1933,6 +2095,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-89",
+    "topography": "6.2",
     "module": "Pediatria",
     "text": "A Epifisiólise da Cabeça Femoral (ECF) é uma patologia ortopédica classicamente associada à obesidade na adolescência, decorrente de fatores mecânicos e hormonais. Um adolescente de 13 anos, com Índice de Massa Corporal (IMC) acima do percentil 95, queixa-se de dor na face medial da coxa e no joelho direito há 3 semanas, com claudicação antálgica. O exame físico do quadril revela limitação da rotação interna. A fisiopatologia e a conduta imediata diante da suspeita clínica exigem precisão para evitar necrose avascular.\n\nCom base nas informações apresentadas sobre a epifisiólise da cabeça femoral na adolescência, assinale a alternativa correta.",
     "options": [
@@ -1977,6 +2140,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-91",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A Síndrome Alcoólica Fetal (SAF) representa o extremo mais grave do Espectro de Desordens Fetais Alcoólicas (FASD). O diagnóstico é clínico e baseia-se em uma tríade de achados, além da confirmação ou forte suspeita de exposição materna ao álcool. Registre V para as afirmativas verdadeiras e F para as falsas sobre os critérios diagnósticos.\n\n( ) As características faciais dismórficas cardinais incluem fendas palpebrais curtas, filtro nasal plano (apagado) e lábio superior fino (vermelhão do lábio hipoplásico).\n( ) O comprometimento do crescimento deve ser documentado, manifestando-se como peso e/ou estatura abaixo do percentil 10, podendo ocorrer no período pré-natal, pós-natal ou em ambos.\n( ) O envolvimento do sistema nervoso central é obrigatório, podendo manifestar-se como microcefalia (perímetro cefálico < percentil 10), anomalias estruturais cerebrais ou déficits cognitivos/comportamentais significativos.\n( ) A presença de cardiopatia congênita, especificamente a comunicação interventricular (CIV), é um critério obrigatório para o diagnóstico de SAF completa, diferenciando-a das formas parciais.\n\nAssinale a alternativa que apresenta a sequência correta, de cima para baixo.",
     "options": [
@@ -2003,6 +2167,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-92",
+    "topography": "6.1",
+    "topic": "Osteomielite",
     "module": "Pediatria",
     "text": "A osteomielite aguda hematogênica em crianças apresenta microbiologia idade-dependente. Em pré-escolares (especialmente entre 6 meses e 4 anos), um patógeno específico ganhou relevância, muitas vezes apresentando cultura negativa nos meios convencionais (germe fastidioso) e quadro clínico mais insidioso.\n\nConsiderando a microbiologia da osteomielite aguda hematogênica em pré-escolares, assinale a alternativa correta.",
     "options": [
@@ -2024,6 +2190,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-93",
+    "topography": "1.1",
+    "topic": "Epilepsia",
     "module": "Pediatria",
     "text": "A Epilepsia Rolândica (Epilepsia Benigna da Infância com Pontas Centrotemporais) é a síndrome epiléptica mais comum na idade escolar. O reconhecimento de suas características permite evitar tratamento excessivo. Considere uma criança de 8 anos que apresenta, durante o sono ou ao despertar, crises focais caracterizadas por parestesia unilateral da face, sialorreia, sons guturais e parada da fala, preservando a consciência (se não generalizar).\n\nConsiderando as características clínicas, eletroencefalográficas e o prognóstico da epilepsia rolândica, assinale a alternativa correta.",
     "options": [
@@ -2045,6 +2213,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-94",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Pediatria",
     "text": "O Diabetes tipo MODY (Maturity-Onset Diabetes of the Young) é uma forma monogênica de diabetes que pode ser confundida com DM1 ou DM2. Um adolescente de 15 anos, assintomático, apresenta hiperglicemia de jejum leve e persistente (110-125 mg/dL) detectada em exames de rotina. A HbA1c é de 6,2%. Ele não é obeso e não tem acantose. O pai e a avó paterna têm história de \"diabetes leve\" que não requer insulina. Os autoanticorpos (anti-GAD, anti-IA2) são negativos.\n\nConsiderando as características clínicas, familiares e a fisiopatologia do diabetes monogênico tipo MODY, assinale a alternativa correta.",
     "options": [
@@ -2067,6 +2237,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-95",
+    "topography": "11",
+    "topic": "Obesidade infantil",
     "module": "Pediatria",
     "text": "O Brasil vive um processo de transição nutricional rápido e complexo. Ao analisar o perfil epidemiológico nutricional de crianças e adolescentes brasileiros nas últimas três décadas, observa-se um fenômeno de \"dupla carga\" de má nutrição.\n\nCom base no processo de transição nutricional e no perfil epidemiológico nutricional de crianças e adolescentes no Brasil, assinale a alternativa correta.",
     "options": [
@@ -2089,6 +2261,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-96",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A Síndrome de Aspiração de Mecônio (SAM) é uma causa grave de insuficiência respiratória neonatal. As diretrizes do Programa de Reanimação Neonatal (SBP/AHA 2022) atualizaram a abordagem do recém-nascido banhado em mecônio. Um recém-nascido a termo, com líquido amniótico meconial espesso, nasce hipotônico e sem respiração espontânea (não vigoroso).\n\nConsiderando as diretrizes atuais de reanimação neonatal para o recém-nascido não vigoroso em presença de líquido amniótico meconial, assinale a alternativa correta.",
     "options": [
@@ -2111,6 +2284,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-97",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Pediatria",
     "text": "No choque hemorrágico pediátrico decorrente de trauma, a hipotensão arterial é um sinal tardio e ominoso. A classificação do choque baseia-se na perda volêmica estimada e nos sinais clínicos. Considere uma criança vítima de trauma abdominal fechado (lesão esplênica) que apresenta taquicardia acentuada, taquipneia, tempo de enchimento capilar > 4 segundos, pulsos periféricos finos e hipotensão sistólica para a idade, com alteração do nível de consciência (torpor).\n\nConsiderando a situação descrita, assinale a alternativa correta.",
     "options": [
@@ -2133,6 +2308,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-98",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Pediatria",
     "text": "Um menino de 2 anos apresenta episódios de enterorragia (sangue vivo nas fezes) indolor, sem muco, febre ou dor abdominal. O hemograma revela anemia ferropriva moderada. A investigação endoscópica alta e baixa (colonoscopia) foi normal. A suspeita recai sobre uma anomalia congênita remanescente do ducto onfalomesentérico. O método diagnóstico de escolha baseia-se na presença de mucosa gástrica ectópica.\n\nConsiderando o quadro clínico e os métodos diagnósticos disponíveis, assinale a alternativa correta.",
     "options": [
@@ -2156,6 +2333,8 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-99",
+    "topography": "11",
+    "topic": "Doença de Kawasaki",
     "module": "Pediatria",
     "text": "O diagnóstico de Doença de Kawasaki (DK) em lactentes jovens (< 6 meses) é desafiador, pois a apresentação é frequentemente incompleta (poucos critérios clínicos), mas o risco de aneurismas coronarianos é paradoxalmente maior. Considere um lactente de 4 meses com febre alta há 7 dias, sem foco infeccioso identificado, apresentando apenas irritabilidade e descamação periungueal tardia. Os exames mostram leucocitose, anemia e plaquetose (600.000/mm³) na segunda semana.\n\nConsiderando as informações apresentadas sobre a Doença de Kawasaki em lactentes jovens, assinale a alternativa correta.",
     "options": [
@@ -2178,6 +2357,7 @@ export const IPSEMG_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "ipsemg2026-100",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A aspiração de corpo estranho é uma causa frequente de morbidade respiratória. Muitas vezes, o evento agudo passa despercebido (fase de penetração/sufocação ignorada), e a criança evolui com sintomas crônicos. Um menino de 3 anos apresenta tosse crônica e sibilância unilateral fixa (monofônica) que não responde a broncodilatadores, além de episódios recorrentes de pneumonia no mesmo lobo pulmonar.\n\nConsiderando o quadro clínico descrito, assinale a alternativa correta.",
     "options": [

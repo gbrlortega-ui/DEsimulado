@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const HEVV_2026_QUESTIONS: Question[] = [
   {
     "id": "hevv2026-1",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Um homem leucodérmico de 41 anos, alcoolista intenso, foi internado com quadro de pancreatite aguda grave. Após 15 dias de internação em enfermaria, o quadro clínico agravou-se:\n• PA: 85/50 mmHg\n• FR: 26 incursões/minuto\n• Hemoglobina: 10,4 g/dL\n• Leucócitos: 9.800/mm³\n• Amilase: 1.420 UI/L\n• Lipase: 890 UI/L\n• Cálcio: 7,2 mg/dL\n• Glicemia: 288 mg/dL\n\nNessa situação, qual é a MELHOR conduta?",
     "options": [
@@ -26,6 +28,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-2",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "Uma mulher leucodérmica de 34 anos, sabidamente portadora de doença de Crohn, foi internada em enfermaria com múltiplas fístulas perianais e vários episódios de evacuação pastosa. Os exames laboratoriais revelaram hemoglobina de 9,3 g/dL, leucócitos de 12.300/mm³ e albumina de 2,4 g/dL.\n\nNessa situação, qual é a MELHOR conduta?",
     "options": [
@@ -47,6 +51,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-3",
+    "topography": "3.2",
+    "topic": "Hipertensão portal",
     "module": "Cirurgia",
     "text": "Uma mulher melanodérmica de 39 anos, portadora da forma hepatoesplênica da esquistossomose mansônica, com fígado palpável a 5 cm da reborda costal direita e baço palpável a 8 cm da reborda costal esquerda, foi encaminhada ao ambulatório de cirurgia com bom aspecto clínico. A endoscopia revelou varizes esofágicas de médio calibre. Os exames hematológicos revelaram hemoglobina de 12,1 g/dL, leucócitos de 2.100/mm³ e plaquetas de 54.000/mm³.\n\nNessa situação, qual é a MELHOR conduta?",
     "options": [
@@ -68,6 +74,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-4",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "Um homem leucodérmico de 54 anos procurou o pronto atendimento por distensão e desconforto abdominal. Os exames hematológicos e bioquímicos estavam dentro da faixa de normalidade, porém a radiografia de abdome mostrava o sinal de Chilaiditi.\n\nÉ CORRETO afirmar que esse sinal:",
     "options": [
@@ -89,6 +97,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-5",
+    "topography": "1.3",
+    "topic": "Câncer de cabeça e pescoço",
     "module": "Cirurgia",
     "text": "Um homem feodérmico de 74 anos, muito emagrecido, tabagista por 57 anos (25 cigarros por dia), queixa-se de tosse e desconforto ao deglutir. Ao exame da boca e orofaringe, observou-se uma ferida na amígdala direita, indolor e com limites imprecisos.\n\nQual é o diagnóstico MAIS provável para o caso descrito?",
     "options": [
@@ -110,6 +120,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-6",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Uma senhora leucodérmica de 65 anos, com queixa de pirose e em bom estado geral, sem outras afecções, foi submetida à sua primeira endoscopia, que revelou esôfago de Barrett com extensão de 11 cm e displasia de alto grau.\n\nNesse contexto, a conduta CORRETA é:",
     "options": [
@@ -135,6 +147,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-7",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Um homem feodérmico de 59 anos, previamente hígido, com história de úlcera péptica tratada clinicamente aos 53 anos, trauma abdominal por arma de fogo aos 39 anos e portador de múltiplos cálculos vesiculares pequenos, procurou o serviço de urgência com dor e distensão abdominal acompanhada de hiperperistaltismo. Os exames hematológicos e bioquímicos estavam dentro dos limites de normalidade. A radiografia simples de abdome mostrou distensão do estômago e do jejuno.\n\nQual é o diagnóstico MAIS provável?",
     "options": [
@@ -157,6 +171,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-8",
+    "topography": "3.4",
+    "topic": "Câncer de pâncreas",
     "module": "Cirurgia",
     "text": "Uma senhora feodérmica de 28 anos, em bom estado geral e sem doenças prévias, procurou o serviço médico para controle. Todos os exames laboratoriais estavam normais, mas os exames de imagem revelaram um cisto de 18 cm, de paredes espessas e conteúdo amorfo em seu interior, sugerindo cistoadenoma pancreático.\n\nNesse caso, a conduta CORRETA é:",
     "options": [
@@ -178,6 +194,7 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-9",
+    "topography": "4.2",
     "module": "Cirurgia",
     "text": "Um homem feodérmico de 72 anos, com diabetes melito tipo 2, procurou o serviço médico com dor e rubor na região genital, estendendo-se pelo períneo e região inguinal direita, além de febre de 38 °C há cerca de quatro dias, após pequena infecção peniana por uma semana. Os exames complementares revelaram leucocitose de 11.700/mm³ e glicemia de 273 mg/dL. O exame de imagem confirmou infecção de tecidos moles escrotal, perineal e da região inguinal, com presença de ar difusamente nessa região.\n\nQual é a conduta CORRETA para tratar esse paciente?",
     "options": [
@@ -200,6 +217,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-10",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Paciente do sexo masculino, melanodérmico, de 74 anos, portador de diabetes melito e hipertensão arterial em controle clínico, realizou colonoscopia de controle, que encontrou cinco pólipos no sigmoide, todos retirados e diagnosticados como adenomas tubulares de baixo grau.\n\nQual é a conduta CORRETA nesse caso?",
     "options": [
@@ -221,6 +240,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-11",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "Paciente do sexo masculino, 58 anos, dá entrada no pronto atendimento de um hospital terciário queixando-se de dor torácica típica há 90 minutos. Foi realizado, na urgência, o eletrocardiograma representado abaixo.\n\nAo exame físico: PA 130 × 80 mmHg, SatO₂ 95% em ar ambiente. A conduta inicial MAIS adequada antes da reperfusão é:",
     "options": [
@@ -243,6 +264,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-12",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Você está de plantão na terapia intensiva quando observa o monitor de uma paciente de 72 anos, admitida no pós-operatório de uma hérnia abdominal (traçado abaixo).\n\nA paciente apresenta FC de 160 bpm, está congesta, com FR de 29 irpm e PA de 85 × 55 mmHg.\n\nNesse caso, a conduta IMEDIATA é:",
     "options": [
@@ -266,6 +289,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-13",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Em atendimento na sala amarela da UPA, você acolhe um paciente de 68 anos, tabagista (50 maços-ano), portador de DPOC GOLD D, em uso domiciliar de broncodilatadores de longa ação e corticosteroide inalatório. Segundo a acompanhante, há três dias apresenta piora progressiva da dispneia, tosse produtiva e aumento do volume e da purulência do escarro. Evolui com rebaixamento do nível de consciência e sonolência. Ao exame físico: uso de musculatura acessória, FR 30 irpm, SpO₂ 84% em ar ambiente, roncos e sibilos difusos.\n\nGasometria arterial:\n• pH: 7,28\n• pCO₂: 68 mmHg\n• pO₂: 54 mmHg\n• HCO₃⁻: 30 mEq/L\n\nVocê solicita a radiografia de tórax abaixo.\n\nQual a MELHOR conduta ventilatória inicial neste momento?",
     "options": [
@@ -289,6 +314,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-14",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Paciente do ambulatório, 64 anos, portador de hipertensão arterial sistêmica e insuficiência cardíaca crônica, com ecocardiograma prévio mostrando disfunção sistólica moderada e hipertrofia concêntrica do ventrículo esquerdo. Na sala de espera, evolui com dispneia súbita, ortopneia intensa e crepitações difusas em ambos os pulmões. PA 190 × 110 mmHg, SatO₂ 86% em ar ambiente, FC 118 bpm, sem dor torácica. ECG sem alterações agudas.\n\nQual a conduta inicial PRIORITÁRIA?",
     "options": [
@@ -310,6 +337,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-15",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Paciente atendida na UPA, 42 anos, previamente saudável, refere dor torácica há dois dias, dispneia progressiva e palpitações. Há 10 dias realizou artroplastia de joelho esquerdo. Nega febre ou tosse produtiva. O ECG é mostrado abaixo.\n\nExame físico: FR 28 irpm, FC 110 bpm, PA 118 × 74 mmHg, SatO₂ 90% em ar ambiente. Membro inferior com edema e discreta dor à palpação da panturrilha.\n\nGasometria:\n• pH: 7,45\n• pCO₂: 30 mmHg\n• pO₂: 62 mmHg\n• HCO₃⁻: 20 mEq/L\n\nQual deve ser a PRÓXIMA conduta?",
     "options": [
@@ -332,6 +361,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-16",
+    "topography": "3.2",
+    "topic": "Hipertensão portal",
     "module": "Clínica Médica",
     "text": "Na enfermaria de Gastroenterologia, você acompanha um paciente de 59 anos, etilista crônico, portador de cirrose hepática Child-Pugh C, não abstêmio. Você é chamado para avaliar relato de vômitos com sangue. Exame: PA 90 × 60 mmHg, FC 120 bpm, FR 24 irpm, SpO₂ 94% em ar ambiente; encefalopatia grau II, abdome ascítico, circulação colateral visível.\n\nLaboratório:\n• Hb: 8,2 g/dL\n• Plaquetas: 75.000/mm³\n• TP: 60%\n• Creatinina: 1,4 mg/dL\n\nQual deve ser a conduta inicial ESPECÍFICA, além da reposição volêmica controlada?",
     "options": [
@@ -354,6 +385,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-17",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "Na enfermaria de Gastroenterologia, você avalia um paciente de 45 anos, etilista, com dor epigástrica intensa irradiada para o dorso, iniciada na noite anterior, acompanhada de náuseas e vômitos. Exame: PA 110 × 70 mmHg, FC 104 bpm, FR 22 irpm, abdome distendido, dor epigástrica à palpação profunda, sem sinais de irritação peritoneal. Laboratório: amilase e lipase elevadas, PCR 130 mg/L, creatinina 1,0 mg/dL. Ultrassonografia: vesícula biliar com microcálculos, sem dilatação de via biliar.\n\nQual é a conduta inicial CORRETA para esse caso?",
     "options": [
@@ -375,6 +408,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-18",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Paciente de 22 anos chega ao pronto-socorro com náuseas, vômitos e dor abdominal há 24 horas. Refere alimentar-se pouco e perder peso, e está em uso de amoxicilina-clavulanato por infecção urinária importante e recorrente. Sem história patológica pregressa. Exame físico: PA 95 × 60 mmHg, FC 122 bpm, FR 30 irpm, temperatura 37,6 °C, respiração profunda e ofegante.\n\nExames:\n• Gasometria: pH 7,18; pCO₂ 25 mmHg; HCO₃⁻ 11 mEq/L\n• Glicemia: 410 mg/dL\n• Potássio: 3,1 mEq/L\n• Sódio: 130 mEq/L\n\nVocê inicia hidratação venosa. Qual deve ser a PRÓXIMA conduta?",
     "options": [
@@ -397,6 +432,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-19",
+    "topography": "1.5",
+    "topic": "Tempestade tireotóxica",
     "module": "Clínica Médica",
     "text": "Mulher de 40 anos, com diagnóstico de doença de Graves, procura o pronto-socorro com febre, taquicardia e tremores. Relata interrupção do metimazol há um mês. Ao exame: PA 130 × 75 mmHg, FC 140 bpm, FR 26 irpm, T 38,9 °C, agitação psicomotora e sudorese intensa. Laboratório: TSH < 0,02; T4 livre 4,8 ng/dL (VR: 0,8–1,8).\n\nApós estabilização inicial com betabloqueador e propiltiouracil, qual é o PRÓXIMO passo na sequência terapêutica?",
     "options": [
@@ -419,6 +456,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-20",
+    "topography": "9",
+    "topic": "Neutropenia febril",
     "module": "Clínica Médica",
     "text": "No pronto atendimento, você atende paciente de 64 anos, portador de leucemia mieloide aguda, em quimioterapia paliativa. Apresenta febre de 38,3 °C há 2 horas, discreta hipotensão (PA 105 × 60 mmHg) e leve desconforto respiratório. Exame físico sem foco evidente; cateter venoso central pérvio, sem secreção local.\n\nExames:\n• Leucócitos: 500/mm³\n• Neutrófilos: 200/mm³\n• Plaquetas: 60.000/mm³\n• Creatinina: 0,9 mg/dL\n\nApós coleta de culturas, qual o esquema empírico MAIS adequado?",
     "options": [
@@ -440,6 +479,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-21",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Um médico recém-formado, durante atendimento em unidade de atenção básica, é surpreendido por gestante que dá entrada já em período expulsivo. Ela afirma estar com 28 semanas de gestação, com pré-natal de risco habitual regular. Ao nascimento, o neonato apresenta-se hipotônico e apneico.\n\nAcerca dos procedimentos de reanimação referentes ao caso, é CORRETO afirmar:",
     "options": [
@@ -462,6 +503,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-22",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Em exame de rotina de um escolar, o pediatra ausculta sopro sistólico ejetivo em borda esternal esquerda baixa, ++/6+. A intensidade do sopro diminui quando a criança fica em ortostatismo. Não há outras alterações ao exame físico.\n\nDiante do achado, assinale a conduta MAIS adequada:",
     "options": [
@@ -483,6 +526,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-23",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "É CORRETO afirmar que o uso da substância abaixo determinará a suspensão da amamentação:",
     "options": [
@@ -504,6 +549,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-24",
+    "topography": "1.1",
+    "topic": "TCE",
     "module": "Pediatria",
     "text": "Pacientes com menos de 2 anos representam grupo de especial atenção nos casos de traumatismo cranioencefálico. O uso indiscriminado da tomografia computadorizada resulta em exposição desnecessária à radiação, e iniciativas como a da Pediatric Emergency Care Applied Research Network (PECARN) geraram algoritmos que auxiliam o médico a decidir quando solicitar neuroimagem.\n\nAcerca do traumatismo cranioencefálico em menores de 2 anos, assinale a alternativa CORRETA:",
     "options": [
@@ -529,6 +576,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-25",
+    "topography": "11",
+    "topic": "Maus-tratos infantis",
     "module": "Pediatria",
     "text": "Durante o plantão, o médico é chamado para atender um lactente de 3 meses, profundamente irritadiço, que não se consola. A mãe relata que, há cerca de 6 horas, a criança caiu de uma altura de cerca de 20 centímetros, sem vômitos, sonolência ou dificuldade respiratória. Ao exame físico, o médico nota sinais sugestivos de hemorragia retiniana.\n\nAcerca da abordagem da situação, assinale a alternativa CORRETA:",
     "options": [
@@ -550,6 +599,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-26",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Mãe procura atendimento para recém-nascido de 16 dias que apresenta icterícia em escleras, face e porção superior do tronco. Relata que a criança permanece levemente ictérica desde o 6º dia de vida e nunca teve níveis de fototerapia. O aleitamento materno está bem estabelecido, o ganho ponderal é adequado e o padrão de eliminações é fisiológico.\n\nAcerca da situação apresentada, assinale a alternativa CORRETA:",
     "options": [
@@ -571,6 +622,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-27",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Pediatria",
     "text": "No tocante à reanimação em pediatria, assinale a alternativa CORRETA:",
     "options": [
@@ -592,6 +645,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-28",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Pediatria",
     "text": "Criança de 4 anos dá entrada no pronto-socorro importantemente desidratada. O pai relata diarreia sanguinolenta de grande volume iniciada há poucas horas, e a criança está prostrada e inapetente. Cerca de uma semana antes, teve 'intoxicação alimentar'. A criança está pálida, com manchas avermelhadas espalhadas pelo corpo, oligúrica e com níveis tensionais elevados.\n\nDiante do exposto, o diagnóstico MAIS provável é:",
     "options": [
@@ -613,6 +668,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-29",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Lactente de 6 meses apresenta-se febril, com esforço respiratório progressivo e dessaturação. Sua irmã de 4 anos está 'gripada', sem complicações. Pai e mãe são asmáticos. Em casa, recebeu paracetamol para controle da febre, mas, pela piora, foi levado ao pronto-socorro. Teste rápido evidencia vírus sincicial respiratório nas secreções.\n\nAcerca do tratamento, assinale a alternativa CORRETA:",
     "options": [
@@ -634,6 +691,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-30",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Pediatria",
     "text": "O recrudescimento dos casos de sífilis congênita tem sido objeto de grande preocupação para os serviços de saúde no Brasil. Pré-natal inadequado, despreparo no reconhecimento e seguimento dos casos, dificuldade de acesso à penicilina e baixa compreensão da gravidade pela gestante estão entre os principais desafios.\n\nSobre a abordagem da sífilis congênita, assinale a alternativa CORRETA:",
     "options": [
@@ -676,6 +735,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-32",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "O câncer de mama é uma das neoplasias mais comuns entre as mulheres, e seu diagnóstico precoce é fundamental para o sucesso do tratamento.\n\nCom relação ao rastreamento do câncer de mama, assinale a alternativa INCORRETA:",
     "options": [
@@ -697,6 +758,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-33",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "O climatério é um período de transição na vida da mulher, caracterizado por alterações hormonais significativas que antecedem e sucedem a menopausa, com várias manifestações clínicas que podem afetar a qualidade de vida.\n\nSobre o climatério, assinale a alternativa CORRETA:",
     "options": [
@@ -718,6 +781,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-34",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "O planejamento familiar é um dos pilares da saúde sexual e reprodutiva, permitindo que mulheres exerçam o direito de decidir sobre o número e o momento de ter filhos.\n\nCom relação à contracepção de emergência, assinale a afirmativa INCORRETA:",
     "options": [
@@ -739,6 +804,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-35",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com úlcera genital única, dolorosa, profunda, com fundo purulento e bordas escavadas, associada a linfadenopatia inguinal flutuante.\n\nNesse contexto, assinale a alternativa CORRETA:",
     "options": [
@@ -760,6 +827,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-36",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 31 anos, primigesta, com 34 semanas, sem comorbidades, comparece à maternidade com queixa de cefaleia. Nega escotomas ou epigastralgia. Ao exame: bom estado geral, PA 140 × 90 mmHg, altura uterina 32 cm, dinâmica uterina ausente, BCF 140 bpm.\n\nExames:\n• Relação proteína/creatinina urinária: 0,40\n• Creatinina: 0,6 mg/dL\n• Hemoglobina: 12,1 g/dL\n• Plaquetas: 152.000/mm³\n• Bilirrubina total: 0,6 mg/dL\n• TGO: 32 U/L\n\nMedicada com paracetamol. Após 4 horas de observação, está assintomática, com PA 140 × 90 mmHg. Ultrassonografia obstétrica sem alterações.\n\nQual o diagnóstico MAIS PROVÁVEL neste momento?",
     "options": [
@@ -781,6 +850,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-37",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 34 anos, G3P2A0, com 30 semanas de gestação, hipertensa em uso de metildopa 500 mg de 8/8 horas, é admitida na maternidade com sangramento vaginal. Ao exame: PA 140 × 80 mmHg, FC 80 bpm, altura uterina 28 cm, sem contrações uterinas, BCF 132 bpm e sangramento uterino volumoso, vermelho vivo, ao exame especular. A ultrassonografia mostra vitalidade fetal preservada, placenta corporal anterior recobrindo o orifício interno do colo e líquido amniótico normal.\n\nNesse contexto, assinale a alternativa CORRETA:",
     "options": [
@@ -802,6 +873,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-38",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "Com base no calendário SBIm/PNI 2024–2025, assinale a alternativa INCORRETA:",
     "options": [
@@ -823,6 +896,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-39",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "As diretrizes de assistência ao parto normal definem o trauma perineal ou genital como aquele provocado por lacerações ou por episiotomia.\n\nCom relação ao trauma perineal durante o parto, assinale a alternativa CORRETA:",
     "options": [
@@ -844,6 +919,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-40",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 41 anos, G2P1A0, sedentária e obesa, vem à consulta de pré-natal preocupada com o resultado do teste oral de tolerância à glicose com 75 g (TOTG), pois teve diabetes gestacional na gravidez anterior e ganhou 4 kg no último mês. Está com 28 semanas e traz o TOTG realizado há 2 semanas:\n• Jejum: 90 mg/dL\n• 1 hora: 179 mg/dL\n• 2 horas: 152 mg/dL\n\nA glicemia de jejum com 10 semanas de gestação foi de 91 mg/dL.\n\nNesse contexto, assinale a alternativa CORRETA:",
     "options": [
@@ -865,6 +942,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-41",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Considere as afirmativas a seguir sobre a Atenção Domiciliar (AD) e assinale V para as verdadeiras e F para as falsas.\n\n( ) A estratificação em modalidades (AD1, AD2, AD3) relaciona a complexidade do cuidado e a necessidade de recursos.\n( ) O plano de cuidados deve ser pactuado com paciente/família e revisado periodicamente.\n( ) Paciente instável hemodinamicamente, que necessita de equipamentos e/ou procedimentos especiais, é candidato típico a AD1.\n( ) A equipe deve definir responsável familiar e orientar cuidador quando necessário.\n\nAssinale a sequência CORRETA de respostas:",
     "options": [
@@ -889,6 +968,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-42",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A respeito de ferramentas de abordagem familiar, correlacione a COLUNA II com a COLUNA I.\n\nCOLUNA I\n1. Genograma\n2. Ecomapa\n3. APGAR familiar\n4. Ciclo vital\n\nCOLUNA II\n( ) Funcionalidade/satisfação familiar (adaptação, parceria, crescimento, afeto, resolutividade).\n( ) Eventos marcantes e sua relação temporal com adoecimento/estratégias de enfrentamento.\n( ) Rede e intensidade dos vínculos com serviços, escola, trabalho, vizinhança.\n( ) Estruturas e laços familiares ao longo de gerações (comorbidades hereditárias, papéis).\n\nAssinale a sequência CORRETA de respostas em relação à COLUNA II.",
     "options": [
@@ -910,6 +991,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-43",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Idoso com doença pulmonar obstrutiva crônica, diabetes e doença renal crônica, em polifarmácia e seguimento com múltiplas especialidades, tem consultas recorrentes na unidade de pronto atendimento (UPA). Para melhorar a coordenação do cuidado, a equipe da Atenção Primária à Saúde (APS) busca qualificar o atendimento com algumas estratégias.\n\nDiante desse contexto, é INCORRETO afirmar:",
     "options": [
@@ -931,6 +1014,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-44",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa que apresenta a conduta MAIS alinhada à prevenção quaternária.",
     "options": [
@@ -952,6 +1037,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-45",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Lactente de 10 meses cronológicos, nascido com 34 semanas (idade corrigida de cerca de 8 meses), com os seguintes escores-z:\n• Peso/estatura: –2,3\n• Estatura/idade: –1,8\n• Perímetro cefálico/idade: –0,3\n\nEstá em aleitamento e introdução alimentar parcial, sem uso de ferro profilático. Considere as afirmativas a seguir e assinale V nas verdadeiras e F nas falsas.\n\n( ) A avaliação de crescimento deve usar idade corrigida para prematuros até cerca de 2 anos, ajustando a interpretação dos escores.\n( ) Escore-z ≤ –2 em peso-para-estatura demanda intervenção nutricional e acompanhamento próximo na Atenção Primária à Saúde.\n( ) Prematuros/lactentes com risco devem receber ferro profilático conforme protocolo, além de orientação alimentar responsiva.\n( ) O perímetro cefálico pode ser desconsiderado se peso e estatura estiverem normais.\n\nAssinale a alternativa com a sequência CORRETA de respostas:",
     "options": [
@@ -974,6 +1061,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-46",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um novo teste rápido, com sensibilidade e especificidade altas, será aplicado em triagem populacional de baixa prevalência.\n\nSobre as medidas usadas para testes diagnósticos, é CORRETO afirmar:",
     "options": [
@@ -996,6 +1085,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-47",
+    "topography": "14",
+    "topic": "Anafilaxia",
     "module": "Clínica Médica",
     "text": "Adulto com urticária difusa, estridor e hipotensão após picada de inseto.\n\nAssinale a alternativa que apresenta a conduta MAIS adequada diante do caso.",
     "options": [
@@ -1018,6 +1109,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-48",
+    "topography": "14",
+    "topic": "Intoxicações",
     "module": "Clínica Médica",
     "text": "Adulto com dor local intensa e sudorese discreta após provável picada de escorpião; sem vômitos, sem convulsões e sem instabilidade hemodinâmica. Considere as afirmativas e assinale V para as verdadeiras e F para as falsas.\n\n( ) Analgesia adequada (incluindo bloqueio local, quando disponível) e compressas frias podem ser utilizadas no manejo da dor local.\n( ) Soro antiescorpiônico é indicado quando há manifestações sistêmicas ou gravidade moderada/grave.\n( ) Garroteamento e incisões locais ajudam a limitar a difusão e são recomendados nas primeiras horas.\n( ) Observação clínica e reavaliação seriada nas primeiras horas são pertinentes, com orientação de sinais de alerta e retorno.\n\nAssinale a sequência CORRETA de respostas.",
     "options": [
@@ -1040,6 +1133,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-49",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Adulto vítima de escaldadura com acometimento de tronco anterior e membro superior direito; vias aéreas íntegras, sem sinais de inalação.\n\nDiante do caso, é INCORRETO afirmar que:",
     "options": [
@@ -1061,6 +1156,8 @@ export const HEVV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hevv2026-50",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 16 semanas, com teste treponêmico reagente e VDRL 1:2 na UBS. Relata ter recebido apenas 1 dose de penicilina há 6 meses, sem comprovação de esquema completo nem controle de títulos. Sem alergia conhecida.\n\nAssinale a alternativa que apresenta a conduta MAIS adequada para esse caso.",
     "options": [

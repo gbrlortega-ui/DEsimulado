@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const FUBOG_2025_QUESTIONS: Question[] = [
   {
     "id": "fubog2025-1",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 56 anos, trabalhador da zona rural, chega à emergência do Hospital Universitário em Recife, com quadro de hematêmese em moderada quantidade, de início há 01 hora. Aponta fezes de aspecto “mais enegrecido” (SIC), há 04 dias. Nega demais queixas no momento e episódios prévios semelhantes. Paciente relata ser portador de artrite reumatoide. Endoscopia digestiva alta - Esôfago: forma, calibre, mucosa e distensibilidade normais. Padrão vascular revela um cordão varicoso de médio calibre e dois cordões varicosos de pequeno calibre, azulados, ausência de úlceras, lesões e de manchas vermelhas em terço distal. A transição esofagogástrica encontra-se coincidente com o pinçamento diafragmático. Estômago: Úlcera gástrica na localização de corpo gástrico, com sangramento ativo em jato. Sobre o caso, há as seguintes afirmativas:\n\nI. Trata-se de um caso de hemorragia digestiva alta.\nII. Os achados de hematêmese e melena sugerem uma fonte proximal ao ângulo de Treitz.\nIII. Doença ulcerosa péptica pode ser descartada como hipótese diagnóstica, neste caso.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -27,6 +29,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-2",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 49 anos, farmacêutico, com antecedentes de HAS e DM 2 em uso irregular de losartana, hidroclorotiazida e metformina. Deu entrada no serviço de emergência do hospital, transportado pelo SAMU, com relato de hemiparesia braquiofacial à direita, de início súbito, além de disartria há 1h30 da admissão. Nega histórico de trauma, convulsão, sangramentos, cirurgia recente ou episódios semelhantes anteriormente. Ao exame físico:\n\nestado geral regular, desidratado 1+/4+, anictérico, afebril; ritmo cardíaco irregular em 2 tempos, bulhas normofonéticas, sem sopro, frequência cardíaca: 125 bpm, PA: 180 x 100 mmHg; FR: 18 irpm, SatO₂: 98%; ECG 14 (AO 4 / RV: 4 / RM 6), vigil, disartrico, pupilas isofotorreagentes, força muscular 0/5 em hemicorpo direito e 5/5 em hemicorpo esquerdo; NIHSS: 12 (4. 2 + 5a. 4+ 6a 4+ 10. 2); Rankin prévio à admissão 0 e sem resultado de exames laboratoriais.\n\nSobre o caso, é CORRETO afirmar:",
     "options": [
@@ -49,6 +53,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-3",
+    "topography": "14",
+    "topic": "Acidose e alcalose",
     "module": "Clínica Médica",
     "text": "Paciente, sexo feminino, 65 anos, com antecedente de diabetes mellitus 2, há mais de 20 anos, em tratamento médico irregular e sem controle das doenças de base. Deu entrada no hospital universitário com queixa de inapetência, astenia e sonolência, iniciados há 2 dias. O acompanhante relata que nas últimas 24h os sintomas pioraram e vêm evoluindo com náuseas e vômitos. Nega febre, diarreia, redução da excreção urinária, sintomas gripais ou quadro semelhante anteriormente. Acompanhante informa que o paciente está em uso apenas das medicações domiciliares: sinvastatina 20 mg/dia e metformina 1000 mg/dia. Na inspeção física: frequência cardíaca de 120 bpm, frequência respiratória de 25 rpm, saturação 96%, PA 120/80 mmHg, sem alteração em auscultas cardíacas e respiratória, dor a palpação profunda de epigástrio. Exames Complementares: HGT: 192 mg/dL; hemoglobina: 11.2 g/dl; hematócrito: 33%; VCM: 88 fL; HCM: 28 pg; leucócitos: 6710/mm³; eosinófilos: 300/mm³; segmentados: 3800/mm³; linfócitos totais: 2410/mm³; monócitos: 200/mm²; plaquetas:\n\n170.000/mm³; creatinina: 4.1 mg/dL; ureia: 104 mg/dL; sumário de urina sem alterações; gasometria arterial: pH 7.18; HCO3: 12 mmol/L; PCO2: 22 mmHg; lactato 6.3 mmol/L; BE: - 2 mmol/L; potássio: 5.9mmol/L; sódio: 138 mmol/L; cloro: 108 mmol/L; albumina sérica: 3.0 mg/dL.\n\nSobre o caso, é CORRETO afirmar:",
     "options": [
@@ -72,6 +78,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-4",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Com relação ao rastreamento para displasia evolutiva do quadril na infância, é CORRETO afirmar:",
     "options": [
@@ -94,6 +102,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-5",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "A vacinação é a melhor maneira de proteger a criança contra doenças imunopreveníveis.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -116,6 +126,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-6",
+    "topography": "3.2",
+    "topic": "Peritonite bacteriana espontânea",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 60 anos, hipertenso e portador de cirrose hepática secundária ao etilismo, procura o pronto atendimento queixando-se de dor abdominal há dois dias. Exame físico: estado geral regular, eupneico, ictérico (+/4+), com escala de Glasgow 14 (desorientado). Sem flapping, apresentando sinais vitais estáveis. Ausculta pulmonar e ausculta cardíaca sem alterações. Abdome globoso, flácido e indolor, com presença de maciez móvel, além de semicírculo de Skoda. O toque retal não foi efetuado. Foi realizada paracentese diagnóstica com saída de líquido amarelo citrino. A análise do líquido mostrou o seguinte: albumina: 0,1 g/dL; proteínas totais: 0,6g/dL; glicose: 110 mg/dL; total de células nucleadas: 1440 /mm³ (70% neutrófilos, 10% linfócitos); cultura aeróbia do líquido ascético: Klebsiella pneumoniae (multissensível). Sobre o caso, há as seguintes afirmativas:\n\nI. A principal suspeita diagnóstica é a Peritonite Bacteriana Espontânea (PBE).\nII. Cefalosporinas de 3ª geração são consideradas antibióticos empíricos de primeira escolha no tratamento desses casos.\nIII. O tratamento com antibiótico deve ser iniciado após o resultado de cultura positiva.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -139,6 +151,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-7",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "No Brasil, o câncer de colo do útero, também conhecido como câncer cervical, é o quarto tipo de câncer mais comum entre as mulheres. Sobre o tema, é CORRETO afirmar:",
     "options": [
@@ -161,6 +175,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-8",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "A saúde reprodutiva implica que a pessoa possa ter uma vida sexual segura e satisfatória, com autonomia para se reproduzir e a liberdade de decidir sobre quando e quantas vezes deve fazê-lo. Devem, portanto, ser ofertados a homens e mulheres adultos, jovens e adolescentes informações, acesso e escolha a métodos eficientes, seguros, permissíveis, aceitáveis e não contrários à Lei nº 9.263/1996, além da oferta de outros métodos de regulação da fecundidade e o direito ao acesso a serviços apropriados de saúde para pré-natal, parto e puerpério. Neste contexto, é CORRETO afirmar:",
     "options": [
@@ -183,6 +199,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-9",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Entre os objetivos e usos da vigilância em saúde pública estão:",
     "options": [
@@ -204,6 +222,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-10",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "São quatro as etapas básicas da vigilância e cada uma delas tem atividades e responsáveis específicos dentro do sistema. Sobre isso, há as seguintes afirmativas:\n\nI. É necessário contar com dados de população para usar como denominadores no sistema de vigilância.\nII. A análise envolve principalmente um processo de descrição e comparação de dados com relação a características e atributos de tempo, lugar e pessoa.\nIII. A interpretação dos dados serve para a geração de hipóteses.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -225,6 +245,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-11",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Segundo o código de ética médica, é vedado ao médico:",
     "options": [
@@ -246,6 +268,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-12",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "No Brasil, a ética médica é normatizada pelo Conselho Federal de Medicina (CFM) desde 1957, em suas diferentes hierarquias normativas (Código de Ética Médica, Resoluções e Pareceres), e pelos Conselhos Regionais de Medicina (CRM). Segundo o Código De Ética Médica, é CORRETO afirmar:",
     "options": [
@@ -268,6 +292,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-13",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Com relação às patologias mais comuns entre os brasileiros, é CORRETO afirmar:",
     "options": [
@@ -289,6 +315,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-14",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A medicina preventiva é categorizada em quatro níveis principais: prevenção primária, secundária, terciária e quaternária, cada um abordando diferentes estágios do processo de doença e saúde. A respeito do assunto abordado, é CORRETO afirmar:",
     "options": [
@@ -315,6 +343,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-15",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Os anestésicos são divididos em anestésicos gerais e anestésicos locais, que se diferem principalmente pela capacidade de induzir ou não a perda da consciência. Sobre o assunto, há as seguintes afirmativas:\n\nI. Os anestésicos gerais levam à perda da percepção e resposta aos estímulos externos, cursando com perda da consciência, amnésia anterógrada, analgesia, inibição dos reflexos autônomos e relaxamento da musculatura esquelética.\nII. Bloqueio neuromuscular: pode ser feito com succinilcolina ou rocurônio para facilitar a intubação orotraqueal.\nIII. Opioides não podem ser utilizados para controle dos reflexos autonômicos, somente como para auxílio na analgesia.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -337,6 +367,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-16",
+    "topography": "6.2",
+    "topic": "Fraturas",
     "module": "Cirurgia",
     "text": "Sobre fraturas ósseas, é CORRETO afirmar:",
     "options": [
@@ -359,6 +391,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-17",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "A Insuficiência Cardíaca (IC) corresponde à incapacidade do coração em bombear o sangue adequadamente devido à disfunção sistólica, diastólica ou ambas, de um ou dos dois ventrículos. A respeito do assunto, é CORRETO afirmar:",
     "options": [
@@ -381,6 +415,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-18",
+    "topography": "13",
+    "topic": "Transtorno bipolar",
     "module": "Clínica Médica",
     "text": "Os transtornos de humor são distúrbios emocionais que consistem em períodos prolongados de tristeza, humor elevado, ou ambos. Transtornos do humor podem ocorrer em adultos, adolescentes ou crianças. Sobre o tema, é CORRETO afirmar:",
     "options": [
@@ -402,6 +438,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-19",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Cirurgia",
     "text": "De acordo com as técnicas cirúrgicas utilizadas em bariátricas, é CORRETO afirmar:",
     "options": [
@@ -424,6 +462,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-20",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Clínica Médica",
     "text": "As Infecções Sexualmente Transmissíveis (IST) podem se manifestar por meio de lesões, corrimentos, entre outros possíveis sintomas, como dor pélvica, disúria, lesões de pele e o aumento de linfonodos. A respeito do assunto, é CORRETO afirmar:",
     "options": [
@@ -445,6 +485,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-21",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Paciente, sexo feminino, 2 anos, foi diagnosticada com bronquiolite após apresentar chiado no peito e dificuldade para respirar. Ela não tem histórico de asma na família. Sobre o caso, há as seguintes afirmativas:\n\nI. A bronquiolite é geralmente causada por uma infecção bacteriana ou viral, a depender do caso.\nII. A nebulização pode ser um tratamento eficaz, porém não o único, para aliviar os sintomas da criança.\nIII. A bronquiolite é mais comum em crianças menores de dois anos.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -466,6 +508,7 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-22",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Paciente, sexo masculino, 3 anos, apresenta febre alta que desaparece subitamente, seguida por um exantema maculopapular que se inicia no tronco e se espalha para o rosto e membros, sem outros sintomas significativos. A mãe nega relatos de colegas com sintomas semelhantes. Nesse caso, a doença exantemática mais provável é:",
     "options": [
@@ -488,6 +531,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-23",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "A última doença erradicada no Brasil graças às campanhas de vacinação do Programa Nacional de Imunização (PNI) é:",
     "options": [
@@ -510,6 +555,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-24",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "A recomendação do Ministério da Saúde para o aleitamento materno exclusivo é:",
     "options": [
@@ -531,6 +578,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-25",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "As áreas de avaliação do desenvolvimento neuropsicomotor segundo o teste de Gesell são:",
     "options": [
@@ -552,6 +601,7 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-26",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Um recém-nascido, aos cinco minutos de vida, apresenta choro vigoroso, frequência cardíaca de 110 batimentos por minuto, chora quando estimulado, tem movimentos ativos e a pele rosada. Sobre o caso, há as seguintes afirmativas:\n\nI. O choro vigoroso recebe 2 pontos na escala de Apgar.\nII. A frequência cardíaca de 110 batimentos por minuto recebe 2 pontos na escala de Apgar.\nIII. A resposta ao estímulo com choro recebe 1 ponto na escala de Apgar.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -573,6 +623,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-27",
+    "topography": "9",
+    "topic": "Leucemias",
     "module": "Pediatria",
     "text": "Com base no Protocolo Clínico e Diretrizes Terapêuticas (PCDT) da leucemia mieloide crônica de crianças e adolescentes, o critério de inclusão para o tratamento com Inibidores de Tirosina-quinase (ITQ) em pacientes pediátricos com diagnóstico é:",
     "options": [
@@ -595,6 +647,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-28",
+    "topography": "1.1",
+    "topic": "Epilepsia",
     "module": "Pediatria",
     "text": "Com base no protocolo do Ministério da Saúde para a avaliação e conduta da epilepsia na atenção básica, o principal critério para o diagnóstico de epilepsia em crianças é:",
     "options": [
@@ -616,6 +670,7 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-29",
+    "topography": "11",
     "module": "Pediatria",
     "text": "De acordo com o consenso brasileiro sobre alergia alimentar, a principal vantagem da utilização de fórmulas extensamente hidrolisadas em comparação com fórmulas parcialmente hidrolisadas no manejo de alergia ao leite de vaca em lactentes é:",
     "options": [
@@ -638,6 +693,7 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-30",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Paciente, 6 anos, apresenta quadro de infecção bacteriana pelo estreptococo do grupo A, com exantema, odinofagia e febre alta (38,4°C). A mãe notou o aparecimento de palidez em região perioral, como na imagem a seguir:\n\nEsse sinal é característico do quadro clínico da criança e é conhecido como:",
     "options": [
@@ -661,6 +717,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-31",
+    "topography": "7.2",
+    "topic": "Escabiose",
     "module": "Pediatria",
     "text": "Paciente, sexo masculino, 7 anos, apresenta coceira intensa, especialmente à noite, e erupções cutâneas com pequenas bolhas e linhas finas nos espaços entre os dedos, pulsos e axilas. Sua mãe relata que os sintomas começaram após uma visita a um acampamento escolar. Sobre o caso, há as seguintes afirmativas:\n\nI. A escabiose é causada pelo ácaro Sarcoptes Pediculoses.\nII. A transmissão da escabiose ocorre principalmente pelo contato direto pele a pele.\nIII. O tratamento de escolha para escabiose é a aplicação de antibióticos tópicos.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -683,6 +741,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-32",
+    "topography": "11",
+    "topic": "Prematuridade",
     "module": "Pediatria",
     "text": "Entre as combinações a seguir, a que classifica um recém-nascido como Pequeno para a Idade Gestacional (PIG), considerando a idade gestacional e peso ao nascer, é:",
     "options": [
@@ -709,6 +769,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-33",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "A classificação para a asma em um paciente que apresenta sintomas diurnos mais de duas vezes por semana, mas menos de uma vez por dia, e desperta à noite com sintomas mais de duas vezes por mês é:",
     "options": [
@@ -730,6 +792,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-34",
+    "topography": "4.1",
+    "topic": "Síndrome nefrótica",
     "module": "Pediatria",
     "text": "A causa mais comum de Síndrome nefrótica em crianças é:",
     "options": [
@@ -751,6 +815,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-35",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "A forma mais comum de cardiopatia congênita é:",
     "options": [
@@ -772,6 +838,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-36",
+    "topography": "7.2",
+    "topic": "Impetigo",
     "module": "Pediatria",
     "text": "Paciente, sexo feminino, 3 anos, apresenta bolhas flácidas e superficiais no tronco, que se rompem facilmente, deixando uma base úmida e eritematosa. Sobre o caso, há as seguntes afirmativas:\n\nI. O diagnóstico mais provável é impetigo bolhoso.\nII. O impetigo bolhoso é causado por Streptococcus pyogenes.\nIII. A antibioticoterapia deve ser realizada preferencialmente por cefalosporina de 3ª geração.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -794,6 +862,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-37",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Pediatria",
     "text": "Entre os achados laboratoriais a seguir, o mais indicativo de cetoacidose diabética é:",
     "options": [
@@ -816,6 +886,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-38",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "O estágio de Tanner em que a menarca geralmente ocorre é:",
     "options": [
@@ -860,6 +932,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-40",
+    "topography": "11",
+    "topic": "Prematuridade",
     "module": "Pediatria",
     "text": "Um recém-nascido com 28 semanas de idade gestacional e peso ao nascer de 900g é:",
     "options": [
@@ -883,6 +957,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-41",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "A avaliação da gravidade da pancreatite aguda pode ser feita por diversos critérios. Sobre isso, há as seguintes afirmativas:\n\nI. A Proteína C Reativa (PCR) acima de 250mg/dl em 48 horas indica alto risco de necrose pancreática.\nII. O balanço hídrico diário é de significativa relevância para a avaliação da gravidade da pancreatite aguda.\nIII. Critérios como Sequential Organ Failure Assessment (SOFA), Marshall e Acute Physiology and Chronic Health Evalution (APACHE) II são utilizados para avaliar complicações sistêmicas.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -905,6 +981,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-42",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 35 anos, que após cirurgia abdominal apresenta um abaulamento na região da cicatriz cirúrgica, acompanhado de dor e sensação de peso. O tipo de hérnia mais provável e o principal fator de risco associado são:",
     "options": [
@@ -927,6 +1005,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-43",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Cirurgia",
     "text": "Paciente de 65 anos, com histórico de fibrilação atrial e hipertensão arterial controlada, comparece à Unidade de Pronto-Atendimento relatando dor abdominal intensa, desproporcional às alterações do exame físico. O diagnóstico mais provável é:",
     "options": [
@@ -949,6 +1029,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-44",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "A pontuação mínima no escore de Alvarado que indica a necessidade de intervenção cirúrgica é:",
     "options": [
@@ -970,6 +1052,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-45",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Com base nos critérios de Tóquio de 2007 e suas atualizações em 2013 e 2018, que sugerem diferentes abordagens para a drenagem biliar e o uso de antibióticos, é CORRETO afirmar:",
     "options": [
@@ -992,6 +1076,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-46",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Nas cirurgias, o uso de diferentes tipos de fios de sutura é essencial para o fechamento adequado de ferimentos e a aproximação ideal dos bordos. Sobre o assunto, há as seguintes afirmativas:\n\nI. Os fios monofilamentares são mais suscetíveis a infecções devido ao maior atrito com os tecidos.\nII. Os fios multifilamentares são menos suscetíveis a infecções, mas podem romper durante a manipulação.\nIII. A codificação por cor dos fios de sutura é uma prática comum para evitar confusões durante o ato operatório.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1013,6 +1099,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-47",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Paciente, 62 anos, com diagnóstico prévio de úlcera duodenal, apresenta sangramento ativo em jato durante endoscopia digestiva alta após relatar presença de sangue nas fezes. A classificação para úlcera, de acordo com a classificação de Forrest, e o risco de ressangramento são:",
     "options": [
@@ -1035,6 +1123,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-48",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "Sobre as manifestações extraintestinais da Doença Inflamatória Intestinal (DII), é CORRETO afirmar:",
     "options": [
@@ -1057,6 +1147,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-49",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Sobre o esôfago de Barrett, é CORRETO afirmar que:",
     "options": [
@@ -1079,6 +1171,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-50",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "O método de escolha para confirmação diagnóstica da diverticulite aguda é:",
     "options": [
@@ -1100,6 +1194,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-51",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Durante o período pós-operatório, é essencial monitorar diversas condições do paciente, tais como:\n\nI. A hidratação e o balanço hídrico do paciente devem ser analisados diariamente.\nII. A movimentação precoce do paciente é recomendada para prevenir o acúmulo de secreções.\nIII. A dor pós-operatória é mais intensa após 72 horas do procedimento.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1122,6 +1218,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-52",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "A American Society of Anesthesiology (ASA) mais apropriada para uma criança de 8 anos com asma exacerbada e obesidade mórbida, que está sendo avaliada para uma cirurgia de apendicectomia, é:",
     "options": [
@@ -1143,6 +1241,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-53",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente, 35 anos, que chega ao pronto-socorro após um acidente de carro, com dificuldade respiratória e sinais de enfisema subcutâneo. Nesse caso, a conduta inicial para garantir a via aérea pérvia é:",
     "options": [
@@ -1166,6 +1266,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-54",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "A imagem a seguir mostra uma área (b) anatômica denominada de “trígono lombar inferior”, cuja delimitação se dá pela crista ilíaca, músculo oblíquo externo e músculo latíssimo do dorso. Quando há uma fragilidade nessa região, em raros casos, pode-se surgir uma hérnia. A hérnia que se localiza nessa região é conhecida como:",
     "options": [
@@ -1189,6 +1291,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-55",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "Entre as opções a seguir, o fator de risco para o desenvolvimento da Doença de Crohn é:",
     "options": [
@@ -1211,6 +1315,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-56",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Cirurgia",
     "text": "A gastrectomia vertical, também conhecida como cirurgia de Sleeve, é uma técnica bariátrica que transforma o estômago em um tubo. Sobre o assunto, há as seguintes afirmativas:\n\nI. A gastrectomia vertical é considerada uma técnica cirúrgica puramente restritiva.\nII. A gastrectomia vertical não apresenta eficácia significativa no controle da hipertensão.\nIII. A capacidade do estômago após a gastrectomia vertical é de 80 a 100 mililitros.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1233,6 +1339,7 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-57",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Sobre a anatomia do reto e canal anal, é CORRETO afirmar:",
     "options": [
@@ -1255,6 +1362,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-58",
+    "topography": "3.1",
+    "topic": "Fissura anal",
     "module": "Cirurgia",
     "text": "Fissuras anais são pequenas rupturas ou cortes no revestimento do canal anal, frequentemente causadas por trauma durante a evacuação, constipação ou diarreia. Elas podem causar dor intensa, sangramento e desconforto durante as evacuações. O tratamento das fissuras anais varia conforme a gravidade e a duração dos sintomas, podendo incluir medidas conservadoras ou intervenções cirúrgicas. Sobre o tratamento das fissuras anais, é CORRETO afirmar:",
     "options": [
@@ -1276,6 +1385,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-59",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Cirurgia",
     "text": "Paciente, 45 anos, com histórico de uso crônico de Anti-Inflamatórios Não Esteroides (AINEs), que apresenta dor epigástrica intensa piorando após as refeições e com endoscopia revelando uma úlcera gástrica. Nesse caso, o tratamento mais indicado é:",
     "options": [
@@ -1300,6 +1411,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-60",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Paciente, 10 anos, com uma laceração na face causada por uma queda há 20 horas, sem sinais de infecção e com a ferida limpa. Nesse caso, a melhor abordagem para sutura é:",
     "options": [
@@ -1322,6 +1435,7 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-61",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "As vulvovaginites e vaginoses representam queixas frequentes nos consultórios de ginecologia. Sobre o assunto, há as seguintes afirmativas:\n\nI. A vaginose citolítica é causada pela proliferação excessiva de Lactobacillus e pela redução do pH vaginal.\nII. A vaginite inflamatória descamativa é uma forma comum de vaginite purulenta crônica.\nIII. A vaginite aeróbica é caracterizada pela presença de bactérias aeróbicas entéricas e redução de Lactobacillus.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1344,6 +1458,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-62",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, gestante de 32 semanas, chega ao pronto-socorro com sangramento vaginal moderado e dor abdominal intensa. Após diagnóstico de descolamento prematuro de placenta, a conduta mais adequada para o caso é:",
     "options": [
@@ -1366,6 +1482,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-63",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 28 anos, apresenta teste de HPV positivo e citologia com ASC-US. A abordagem mais adequada para esse caso é:",
     "options": [
@@ -1388,6 +1506,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-64",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 30 anos, com histórico de múltiplos parceiros sexuais, apresenta lesões papilares na região anogenital. O método diagnóstico mais adequado para confirmar a presença de condiloma é:",
     "options": [
@@ -1410,6 +1530,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-65",
+    "topography": "5.1",
+    "topic": "Candidíase vaginal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 45 anos, imunocomprometida, apresenta prurido vulvar, dispareunia e corrimento vaginal branco, com relato de cinco episódios semelhantes no último ano. O tratamento mais adequado para esta paciente é:",
     "options": [
@@ -1432,6 +1554,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-66",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "A interpretação da Cardiotografia (CTG) anteparto requer critérios bem estabelecidos para avaliar a condição fetal, incluindo a variabilidade da Frequência Cardíaca Fetal (FCF) e a presença de acelerações e desacelerações. Sobre o assunto, há as seguintes afirmativas:\n\nI. A variabilidade da FCF basal é considerada moderada quando a amplitude é de 6 a 25 bpm.\nII. Desacelerações tardias são caracterizadas por uma queda abrupta da FCF com nadir ≥ 15 bpm e duração ≥ 15 segundos.\nIII. A presença de acelerações transitórias da FCF é um indicador de reatividade fetal.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1454,6 +1578,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-67",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, com 28 semanas de gestação, apresentando sangramento vaginal moderado, hipertonia uterina significativa, aumento da frequência cardíaca e alteração da vitalidade fetal com feto vivo. O grau mais provável de descolamento prematuro de placenta é:",
     "options": [
@@ -1475,6 +1601,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-68",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 32 anos, gestante com histórico de duas cesarianas anteriores e placenta de implantação anterior baixa. A conduta recomendada para o diagnóstico e planejamento do parto é:",
     "options": [
@@ -1497,6 +1625,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-69",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "A abordagem cirúrgica recomendada para casos de Sangramento Uterino Anormal (SUA)\n\ncausado por miomas submucosos é:",
     "options": [
@@ -1519,6 +1649,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-70",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "A principal função da progesterona durante a fase lútea do ciclo menstrual é:",
     "options": [
@@ -1541,6 +1673,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-71",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "A densidade mamária é um fator que pode influenciar a eficácia dos métodos de rastreamento do câncer de mama. Sobre o assunto, há as seguintes afirmativas:\n\nI. A mamografia tem baixa sensibilidade em mamas densas.\nII. A ressonância magnética é recomendada anualmente para mulheres de alto risco.\nIII. A tomossíntese mamária não deve ser utilizada em locais onde está disponível.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1564,6 +1698,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-72",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "De acordo com os critérios clínicos de elegibilidade para métodos contraceptivos segundo a Organização Mundial de Saúde (OMS), é CORRETO afirmar:",
     "options": [
@@ -1585,6 +1721,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-73",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "O tratamento padrão de primeira linha mais indicado para câncer de ovário avançado é:",
     "options": [
@@ -1607,6 +1745,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-74",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, 45 anos, com queixa de perda urinária ao esforço e sem histórico de cirurgias pélvicas. A conduta mais adequada em relação ao uso do Estudo Urodinâmico (EUD) na abordagem da Incontinência Urinária (IU) feminina é:",
     "options": [
@@ -1628,6 +1768,7 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-75",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 16 anos, apresenta ausência de menstruação, dor pélvica cíclica e caracteres sexuais secundários desenvolvidos. O diagnóstico mais provável é:",
     "options": [
@@ -1650,6 +1791,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-76",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "A toxoplasmose congênita pode causar sérias complicações fetais. Sobre o rastreamento e tratamento da toxoplasmose durante a gravidez, há as seguintes afirmativas:\n\nI. A pesquisa de toxoplasmose é obrigatória no Brasil.\nII. O tratamento da toxoplasmose iniciado nas primeiras três semanas de soroconversão reduz a transmissão entre mãe e o feto.\nIII. Não há evidências de que o tratamento da toxoplasmose durante a gravidez melhora os resultados neonatais.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1672,6 +1815,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-77",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre os regimes de uso dos Contraceptivos Orais Combinados (COCs), é CORRETO afirmar:",
     "options": [
@@ -1693,6 +1838,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-78",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "As alternativas, que estão de acordo com as contraindicações absolutas (categoria 4) para o uso de anticoncepcionais orais combinados, segundo a OMS, são:",
     "options": [
@@ -1715,6 +1862,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-79",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "A vacina contra o HPV disponível no Sistema Único de Saúde (SUS) e os tipos de HPV que ela previne são:",
     "options": [
@@ -1737,6 +1886,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-80",
+    "topography": "5.2",
+    "topic": "Gravidez ectópica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre o tratamento da gravidez ectópica, é CORRETO afirmar:",
     "options": [
@@ -1759,6 +1910,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-81",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Os estudos epidemiológicos podem ser classificados de acordo com a intervenção do investigador e o propósito do estudo. Sobre o assunto, há as seguintes afirmativas:\n\nI. Estudos ecológicos focam em grupos de pessoas e utilizam áreas geográficas como unidade de estudo.\nII. Ensaios clínicos são estudos retrospectivos que visam avaliar a eficácia de intervenções terapêuticas.\nIII. Estudos longitudinais podem ser prospectivos ou retrospectivos e têm como objetivo analisar a incidência de casos ao longo do tempo.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1782,6 +1935,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-82",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "A relação entre sensibilidade e especificidade é:",
     "options": [
@@ -1804,6 +1959,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-83",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O conceito de Sistema Epidemiológico no modelo sistêmico de epidemiologia é:",
     "options": [
@@ -1825,6 +1982,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-84",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre a criação do Sistema Único de Saúde (SUS) na Constituição Federal de 1988, é CORRETO afirmar que:",
     "options": [
@@ -1847,6 +2006,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-85",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre as competências do SUS, conforme estabelecido na Constituição e na Lei nº 8.080, é CORRETO afirmar:",
     "options": [
@@ -1869,6 +2030,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-86",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "A Declaração de Óbito (DO) é um documento padronizado e de uso obrigatório em todo o território nacional. Sobre o assunto, há as seguintes afirmativas:\n\nI. A DO deve ser emitida pelo cartório de registro civil.\nII. A via amarela da DO deve ser arquivada no prontuário do paciente.\nIII. A DO foi atualizada pela última vez em 2014.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1890,6 +2053,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-87",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Paciente, sexo feminino, 14 anos, procura a Unidade Básica de Saúde (UBS) para consulta de rotina. No momento da consulta, está desacompanhada e menciona que quer começar a usar anticoncepcional, pois pretende ter relações sexuais com o namorado, de 18 anos. No que diz respeito à conduta médica, a abordagem mais adequada é:",
     "options": [
@@ -1912,6 +2077,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-88",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Sobre a Rede Interagencial de Informações para a Saúde (RIPSA), é CORRETO afirmar:",
     "options": [
@@ -1933,6 +2100,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-89",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Paciente, 45 anos, portador de HIV, é acompanhado por Unidade Básica de Saúde (UBS), relata que não contou à família, pois “não quer preocupar ninguém”. Tempos depois, o agente de saúde comunica que ele está internado por pneumonia em um hospital de referência. A mãe comparece à UBS solicitando uma cópia do prontuário, pois deseja levá-lo ao hospital para que a equipe conheça os antecedentes pessoais do paciente. A conduta apropriada para o caso é:",
     "options": [
@@ -1955,6 +2124,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-90",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Sobre o principal objetivo da prevenção quinquenária, é CORRETO afirmar:",
     "options": [
@@ -1977,6 +2148,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-91",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A atenção secundária à saúde envolve profissionais mais específicos e maior demanda tecnológica, sendo responsável por casos de complexidade intermediária. Sobre o assunto, há as seguintes afirmativas:\n\nI. Unidades de Pronto Atendimento (UPAs) representam um exemplo de atuação da atenção secundária.\nII. A atenção secundária é caracterizada pelo uso de tecnologias avançadas e procedimentos invasivos.\nIII. Serviços de urgência e emergência são comumente utilizados na atenção secundária.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1999,6 +2172,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-92",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "O papel do Ministério da Saúde e do Sistema Único de Saúde (SUS) na saúde do trabalhador é:",
     "options": [
@@ -2020,6 +2195,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-93",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O modelo explicativo do processo saúde-doença predominante na atualidade que é criticado por sua visão fragmentária e mecanicista é:",
     "options": [
@@ -2041,6 +2218,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-94",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Com relação à importância da atualização da lista nacional de agravos de notificação compulsória pela Portaria GM/MS Nº 217/2023, é CORRETO afirmar que:",
     "options": [
@@ -2062,6 +2241,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-95",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Sobre a transição epidemiológica no Brasil, é CORRETO afirmar:",
     "options": [
@@ -2083,6 +2264,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-96",
+    "topography": "5.2",
+    "topic": "Idade gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "A estimativa da Idade Gestacional (IG) é um passo crucial na primeira consulta de pré-natal. Sobre o assunto, há as seguintes afirmativas:\n\nI. A idade gestacional é estimada com base na Data da Última Menstruação (DUM) e confirmada por ultrassonografia no segundo trimestre.\nII. A regra de Naegele é utilizada para calcular a data provável do parto, somando 7 dias à DUM e subtraindo dois meses.\nIII. Ciclos menstruais irregulares podem contribuir para erros na estimativa da DUM.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -2105,6 +2288,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-97",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Sobre a sensibilidade e especificidade nos testes diagnósticos, é CORRETO afirmar:",
     "options": [
@@ -2127,6 +2312,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-98",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Sobre os princípios e diretrizes da Atenção Básica no SUS, é CORRETO afirmar:",
     "options": [
@@ -2148,6 +2335,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-99",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Com relação ao período de incubação e transmissibilidade dos arbovírus, é CORRETO afirmar que:",
     "options": [
@@ -2171,6 +2360,8 @@ export const FUBOG_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "fubog2025-100",
+    "topography": "10",
+    "topic": "Malária",
     "module": "Clínica Médica",
     "text": "Paciente, 35 anos, que recentemente voltou de uma viagem à Amazônia, apresenta febre alta, calafrios, sudorese intensa e cefaleia. Após exame de sangue, foi diagnosticado com malária. A espécie de Plasmodium mais provável pela infecção é:",
     "options": [

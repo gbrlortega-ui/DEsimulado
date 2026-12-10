@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const HNMD_2026_QUESTIONS: Question[] = [
   {
     "id": "hnmd2026-1",
+    "topography": "1.3",
+    "topic": "Vertigem",
     "module": "Clínica Médica",
     "text": "Uma mulher de 75 anos comparece em consulta se queixando de vertigem, desequilíbrio e surdez há 5 meses. Qual nervo craniano pode estar afetado?",
     "options": [
@@ -27,6 +29,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-2",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Entre as doenças e agravos abaixo, assinale aquela que NÃO é de notificação compulsória imediata (até 24 horas) para as Secretarias Municipais de Saúde.",
     "options": [
@@ -52,6 +56,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-3",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Qual é o distúrbio do equilíbrio ácido-base esperado nos casos de cetoacidose diabética?",
     "options": [
@@ -74,6 +80,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-4",
+    "topography": "14",
+    "topic": "Crise hipertensiva",
     "module": "Clínica Médica",
     "text": "O medicamento mais utilizado no Brasil para emergência hipertensiva é o nitroprussiato de sódio. Esse fármaco é metabolizado em cianeto, que pode causar:",
     "options": [
@@ -96,6 +104,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-5",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Uma mulher de 34 anos, obesa e tabagista, fraturou o tornozelo direito há 10 dias e está com uma imobilização. Deu entrada no pronto-socorro com quadro de dispneia súbita há 1 hora, com piora progressiva. Ao exame, constata-se diminuição do murmúrio vesicular à direita, esforço respiratório, SatO₂: 80% em ar ambiente, pressão arterial 80x60mmHg, frequência cardíaca 120 bpm. Tomografia de tórax com contraste revela falha de enchimento em artéria pulmonar direita. Qual é o tratamento mais adequado para a paciente?",
     "options": [
@@ -117,6 +127,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-6",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Na avaliação de um paciente vítima de trauma, qual é a primeira conduta a ser tomada?",
     "options": [
@@ -138,6 +150,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-7",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um teste foi desenvolvido para detectar tuberculose em 400 pacientes com diagnóstico de vírus da imunodeficiência humana (HIV). Dos 400 indivíduos, 160 realmente tinham tuberculose, mas apenas 120 deles testaram positivo. Entre os indivíduos que não tinham tuberculose, 60 testaram positivo. Com base nesses dados, assinale a alternativa que apresenta o percentual de sensibilidade, especificidade, valor preditivo positivo (VPP) e valor preditivo negativo (VPN) do teste, respectivamente.",
     "options": [
@@ -161,6 +175,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-8",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Entre as estratégias e definições do Sistema Único de Saúde (SUS), podemos citar:",
     "options": [
@@ -183,6 +199,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-9",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 10 semanas de gestação chega ao pronto-socorro com sangramento vaginal moderado e dor em cólica. Ao exame especular, o colo está fechado. Ultrassonografia mostra embrião com batimentos cardíacos e descolamento trofoblástico. Qual o diagnóstico mais provável?",
     "options": [
@@ -204,6 +222,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-10",
+    "topography": "5.2",
+    "topic": "Isoimunização Rh",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante G2P1A0, com 28 semanas de gestação, comparece ao pré-natal com histórico de parto anterior com recém-nascido ictérico que necessitou de exanguinotranfusão. Na gestação atual, é Rh negativa, Coombs indireto positivo (título 1:64) e o parceiro é Rh positivo. A ultrassonografia obstétrica com Doppler mostra velocidade da artéria cerebral média (ACM) com pico sistólico de 1,65 MoM. Qual a conduta mais adequada neste momento?",
     "options": [
@@ -226,6 +246,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-11",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Em relação à asma, assinale a alternativa INCORRETA.",
     "options": [
@@ -247,6 +269,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-12",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Em relação à Doença Pulmonar Obstrutiva Crônica (DPOC), assinale a alternativa correta.",
     "options": [
@@ -268,6 +292,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-13",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Um mulher multípara em trabalho de parto, com apresentação cefálica, já com dilatação completa, inicia a fase de expulsão. O feto encontra-se em posição occipital posterior, o que pode dificultar a progressão do parto. Qual das alternativas a seguir descreve corretamente o mecanismo compensatório que o feto realiza para facilitar a passagem pelo canal vaginal?",
     "options": [
@@ -290,6 +316,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-14",
+    "topography": "15",
+    "topic": "Bioestatística",
     "module": "Saúde Coletiva",
     "text": "Uma gestante assintomática realizou um teste para toxoplasmose com resultado de IgM reagente isoladamente, após apresentar 2 testes anteriores negativos para IgM e IgG. Ela iniciou tratamento específico e após 3 semanas realizou novo teste, cujo resultado foi negativo para ambas imunoglobulinas. O que ocorreu nesse caso?",
     "options": [
@@ -312,6 +340,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-15",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Em relação a imunizações podemos afirmar que:",
     "options": [
@@ -333,6 +363,7 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-16",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Qual dos seguintes tumores benignos do esôfago é mais comum e apresenta predominância no sexo masculino?",
     "options": [
@@ -355,6 +386,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-17",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Pediatria",
     "text": "A principal causa de parada cardiorrespiratória em crianças é a hipóxia tecidual levando à assistolia. Porém, existem ritmos em que é necessário o uso de desfibriladores. Assinale a alternativa que apresenta ritmos considerados chocáveis e a potência inicial mínima da carga a ser colocada no desfibrilador, em Joules (J) /Kilo (Kg).",
     "options": [
@@ -377,6 +410,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-18",
+    "topography": "2.2",
+    "topic": "Valvopatias",
     "module": "Clínica Médica",
     "text": "Um rapaz de 20 anos queixa-se de tosse e hemoptise há 5 dias, evoluindo com dispneia aos mínimos esforços e ortopneia. Observa-se, na ausculta cardíaca, um sopro diastólico rude na região do ápice do coração. Qual é a provável valvopatia desse rapaz?",
     "options": [
@@ -399,6 +434,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-19",
+    "topography": "9",
+    "topic": "Síndrome de lise tumoral",
     "module": "Clínica Médica",
     "text": "Qual alteração a seguir está presente na Síndrome de Lise Tumoral?",
     "options": [
@@ -420,6 +457,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-20",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Um paciente de 3 anos, foi internado na unidade de terapia intensiva (UTI) Pediátrica, intubado e ventilando com parâmetros elevados, começa a apresentar queda de saturação e bradicardia. A Equipe de enfermagem chama a médica que está de plantão na UTI Pediátrica. Começam a ventilar manualmente o paciente com bolsa a 100%, obtendo melhora da cor, frequência cardíaca e saturação. A médica realiza aspiração do tubo sem saída de secreção significativa e a sonda passa sem dificuldade, checa o tamanho e posição de tubo orotraqueal (TOT) sem alteração e realiza ausculta respiratória evidenciando murmúrio reduzido em hemitórax direito, hipertimpânico a percussão e expansibilidade reduzida a direita. Qual foi a causa da piora súbita da criança?",
     "options": [
@@ -442,6 +481,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-21",
+    "topography": "9",
+    "topic": "CIVD",
     "module": "Clínica Médica",
     "text": "O diagnóstico de coagulação intravascular disseminada (CIVD) é baseado nos achados clínicos em combinação com parâmetros laboratoriais e somente pode ser feito se houver uma condição primária sabidamente associada a CIVD. Dentre os achados laboratoriais, qual NÃO está associado ao CIVD?",
     "options": [
@@ -463,6 +504,7 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-22",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 68 anos, nulípara, com menarca aos 11 anos e menopausa aos 55, com mãe que teve câncer de mama aos 59 anos, procura atendimento para rastreamento de câncer de mama. Apresenta índice de massa corporal (IMC) de 32 kg/m², não usa terapia hormonal e nunca realizou mamografia. Diante do cenário clínico e com base nos dados estatísticos consolidados, qual das alternativas abaixo expressa corretamente os principais fatores de risco epidemiológicos para o desenvolvimento do câncer de mama?",
     "options": [
@@ -484,6 +526,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-23",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "A prevenção de deficiência de vitamina D, conforme o Departamento Científico de Nutrologia da Sociedade Brasileira de Pediatria, é realizada para todas as crianças:",
     "options": [
@@ -505,6 +549,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-24",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Um homem de 70 anos, obeso e hipertenso, procura pronto-socorro por sensação de \"batedeira\" há 2 dias. Ao solicitar um eletrocardiograma (ECG), observa-se um ritmo irregular, frequência cardíaca em torno de 120 bpm, ausência de onda P, QRS estreito, sem sinais de sobrecarga ou isquemia. Somente pela descrição, é possível concluir que esse paciente possui:",
     "options": [
@@ -527,6 +573,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-25",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "No fluxograma de abordagem do paciente com suspeita de apendicite, um paciente do sexo masculino com menos de 48 horas de sintomas, peritonite localizada e apresentação clínica clássica deve ser inicialmente submetido a:",
     "options": [
@@ -548,6 +596,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-26",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Segundo a classificação de Hinchey, qual o achado característico do Estágio III da diverticulite complicada?",
     "options": [
@@ -569,6 +619,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-27",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante de 24 anos, primigesta, 14 semanas, tem dieta pobre em laticínios, e não aparenta comorbidades. Durante consulta de pré-natal, a médica assistente propõe o uso profilático de carbonato de cálcio. Qual é a justificativa mais adequada?",
     "options": [
@@ -591,6 +643,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-28",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente climatérica de 50 anos procura alívio para fogachos, sem histórico de doença tromboembólica, mas com história prévia de câncer de mama. Qual a melhor abordagem?",
     "options": [
@@ -613,6 +667,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-29",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Qual agente etiológico mais comum até os 2 meses de idade para pneumonia comunitária?",
     "options": [
@@ -636,6 +692,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-30",
+    "topography": "1.1",
+    "topic": "TCE",
     "module": "Pediatria",
     "text": "O traumatismo cranioencefálico (TCE) é um dos acidentes mais frequentes em pediatria. Os TCEs classificados como grave são aqueles onde a Escala de Coma de Glasgow (ECG) é menor ou igual a 8. O paciente que sofreu um acidente automobilístico e no momento do seu exame físico abre o olho em reposta a dor, apresenta-se falando sons incompreensíveis e com movimentos de decorticação, possui qual valor na ECG?",
     "options": [
@@ -657,6 +715,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-31",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Qual das complicações abaixo está entre as mais graves e precoces após o bypass gástrico em Y de Roux laparoscópico, tendo a expertise do cirurgião uma influência significativa?",
     "options": [
@@ -678,6 +738,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-32",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "São exemplos de doenças de transmissão direta mediata, EXCETO:",
     "options": [
@@ -699,6 +761,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-33",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Segundo a 'regra dos noves' aplicada na avaliação de queimaduras, qual é a estimativa da porcentagem da área de superfície corporal total (ASCT) correspondente à face anterior do tronco de uma criança?",
     "options": [
@@ -720,6 +784,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-34",
+    "topography": "14",
+    "topic": "Insuficiência respiratória",
     "module": "Pediatria",
     "text": "Um paciente de 2 anos, foi internado na unidade de terapia intensiva (UTI) Pediátrica com quadro de pneumonia comunitária há 2 dias, em ventilação mecânica invasiva. Os parâmetros ventilatórios são: pressão inspiratória 16 cmH₂O (acima da PEEP) x PEEP 8 cmH₂O x FR 25 irpm x tempo inspiratório 0,7 x FiO₂ 100%, gerando volume corrente de 7,5 mL/kg. Colhida a gasometria arterial: pH 7,30, pO₂ 90, pCO₂ 45, bicarbonato 18 mEq/L, SatO₂ 90%. Qual parâmetro ventilatório pode ser alterado para melhorar a oxigenação do paciente?",
     "options": [
@@ -742,6 +808,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-35",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "São fatores que favorecem o aparecimento de doenças emergentes, EXCETO:",
     "options": [
@@ -762,6 +830,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-36",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Em relação à abordagem do trauma esplênico, assinale a alternativa correta.",
     "options": [
@@ -783,6 +853,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-37",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em relação aos estudos de caso controle, os principais vieses são:",
     "options": [
@@ -804,6 +876,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-38",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Cirurgia",
     "text": "Qual é a causa mais comum de hemorragia gastrointestinal baixa em adultos?",
     "options": [
@@ -825,6 +899,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-39",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Sobre o diabetes mellitus, assinale a alternativa correta.",
     "options": [
@@ -846,6 +922,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-40",
+    "topography": "6.1",
+    "topic": "Artrite reumatoide",
     "module": "Clínica Médica",
     "text": "O metotrexato é um dos fármacos para tratamento da artrite reumatoide. Os efeitos adversos mais frequentemente observados são anemia, neutropenia, náuseas e vômitos, mucosite e elevação de enzimas hepáticas. A fim de minimizar efeitos adversos, sugere-se associação do metotrexato com:",
     "options": [
@@ -868,6 +946,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-41",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre o teste oral de tolerância à glicose (TOTG) de 75g na gestação, é correto afirmar que:",
     "options": [
@@ -889,6 +969,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-42",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Cirurgia",
     "text": "De acordo com a classificação de Johnson para úlceras gástricas, qual tipo é mais frequentemente associado ao uso de anti-inflamatórios não esteroidais (AINES)?",
     "options": [
@@ -911,6 +993,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-43",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "Um homem de 84 anos marca uma consulta, pois está com uma tosse há 5 dias que não melhora com o xarope que está tomando em casa. A tosse, antes seca, começa a progredir com expectoração amarelada associada a picos febris recorrentes durante o dia. Na ausculta pulmonar, percebe-se estertores crepitantes em base esquerda. Qual é o provável diagnóstico do paciente?",
     "options": [
@@ -932,6 +1016,7 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-44",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma pessoa de 17 anos é avaliada por amenorreia primária. Apresenta desenvolvimento mamário normal, pelos pubianos presentes e ausência de vagina ao exame físico. Ultrassonografia pélvica revela ausência de útero. Qual é o diagnóstico mais provável?",
     "options": [
@@ -953,6 +1038,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-45",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 27 anos, sexualmente ativa, relata dor abdominal inferior há 3 dias, febre e corrimento vaginal purulento. Ao exame, paciente encontra-se estável hemodinamicamente, sendo observado dor à palpação em hipogástrio, secreção endocervical purulenta e dor à mobilização do colo uterino. Qual é a conduta inicial mais apropriada?",
     "options": [
@@ -974,6 +1061,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-46",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Um lactente de 2 meses, sem internações prévias, apresenta quadro, há 4 dias, de coriza hialina e tosse. É levado à Emergência por apresentar piora da tosse e cansaço. A mãe nega febre e refere que o irmão mais velho está com resfriado. Ao exame físico, apresenta-se em regular estado geral, hidratado, corado, afebril, taquidispneico, com frequência respiratória de 67 irpm e uso de musculatura acessória. Apresenta roncos e sibilos difusos à ausculta pulmonar. O restante do exame físico é normal. Radiografia de tórax com sinais de hiperinsuflação, sem imagem de condensação e/ou atelectasia. Qual é o agente etiológico do quadro acima?",
     "options": [
@@ -995,6 +1084,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-47",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O tema referente aos Determinantes Sociais da Saúde (DSS) impõe-se como pauta importante na contemporaneidade a partir da relação estabelecida entre a saúde e as condições sociais em que as pessoas vivem. Acerca disso, assinale a assertiva INCORRETA.",
     "options": [
@@ -1016,6 +1107,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-48",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Sobre o coeficiente de mortalidade na infância, assinale a assertiva correta sobre o tema.",
     "options": [
@@ -1037,6 +1130,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-49",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Em pacientes com trauma penetrante de pescoço, na presença de sinais de gravidade de lesão arterial ou instabilidade hemodinâmica, o tratamento inicial adequado consiste em:",
     "options": [
@@ -1058,6 +1153,8 @@ export const HNMD_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2026-50",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante de 34 semanas, G2P1, chega à emergência com sangramento vaginal indolor, em moderada quantidade, sem sinais de trabalho de parto. Ao exame físico, o colo está fechado e íntegro. Qual a principal hipótese diagnóstica e conduta inicial?",
     "options": [

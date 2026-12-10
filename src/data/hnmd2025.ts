@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const HNMD_2025_QUESTIONS: Question[] = [
   {
     "id": "hnmd2025-1",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "A respeito da hipertermia maligna, é correto afirmar que:",
     "options": [
@@ -27,6 +29,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-2",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "As medidas de morbidade são essenciais à prevenção e ao controle dos agravos à saúde/doença. Elas podem subsidiar o planejamento de ações específicas e monitorá-las, permitindo a sua correção em tempo hábil, além de avaliá-las ao final do período proposto. Nesse sentido, a medida de incidência é definida por:",
     "options": [
@@ -49,6 +53,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-3",
+    "topography": "2.1",
+    "topic": "Derrame pleural",
     "module": "Pediatria",
     "text": "Um menino com 7 anos de idade apresenta febre e tosse persistente há 18 dias. A radiografia de tórax evidenciou derrame pleural. Na ultrassonografia de tórax encontra-se derrame pleural estimado de 180 mL de líquido livre, que foi puncionado e enviado ao laboratório. O resultado da análise do líquido pleural foi: 122 células nucleadas, 78% de linfócitos, 20% de neutrófilos, glicose 45, pH 7,2 e desidrogenase lática (LDH) aumentada. A etiologia mais provável do derrame pleural nesse caso é:",
     "options": [
@@ -71,6 +77,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-4",
+    "topography": "3.3",
     "module": "Cirurgia",
     "text": "Assinale a opção que apresenta a afirmativa correta sobre as lesões polipoides da vesícula biliar.",
     "options": [
@@ -93,6 +100,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-5",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Clínica Médica",
     "text": "No manejo agudo pós-parada cardíaca recomenda-se:",
     "options": [
@@ -114,6 +123,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-6",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa que apresenta a definição correta de letalidade.",
     "options": [
@@ -136,6 +147,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-7",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "O transtorno do espectro autista (TEA) é uma síndrome que afeta o neurodesenvolvimento. Sobre o TEA, é correto afirmar que:",
     "options": [
@@ -157,6 +170,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-8",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa que completa corretamente as lacunas abaixo.\n\nEntende-se sentença por valor preditivo positivo a probabilidade de um indivíduo avaliado e resultado __________ ser realmente __________.",
     "options": [
@@ -178,6 +193,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-9",
+    "topography": "13",
+    "topic": "Transtorno bipolar",
     "module": "Clínica Médica",
     "text": "Um paciente com 36 anos de idade apresentou sintomas de redução da necessidade do sono, sensação de grandiosidade, aumento da libido e aceleração dos pensamentos. Apresentou tais sintomas por 10 dias consecutivos, 5 vezes no último ano. Sobre a afecção desse paciente, é correto afirmar que se trata de provável diagnóstico de:",
     "options": [
@@ -200,6 +217,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-10",
+    "topography": "15",
+    "topic": "Saúde da mulher",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma adolescente com 15 anos de idade, vítima de estupro, é levada à emergência acompanhada pelos pais. O fato ocorreu há 6 horas e a paciente está com a vacinação completa. Qual prescrição deve ser realizada após os exames laboratoriais?",
     "options": [
@@ -223,6 +242,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-11",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente com 49 anos de idade foi encaminhada da unidade básica de saúde para o hospital de referência devido à alteração em colpocitológico. Após colposcopia e biópsia, foi diagnosticado carcinoma de colo uterino e realizado estadiamento. Foi evidenciado tumor em colo uterino medindo 2,6 cm de diâmetro, sem acometimento de vagina ou paramétrios e sem evidência de acometimento linfonodal ou metástases à distância. Assinale a opção correta em relação ao estágio da doença e ao tratamento mais indicado para o caso, respectivamente.",
     "options": [
@@ -244,6 +265,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-12",
+    "topography": "14",
+    "topic": "Choque",
     "module": "Clínica Médica",
     "text": "Quais são os quatro principais tipos de choque?",
     "options": [
@@ -265,6 +288,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-13",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "O diabetes mellitus gestacional (DMG) é uma condição na qual a intolerância aos carboidratos desenvolve-se na gravidez. Sobre essa condição, assinale a alternativa correta.",
     "options": [
@@ -287,6 +312,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-14",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "Qual a causa mais comum de Hemorragia Subaracnoidea, excluindo-se o traumatismo intracraniano?",
     "options": [
@@ -308,6 +335,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-15",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Uma criança com 18 meses de idade é trazida pelos pais após apresentar pico febril de 38,5 °C e movimentos tônicos-clônicos generalizados, que se iniciaram há 3 minutos. Assinale a opção que apresenta a sequência mais indicada para a abordagem inicial em crise, na sala de emergência.",
     "options": [
@@ -329,6 +358,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-16",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "A realização de campanhas de combate ao mosquito Aedes Aegypti (transmissor da dengue) no município do Rio de Janeiro representa uma estratégia de prevenção:",
     "options": [
@@ -355,6 +386,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-17",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Deve-se emitir a Declaração de Óbito, EXCETO:",
     "options": [
@@ -376,6 +409,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-18",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Na classificação da American Society of Anesthesiology (ASA) de avaliação do estado clínico para risco cirúrgico, o paciente que apresenta doença sistêmica grave que resulta em debilidade funcional não incapacitante corresponde ao tipo:",
     "options": [
@@ -397,6 +432,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-19",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante Gesta III / Para I (1 parto vaginal de natimorto há 4 anos) Aborto I (de primeiro trimestre), com idade gestacional de 33 semanas, procura atendimento muito preocupada pois realizou uma ultrassonografia de rotina e não está conseguindo falar com seu obstetra para mostrar o resultado. À ultrassonografia, evidência de feto cefálico, placenta fúndica grau 3, normodramnia, peso fetal estimado de 1.600 g (percentil 2) e biometria fetal compatível com 30 semanas. Doppler de artéria umbilical normal. Qual é a conduta mais apropriada nesse caso?",
     "options": [
@@ -418,6 +455,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-20",
+    "topography": "13",
+    "topic": "Depressão maior",
     "module": "Clínica Médica",
     "text": "Uma paciente com 22 anos de idade, após o término de um relacionamento amoroso há 2 meses, iniciou sintomas de humor predominantemente triste ao longo do dia. Relata que não aprecia mais sair de casa para encontrar seus amigos. Apresenta insônia e sensação de cansaço diário, além de marcada dificuldade para se concentrar em tarefas do cotidiano. Pode-se afirmar que o diagnóstico mais provável seja:",
     "options": [
@@ -439,6 +478,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-21",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Cirurgia",
     "text": "O divertículo de Meckel é a anomalia congênita mais encontrada no intestino delgado. Sobre ele, é correto afirmar que:",
     "options": [
@@ -461,6 +502,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-22",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Os tumores estromais gastrointestinais (GIST) são os tumores sarcomatosos mais comuns do trato gastrointestinal. A respeito do GIST gástrico, assinale a opção INCORRETA.",
     "options": [
@@ -483,6 +525,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-23",
+    "topography": "13",
+    "topic": "TEPT",
     "module": "Clínica Médica",
     "text": "Um paciente com 45 anos de idade vivenciou desastre natural há 4 meses, no qual sua cidade sofreu uma grande enchente devido às chuvas torrenciais, sendo ele o único sobrevivente de sua família. Após o incidente, iniciou sintomas de humor triste, sentindo medo todos os dias, além de sonhar com o desastre todas as noites e apresentar sono agitado. Relata não conseguir se recordar do momento no qual foi resgatado e evita falar do que se lembra, apresentando, por vezes, surtos de raiva quando o examinador insiste. Sobre o caso clínico, é correto afirmar que o:",
     "options": [
@@ -504,6 +548,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-24",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "O medicamento de escolha no tratamento de pediculose em um pré-escolar com 2 anos de idade, previamente saudável, é:",
     "options": [
@@ -525,6 +570,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-25",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Um paciente deu entrada na sala de trauma, vítima de acidente auto versus anteparo, com quadro de dispnéia importante além da perna esquerda com fratura exposta. Sinais vitais: pressão arterial (PA) 80x50 mmHg, frequência cardíaca (FC) 110 bpm, saturação de O₂ 90%. No exame físico, foi identificado murmúrio pulmonar abolido em hemitórax direito, desvio de traqueia observada na fúrcula esternal e hipertimpanismo torácico à direita, abdome sem alterações e perna esquerda com exposição óssea e sangramento em babação. A conduta imediata que deve ser tomada é realizar:",
     "options": [
@@ -547,6 +594,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-26",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "O câncer de mama é responsável por aproximadamente 30% de todos os novos cânceres em mulheres, perdendo somente para o câncer de pulmão como a principal causa de morte por câncer entre as mulheres. Assinale a afirmação correta em relação aos tipos histológicos e prognóstico do câncer de mama.",
     "options": [
@@ -569,6 +617,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-27",
+    "topography": "13",
+    "topic": "Transtornos de ansiedade",
     "module": "Clínica Médica",
     "text": "Sobre a agorafobia, é correto afirmar que:",
     "options": [
@@ -590,6 +640,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-28",
+    "topography": "13",
+    "topic": "Transtornos de ansiedade",
     "module": "Clínica Médica",
     "text": "Assinale a alternativa que apresenta a enfermidade psiquiátrica mais prevalente na comunidade geral.",
     "options": [
@@ -611,6 +663,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-29",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente com 16 anos de idade é levada por sua mãe em uma consulta de primeira vez com ginecologista. Ambas relatam muita preocupação pois a adolescente ainda não menstruou. A paciente nega relações sexuais e dor pélvica. Ao exame físico, apresenta estatura normal e desenvolvimento de caracteres sexuais secundários normais para a idade. Dentre os exames complementares, foi solicitado cariótipo, que se confirmou 46XX. Dentre as opções abaixo, qual a causa mais provável da amenorreia primária dessa paciente?",
     "options": [
@@ -632,6 +685,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-30",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O sangramento pós-menopausa é definido como qualquer sangramento uterino após confirmado o cessamento dos fluxos menstruais por um período de 12 meses consecutivos. Qual é a causa mais comum de sangramento pós-menopausa?",
     "options": [
@@ -654,6 +709,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-31",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Sobre as hérnias inguinais, é correto afirmar que:",
     "options": [
@@ -675,6 +732,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-32",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "O teste da oximetria (ou teste do coraçãozinho) é um exame de triagem neonatal realizado dentro das maternidades. Sobre esse teste, é correto afirmar que:",
     "options": [
@@ -697,6 +756,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-33",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Uma mãe, em aleitamento exclusivo da filha com 2 meses de idade, deseja atualizar seu próprio cartão vacinal. A mãe deverá ser orientada a aguardar a filha atingir os 6 meses de idade ou suspender o aleitamento temporariamente por 10 dias para receber qual das vacinas abaixo?",
     "options": [
@@ -719,6 +780,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-34",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a opção que apresenta a uma das causas de sangramento vaginal no terceiro trimestre de gestação, que está associada à inserção velamentosa do cordão umbilical ou a uma placenta suscenturiada/bilobulada, e cujo sangramento de apenas 100 ml pode ser suficiente para determinar choque e morte do feto.",
     "options": [
@@ -740,6 +802,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-35",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente com 25 anos de idade dá entrada em unidade de urgência queixando-se de dor abdominal baixa, corrimento amarelado com odor desagradável e febre não aferida de início há 5 dias. Ao exame físico, paciente com temperatura axilar 38,2 °C, frequência cardíaca 102 bpm, pressão arterial 114 x 75 mmHg, frequência respiratória 19 irpm, saturação de oxigênio 98%, abdome plano, peristáltico, timpânico, doloroso principalmente em andar inferior e descompressão dolorosa. Ao toque vaginal, presença de dor à mobilização do colo uterino e palpação bimanual de anexos, além da ausência de massas palpáveis em cavidade pélvica. Diante da hipótese diagnóstica provável, qual é o tratamento mais indicado para essa paciente?",
     "options": [
@@ -761,6 +825,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-36",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "A avaliação de uma queixa relacionada com as mamas inclui anamnese e exame físico completos, frequentemente acompanhados de exames complementares de imagem e, em alguns casos, biópsia e exame de anatomia patológica. Assinale a alternativa correta em relação às doenças da mama.",
     "options": [
@@ -782,6 +847,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-37",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Qual dos exames abaixo confirma o diagnóstico de síndrome falciforme?",
     "options": [
@@ -803,6 +870,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-38",
+    "topography": "13",
+    "topic": "Transtorno bipolar",
     "module": "Clínica Médica",
     "text": "Um paciente com 25 anos de idade iniciou sintomas, há 10 dias, de sensação de grandiosidade e humor eufórico. Refere estar dormindo cerca de 3 horas por noite e não se sente cansado. Apresentou aumento da libido e relatou que chegou a ter 10 relações sexuais em um dia, com parceiras diferentes. Sobre o tratamento farmacológico da afecção em questão, é correto afirmar que a medicação mais indicada é:",
     "options": [
@@ -825,6 +894,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-39",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O princípio do Sistema Único de Saúde que possibilita o atendimento a povoados indígenas isolados na região norte do Brasil é:",
     "options": [
@@ -851,6 +922,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-40",
+    "topography": "1.1",
     "module": "Clínica Médica",
     "text": "Qual dos itens abaixo NÃO é um critério para diagnóstico de morte encefálica?",
     "options": [
@@ -872,6 +944,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-41",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Clínica Médica",
     "text": "Quando uma doença põe a vida do paciente em risco, a comunicação empática é de suma importância. Um procedimento estruturado em sete etapas pode ser usado para transmitir notícias difíceis (Escala SPIKES). Qual das etapas abaixo NÃO faz parte desse procedimento?",
     "options": [
@@ -915,6 +989,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-43",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Um paciente, vítima de atropelamento, deu entrada no pronto-socorro com dor lombar intensa, estável hemodinamicamente, saturação 98%. Realizada tomografia computadorizada de abdome, identificou-se hematoma em retroperitônio, com possível lesão renal. Quanto ao trauma do retroperitônio, é correto afirmar que:",
     "options": [
@@ -937,6 +1013,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-44",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Historicamente, a notificação compulsória tem sido a principal fonte da vigilância epidemiológica, a partir da qual, na maioria das vezes, se desencadeia o processo informação-decisão-ação. Notificação compulsória é definida como a comunicação da ocorrência de determinada doença ou agravo à saúde:",
     "options": [
@@ -957,6 +1035,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-45",
+    "topography": "14",
+    "topic": "Insuficiência respiratória",
     "module": "Clínica Médica",
     "text": "Qual das opções abaixo NÃO é contraindicação para a ventilação não invasiva?",
     "options": [
@@ -978,6 +1058,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-46",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Pediatria",
     "text": "Uma criança com 10 anos de idade é trazida pelos pais ao pronto socorro com queixa de dor abdominal, vômitos e glicemia capilar de 430 mg/dL. Após anamnese, exame físico e exames laboratoriais, recebeu o diagnóstico de cetoacidose diabética. Sobre o diagnóstico, é correto afirmar que:",
     "options": [
@@ -999,6 +1081,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-47",
+    "topography": "13",
+    "topic": "Transtornos alimentares",
     "module": "Clínica Médica",
     "text": "Uma jovem com 18 anos de idade, atualmente trabalhando como modelo fotográfica, relata que nunca está satisfeita com seu corpo, sempre se achando acima do peso; quando se olha no espelho, e já recorreu a diversos tipos de dieta buscando emagrecimento. Por vezes, apresenta episódios de compulsão alimentar seguida de vômitos autoinduzidos. Apresenta Índice de Massa Corporal (IMC) atual de 15 kg/m². O diagnóstico mais provável desta afecção é:",
     "options": [
@@ -1020,6 +1104,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-48",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Durante atendimento no pronto-socorro, um paciente encontra-se com dor abdominal em quadrante superior direito, icterícia, relato de um episódio de febre alta, sem instabilidade hemodinâmica, interagindo com examinador. Esses achados são compatíveis com:",
     "options": [
@@ -1042,6 +1128,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-49",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Uma criança com 4 meses de idade é trazida pelos pais ao pronto-socorro com coriza, espirro, obstrução nasal e febre baixa há 2 dias. Há 24 horas apresenta recusa alimentar, tosse e taquidispneia. Após atendimento inicial e internação, recebeu diagnóstico de bronquiolite viral aguda. O principal agente etiológico nesse caso é:",
     "options": [
@@ -1063,6 +1151,7 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-50",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Um menino com 8 anos de idade, sem relato de doenças crônicas ou alergias, encontra-se afebril com 3 lesões em membro superior direito, caracterizadas por pápulas arredondadas e firmes de 2 a 5 mm, da cor da pele, com superfícies brilhantes e umbilicação central. Sobre essa patologia, é correto afirmar que:",
     "options": [

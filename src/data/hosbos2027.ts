@@ -101,6 +101,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-5",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Mulher, 24 anos, internada em Instituição Psiquiátrica, apresenta-se com história de dor epigástrica, plenitude pós-prandial, vômitos recorrentes e perda ponderal progressiva. Ao exame físico, apresenta massa palpável em epigástrio. A endoscopia digestiva alta confirmou tratar-se de um tricobezoar volumoso ocupando quase toda a cavidade gástrica e ausência de prolongamento da massa para o duodeno ou jejuno. A tomografia evidencia conteúdo intragástrico heterogêneo, sem sinais de infiltração parietal. Optou-se por tratamento cirúrgico. No intraoperatório, estômago apresentava volume aumentado, com aspecto perfusional preservado e sem sinais de perfuração. O material removido do interior do estômago correspondia a um tricobezoar.\n\nCom base nesse cenário, assinale a alternativa correta.",
     "options": [
@@ -219,6 +220,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-10",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 65 anos, tabagista, com carga tabágica de 40 maços-ano, apresenta perda ponderal importante e disfagia progressiva para alimentos sólidos há quatro meses. A endoscopia digestiva alta evidencia lesão estenosante no terço médio do esôfago, cuja biópsia revela carcinoma espinocelular bem diferenciado. O estadiamento clínico demonstra tumor cT3N0M0. O paciente apresenta condições clínicas para tratamento cirúrgico.\n\nDiante do quadro apresentado, assinale a conduta terapêutica apropriada.",
     "options": [
@@ -455,6 +457,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-20",
+    "topography": "3.2",
     "module": "Cirurgia",
     "text": "Mulher de 33 anos, em uso de anticoncepcional oral há 10 anos, apresenta lesão hepática de 6,5 cm, identificada incidentalmente à ultrassonografia abdominal. A ressonância magnética é compatível com adenoma hepatocelular, sem sinais de ruptura ou hemorragia. A paciente é assintomática e não apresenta doença hepática crônica.\n\nConsiderando o manejo contemporâneo do adenoma hepatocelular, assinale a alternativa correta.",
     "options": [
@@ -836,6 +839,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-36",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Mulher de 44 anos iniciou carbamazepina devido a diagnóstico de epilepsia há 4 semanas, há 5 dias evoluiu com febre seguida de exantema morbiliforme e edema facial confluente, que acomete mais de 60% da superfície corporal, com edema facial proeminente. Exame físico: temperatura de 38,8°C, exantema morbiliforme que acomete mais de 60% da superfície corporal e linfonodomegalia cervical e axilar bilateral, sem acometimento de mucosas. Exames laboratoriais: hemograma com leucócitos 14.800/mm³ com 2.400 eosinófilos/mm³ e presença de linfócitos atípicos, AST: 210 U/L, ALT: 265 U/L, creatinina: 1,0 mg/dL e sorologias para hepatites virais negativas.\n\nO diagnóstico e a conduta, além da suspensão da carbamazepina, são, respectivamente:",
     "options": [
@@ -1075,6 +1079,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-46",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "O ciclo menstrual caracteriza-se por uma série de eventos que ocorrem em diversos níveis do eixo “hipotálamo-hipófise-ovário”.\n\nEm relação a esse ciclo, assinale a alternativa correta.",
     "options": [
@@ -1478,6 +1483,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-63",
+    "topography": "10",
     "module": "Pediatria",
     "text": "Escolar do sexo feminino, com 7 anos, iniciará quimioterapia para leucemia linfoblástica aguda, com esquema que inclui também uso de corticosteroides. Na avaliação pré-tratamento, a mãe relata que a menina apresenta, há algumas semanas, dor abdominal intermitente, náuseas, episódios de diarreia com muco e prurido anal, além de cansaço. A criança vive em área rural, costuma andar descalça e tem história de contato com solo e água de córregos. Ao exame físico, não há sinais de desnutrição, e os exames iniciais mostram discreta eosinofilia.\n\nConsiderando o risco de complicações graves após a imunossupressão, o pediatra deve",
     "options": [
@@ -1573,6 +1579,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-67",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Na sala de parto, acaba de nascer uma criança a termo, de 3.200 g, respirando e tônus normal, nascido de parto vaginal. Não há circular de cordão. A gestação foi de baixo risco e a mãe não apresenta comorbidades. A equipe de enfermagem pergunta qual deve ser a conduta quanto ao clampeamento do cordão umbilical.\n\nConsiderando as recomendações atuais da Sociedade Brasileira de Pediatria, assinale a alternativa correta.",
     "options": [
@@ -1809,6 +1816,7 @@ export const HOSBOS_2027_QUESTIONS: Question[] = [
   },
   {
     "id": "hosbos2027-77",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Considere o caso de um recém-nascido com 3 semanas de vida, nascido a termo (39 semanas) e com peso de 3.300 g, de parto vaginal sem intercorrências, Apgar 9/10.\n\nAssinale a alternativa que apresenta corretamente a adequada correlação entre um achado identificado no exame físico desse bebê e a conduta apropriada.",
     "options": [

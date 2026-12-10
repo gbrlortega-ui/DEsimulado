@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const VIV_2026_QUESTIONS: Question[] = [
   {
     "id": "viv2026-1",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "Paciente, 75 anos, tabagista, apresenta dispneia, tosse produtiva e febre. Ao exame: confuso, FR 32 irpm, PA 85/55 mmHg e ureia 65 mg/dL. A conduta mais adequada baseada no escore CURB-65 é:",
     "options": [
@@ -26,6 +28,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-2",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "O mecanismo de ação dos Inibidores do Cotransportador Sódio-glicose 2 (iSGLT2), como a dapagliflozina, no tratamento do diabetes mellitus tipo 2 é:",
     "options": [
@@ -48,6 +52,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-3",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Sobre o tratamento da Insuficiência Cardíaca com Fração de Ejeção Reduzida (ICFEr), analise as afirmações:\n\nI. Os Inibidores da Enzima Conversora de Angiotensina (IECA) e os betabloqueadores são indicados para todos os pacientes estáveis, visando à redução de mortalidade.\nII. A espironolactona é recomendada para pacientes sintomáticos (NYHA II-IV) com FEVE ≤ 35%, apesar do uso otimizado de IECA e betabloqueador.\nIII. A digoxina é a droga de primeira escolha para redução de mortalidade em pacientes com ritmo sinusal.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -71,6 +77,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-4",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Paciente, sexo feminino, 35 anos, apresenta quadro súbito de dispneia e dor torácica pleurítica. Encontra-se taquicárdica e hipoxêmica. O escore de Wells indica alta probabilidade para Tromboembolismo Pulmonar (TEP). O exame diagnóstico de escolha é:",
     "options": [
@@ -93,6 +101,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-5",
+    "topography": "9",
+    "topic": "Anemia megaloblástica",
     "module": "Clínica Médica",
     "text": "A alteração laboratorial característica da anemia megaloblástica por deficiência de vitamina B12 é:",
     "options": [
@@ -136,6 +146,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-7",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Sobre a Doença Renal Crônica (DRC), analise as sentenças:\n\n1. A presença de albuminúria persistente (> 30 mg/24h) é um marcador de lesão renal, mesmo com taxa de filtração glomerular normal.\n2. A anemia na DRC é normocítica e normocrômica, causada principalmente pela deficiência de eritropoetina.\n3. O controle da hiperfosfatemia na DRC avançada envolve restrição dietética e uso de quelantes de fósforo.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -158,6 +170,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-8",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Paciente jovem é trazido ao pronto-socorro com rebaixamento do nível de consciência, respiração de Kussmaul e hálito cetônico. Glicemia capilar \"HI\" (acima do limite). A prioridade inicial no manejo da Cetoacidose Diabética, antes da infusão de insulina, é:",
     "options": [
@@ -184,6 +198,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-9",
+    "topography": "1.1",
+    "topic": "Cefaleias",
     "module": "Clínica Médica",
     "text": "A característica da cefaleia que constitui um sinal de alarme (\"red flag\") e indica a necessidade de investigação com neuroimagem é:",
     "options": [
@@ -206,6 +222,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-10",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 50 anos, etilista, apresenta dor epigástrica intensa irradiada para o dorso, náuseas e vômitos. Amilase e lipase elevadas (3x o normal). O pilar fundamental do tratamento inicial da Pancreatite Aguda é:",
     "options": [
@@ -228,6 +246,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-11",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 62 anos, hipertenso, apresenta quadro súbito de hemiparesia à direita e afasia. A tomografia de crânio realizada 3 horas após o início dos sintomas não evidencia hemorragia ou lesão isquêmica aguda estabelecida. A conduta CORRETA é:",
     "options": [
@@ -250,6 +270,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-12",
+    "topography": "8",
+    "topic": "SIADH",
     "module": "Clínica Médica",
     "text": "A causa mais comum de hiponatremia euvolêmica na prática clínica, frequentemente associada a neoplasias ou doenças do sistema nervoso central, é:",
     "options": [
@@ -272,6 +294,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-13",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Sobre a Doença Pulmonar Obstrutiva Crônica (DPOC), analise as afirmações:\n\nI. O diagnóstico é confirmado pela espirometria que demonstra obstrução ao fluxo aéreo não totalmente reversível (relação VEF1/CVF < 0,70 pós-broncodilator).\nII. A cessação do tabagismo é a única intervenção que comprovadamente reduz a taxa de declínio da função pulmonar.\nIII. O uso de corticosteroides inalatórios em monoterapia é a base do tratamento para todos os estágios da doença.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -294,6 +318,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-14",
+    "topography": "4.1",
+    "topic": "Distúrbios hidroeletrolíticos",
     "module": "Clínica Médica",
     "text": "Paciente com insuficiência renal crônica em hemodiálise apresenta parada cardiorrespiratória. O monitor mostra ritmo de assistolia. A gasometria revela potássio de 8,5 mEq/L. Além das manobras de reanimação cardiopulmonar, a medida medicamentosa prioritária para estabilização de membrana é:",
     "options": [
@@ -316,6 +342,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-15",
+    "topography": "6.1",
+    "topic": "Lúpus eritematoso sistêmico",
     "module": "Clínica Médica",
     "text": "O anticorpo mais específico para o diagnóstico de Lúpus Eritematoso Sistêmico (LES) é:",
     "options": [
@@ -338,6 +366,7 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-16",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 25 anos apresenta febre alta, faringite exsudativa, linfadenopatia cervical posterior e esplenomegalia. O uso de ampicilina empírica provocou o surgimento de exantema maculopapular (\"rash\"). O diagnóstico provável é:",
     "options": [
@@ -360,6 +389,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-17",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Sobre a Hipertensão Arterial Sistêmica, analise as sentenças:\n\n1. O diagnóstico pode ser confirmado pela MAPA (Monitorização Ambulatorial da Pressão Arterial) se houver suspeita de hipertensão do avental branco.\n2. A restrição de sódio na dieta e a perda de peso são medidas não farmacológicas eficazes para redução da pressão arterial.\n3. Os betabloqueadores são a primeira linha de tratamento anti-hipertensivo para prevenção de AVC em pacientes idosos sem outras comorbidades.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -382,6 +413,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-18",
+    "topography": "4.1",
+    "topic": "Pielonefrite",
     "module": "Clínica Médica",
     "text": "Paciente, 55 anos, diabético, apresenta dor lombar, febre e disúria. Exame de urina com piúria maciça. A tomografia mostra gás no parênquima renal. O diagnóstico e a conduta são:",
     "options": [
@@ -404,6 +437,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-19",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "O esquema terapêutico de primeira linha para o tratamento da Tuberculose Pulmonar no Brasil (fase intensiva) é:",
     "options": [
@@ -426,6 +461,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-20",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Clínica Médica",
     "text": "Paciente com fibrilação atrial desenvolve dor abdominal súbita, desproporcional ao exame físico (\"dor maior que o exame\"). Apresenta acidose metabólica e lactato elevado. A principal hipótese diagnóstica é:",
     "options": [
@@ -447,6 +484,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-21",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Lactente de 10 meses com diagnóstico de anemia falciforme (HbSS) chega à emergência com choro intenso e edema doloroso em dorso de mãos e pés. A hipótese diagnóstica e a conduta imediata são:",
     "options": [
@@ -469,6 +508,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-22",
+    "topography": "9",
+    "topic": "Coagulopatias",
     "module": "Pediatria",
     "text": "A fisiopatologia que diferencia a Hemofilia A da Hemofilia B é:",
     "options": [
@@ -491,6 +532,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-23",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Sobre a Comunicação Interventricular (CIV), analise as afirmações:\n\nI. É a cardiopatia congênita acianótica mais comum na infância.\nII. O sopro característico é holossistólico, rude, audível na borda esternal esquerda baixa.\nIII. Grandes defeitos não tratados podem evoluir para hipertensão pulmonar fixa (Síndrome de Eisenmenger).\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -513,6 +556,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-24",
+    "topography": "11",
+    "topic": "ITU pediátrica",
     "module": "Pediatria",
     "text": "Lactente de 5 meses apresenta febre alta sem foco aparente há 48 horas. O exame de urina coletado por cateterismo mostra leucocitúria e nitrito positivo. A conduta inicial é:",
     "options": [
@@ -534,6 +579,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-25",
+    "topography": "11",
+    "topic": "Doença de Kawasaki",
     "module": "Pediatria",
     "text": "O critério clínico obrigatório para o diagnóstico da Doença de Kawasaki clássica é:",
     "options": [
@@ -555,6 +602,7 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-26",
+    "topography": "4.2",
     "module": "Pediatria",
     "text": "Menino de 1 ano com testículo direito não palpável na bolsa escrotal ou canal inguinal. A laparoscopia identifica o testículo intra-abdominal. A conduta CORRETA é:",
     "options": [
@@ -576,6 +624,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-27",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Sobre a Síndrome Torácica Aguda (STA) na doença falciforme, analise as sentenças:\n\n1. É definida pelo surgimento de um novo infiltrado pulmonar na radiografia de tórax, associado a febre e sintomas respiratórios.\n2. É a principal causa de mortalidade em adolescentes e adultos com anemia falciforme.\n3. O tratamento inclui suporte ventilatório, analgesia, antibióticos e transfusão sanguínea se houver hipóxia grave.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -597,6 +647,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-28",
+    "topography": "9",
+    "topic": "Coagulopatias",
     "module": "Pediatria",
     "text": "Menino hemofílico A grave de 4 anos sofre queda e evolui com dor, aumento de volume e calor no joelho direito. A conduta prioritária é:",
     "options": [
@@ -619,6 +671,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-29",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "O componente anatômico que determina a gravidade clínica e o grau de cianose na Tetralogia de Fallot é:",
     "options": [
@@ -640,6 +694,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-30",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Pediatria",
     "text": "Criança de 8 anos apresenta cardite, poliartrite migratória e Coreia de Sydenham após faringite estreptocócica. A profilaxia secundária de escolha é:",
     "options": [
@@ -662,6 +718,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-31",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Recém-nascido prematuro apresenta sopro contínuo na região infraclavicular esquerda, pulsos amplos e precórdio hiperdinâmico. A cardiopatia e o tratamento farmacológico inicial são:",
     "options": [
@@ -684,6 +742,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-32",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "A medida profilática fundamental para reduzir a mortalidade por sepse pneumocócica em crianças com anemia falciforme até os 5 anos de idade é:",
     "options": [
@@ -706,6 +766,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-33",
+    "topography": "11",
+    "topic": "ITU pediátrica",
     "module": "Pediatria",
     "text": "Sobre o Refluxo Vesicoureteral primário em crianças, analise as afirmações:\n\nI. Ocorre devido a uma falha no mecanismo valvular da junção ureterovesical, permitindo o retorno da urina da bexiga para o trato superior.\nII. O diagnóstico é confirmado pela Uretrocistografia Miccional (UCM).\nIII. A maioria dos casos de baixo grau (I e II) tende à resolução espontânea com o crescimento da criança.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -727,6 +789,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-34",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Adolescente de 14 anos é avaliado por hipertensão arterial sistêmica. O exame físico revela pulsos femorais diminuídos e atrasados em relação aos radiais. O diagnóstico correto é:",
     "options": [
@@ -748,6 +812,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-35",
+    "topography": "9",
+    "topic": "Coagulopatias",
     "module": "Pediatria",
     "text": "O teste laboratorial que diferencia a Doença de Von Willebrand da Hemofilia A leve é:",
     "options": [
@@ -770,6 +836,7 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-36",
+    "topography": "4.2",
     "module": "Pediatria",
     "text": "Recém-nascido apresenta meato uretral ventral, curvatura peniana ventral (chordee) e prepúcio dorsal excessivo. O diagnóstico e a contraindicação associada são:",
     "options": [
@@ -792,6 +859,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-37",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "Sobre os sopros cardíacos inocentes (funcionais) na infância, analise as sentenças:\n\n1. São tipicamente sistólicos, de curta duração, baixa intensidade e variam com a posição ou esforço.\n2. O Sopro de Still é um exemplo comum, sendo vibratório e musical, audível na borda esternal esquerda média.\n3. A presença de sintomas cardíacos, como cianose ou intolerância aos esforços, não exclui a natureza inocente do sopro.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -813,6 +882,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-38",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Criança de 2 anos com anemia falciforme apresenta palidez súbita, letargia e aumento agudo do baço palpável a 4 cm do rebordo costal. A hemoglobina caiu de 8 para 4 g/dL. A conduta CORRETA é:",
     "options": [
@@ -835,6 +906,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-39",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "A cardiopatia congênita cianótica em que a aorta se origina do ventrículo direito e a artéria pulmonar do ventrículo esquerdo, criando circulações paralelas incompatíveis com a vida sem um shunt, é:",
     "options": [
@@ -856,6 +929,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-40",
+    "topography": "2.2",
+    "topic": "Endocardite infecciosa",
     "module": "Pediatria",
     "text": "Criança com prótese valvar cardíaca irá realizar um procedimento dentário com manipulação gengival. A recomendação de profilaxia para endocardite infecciosa é:",
     "options": [
@@ -878,6 +953,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-41",
+    "topography": "3.3",
+    "topic": "Colecistite aguda",
     "module": "Cirurgia",
     "text": "Paciente, sexo feminino, 42 anos, chega ao pronto-socorro com dor em hipocôndrio direito há 24 horas, febre e sinal de Murphy positivo. A ultrassonografia confirma colecistite aguda litiásica. A conduta padrão-ouro é:",
     "options": [
@@ -899,6 +976,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-42",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "A célula predominante na fase inflamatória tardia da cicatrização de feridas, responsável pelo desbridamento e secreção de fatores de crescimento essenciais para a fibroplasia, é:",
     "options": [
@@ -920,6 +999,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-43",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Sobre as hérnias da região inguinofemoral, analise as afirmações:\n\nI. A hérnia inguinal direta origina-se no Triângulo de Hesselbach, medialmente aos vasos epigástricos inferiores.\nII. A hérnia inguinal indireta passa através do anel inguinal profundo, lateralmente aos vasos epigástricos inferiores.\nIII. A hérnia femoral é mais comum em mulheres e apresenta maior risco de estrangulamento do que as hérnias inguinais.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -941,6 +1022,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-44",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "Gestante de 24 semanas apresenta dor em flanco direito e febre baixa. A ressonância magnética confirma apendicite aguda não complicada. A conduta CORRETA é:",
     "options": [
@@ -962,6 +1045,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-45",
+    "topography": "2.2",
+    "topic": "Choque cardiogênico",
     "module": "Clínica Médica",
     "text": "O perfil hemodinâmico característico do choque cardiogênico é:",
     "options": [
@@ -984,6 +1069,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-46",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Paciente com cirurgia abdominal prévia apresenta distensão, vômitos e parada de eliminação de flatos. Tomografia computadorizada mostra dilatação de delgado com zona de transição, sem sinais de isquemia. A conduta inicial é:",
     "options": [
@@ -1006,6 +1093,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-47",
+    "topography": "1.5",
+    "topic": "Nódulos tireoidianos",
     "module": "Cirurgia",
     "text": "Sobre a avaliação de nódulos tireoidianos (Sistema Bethesda), analise as sentenças:\n\n1. Bethesda I indica amostra insatisfatória e requer repetição da PAAF.\n2. Bethesda II indica nódulo benigno e a conduta é o seguimento clínico.\n3. Bethesda VI indica malignidade comprovada e requer tireoidectomia.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1028,6 +1117,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-48",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Paciente com diverticulite aguda perfurada e peritonite difusa purulenta (Hinchey III), hemodinamicamente instável. A conduta cirúrgica mais segura é:",
     "options": [
@@ -1050,6 +1141,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-49",
+    "topography": "3.2",
+    "topic": "Cirrose hepática",
     "module": "Clínica Médica",
     "text": "Os três parâmetros laboratoriais utilizados para calcular o escore MELD é:",
     "options": [
@@ -1072,6 +1165,7 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-50",
+    "topography": "5.1",
     "module": "Cirurgia",
     "text": "Paciente com carcinoma ductal invasivo de 1,5 cm (T1) no quadrante superior externo da mama, sem linfonodos palpáveis. A cirurgia conservadora indicada é:",
     "options": [
@@ -1094,6 +1188,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-51",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Vítima de ferimento por arma branca no tórax apresenta dispneia leve. A radiografia de tórax mostra pneumotórax laminar (< 2 cm) apical, sem derrame pleural. O paciente está estável. A conduta CORRETA é:",
     "options": [
@@ -1115,6 +1211,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-52",
+    "topography": "1.5",
+    "topic": "Hiperparatireoidismo",
     "module": "Cirurgia",
     "text": "A causa mais frequente de hiperparatireoidismo primário é:",
     "options": [
@@ -1136,6 +1234,7 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-53",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Sobre os Tumores Estromais Gastrointestinais (GIST), analise as afirmações:\n\nI. Originam-se das células intersticiais de Cajal, as células \"marca-passo\" do trato gastrointestinal.\nII. A expressão imuno-histoquímica da proteína c-kit (CD117) é o principal marcador diagnóstico.\nIII. A ressecção cirúrgica completa é o tratamento de escolha para doença localizada.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1158,6 +1257,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-54",
+    "topography": "3.1",
+    "topic": "Fissura anal",
     "module": "Cirurgia",
     "text": "Paciente refere dor intensa e \"cortante\" à evacuação, com sangue vivo no papel higiênico, há 4 meses. O exame revela plicoma sentinela e fissura na linha média posterior com exposição de fibras do esfíncter interno. Tratamento clínico falhou. A cirurgia indicada é:",
     "options": [
@@ -1179,6 +1280,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-55",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Paciente submetido a apendicectomia por apendicite flegmonosa (sem perfuração, sem pus livre). A classificação da ferida operatória é:",
     "options": [
@@ -1200,6 +1303,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-56",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Cirurgia",
     "text": "Paciente com fibrilação atrial apresenta dor abdominal súbita e intensa. A angiotomografia mostra falha de enchimento abrupta no terço médio da artéria mesentérica superior. Não há sinais de peritonite ou necrose intestinal na laparotomia. O tratamento cirúrgico é:",
     "options": [
@@ -1221,6 +1326,7 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-57",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Sobre a classificação de Laurén para o câncer gástrico, analise as sentenças:\n\n1. O tipo intestinal é mais comum em homens idosos e está associado a fatores ambientais e H. pylori.\n2. O tipo difuso ocorre mais em jovens, tem pior prognóstico e frequentemente apresenta células em anel de sinete.\n3. O tipo difuso apresenta estruturas glandulares bem formadas e disseminação hematogênica predominante.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1243,6 +1349,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-58",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Idoso institucionalizado apresenta distensão abdominal maciça e imagem em \"grão de café\" no raio-x. Não há sinais de peritonite. A conduta inicial é:",
     "options": [
@@ -1264,6 +1372,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-59",
+    "topography": "4.1",
+    "topic": "Distúrbios hidroeletrolíticos",
     "module": "Clínica Médica",
     "text": "A alteração eletrocardiográfica clássica associada à hipercalemia grave é:",
     "options": [
@@ -1286,6 +1396,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-60",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Paciente vítima de trauma abdominal contuso apresenta instabilidade hemodinâmica persistente apesar da reposição volêmica. O FAST é positivo. Na laparotomia, encontra-se o baço estilhaçado com sangramento ativo. A conduta CORRETA é:",
     "options": [
@@ -1307,6 +1419,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-61",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 34 anos, com 32 semanas de gestação, apresenta cefaleia, escotomas e PA de 160/110 mmHg. Exames mostram plaquetopenia, elevação de transaminases e creatinina de 1,2 mg/dL. A conduta imediata para prevenção de eclâmpsia é:",
     "options": [
@@ -1329,6 +1443,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-62",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "O principal mecanismo de ação dos anticoncepcionais orais combinados (estrogênio e progestagênio) na prevenção da gravidez é:",
     "options": [
@@ -1350,6 +1466,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-63",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre o rastreamento do câncer de colo do útero no Brasil, analise as afirmações:\n\nI. O exame citopatológico (Papanicolau) deve ser iniciado aos 25 anos para mulheres que já iniciaram atividade sexual.\nII. Após dois exames anuais consecutivos normais, o intervalo de rastreamento deve ser de 3 anos.\nIII. O rastreamento deve continuar indefinidamente, mesmo após os 65 anos, independentemente do histórico prévio.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1372,6 +1490,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-64",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente refere corrimento vaginal acinzentado, com odor fétido (\"peixe podre\") que piora após o coito. O exame a fresco mostra \"clue cells\" e o teste de Whiff é positivo. Nesse caso, o diagnóstico e tratamento são:",
     "options": [
@@ -1394,6 +1514,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-65",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "O critério diagnóstico para Diabetes Mellitus Gestacional (DMG) utilizando o Teste de Tolerância Oral à Glicose (TOTG-75g) entre 24 e 28 semanas é:",
     "options": [
@@ -1415,6 +1537,7 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-66",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, 16 anos, nuligesta, queixa-se de cólicas menstruais intensas nas primeiras 48 horas do ciclo, associadas a náuseas, desde a menarca. O exame pélvico é normal. A primeira linha de tratamento é:",
     "options": [
@@ -1436,6 +1559,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-67",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre a imunização na gestação, analise as sentenças:\n\n1. A vacina dTpa (tétano, difteria e coqueluche acelular) deve ser aplicada em todas as gestações, preferencialmente a partir da 20ª semana.\n2. A vacina contra Influenza é recomendada apenas para gestantes com comorbidades.\n3. Vacinas de vírus vivos atenuados, como a Tríplice Viral, são contraindicadas durante a gestação.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1458,6 +1583,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-68",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Lactante de 3 semanas pós-parto apresenta mama direita hiperemiada, dolorosa e endurecida, com febre de 38,5°C e mal-estar. A conduta terapêutica é:",
     "options": [
@@ -1479,6 +1606,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-69",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "A causa mais comum de sangramento uterino anormal em mulheres na pós-menopausa é:",
     "options": [
@@ -1500,6 +1629,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-70",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 10 semanas realiza VDRL de rotina com resultado 1:32. Ela nega sífilis prévia. A conduta CORRETA é:",
     "options": [
@@ -1522,6 +1653,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-71",
+    "topography": "5.2",
+    "topic": "Gravidez ectópica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 25 anos, apresenta atraso menstrual, dor abdominal em fossa ilíaca direita e sangramento vaginal discreto. O Beta-hCG é positivo (1.500 mUI/mL). A ultrassonografia transvaginal mostra útero vazio e massa anexial direita. O diagnóstico CORRETO é:",
     "options": [
@@ -1544,6 +1677,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-72",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O parâmetro ultrassonográfico mais preciso para determinar a idade gestacional no primeiro trimestre é:",
     "options": [
@@ -1565,6 +1700,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-73",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre a Terapia de Reposição Hormonal (TRH) na menopausa, analise as afirmações:\n\nI. A indicação primária da TRH é o alívio dos sintomas vasomotores (fogachos) e geniturinários que impactam a qualidade de vida.\nII. Em mulheres com útero, é obrigatória a associação de progestagênio ao estrogênio para proteção endometrial.\nIII. A TRH está indicada como prevenção primária de doença cardiovascular em todas as mulheres após os 60 anos.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1587,6 +1724,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-74",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 22 anos, refere dor pélvica crônica, dispareunia de profundidade e dismenorreia progressiva. Ao exame, nota-se nodularidade no ligamento uterossacro e útero com mobilidade reduzida. A principal hipótese diagnóstica é:",
     "options": [
@@ -1609,6 +1748,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-75",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "A alteração fisiológica cardiovascular esperada na gestação normal é:",
     "options": [
@@ -1630,6 +1771,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-76",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Casal tenta engravidar há 14 meses sem sucesso. A mulher tem ciclos regulares e o homem tem espermograma normal. A histerossalpingografia mostra obstrução tubária bilateral. A conduta para obtenção de gravidez é:",
     "options": [
@@ -1652,6 +1795,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-77",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre os critérios de elegibilidade para contracepção da OMS, analise as sentenças:\n\n1. O tabagismo em mulheres com mais de 35 anos é categoria 4 (contraindicação absoluta)\n\npara uso de anticoncepcionais combinados orais.\n2. O uso de DIU de cobre em mulheres nulíparas é proscrito (Categoria 4) devido ao risco de expulsão.\n3. A amamentação exclusiva com menos de 6 semanas pós-parto é categoria 4 para uso de contraceptivos contendo estrogênio.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1675,6 +1820,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-78",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 45 anos, com sangramento uterino anormal e útero aumentado de volume, com contornos irregulares à palpação. O ultrassom mostra múltiplos nódulos hipoecoicos intramurais e subserosos. O diagnóstico CORRETO é:",
     "options": [
@@ -1697,6 +1844,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-79",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "A definição de colo do útero satisfatório para avaliação na colposcopia é:",
     "options": [
@@ -1719,6 +1868,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-80",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente, sexo feminino, 55 anos, queixa-se de perda involuntária de urina precedida por forte desejo miccional (urgência), que ocorre várias vezes ao dia e à noite. Não perde urina ao tossir. O diagnóstico clínico é:",
     "options": [
@@ -1740,6 +1891,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-81",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente, sexo feminino, 35 anos, assintomática e sem histórico familiar de doenças, solicita uma ressonância magnética de corpo inteiro para \"check-up\". O médico explica que o exame não é indicado e pode gerar danos por falsos-positivos e intervenções desnecessárias. O nível de prevenção aplicado é:",
     "options": [
@@ -1762,6 +1915,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-82",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "A definição correta de Especificidade de um teste diagnóstico é:",
     "options": [
@@ -1783,6 +1938,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-83",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Sobre os tipos de estudos epidemiológicos, analise as afirmações:\n\nI. O Ensaio Clínico Randomizado é o padrão-ouro para avaliar a eficácia de novas intervenções terapêuticas, minimizando viés de seleção através da aleatorização.\nII. O Estudo de Coorte parte da exposição para o desfecho, permitindo o cálculo da incidência e do Risco Relativo.\nIII. O Estudo Caso-Controle parte do desfecho para a exposição, sendo ideal para doenças raras, e utiliza o Odds Ratio como medida de associação.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -1806,6 +1963,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-84",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Paciente, sexo masculino, 50 anos, assintomático, sem histórico familiar de câncer colorretal, avaliação preventiva em serviço com acesso a rastreamento organizado de câncer colorretal. A recomendação de rastreamento mais adequada é:",
     "options": [
@@ -1828,6 +1987,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-85",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A medida de frequência que descreve a proporção de casos existentes (novos e antigos) de uma doença em uma população em um determinado momento é:",
     "options": [
@@ -1849,6 +2010,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-86",
+    "topography": "2.1",
+    "topic": "Tabagismo",
     "module": "Saúde Coletiva",
     "text": "Paciente tabagista de 40 cigarros/dia refere que \"fumar é um prazer e não pensa em parar no momento\", apesar de tosse matinal. O estágio de mudança comportamental (Prochaska e DiClemente) e a conduta são:",
     "options": [
@@ -1871,6 +2034,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-87",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Sobre a hierarquia das evidências científicas, analise as sentenças:\n\n1. Revisões Sistemáticas com Metanálise de Ensaios Clínicos Randomizados ocupam o topo da pirâmide de evidência para questões terapêuticas.\n2. Estudos de Coorte fornecem evidências mais fortes do que Estudos de Caso-Controle.\n3. A opinião de especialistas é considerada um nível elevado de evidência, superior a séries de casos.\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -1892,6 +2057,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-88",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Paciente, 65 anos, hígido, comparece à Unidade Básica de Saúde (UBS) para atualização vacinal. Nunca recebeu vacina contra Streptococcus pneumoniae. De acordo com recomendações de sociedades científicas brasileiras para prevenção de doença pneumocócica invasiva em idosos, a conduta mais adequada é:",
     "options": [
@@ -1914,6 +2081,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-89",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "O tipo de viés que ocorre quando a sobrevida aparente de pacientes rastreados parece maior apenas porque o diagnóstico foi feito mais cedo, sem que haja aumento real na expectativa de vida, é:",
     "options": [
@@ -1936,6 +2105,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-90",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Médico precisa informar a um paciente o diagnóstico de câncer metastático. Ele prepara o ambiente, verifica o que o paciente já sabe e, em seguida, pergunta: \"O senhor gostaria de saber todos os detalhes do diagnóstico agora ou prefere que conversemos de outra forma?\". A etapa do protocolo SPIKES aplicada é:",
     "options": [
@@ -1958,6 +2129,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-91",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Durante a consulta de uma família multiproblemática, o médico desenha um diagrama que representa graficamente a estrutura familiar, as relações afetivas entre os membros e os eventos de saúde ao longo de gerações. A ferramenta utilizada é:",
     "options": [
@@ -1979,6 +2152,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-92",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A ação que corresponde à Prevenção Terciária é:",
     "options": [
@@ -2001,6 +2176,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-93",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Sobre o Valor Preditivo Positivo (VPP), analise as afirmações:\n\nI. Representa a probabilidade de um indivíduo ter a doença dado que o teste foi positivo.\nII. É diretamente influenciado pela prevalência da doença na população testada: quanto maior a prevalência, maior o VPP.\nIII. É uma característica intrínseca do teste, não variando com o cenário clínico.\n\nDessa forma, é CORRETO afirmar:",
     "options": [
@@ -2023,6 +2200,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-94",
+    "topography": "2.2",
+    "topic": "Dislipidemia",
     "module": "Saúde Coletiva",
     "text": "Paciente, sexo masculino, 45 anos, diabético e hipertenso, tem LDL-c de 160 mg/dL. A meta terapêutica e a conduta de prevenção secundária/primária de alto risco é:",
     "options": [
@@ -2045,6 +2224,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-95",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "A medida de associação tipicamente obtida em estudos de caso-controle, que estima quantas vezes a chance de exposição é maior nos doentes em comparação aos não doentes, é:",
     "options": [
@@ -2067,6 +2248,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-96",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Saúde Coletiva",
     "text": "Paciente, sexo feminino, 28 anos, sexualmente ativa, com exame citopatológico do colo do útero (Papanicolau) mostrando Lesão Intraepitelial Escamosa de Baixo Grau (LSIL), sem achados clínicos relevantes ao exame ginecológico. De acordo com as diretrizes do Ministério da Saúde/Instituto Nacional de Câncer (INCA) para rastreamento do câncer do colo do útero em mulheres ≥ 25 anos, a conduta mais adequada é:",
     "options": [
@@ -2089,6 +2272,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-97",
+    "topography": "15",
+    "topic": "Bioestatística",
     "module": "Saúde Coletiva",
     "text": "Sobre os erros em testes estatísticos, analise as sentenças:\n\n1. O Erro Tipo I (alfa) ocorre quando rejeitamos a hipótese nula sendo ela verdadeira (falso-positivo).\n2. O Erro Tipo II (beta) ocorre quando não rejeitamos a hipótese nula sendo ela falsa (falso-negativo).\n3. O Poder do estudo é a capacidade de detectar uma diferença quando ela realmente existe (1-beta).\n\nConsiderando-se as afirmativas como verdadeiras (V) ou falsas (F), a alternativa CORRETA é:",
     "options": [
@@ -2111,6 +2296,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-98",
+    "topography": "12",
+    "topic": "Quedas",
     "module": "Saúde Coletiva",
     "text": "Paciente, sexo feminino, 80 anos, com história de queda recente, usa benzidiazepínico para insônia e anti-hipertensivos. O teste \"Timed Up and Go\" (TUG) está alterado (> 20 segundos). A intervenção prioritária para prevenção de novas quedas é:",
     "options": [
@@ -2134,6 +2321,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-99",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A doença de notificação compulsória imediata (em até 24 horas) às autoridades de saúde, devido ao alto potencial de disseminação e gravidade, é:",
     "options": [
@@ -2155,6 +2344,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-100",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Paciente, 40 anos, realiza mamografia que é classificada como BI-RADS 0. O significado e a conduta são:",
     "options": [

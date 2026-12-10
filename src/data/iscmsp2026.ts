@@ -7,6 +7,8 @@ import { Question } from '../types';
 export const ISCMSP_2026_QUESTIONS: Question[] = [
   {
     "id": "iscmsp2026-1",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Clínica Médica",
     "text": "A vacinação contra doença meningocócica está indicada para pacientes",
     "options": [
@@ -30,6 +32,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-2",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Clínica Médica",
     "text": "São fatores de risco para paciente com gonococcemia disseminada:",
     "options": [
@@ -53,6 +57,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-3",
+    "topography": "2.2",
+    "topic": "Miocardite",
     "module": "Clínica Médica",
     "text": "Paciente, 45 anos, sem antecedentes patológicos, foi atendido com dor torácica aguda acompanhada de dispneia. Os achados iniciais mostram supradesnivelamento de segmento ST em derivações precordiais e elevação moderada da troponina. O estudo angiográfico mostra coronárias normais. Nesse caso, é correto:",
     "options": [
@@ -76,6 +82,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-4",
+    "topography": "7.1",
     "module": "Clínica Médica",
     "text": "As medidas efetivas na melhora do prognóstico de um paciente com síndrome de Marfan é:",
     "options": [
@@ -98,6 +105,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-5",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Um paciente portador do vírus HIV apresenta febre e hepatoesplenomegalia de origem desconhecida. Como é oriundo de área endêmica para leishmaniose, aventou se a hipótese de reativação da mesma. Nesse caso, é correto:",
     "options": [
@@ -121,6 +129,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-6",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Clínica Médica",
     "text": "Em um paciente com diagnostico prévio de retocolite ulcerativa moderada e confinada ao colón descendente e reto, vinha sendo tratado com mesalazina oral. Na suspeita de atividade da doença, o melhor marcador laboratorial, não invasivo, é:",
     "options": [
@@ -143,6 +153,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-7",
+    "topography": "3.1",
     "module": "Clínica Médica",
     "text": "Na síndrome de hiperproliferação bacteriana intestinal são fatores de risco, a utilização de:",
     "options": [
@@ -166,6 +177,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-8",
+    "topography": "2.1",
+    "topic": "Câncer de pulmão",
     "module": "Clínica Médica",
     "text": "Paciente, 59 anos, ex-fumante de 40 maços-ano, há 10 anos, tem nódulo pulmonar único detectado na tomografia. As características de maior preocupação são:",
     "options": [
@@ -188,6 +201,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-9",
+    "topography": "2.1",
+    "topic": "Fibrose pulmonar",
     "module": "Clínica Médica",
     "text": "Paciente com hipótese diagnóstica de pneumonia de hipersensibilidade apresentará, mais provavelmente, as seguintes características:",
     "options": [
@@ -210,6 +225,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-10",
+    "topography": "2.2",
+    "topic": "Cardiomiopatias",
     "module": "Clínica Médica",
     "text": "Paciente, 27 anos, apresentou 2 quadros sincopais nos últimos 6 meses. O exame clínico é normal exceto por sopro sistólico discreto em área mitral. Tem o seguinte eletrocardiograma:\n\nO achado mais provável neste paciente será:",
     "options": [
@@ -234,6 +251,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-11",
+    "topography": "9",
+    "topic": "Talassemias",
     "module": "Clínica Médica",
     "text": "Homem de 20 anos, assintomático, apresenta em exame de rotina Hb: 10 g/dL e volume corpuscular médio: 55 fL. O perfil de ferro é normal. O exame que com maior probabilidade confirmará a principal hipótese diagnóstica é:",
     "options": [
@@ -256,6 +275,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-12",
+    "topography": "9",
+    "topic": "Anemias",
     "module": "Clínica Médica",
     "text": "Mulher de 55 anos apresenta poliartrite deformante de mãos há 10 anos, com passado de rigidez matinal de 45 minutos. Atualmente com artralgias, nódulos subcutâneos e velocidade de hemossedimentação elevada. O hemograma mostra Hb: 9,4 g/dL e VCM: 80 fL. É provável que as dosagens de capacidade total de ligação de ferro e ferritina estejam, respectivamente:",
     "options": [
@@ -279,6 +300,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-13",
+    "topography": "6.1",
+    "topic": "Artrite séptica",
     "module": "Clínica Médica",
     "text": "Homem de 18 anos, sem antecedente, apresenta dor em punho esquerdo e tornozelo direito há 2 dias, além de febre e erupção cutânea pustular em antebraço. Apresenta discreto calor e rubor em tornozelo e dor à flexão passiva de punho. A punção de líquido sinovial mostrou 8.000 polimorfonucleares/mm³ e bacterioscópico com ausência de flora bacteriana. A principal hipótese diagnóstica é:",
     "options": [
@@ -302,6 +325,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-14",
+    "topography": "4.1",
+    "topic": "Síndrome nefrótica",
     "module": "Clínica Médica",
     "text": "Mulher de 32 anos apresenta urina espumosa e anasarca. PA: 120 x 80 mmHg e os exames mostraram creatinina sérica 1,2 mg/dL e proteinúria de 24 horas de 5,4 gramas. Hemograma, glicemia e eletrólitos são normais. Ela apresenta risco aumentado de:",
     "options": [
@@ -325,6 +350,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-15",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Analisando-se grande número de pacientes com doença renal crônica, é mais provável nestes casos, dentre os abaixo, o achado de",
     "options": [
@@ -347,6 +374,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-16",
+    "topography": "2.2",
+    "topic": "Pericardite",
     "module": "Clínica Médica",
     "text": "Homem de 50 anos é acometido de nefropatia há 18 meses. Devido a trombose de fístula arteriovenosa em membro superior esquerdo e perda de vários cateteres de Shilley está sem hemodiálise eficiente. É admitido no pronto-socorro referindo astenia, vômitos e alguns episódios de tontura associada à hipotensão postural. Ao exame físico está descorado, PA: 85 × 70 mmHg, turgência jugular +++ e bulhas hipofonéticas. Os membros inferiores não se encontram edemaciados. O achado mais provável neste paciente será:",
     "options": [
@@ -370,6 +399,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-17",
+    "topography": "2.2",
+    "topic": "Endocardite infecciosa",
     "module": "Clínica Médica",
     "text": "Mulher de 37 anos, com doença renal crônica, realiza há 1 ano hemodiálise, 3 vezes por semana. Há 10 dias apresenta tosse e dispneia. Há também episódios de febre de 38 a 39 °C. A tomografia de tórax e mostrada abaixo. Para confirmar a principal hipótese diagnóstica é indicado:",
     "options": [
@@ -394,6 +425,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-18",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Homem de 65 anos, com diagnóstico de diabetes melitus há 20 anos, vem apresentando necessidade de redução das dosagens de insulina por episódios frequentes de hipoglicemia. Não mudou dieta, nem atividade física e está contente, pois acha que o diabetes pode estar em processo de cura. A explicação para este fato tem maior probabilidade de ser obtida solicitando-se o seguinte exame:",
     "options": [
@@ -417,6 +450,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-19",
+    "topography": "8",
+    "topic": "Síndrome de Cushing",
     "module": "Clínica Médica",
     "text": "Hipercortisolismo grave ocasiona com maior probabilidade:",
     "options": [
@@ -439,6 +474,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-20",
+    "topography": "6.1",
+    "topic": "Artrite reumatoide",
     "module": "Clínica Médica",
     "text": "Nos quadros de artrite reumatoide em geral as articulações poupadas são:",
     "options": [
@@ -461,6 +498,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-21",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Homem de 62 anos, previamente saudável, sofreu um acidente de trabalho em uma laje e caiu sobre um vergalhão, que transfixou a região cervical. Hemodinamicamente estável, apresenta barra metálica atravessando a região cervical direita, com ponto de entrada na zona II e saída na zona III retroauricular, sem sangramento ativo ou hematoma. Angiotomografia cervical abaixo. A conduta mais adequada, dentre as abaixo é:",
     "options": [
@@ -484,6 +523,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-22",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Paciente masculino, 32 anos, portador de Polipose Adenomatosa Familiar (PAF), com história familiar positiva e colectomia prévia, apresenta quadro de icterícia colestática, hipocolia e colúria. A colangiografia endoscópica com biópsia revelou adenoma tubuloviloso da papila duodenal maior, com displasia de baixo grau. Foi submetido à drenagem biliar, evoluindo com pancreatite aguda grave. A conduta mais adequada a médio prazo para este paciente, dentre as abaixo, é:",
     "options": [
@@ -506,6 +547,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-23",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Paciente feminina, 73 anos, com antecedente de colelitíase, refere no pronto-socorro dor abdominal intensa em flanco inferior esquerdo, vômitos e inapetência há 4 dias. Seguem imagens da tomografia abdominal. O diagnóstico é:",
     "options": [
@@ -530,6 +573,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-24",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Paciente feminina, 51 anos, com obesidade mórbida (148 kg, IMC > 50 kg/m²), foi submetida previamente à cirurgia de Hartmann após quadro de diverticulite complicada. Evoluiu com hérnia paracolostômica volumosa. Com o objetivo de viabilizar futura reconstrução do trânsito intestinal, foi submetida a gastrectomia vertical (sleeve), apresentando perda ponderal significativa, com peso atual de 98 kg. Sua tomografia de controle mostrou colostomia em fossa ilíaca direita e hérnia paracolostômica contendo alças delgadas, cólon e parte do estômago, com dimensões de 9,5 × 9,7 cm e volume estimado de 4.250 cc. O volume da cavidade abdominal é de cerca de 8.200 cc. Com base nos dados apresentados, a melhor estratégia para correção da hérnia e reconstrução do trânsito intestinal neste cenário é:",
     "options": [
@@ -553,6 +598,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-25",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Paciente assintomático com massa retroperitoneal de aspecto heterogêneo, contendo componente gorduroso, sem sinais de infiltração. A conduta mais adequada a ser adotada inicialmente é:",
     "options": [
@@ -575,6 +621,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-26",
+    "topography": "16",
+    "topic": "Abdome agudo",
     "module": "Cirurgia",
     "text": "Mulher de 69 anos, transplantada renal há 7 anos, em uso de imunossupressores (ciclosporina, micofenolato de mofetila e prednisona), procura pronto-socorro com dor abdominal de forte intensidade iniciada há 1 dia, localizada inicialmente em flanco e fossa ilíaca esquerda, associada a náuseas, vômitos e diarreia. Ao exame, apresenta-se em regular estado geral, com abdome distendido, doloroso difusamente e ruídos hidroaéreos abolidos. Evolui com instabilidade hemodinâmica. A tomografia computadorizada evidenciou espessamento circunferencial subestenosante em íleo distal, densificação da gordura adjacente, distensão de alças a montante e liquido livre abdominal, sem coleções organizadas. A principal hipótese diagnóstica, dentre as abaixo, é:",
     "options": [
@@ -600,6 +648,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-27",
+    "topography": "16",
+    "topic": "Abdome agudo",
     "module": "Cirurgia",
     "text": "Mulher de 69 anos, transplantada renal há 7 anos, em uso de imunossupressores (ciclosporina, micofenolato de mofetila e prednisona), procura pronto-socorro com dor abdominal de forte intensidade iniciada há 1 dia, localizada inicialmente em flanco e fossa ilíaca esquerda, associada a náuseas, vômitos e diarreia. Ao exame, apresenta-se em regular estado geral, com abdome distendido, doloroso difusamente e ruídos hidroaéreos abolidos. Evolui com instabilidade hemodinâmica. A tomografia computadorizada evidenciou espessamento circunferencial subestenosante em íleo distal, densificação da gordura adjacente, distensão de alças a montante e liquido livre abdominal, sem coleções organizadas. A paciente evoluiu com instabilidade hemodinâmica, sendo submetida a laparotomia exploradora, que revelou segmento de íleo isquêmico e estenosado (30 cm), sem perfuração. Foi realizada enterectomia com ileostomia. O anatomopatológico da peça cirúrgica demonstrou granulomas epitelioides com necrose caseosa e células gigantes multinucleadas. O diagnóstico mais provável com base nesses achados clínico-histopatológicos, dentre os abaixo, é:",
     "options": [
@@ -624,6 +674,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-28",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Paciente feminina, 79 anos, com comorbidades (diabetes, fibrilação atrial e hipertensão arterial) e constipação crônica, evoluiu com suboclusão intestinal refratária ao tratamento clínico. Tomografia evidenciou impactação fecal, dilatação do sigmoide e espessamento parietal, sem sinais de perfuração ou abscesso. Após 5 dias, persistência do quadro foi confirmada. Com relação à indicação de cirurgia, nesse caso, é correto afirmar:",
     "options": [
@@ -647,6 +699,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-29",
+    "topography": "2.1",
+    "topic": "Câncer de pulmão",
     "module": "Cirurgia",
     "text": "Homem de 63 anos, tabagista, com queixa de dispneia e tosse seca há 15 dias, sem perda ponderal. Apresentava-se em bom estado geral e exame físico sem alterações significativas. A tomografia de tórax demonstrou massa pulmonar central no lobo superior direito (imagens abaixo). Biópsia revelou tumor neuroendocrino bem diferenciado (carcinoide típico). Com base no quadro e nas imagens, a conduta terapêutica mais adequada, dentre as abaixo, é:",
     "options": [
@@ -671,6 +725,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-30",
+    "topography": "5.2",
+    "topic": "Gravidez ectópica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente feminina, 31 anos, previamente hígida, procurou o pronto-socorro com dor abdominal e pélvica há 6 horas. Negava atraso menstrual. Ao exame físico, encontrava-se em regular estado geral, hidratada, porém descorada (2+/4+), com dor abdominal difusa, predominando no hipogástrio. Exames laboratoriais revelaram anemia (Hb: 9,1 g/dL). O exame laboratorial que deve ser realizado antes da tomografia é:",
     "options": [
@@ -694,6 +750,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-31",
+    "topography": "14",
+    "topic": "Choque",
     "module": "Clínica Médica",
     "text": "Paciente idoso é admitido na sala de trauma após queda da própria altura, segundo relato informado, trazido pelo serviço de resgate imobilizado com colar cervical e prancha longa. Está entubado, com Glasgow 3, pupilas isocóricas e fotorreagentes, hipotenso e com bradicardia. SatO2: 95%. Apresenta movimentação em todos os quatro membros e não há estigmas externos de trauma. O próximo passo mais adequado na investigação diagnóstica inicial é:",
     "options": [
@@ -717,6 +775,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-32",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente masculino, 38 anos, com histórico de uso abusivo de álcool e cocaína, foi vítima de colisão de moto versus automóvel, sendo ejetado da motocicleta a cerca de 30 m a alta velocidade. Score de Glasgow 3, sangramento oral intenso, fratura exposta de fêmur direito distal com ferimento descolante e sangramento intenso no membro, múltiplas fraturas craniofaciais, além de sinais de choque hipovolêmico. Além das medidas de proteção da coluna para o transporte, das condutas iniciais abaixo, a mais apropriada no atendimento pré-hospitalar desse paciente é:",
     "options": [
@@ -740,6 +800,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-33",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Paciente feminina, 68 anos, com obesidade grau III, diabetes mellitus tipo 2, hipertensão arterial sistêmica, doença renal crônica em diálise e fibrilação atrial, apresenta quadro de febre persistente, dor abdominal difusa e leucocitose há 10 dias. A tomografia computadorizada está apresentada abaixo. Foi iniciado tratamento com antibióticos de largo espectro. Com base no quadro clínico, exames de imagem e antecedentes da paciente, a etiologia mais provável do abscesso esplênico e o tratamento mais indicado:",
     "options": [
@@ -764,6 +825,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-34",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "Paciente feminina, 51 anos, previamente saudável, exceto por hipertensão controlada, procura o pronto-socorro com dor epigástrica de longa data, recentemente agravada. A paciente está hemodinamicamente estável, sem sinais claros de peritonite difusa. Tomografia de abdome abaixo. Das condutas abaixo, a que representa a medida inicial mais apropriada no tratamento inicial desta paciente é:",
     "options": [
@@ -787,6 +850,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-35",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Paciente feminina, 36 anos, previamente hígida, apresenta dor abdominal difusa há 48 horas, associada a náusea, sem võmitos ou febre. Ao exame físico, geral não há sinais de sepse e apresenta dor à palpação no quadrante superior direito, sem sinais de irritação peritoneal. A tomografia de abdome (imagem abaixo) revela imagem hiperdensa linear compatível com corpo estranho na extremidade distal da porção ascendente do duodeno. A paciente nega ingestão intencional de objetos. A conduta mais apropriada, dentre as abaixo, neste caso é:",
     "options": [
@@ -810,6 +874,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-36",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Paciente masculino, 65 anos, com obesidade grau III, apresenta dor anal intensa há 12 dias com secreção purulenta e odor fétido. Ao exame, lesões perianais ulceradas com secreção, leucócitos: 22.000/mm³, creatinina: 3, sódio: 128, potássio: 5,8. A tomografia apresenta alteração ressaltada abaixo: Com base no quadro clínico e imagem, das abaixo, a melhor conduta inicial, além da antibioticoterapia, é:",
     "options": [
@@ -834,6 +900,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-37",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Paciente masculino, 45 anos, com IMC: 38 kg/m², previamente hígido, foi submetido a colecistectomia videolaparoscópica por colelitíase sintomática. O insuflador de gás carbônico aponta pressão de 14 mmHg e fluxo de 20 L/min. Sobre tais parâmetros é correto afirmar:",
     "options": [
@@ -856,6 +923,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-38",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Paciente masculino, 20 anos, previamente hígido, procurou atendimento seis dias após inserção voluntária de corpo estranho no reto, referindo dor abdominal progressiva e ausência de evacuações. Ao exame, apresentava dor em fossa ilíaca esquerda, sem sinais de peritonite. O toque retal não mostrou palpação do corpo estranho ou lesões no reto, mas verificou-se secreção sero-sanguinolenta a retirada da luva. Tomografia evidenciou corpo estranho no retossigmoide, sem sinais de pneumoperitônio, clinicamente estável. Das indicações de abordagem cirúrgica abaixo, nesse contexto, a mais indicada é:",
     "options": [
@@ -879,6 +947,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-39",
+    "topography": "3.3",
     "module": "Cirurgia",
     "text": "Paciente feminina, 53 anos, diabética, apresenta dor em hipocondrio direito, febre, inapetência. Ao exame físico, dor à palpação superficial no hipocôndrio direito, sem sinal de descompressão brusca. Leucograma com 21.000 células/mm³. APACHE II igual a 6. A tomografia computadorizada evidenciou vesícula biliar com alterações ressaltadas abaixo: Com base nos achados clínicos e radiológicos, dentre as abaixo, a principal hipótese diagnóstica e a melhor conduta são:",
     "options": [
@@ -903,6 +972,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-40",
+    "topography": "3.3",
+    "topic": "Colangiocarcinoma",
     "module": "Cirurgia",
     "text": "Paciente, 59 anos, com icterícia há 3 semanas acompanhada de colúria e acolia fecal. A tomografia computadorizada de abdome é mostrada abaixo. O diagnóstico que corresponde aos achados da tomografia deste paciente é:",
     "options": [
@@ -926,6 +997,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-41",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Um recém-nascido com 18 horas de vida, do sexo masculino, adequado para a idade gestacional, filho de mãe com diabetes gestacional controlada com dieta, sem outras intercorrências, apresenta icterícia, classificada clinicamente como de Zona II de Kramer, de intensidade leve a moderada. A medida da bilirrubina transcutânea (BTC) foi de 9,8 mg/dL. Tipagem sanguínea AB Rh positivo, com Coombs direto negativo. Nesse caso,",
     "options": [
@@ -949,6 +1022,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-42",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O gráfico abaixo revela as taxas de mortalidade infantil de 2006 a 2023 no Brasil, segundo o IBGE. O cálculo da Mortalidade infantil (número de óbitos em) e a taxa em 2023 são, respectivamente:",
     "options": [
@@ -972,6 +1047,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-43",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Os pais de uma menina com 8 anos de idade e sinais avançados de puberdade procuram o pediatra, pois ouviram que a aceleração da puberdade pode estar associada a disruptores (desreguladores) endócrinos. Pode-se afirmar:",
     "options": [
@@ -995,6 +1071,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-44",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Uma menina com 7 anos apresenta pubarca, com características de estágio 3 pela classificação de Tanner, além de leve odor em axilas, sem qualquer outro sinal de puberdade. Os pais procuram endocrinologista e, após exames, conclui-se que se trata de adrenarca prematura. Sobre esta manifestação:",
     "options": [
@@ -1017,6 +1094,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-45",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Pediatria",
     "text": "Uma lactente com 6 meses de idade, com histórico de tratamento para sífilis logo ao nascimento, em acompanhamento ambulatorial, apresenta títulos mantidos de teste não treponêmico, realizados no mesmo laboratório. Criança sem sinais clínicos e evoluindo bem. Nesse caso, a conduta deve ser:",
     "options": [
@@ -1040,6 +1119,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-46",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Um adolescente com 14 anos de idade apresenta quadro de tosse prolongada, diurna e noturna, há 10 dias, com piora nos últimos 2 dias. Febre baixa nos últimos 4 dias, associada a dor de cabeça, cansaço e perda de apetite, além de manchas na pele. A radiografia de tórax revela a presença de broncopneumonia em bases, mais à esquerda. O médico descreve a presença de eritema multiforme. O principal agente e a conduta a ser adotada são, respectivamente:",
     "options": [
@@ -1063,6 +1144,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-47",
+    "topography": "8",
+    "topic": "Distúrbios do cálcio",
     "module": "Pediatria",
     "text": "Um menino com 6 anos de idade é levado ao médico pois apresenta quadro de náusea e vômitos recorrentes, dor abdominal e aumento da diurese, além de \"estar sem energia para brincar\". Durante a anamnese o médico identifica o uso excessivo de uma vitamina. Das vitaminas abaixo, a que tem relação com esse quadro clínico é",
     "options": [
@@ -1086,6 +1169,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-48",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Pediatria",
     "text": "Uma menina com 4 anos de idade adquire infecção intestinal por Escherichia coli O157:H7. Após 1 semana do início do quadro evoluiu com anemia hemolítica, trombocitopenia e insuficiência renal. O diagnóstico desta complicação é:",
     "options": [
@@ -1109,6 +1194,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-49",
+    "topography": "9",
+    "topic": "Anemia hemolítica",
     "module": "Pediatria",
     "text": "Os pais de um menino morador da capital de São Paulo, que está com 6 anos e tem diagnóstico de deficiência de G-6PD (Glico-se-6 fosfato desidrogenase), querem saber se existe alguma doença cujo tratamento seja de alto risco para hemólise grave, bem como algum alimento, uma vez que desejam viajar e querem estar mais seguros. O médico deve esclarecer que convém evitar exposição a",
     "options": [
@@ -1132,6 +1219,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-50",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "A icterícia fisiológica acomete cerca de 2/3 dos recém-nascidos de termo, devendo ser distinguida da icterícia secundária a doenças. Pode-se afirmar que, nesta população",
     "options": [
@@ -1155,6 +1244,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-51",
+    "topography": "10",
+    "topic": "Infecções relacionadas à assistência",
     "module": "Pediatria",
     "text": "Em uma enfermaria de pediatria foi isolado um agente infeccioso de uma lactente, que adquiriu quadro de infecção durante a internação. O Serviço de Controle de Infecção Hospitalar (SCIH) recomendou as precauções, incluindo que a equipe fizesse a higiene das mãos com água e sabão, e não álcool. Trata-se de",
     "options": [
@@ -1178,6 +1269,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-52",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Criança de 4 anos, com antecedente de asma, chega ao pronto-socorro com febre alta, toxemia, dor torácica e consolidação em lobo superior direito à radiografia. Diante desse quadro, o agente etiológico mais provável é:",
     "options": [
@@ -1200,6 +1293,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-53",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Pediatria",
     "text": "Adolescente de 14 anos apresenta febre, dor de garganta intensa, exsudato tonsilar e linfonodomegalia cervical posterior. Teste rápido de estreptococo é negativo. Esplenomegalia palpável ao exame. O diagnóstico mais provável é:",
     "options": [
@@ -1223,6 +1318,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-54",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Criança de 6 anos apresenta febre, artralgia e exantema em \"asa de borboleta\" no rosto. Mãe refere contato com colega diagnosticado com \"quinta doença\". O agente etiológico mais provável é:",
     "options": [
@@ -1246,6 +1342,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-55",
+    "topography": "10",
+    "topic": "Leptospirose",
     "module": "Pediatria",
     "text": "Criança, resgatada de enchente, apresenta febre, mialgia em panturrilhas, conjuntivite não purulenta e icterícia progressiva. O diagnóstico mais provável é:",
     "options": [
@@ -1269,6 +1367,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-56",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Um menino de 3 anos apresenta quadro de edema palpebral, ascite, urina espumosa; albumina sérica de 1,9 g/dL, sem hematúria. E função renal normal. O diagnóstico mais provável é:",
     "options": [
@@ -1291,6 +1390,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-57",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Um bebê de 6 meses apresenta taquicardia com QRS estreito e FC: 280 bpm. Perfusão preservada. A melhor conduta, nesse momento, é:",
     "options": [
@@ -1314,6 +1414,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-58",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Uma criança de 4 anos é atendida em consulta de puericultura. Não apresenta comorbidades e tem esquema vacinal completo até 2 anos. Nesse momento, a recomendação vacinal é indicar reforço de:",
     "options": [
@@ -1337,6 +1439,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-59",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Um lactente de 2 meses, filho de mãe portadora de HIV positivo em tratamento, não amamentado ao seio materno, chega para vacinação. A melhor conduta vacinal para esse bebê é:",
     "options": [
@@ -1360,6 +1464,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-60",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Uma criança de 9 meses apresenta perímetro cefálico no p97, mas desde o nascimento acompanha esse canal de crescimento sem desvio. Tem fontanela anterior aberta e desenvolvimento neurológico normal. Nesse momento, a melhor conduta é:",
     "options": [
@@ -1383,6 +1489,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-61",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, na 22ª semana de gestação, cardiopata crônica, tem como recomendação a vacina:",
     "options": [
@@ -1406,6 +1514,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-62",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, 40 anos de idade, encontra-se na 36ª semana da gestação e apresentou sangramento vaginal moderado há 30 minutos. Refere cólica abdominal. Exame físico: descorada +/4, PA: 130 × 85 mmHg, FC: 94 bpm, altura uterina: 33 cm, dinâmica uterina 1/10 contrações/minuto, tônus uterino aumentado, 100 batimentos cardíacos fetais por minuto, exame especular: saída de coágulos pela vagina. O diagnóstico mais provável, dentre os abaixo, é:",
     "options": [
@@ -1428,6 +1538,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-63",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, encontra-se na 12ª semana de gestação, em consulta de pré-natal traz urocultura positiva para E. coli sensível a todos os antibióticos descritos no antibiograma. Paciente refere que há 3 anos apresentou 3 episódios de cistite e uma pielonefrite, durante relacionamento com parceiro anterior. Nega disúria e refere corrimento genital branco inodoro. O diagnóstico mais provável, dentre os abaixo, é:",
     "options": [
@@ -1450,6 +1562,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-64",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Secundigesta, 36 anos de idade, encontra-se gestante na 32ª semana de gestação resultante de fertilização in vitro, comparece a consulta de pré-natal com cefaleia, edema de membros inferiores e pressão arterial sistêmica 130 × 85 mmHg. Refere parto anterior, cesárea há 11 anos, com peso do recém-nascido 2.430 gramas, com 40 semanas de gestação. Refere que sua mãe teve pré-eclâmpsia em sua gestação. Dos marcadores clínicos abaixo, o que caracteriza ISOLADAMENTE essa paciente de alto risco para indicação de prevenção de pré-eclâmpsia é:",
     "options": [
@@ -1473,6 +1587,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-65",
+    "topography": "5.2",
+    "topic": "Rotura prematura de membranas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, na 32ª semana de gestação, com diabetes gestacional controlada com dieta e exercício físico, refere perda de líquido amniótico confirmado no Pronto Atendimento. Dinâmica uterina ausente. Boa vitalidade fetal no momento, com peso fetal estimado de 2 kg. A conduta mais adequada, dentre as abaixo, é:",
     "options": [
@@ -1496,6 +1612,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-66",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 21 anos de idade, teve uma relação sexual desprotegida e foi orientada a usar um método contraceptivo de emergência na UBS. Essa conduta está corretamente indicada caso essa paciente tenha",
     "options": [
@@ -1518,6 +1636,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-67",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 58 anos de idade, tercípara (3 cesáreas), menopausa há 8 anos, refere perda urinária aos grandes esforços, incontinência de urgência e noctúria (2 vezes/noite) há 6 meses. Nega comorbidades. Exame físico: sem perda urinária ao esforço solicitado, ponto Ba -1 (POP-q), nota 4 na Avaliação Funcional do Assoalho Pélvico. A conduta mais adequada nesse caso, dentre as abaixo, é:",
     "options": [
@@ -1541,6 +1661,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-68",
+    "topography": "5.1",
+    "topic": "Câncer de ovário",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação à possibilidade de preservação da fertilidade em mulher com câncer de ovário sem prole definida é necessário que",
     "options": [
@@ -1563,6 +1685,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-69",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 45 anos de idade, nuligesta, realizou uma ultrassonografia transvaginal e observou que no laudo estava descrito um mioma uterino FIGO 7. A orientação mais adequada para essa paciente é indicar que se trata de um nódulo uterino",
     "options": [
@@ -1585,6 +1709,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-70",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 52 anos de idade, refere fogachos e sudorese noturna há 6 meses. Refere secura vaginal e dispareunia de penetração. É sobrevivente de câncer de mama, faz uso de anastrozol. Nega outras comorbidades. A conduta mais adequada, dentre as abaixo, é",
     "options": [
@@ -1608,6 +1734,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-71",
+    "topography": "5.2",
+    "topic": "Diagnóstico de gravidez",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 26 anos de idade, refere ter menstruado normalmente há 50 dias, apresenta mamas doloridas, náuseas e cólica em baixo ventre há 10 dias. Exame: abdome sem alterações, útero de tamanho normal, anexos palpáveis e indolores, conteúdo vaginal aumentado, esbranquiçado e sem odor. Nesse momento, dentre as condutas abaixo, está indicado realizar:",
     "options": [
@@ -1631,6 +1759,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-72",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta na 24ª semana de gestação, previamente hígida, faz exame de VDRL com resultado 1:16 e tem o teste treponêmico reagente. Refere não ter usado nenhum antibiótico nos 6 meses antes de engravidar. Tem parceiro fixo há 1 ano. Nesse caso está indicada",
     "options": [
@@ -1654,6 +1784,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-73",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Ginecologia e Obstetrícia",
     "text": "O aleitamento materno é liberado sem restrições para mães que",
     "options": [
@@ -1676,6 +1808,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-74",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, 30 anos de idade, com gestação gemelar dicoriônica e diamniótica, confirmada em ultrassonografia precoce, está com 33 semanas, com crescimento adequado para ambos os fetos, que se encontram em apresentação pélvica. A conduta mais adequada é",
     "options": [
@@ -1698,6 +1832,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-75",
+    "topography": "14",
+    "topic": "Emergências obstétricas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Durante a cesárea, gestante de 41 anos de idade, com 39 semanas, apresenta dispneia súbita, cianose, e hipotensão importante. O diagnóstico mais provável, dentre os abaixo, é",
     "options": [
@@ -1721,6 +1857,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-76",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em uma mulher de 23 anos de idade, com ciclos regulares de 28 dias, o pico de LH ocorre",
     "options": [
@@ -1744,6 +1882,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-77",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 26 anos de idade, apresenta verrugas genitais acinzentadas, aveludadas, de aspecto em couve-flor na vulva, com extensão de 2 cm há 3 meses. A conduta inicial é",
     "options": [
@@ -1767,6 +1907,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-78",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Adolescente, 18 anos de idade, refere que nunca menstruou. Ao exame, observa-se IMC: 22 kg/m²; mamas desenvolvidas, pelos pubianos ausentes, vulva de aspecto normal. A hipótese diagnóstica mais provável é:",
     "options": [
@@ -1789,6 +1930,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-79",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 25 anos de idade, procura o pronto-socorro com queixa de lesão dolorosa na vulva, que apareceu há 2 dias. Ao exame, encontram-se úlceras confluentes de bordas irregulares no grande lábio direito, dolorosas ao toque, com fundo purulento, medindo cerca de 2 cm. Os linfonodos inguinais direitos encontram-se aumentados e dolorosos. O agente etiológico mais provável é:",
     "options": [
@@ -1811,6 +1954,7 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-80",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 42 anos de idade, assintomática, faz mamografia que mostrou microcalcificações agrupadas e pleomórficas no quadrante superior externo, com cerca de 1 cm de extensão. A biópsia por mamotomia foi compatível com carcinoma ductal in situ. Nesse momento, indica-se",
     "options": [
@@ -1834,6 +1978,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-81",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Um dos princípios doutrinários do Sistema Único de Saúde (SUS), de acordo com a Lei nº 8.080/1990, que define a organização, o funcionamento e as ações dos serviços de saúde, é",
     "options": [
@@ -1856,6 +2002,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-82",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Segundo a Política Nacional de Atenção Básica (PNAB) vigente (Portaria nº 2.436/2017), a faixa de população adscrita recomendada por Equipe de Saúde da Família (eSF) ou Equipe de Atenção Básica (eAB) é de:",
     "options": [
@@ -1879,6 +2027,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-83",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "De acordo com a classificação de Barbara Starfield, amplamente utilizada pelo Ministério da Saúde para definir a qualidade da Atenção Primária à Saúde (APS), são denominados atributos derivados:",
     "options": [
@@ -1902,6 +2052,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-84",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Na Atenção Primária à Saúde (APS), um dos principais atributos que o médico deve praticar para garantir o cuidado adequado de seus pacientes é a Longitudinalidade. Segundo a PNAB 2017, a melhor definição, entre as seguintes, para longitudinalidade é",
     "options": [
@@ -1925,6 +2077,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-85",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O Coeficiente de Mortalidade Infantil é um dos principais indicadores das condições de vida e saúde de uma população. De acordo com o Ministério da Saúde e o Comitê de Prevenção do Óbito Infantil, a fórmula correta para o seu cálculo em um determinado local e ano é:",
     "options": [
@@ -1947,6 +2101,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-86",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Uma paciente de 55 anos, assintomática, realiza sua mamografia de rastreamento conforme o protocolo do Ministério da Saúde para sua faixa etária. Ela retorna à UBS ansiosa, trazendo o resultado classificado como BI-RADS® 1, com descrição de mamas predominantemente adiposas. Entre as condutas do médico de família e comunidade abaixo, a melhor para esta paciente é:",
     "options": [
@@ -1969,6 +2125,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-87",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Saúde Coletiva",
     "text": "O médico de família de uma nova UBS precisa organizar os agendamentos das gestantes de baixo risco atendidas por sua equipe. Seguindo a rotina orientada pelo Ministério da Saúde e a última versão da Caderneta da Gestante, o cronograma de consultas recomendado é mensalmente até a",
     "options": [
@@ -1991,6 +2149,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-88",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Durante uma ação de vigilância em saúde, uma equipe da Estratégia Saúde da Família identificou que, em uma determinada comunidade, há alta prevalência de doenças respiratórias em crianças menores de 5 anos. Observou-se que estas famílias vivem em moradias com pouca ventilação, em área próxima a um lixão, e que a maioria dos responsáveis possui baixa escolaridade e renda instável. Com base no modelo de Dahlgren e Whitehead (1991) e no conceito de determinantes sociais da saúde, analise as afirmativas a seguir:\n\nI. As condições de moradia e exposição ambiental são determinantes intermediários da saúde, que influenciam diretamente o risco de adoecimento.\n\nII. A baixa escolaridade e a renda insuficiente são determinantes estruturais, pois condicionam oportunidades e acesso a recursos de saúde.\n\nIII. O fato de as crianças apresentarem doenças respiratórias está relacionado apenas a fatores individuais e biológicos.\n\nIV. As ações intersetoriais são fundamentais para modificar os determinantes identificados e promover equidade em saúde.\n\nEstá correto o que se afirma em",
     "options": [
@@ -2014,6 +2174,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-89",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Durante uma consulta de acompanhamento em uma UBS com Estratégia de Saúde da Família, o médico residente atende Dona Helena, 63 anos, hipertensa, que relata aumento da pressão arterial e insônia desde que passou a cuidar do marido, recentemente diagnosticado com Alzheimer. A paciente demonstra cansaço e chora ao falar sobre a rotina de cuidados. O profissional decide utilizar instrumentos de abordagem familiar para compreender melhor o contexto. No genograma, identifica que Helena mora com o marido e um filho adulto que pouco participa dos cuidados. No APGAR familiar, o escore é baixo, principalmente nos itens de participação e apoio. Com base nos princípios da Medicina de Família e Comunidade e no uso desses instrumentos, entre as opções abaixo, a melhor conduta para este caso é:",
     "options": [
@@ -2037,6 +2199,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-90",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Em uma Unidade de Saúde da Família (USF), durante um turno de atendimento, uma usuária procura o serviço relatando dor abdominal leve há três dias, sem febre, vômitos ou alteração importante do estado geral. Enquanto aguarda, outro paciente chega apresentando dor torácica súbita e sudorese intensa. Diante dessa situação, o enfermeiro responsável pelo acolhimento com classificação de risco deve agir conforme os princípios da Atenção Primária à Saúde e da Política Nacional de Humanização (PNH). Entre as opções abaixo, a conduta mais adequada neste momento é:",
     "options": [
@@ -2060,6 +2224,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-91",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Durante uma ação de vacinação em uma Unidade de Saúde da Família, o enfermeiro observa três situações distintas:\n\nI. Uma adolescente de 13 anos comparece para atualização da caderneta, sem registro da vacina HPV.\n\nII. Um idoso de 70 anos, com doença pulmonar crônica, solicita a vacina contra influenza.\n\nIII. Uma criança de 1 ano e 3 meses apresentou febre e irritabilidade leve por 24 horas após receber a vacina tríplice viral (sarampo, caxumba e rubéola). Com base nas recomendações do Programa Nacional de Imunizações (PNI) e no manejo adequado de eventos adversos pós vacinação, qual é a conduta mais apropriada da equipe de saúde?",
     "options": [
@@ -2083,6 +2249,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-92",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Durante o seguimento na Atenção Primária, Dona Lúcia, 67 anos, é acompanhada pela equipe de Saúde da Família. Ela tem diabetes mellitus tipo 2 há 10 anos e hipertensão arterial sistêmica há 12 anos. Faz uso de losartana 50 mg 2x/dia, hidroclorotiazida 25 mg/dia, metformina 850 mg 2x/dia e sinvastatina 20 mg à noite. Refere adesão irregular à dieta e atividade física. Nega tabagismo. Últimos exames e dados clínicos: PA: 138 x 84 mmHg; IMC: 32 kg/m²; HbA1c: 7,8%; LDL: 118 mg/dL; Microalbuminúria: positiva; Creatinina: 1,0 mg/dL; CG: sem alterações isquêmicas. Considerando as Diretrizes Brasileiras de HAS e DM (SBC, SBD e Ministério da Saúde) e as recomendações da APS, é INCORRETO afirmar:",
     "options": [
@@ -2106,6 +2274,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-93",
+    "topography": "15",
+    "topic": "Saúde da criança",
     "module": "Saúde Coletiva",
     "text": "Durante o acompanhamento de crianças na Atenção Primária à Saúde (APS), o profissional deve integrar ações de promoção, prevenção e cuidado no contexto da puericultura e no manejo de agravos comuns, como diarreia e doenças respiratórias agudas (IRA). Sobre essas ações, analise as afirmativas abaixo:\n\nI. A puericultura é o momento ideal para monitorar o crescimento e o desenvolvimento infantil, revisar o calendário vacinal, avaliar o estado nutricional e orientar a família, fortalecendo o vínculo e a promoção da saúde.\n\nII. Em casos de diarreia aguda sem sinais de desidratação, a conduta prioritária é manter a alimentação habitual, garantir hidratação oral com Soro de Reidratação Oral (SRO) e orientar os sinais de alarme para retorno.\n\nIII. Em doenças respiratórias agudas leves, como resfriados comuns, recomenda-se realizar painel viral para se decidir na introdução ou não de oseltamivir.\n\nIV. A pneumonia é uma das principais causas de mortalidade infantil e deve ser suspeitada na presença de taquipneia e esforço respiratório, sendo o diagnóstico baseado em critérios clínicos na APS.\n\nV. O acompanhamento do desenvolvimento infantil deve incluir observação do comportamento, da linguagem e da interação social, permitindo identificar precocemente atrasos ou sinais de risco para transtornos do neurodesenvolvimento.\n\nEstá correto o que se afirma em",
     "options": [
@@ -2130,6 +2300,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-94",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Durante uma consulta de rotina, Seu José, 83 anos, portador de hipertensão e insuficiência cardíaca controlada, relata que o filho marcou exames particulares \"para garantir que ele não tenha câncer\", incluindo PSA, colonoscopia e tomografia de tórax. O médico da equipe analisa o caso e explica que, considerando a idade e as comorbidades do paciente, os riscos desses exames superam os possíveis benefícios, optando por não os solicitar e priorizar acompanhamento clínico, controle de doenças crônicas e qualidade de vida. Essa conduta representa:",
     "options": [
@@ -2153,6 +2325,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-95",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Em 2024, o governo federal junto ao Ministério da Saúde, lançou a Portaria 3.493 de 10 de abril de 2024 que alterou e instituiu nova metodologia de cofinanciamento federal do Piso de Atenção Primária à Saúde (APS) no âmbito do SUS. Assinale a alternativa correta sobre os componentes:",
     "options": [
@@ -2176,6 +2350,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-96",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Mulher, 69 anos, hipertensa e diabética vai em consulta de retorno em uma UBS com estratégia de saúde da família. Exames laboratoriais revelaram insuficiência renal crônica no estágio 3b. Por este motivo, é encaminhada ao serviço de nefrologia de referência para avaliação. De acordo com a Organização da Atenção à Saúde no Brasil representada pela Rede de Atenção à Saúde (RAS), entre as opções abaixo, a que o melhor descreve o acompanhamento desta paciente é",
     "options": [
@@ -2199,6 +2375,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-97",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "A alternativa que melhor descreve a aplicação da medicina baseada em evidência (MBE) na APS é:",
     "options": [
@@ -2221,6 +2399,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-98",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Mulher, 42 anos, vem para atendimento de demanda espontânea da equipe de Estratégia de Saúde da Família (eSF) queixando-se de dor no joelho esquerdo após escorregar no piso molhado do supermercado em que trabalha como auxiliar de limpeza. Durante exame físico, observa-se escoriações, leve edema e dor à manipulação. Entre as condutas abaixo, a melhor a ser adotada à essa trabalhadora é prescrever sintomáticos, encaminhar para realização de Rx do joelho esquerdo para afastar fratura e",
     "options": [
@@ -2244,6 +2424,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-99",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Durante a reunião de equipe, a enfermeira traz como pauta para discussão o alto número de internações por condições sensíveis à APS (ICSAP) relacionados ao pré-natal e ao parto. A equipe avalia o território e realiza diagnóstico situacional: O território é rural, de difícil acessibilidade, bastante vulnerável e com alta taxa de absenteísmo nas consultas. Baseando-se nessas informações, entre as estratégias abaixo, a melhor a ser adotada pela equipe levando em consideração planejamento local em saúde é",
     "options": [
@@ -2267,6 +2449,8 @@ export const ISCMSP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "iscmsp2026-100",
+    "topography": "13",
+    "topic": "Transtornos de ansiedade",
     "module": "Saúde Coletiva",
     "text": "Homem, 43 anos, vem para atendimento de demanda espontânea no acolhimento da equipe de eSF com queixa de angústia, palpitações frequentes, tremores, tontura e medo de perder o controle no último mês. Isto tem causado prejuízo no trabalho e na vida social. Durante a consulta está tranquilo, nega ideação suicida ou pensamentos de morte. Entre as condutas abaixo, a melhor para este paciente no âmbito da APS é:",
     "options": [

@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const VIDA_2026_QUESTIONS: Question[] = [
   {
     "id": "vida2026-1",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Clínica Médica",
     "text": "Em um quadro de embolia pulmonar aguda em paciente previamente hígido, a hipoxemia ocorre mesmo na ausência de doença pulmonar preexistente. Considerando a fisiopatogenia, o mecanismo predominante responsável pela queda da PaO₂ é:",
     "options": [
@@ -26,6 +28,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-2",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "A fisiopatogenia do infarto agudo do miocárdio envolve ruptura ou erosão da placa aterosclerótica com subsequente trombose coronariana. A característica histológica da placa aterosclerótica que confere maior vulnerabilidade à ruptura e está associada ao desenvolvimento de síndrome coronariana aguda é:",
     "options": [
@@ -47,6 +51,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-3",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Em paciente ambulatorial com delírio persistente, bem sistematizado, de ciúme conjugal, sem alucinações proeminentes e com preservação relativa do funcionamento fora do tema delirante, identifique o diagnóstico mais compatível:",
     "options": [
@@ -67,6 +73,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-4",
+    "topography": "10",
+    "topic": "Infecções relacionadas à assistência",
     "module": "Clínica Médica",
     "text": "Em um paciente internado em UTI com uso prévio de antibióticos de amplo espectro, cateter venoso central e nutrição parenteral total, que apresenta febre persistente e hemoculturas seriadas positivas para Candida spp., a conduta terapêutica de primeira linha mais adequada é:",
     "options": [
@@ -88,6 +96,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-5",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Paciente com polidipsia, poliúria e fadiga é diagnosticado com DM2, apresentando HbA1c = 7,2 %. Inicia-se metformina como terapia de primeira linha. Nessa situação, a HbA1c e o fármaco utilizado caracterizam, respectivamente:",
     "options": [
@@ -109,6 +119,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-6",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "A necrose tubular aguda (NTA) constitui a principal causa de injúria renal aguda túbulo-intersticial. Na fase de manutenção da NTA, ocorre lesão celular com perda da borda em escova e descamação de células tubulares. O segmento do néfron mais vulnerável à isquemia e que apresenta maior susceptibilidade à necrose por depleção de ATP é:",
     "options": [
@@ -130,6 +142,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-7",
+    "topography": "13",
+    "topic": "Transtornos de ansiedade",
     "module": "Clínica Médica",
     "text": "Em paciente com transtorno de ansiedade generalizada, a farmacoterapia de primeira linha usualmente recomendada é:",
     "options": [
@@ -150,6 +164,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-8",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Em paciente com ascite importante, edema de membros inferiores e dispneia aos esforços, o exame físico revela turgência jugular patológica em ortostatismo, fígado aumentado e doloroso à palpação e refluxo hepatojugular sustentado. Dentre os achados abaixo, o mais sugestivo de ascite de origem cardíaca é:",
     "options": [
@@ -171,6 +187,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-9",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Em paciente com sintomas psicóticos persistentes há 8 meses, com delírios de perseguição e alucinações auditivas, prejuízo funcional importante e exclusão de causas orgânicas, identifique o diagnóstico mais adequado:",
     "options": [
@@ -191,6 +209,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-10",
+    "topography": "2.2",
+    "topic": "Infarto agudo do miocárdio",
     "module": "Clínica Médica",
     "text": "A dor retroesternal típica do infarto agudo do miocárdio apresenta padrões característicos de irradiação relacionados à inervação autonômica cardíaca. A irradiação da dor para a mandíbula e face medial do braço esquerdo, associada ao acometimento da parede inferior do ventrículo esquerdo, ocorre predominantemente por comprometimento de fibras nervosas que acompanham a distribuição de raízes sensitivas de:",
     "options": [
@@ -212,6 +232,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-11",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "Um paciente de 68 anos apresenta elevação da creatinina de 0,9 para 1,3 mg/dL em 48 horas, com oligúria (débito urinário de 320 mL/24h). A análise laboratorial revela fração de excreção de sódio (FeNa) de 0,6%, sódio urinário de 18 mEq/L e osmolalidade urinária de 520 mOsm/kg. Este perfil laboratorial é mais compatível com:",
     "options": [
@@ -232,6 +254,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-12",
+    "topography": "13",
     "module": "Clínica Médica",
     "text": "Paciente apresenta múltiplas queixas somáticas crônicas, exames repetidamente normais e preocupação excessiva com saúde, com prejuízo funcional, sem intenção consciente de enganar; identifique o grupo de transtornos mais compatível:",
     "options": [
@@ -252,6 +275,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-13",
+    "topography": "10",
+    "topic": "Infecções relacionadas à assistência",
     "module": "Clínica Médica",
     "text": "A Ceftolozana-Tazobactam (C/T) é uma cefalosporina de 5ª geração associada a um inibidor, com potente atividade contra um patógeno específico. Sua principal indicação no tratamento de bacilos Gram-negativos é:",
     "options": [
@@ -273,6 +298,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-14",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "A Eravaciclina é uma tetraciclina fluorociclina de nova geração. Seu espectro de ação se destaca por incluir atividade contra patógenos Gram negativos multirresistentes, mas ela não possui atividade contra:",
     "options": [
@@ -294,6 +320,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-15",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Em paciente politraumatizado com trauma abdominal contuso, hipotenso após reposição inicial e ultrassom FAST à beira-leito positivo para líquido livre, a conduta imediata que melhor preserva a sobrevida deve ser indicada com prioridade sobre exames de imagem avançados. Assinale a alternativa correta:",
     "options": [
@@ -315,6 +343,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-16",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "De acordo com os princípios de cirurgia oncológica abdominal, os critérios para ressecção endoscópica de adenocarcinoma gástrico incluem:",
     "options": [
@@ -335,6 +364,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-17",
+    "topography": "3.4",
+    "topic": "Câncer de pâncreas",
     "module": "Cirurgia",
     "text": "Segundo os critérios de ressecabilidade do adenocarcinoma pancreático propostos pela National Comprehensive Cancer Network (NCCN), um tumor é considerado irressecável quando apresenta:",
     "options": [
@@ -355,6 +386,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-18",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "De acordo com os princípios do abdome agudo obstrutivo, os critérios que indicam necessidade urgente de abordagem cirúrgica à ultrassonografia abdominal incluem:",
     "options": [
@@ -376,6 +409,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-19",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Em um reparo cutâneo pequeno, com bordas de espessuras irregulares e risco moderado de contaminação local, o cirurgião decide priorizar controle de tensão por segmento e a possibilidade de retirada seletiva de pontos no pós operatório. Assinale a alternativa que melhor justifica a escolha por pontos separados nesse cenário:",
     "options": [
@@ -396,6 +431,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-20",
+    "topography": "13",
+    "topic": "Abstinência alcoólica",
     "module": "Clínica Médica",
     "text": "Paciente com uso crônico e pesado de álcool desenvolve déficit de memória anterógrada grave, com confabulações e relativa preservação de outras funções cognitivas; identifique o transtorno orgânico relacionado ao uso de substâncias",
     "options": [
@@ -417,6 +454,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-21",
+    "topography": "14",
     "module": "Saúde Coletiva",
     "text": "A ANVISA define que as ambulâncias utilizadas no transporte e atendimento de doentes deverão ser classificadas da seguinte forma:",
     "options": [
@@ -437,6 +475,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-22",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "No tratamento do status asmático, os beta-2 agonistas de curta duração constituem primeira linha terapêutica. O mecanismo de ação dos beta-2 agonistas que promove broncodilatação envolve ativação da adenilciclase, aumento do AMPc intracelular e subsequente:",
     "options": [
@@ -457,6 +497,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-23",
+    "topography": "12",
+    "topic": "Delirium",
     "module": "Clínica Médica",
     "text": "Em paciente idoso hospitalizado que, em poucas horas, passa a apresentar desorientação, flutuação do nível de consciência e alucinações visuais, identifique o diagnóstico mais provável entre os transtornos mentais orgânicos:",
     "options": [
@@ -477,6 +519,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-24",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Após drenagem pleural por pneumotórax, o acompanhamento revela piora clínica e imagem sugerindo falha do dispositivo. Aponte a complicação mais frequentemente relatada no procedimento:",
     "options": [
@@ -497,6 +541,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-25",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "No tratamento adjuvante do câncer de mama receptor hormonal positivo em mulheres pré-menopáusicas, o tamoxifeno atua principalmente como:",
     "options": [
@@ -518,6 +563,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-26",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "A menorragia disfuncional, na ausência de patologia orgânica pélvica ou sistêmica, tem sua fisiopatologia classicamente associada a/à:",
     "options": [
@@ -538,6 +585,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-27",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em uma paciente adulta jovem com menorragia de início menarca, o painel laboratorial de coagulação inicial para investigação de coagulopatia hereditária deve incluir prioritariamente:",
     "options": [
@@ -559,6 +608,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-28",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na fisiopatogenia da Síndrome dos Ovários Policísticos (SOP), a inter-relação entre a disfunção neuroendócrina e o metabolismo da insulina gera manifestações clínicas e laboratoriais características. Sobre esses mecanismos e sua semiologia, assinale a alternativa correta:",
     "options": [
@@ -579,6 +630,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-29",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "O uso de Anticoncepcionais Hormonais Combinados (AHC) deve ser pautado nos Critérios de Elegibilidade Médica da Organização Mundial da Saúde (OMS) para garantir a segurança da paciente. Considerando as categorias de risco (1 a 4), assinale a situação clínica que representa uma Categoria 4 (risco inaceitável para o uso do método):",
     "options": [
@@ -600,6 +653,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-30",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em trabalho de parto a termo, o toque vaginal identifica sutura sagital no diâmetro transverso, com o occipício orientado para o quadrante ilíaco esquerdo anterior da pelve materna. A variedade de posição fetal é:",
     "options": [
@@ -621,6 +676,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-31",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na pelvimetria clínica, observa-se bacia com entrada aproximadamente arredondada, diâmetros conjugados e transverso equilibrados, arco púbico amplo, espinhas isquiáticas pouco proeminentes e sacro curto e curvo. O tipo de bacia obstétrica descrito é:",
     "options": [
@@ -641,6 +698,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-32",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Ginecologia e Obstetrícia",
     "text": "As vacinas contra o HPV são compostas por partículas semelhantes ao vírus (VLPs - virus-like particles) produzidas por tecnologia recombinante. O mecanismo imunológico primário pelo qual essas vacinas conferem proteção contra a infecção por HPV envolve a produção de:",
     "options": [
@@ -662,6 +721,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-33",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "A doença trofoblástica gestacional compreende um espectro de condições proliferativas do trofoblasto. Na mola hidatiforme completa clássica, observa-se, em cerca de 90% dos casos, cariótipo diploide 46,XX, constituído exclusivamente por material genético paterno, resultante da fecundação de um óvulo anucleado. O mecanismo de origem do material genético nesta situação denomina-se:",
     "options": [
@@ -682,6 +742,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-34",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "O Descolamento Prematuro de Placenta (DPP) é uma emergência obstétrica cuja gravidade sistêmica se correlaciona diretamente com sua fisiopatologia. Sobre os mecanismos fisiopatológicos envolvidos neste quadro, assinale a alternativa correta:",
     "options": [
@@ -702,6 +764,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-35",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma primigesta em trabalho de parto ativo apresenta parada secundária da dilatação há 2 horas. A avaliação clínica e tococardiográfica sugere distocia funcional por hipoatividade uterina. Sobre a semiologia desta condição e o manejo com ocitocina sintética, é correto afirmar:",
     "options": [
@@ -723,6 +787,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-36",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "A endometriose caracteriza-se pela presença de tecido endometrial fora da cavidade uterina, com resposta aos estímulos hormonais cíclicos. A teoria fisiopatológica mais aceita para explicar a endometriose profunda infiltrativa, que acomete ligamentos uterossacros e fundo de saco posterior com profundidade superior a 5 mm, é:",
     "options": [
@@ -743,6 +809,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-37",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Em lactentes, a maior tendência à atelectasia e à fadiga respiratória decorre, entre outros fatores, de uma característica anatômica da caixa torácica e do parênquima pulmonar em comparação ao adulto. Essa característica é:",
     "options": [
@@ -763,6 +830,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-38",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Em crianças pequenas, o débito cardíaco em repouso e em situações de estresse hemodinâmico depende mais de variações da frequência cardíaca do que do volume sistólico. Essa dependência está relacionada principalmente à:",
     "options": [
@@ -783,6 +851,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-39",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "O Transtorno do Espectro Autista (TEA) caracteriza-se por déficits persistentes na comunicação social e padrões restritos e repetitivos de comportamento. O marco do desenvolvimento neuropsicomotor cuja ausência aos 12 meses de idade constitui sinal de alerta precoce (red flag) para TEA e deve motivar encaminhamento para avaliação especializada é:",
     "options": [
@@ -803,6 +873,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-40",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "O Transtorno do Déficit de Atenção e Hiperatividade (TDAH) apresenta base neurobiológica com disfunção nos sistemas dopaminérgico e noradrenérgico. O metilfenidato, medicamento de primeira linha no tratamento farmacológico do TDAH, exerce seu efeito terapêutico primário através do mecanismo de:",
     "options": [
@@ -823,6 +895,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-41",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "A fisiopatologia central da bronquiolite viral aguda por Vírus Sincicial Respiratório (VSR) no lactente caracteriza-se por:",
     "options": [
@@ -843,6 +917,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-42",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "Em um pré-escolar (3 anos) com febre alta, tosse produtiva e leucocitose com desvio à esquerda, o achado radiológico de tórax mais sugestivo de pneumonia bacteriana típica (ex.: por Streptococcus pneumoniae) é:",
     "options": [
@@ -863,6 +939,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-43",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Uma criança de 2 anos é trazida à consulta com queixa de fadiga progressiva e irritabilidade. Ao exame físico, apresenta palidez cutâneo-mucosa (++/4+) e taquicardia leve. O hemograma revela hemoglobina de 9,5 g/dL, VCM de 70 fL, HCM de 22 pg e RDW de 16%. Sobre a interpretação desses achados laboratoriais e sua correlação com a cinética do ferro, é correto afirmar:",
     "options": [
@@ -884,6 +962,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-44",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Após a confirmação diagnóstica de anemia ferropriva, inicia-se a reposição oral de ferro. O pediatra deve orientar a família sobre a posologia, fatores de absorção e tempo de tratamento. Assinale a alternativa que apresenta a conduta terapêutica correta:",
     "options": [
@@ -904,6 +984,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-45",
+    "topography": "13",
+    "topic": "Depressão maior",
     "module": "Pediatria",
     "text": "Na depressão maior na adolescência, modelos neurobiológicos descrevem disfunção de circuitos fronto-límbicos com hipoatividade monoaminérgica, alvo dos inibidores seletivos da recaptação de serotonina (ISRS). O principal sistema envolvido é o da via:",
     "options": [
@@ -925,6 +1007,7 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-46",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Na acne vulgar do adolescente, a sequência fisiopatológica clássica inicia-se no infundíbulo folicular, predispondo à formação de comedões e à inflamação perifolicular. O evento inicial mais característico é a:",
     "options": [
@@ -945,6 +1028,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-47",
+    "topography": "11",
+    "topic": "Desidratação",
     "module": "Pediatria",
     "text": "Lactente de 8 meses apresenta quadro de desidratação grave por gastroenterite aguda. Ao exame físico apresenta letargia, mucosas ressecadas, ausência de lágrimas, tempo de enchimento capilar de 4 segundos e sinal da prega cutânea persistente. Segundo protocolo da OMS, o plano terapêutico inicial para este paciente envolve reidratação venosa rápida com solução isotônica no volume de:",
     "options": [
@@ -966,6 +1051,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-48",
+    "topography": "7.2",
+    "topic": "Escabiose",
     "module": "Pediatria",
     "text": "Lactente de 8 meses apresenta lesões papulares eritematosas em tronco, axilas e regiões interdigitais, com escoriações, compatíveis com escabiose. A conduta terapêutica de primeira linha para esta faixa etária e a orientação epidemiológica correta são:",
     "options": [
@@ -986,6 +1073,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-49",
+    "topography": "2.1",
+    "topic": "Tabagismo",
     "module": "Clínica Médica",
     "text": "A Bupropiona é um antidepressivo frequentemente utilizado, inclusive para cessação do tabagismo, como um dos medicamentos ofertados na Atenção Básica, que apresenta um perfil de efeitos colaterais distinto. O mecanismo de ação farmacológico principal desta droga baseia-se na:",
     "options": [
@@ -1007,6 +1096,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-50",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "De acordo com a Política Nacional de Atenção Básica, é condição essencial para o alcance de resultados que atendam às necessidades de saúde da população, na ótica da integralidade da atenção à saúde e visa estabelecer processos de trabalho que considerem os determinantes, os riscos e danos à saúde, na perspectiva da intra e intersetorialidade:",
     "options": [
@@ -1028,6 +1119,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-51",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Saúde Coletiva",
     "text": "Em programas de controle da tuberculose, o esquema básico inicial para tuberculose pulmonar sensível em adultos imunocompetentes utiliza quatro fármacos de primeira linha, em fase intensiva, para reduzir carga bacilar e prevenir resistência. Esses medicamentos são:",
     "options": [
@@ -1048,6 +1141,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-52",
+    "topography": "13",
+    "topic": "Abstinência alcoólica",
     "module": "Clínica Médica",
     "text": "Paciente com uso crônico e pesado de álcool desenvolve déficit de memória anterógrada grave, com confabulações e relativa preservação de outras funções cognitivas; identifique o transtorno orgânico relacionado ao uso de substâncias:",
     "options": [
@@ -1068,6 +1163,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-53",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "O rastreamento do câncer de colo uterino no Brasil utiliza o exame citopatológico (Papanicolau) como método principal. Segundo as Diretrizes Brasileiras para Rastreamento do\n\nCâncer do Colo do Útero (INCA), a periodicidade recomendada para mulheres na faixa etária de 25 a 64 anos, após dois exames anuais consecutivos negativos, é:",
     "options": [
@@ -1089,6 +1186,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-54",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um estudo epidemiológico transversal que avalia a associação entre exposição a um agente e uma doença, a medida de associação mais apropriada para se calcular diretamente é o(a):",
     "options": [
@@ -1110,6 +1209,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-55",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Para um gestor de saúde pública que precisa priorizar intervenções populacionais, a medida epidemiológica que estima a proporção de casos de uma doença na população que poderia ser evitada se uma exposição de risco fosse eliminada é a:",
     "options": [
@@ -1130,6 +1231,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-56",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "No contexto da Vigilância Epidemiológica, a identificação e manejo de Eventos Adversos Pós-Vacinação (EAPV) são cruciais para a segurança do programa. Diante de um paciente que apresenta um evento adverso considerado grave ou inusitado após a vacinação, a conduta imediata correta é:",
     "options": [
@@ -1151,6 +1254,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-57",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Clínica Médica",
     "text": "Paciente de 28 anos, com diagnóstico de Dengue, retorna à Unidade de Saúde da Família no 4º dia de evolução. Relata que a febre cedeu nas últimas 12 horas (período de defervescência), mas sente-se mais \"prostrado\". Durante o exame físico direcionado para identificação de sinais de alarme (Grupo C), o achado clínico que indica aumento da permeabilidade vascular e exige hidratação venosa imediata é:",
     "options": [
@@ -1171,6 +1276,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-58",
+    "topography": "1.1",
+    "topic": "Demências",
     "module": "Clínica Médica",
     "text": "Em demência tipo Alzheimer de início senil, qual o domínio cognitivo tipicamente mais comprometido nas fases iniciais do quadro?",
     "options": [
@@ -1192,6 +1299,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-59",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "O Programa Nacional de Imunizações ampliou em 2024 a estratégia de vacinação contra HPV, incorporando mudanças no esquema vacinal e na faixa etária. A modificação que visa maximizar a cobertura vacinal e simplificar a adesão ao programa estabelece para crianças e adolescentes de 9 a 14 anos o esquema de:",
     "options": [
@@ -1213,6 +1322,8 @@ export const VIDA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "vida2026-60",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Os antipsicóticos de segunda geração (atípicos), como a Risperidona e a Quetiapina, diferenciam-se dos de primeira geração (típicos) pelo perfil de ligação aos receptores e menor incidência de sintomas extrapiramidais. Essa diferença deve-se, primariamente, à combinação do bloqueio dopaminérgico D2 com:",
     "options": [

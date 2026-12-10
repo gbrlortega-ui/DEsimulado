@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const HECIHIFA_2026_QUESTIONS: Question[] = [
   {
     "id": "hecihifa2026-1",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Cirurgia",
     "text": "Paciente M.E.R., masculino, 50 anos, foi submetido a uma ressecção intestinal devido a hérnia inguinal encarcerada. No 7º dia de pós-operatório, apresenta 38,6 °C, FC = 110 bpm, FR = 26 ipm, SpO₂ = 89%, PA = 90/45 mmHg, leucócitos de 12.600/mm³, confuso e torporoso. Foram administrados cerca de 2.000 mL de SF 0,9% em bolus de 250 mL e O₂ por cateter nasal a 3 L/min. Após essa administração, o paciente apresenta confusão mais leve, PA de 80/45 mmHg, FC de 98 bpm e SpO₂ de 95%.\n\nNesse contexto, qual o diagnóstico desse paciente?",
     "options": [
@@ -27,6 +29,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-2",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente M.E.R., masculino, 50 anos, foi submetido a uma ressecção intestinal devido a hérnia inguinal encarcerada. No 7º dia de pós-operatório, apresenta 38,6 °C, FC = 110 bpm, FR = 26 ipm, SpO₂ = 89%, PA = 90/45 mmHg, leucócitos de 12.600/mm³, confuso e torporoso. Foram administrados cerca de 2.000 mL de SF 0,9% em bolus de 250 mL e O₂ por cateter nasal a 3 L/min. Após essa administração, o paciente apresenta confusão mais leve, PA de 80/45 mmHg, FC de 98 bpm e SpO₂ de 95%.\n\nQual das condutas abaixo é MAIS adequada em relação à profilaxia e tratamento antibiótico neste caso?",
     "options": [
@@ -49,6 +53,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-3",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Cirurgia",
     "text": "Paciente de 67 anos, submetido à gastrectomia subtotal por adenocarcinoma gástrico, encontra-se no terceiro dia de pós-operatório. Evolui com dispneia súbita, dor torácica pleurítica, taquicardia (FC 115 bpm) e saturação de O₂ em 88% em ar ambiente. O exame físico revela murmúrio vesicular diminuído à direita e leve edema em membro inferior direito.\n\nQual a hipótese diagnóstica MAIS provável e a conduta inicial MAIS adequada?",
     "options": [
@@ -71,6 +77,7 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-4",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Paciente de 59 anos, com diagnóstico confirmado de adenocarcinoma gástrico localizado no antro, é avaliado para tratamento cirúrgico. A endoscopia digestiva alta mostra lesão ulcerada infiltrativa, e a biópsia revela adenocarcinoma tipo intestinal pela classificação de Lauren. A tomografia não evidencia metástases a distância.\n\nCom base nas informações acima, qual das alternativas representa a conduta e a classificação MAIS adequadas?",
     "options": [
@@ -92,6 +99,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-5",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Paciente de 42 anos, com histórico familiar de câncer colorretal em idade precoce, é diagnosticado com adenocarcinoma de cólon ascendente. A colonoscopia revelou múltiplos pólipos adenomatosos, e a imuno-histoquímica do tumor mostrou ausência de expressão de MLH1 e PMS2. O paciente não apresenta sinais de metástase a distância.\n\nCom base no quadro clínico e nas síndromes genéticas associadas ao câncer colorretal, qual das alternativas abaixo está mais ADEQUADA?",
     "options": [
@@ -113,6 +122,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-6",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente masculino de 35 anos, vítima de acidente automobilístico, é admitido no pronto-socorro com múltiplas fraturas e hemotórax à direita.\n\nSobre a resposta orgânica ao trauma, qual das alternativas abaixo está mais ADEQUADA?",
     "options": [
@@ -134,6 +145,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-7",
+    "topography": "3.2",
+    "topic": "Hipertensão portal",
     "module": "Cirurgia",
     "text": "Paciente de 48 anos, com cirrose hepática por hepatite C, apresenta episódio de hematêmese volumosa. Levado a um hospital, após estabilização clínica com reposição volêmica e uso de drogas vasoativas, é realizada endoscopia digestiva alta, que confirma varizes esofágicas de grosso calibre com sinais de sangramento recente. O paciente já teve dois episódios prévios de sangramento varicoso nos últimos 6 meses, apesar de tratamento clínico otimizado.\n\nQual das condutas abaixo representa a abordagem MAIS adequada para este paciente?",
     "options": [
@@ -156,6 +169,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-8",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Paciente feminina de 68 anos, com dor em região inguinal direita e massa palpável abaixo do ligamento inguinal, é diagnosticada com hérnia femoral encarcerada. Não há sinais de peritonite, mas há náuseas e distensão abdominal leve. A paciente tem histórico de hipertensão e diabetes controlados.\n\nSobre a hérnia femoral e suas abordagens cirúrgicas, qual das alternativas abaixo está mais ADEQUADA?",
     "options": [
@@ -177,6 +192,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-9",
+    "topography": "14",
+    "topic": "Choque",
     "module": "Cirurgia",
     "text": "Paciente masculino, 34 anos, é admitido no pronto-socorro com quadro de hematêmese volumosa iniciada há cerca de 2 horas. Refere episódios prévios de sangramento digestivo, mas sem seguimento ambulatorial. Ao exame físico, apresenta nível de consciência rebaixado (Glasgow 13), PA de 85/50 mmHg, FC de 128 bpm, extremidades frias e pálidas, tempo de enchimento capilar > 3 segundos, sudorese intensa e pele pegajosa, oligúria nas últimas 4 horas e saturação de O₂ de 94% em ar ambiente. Abdome flácido, sem dor à palpação, sem sinais de peritonite.\n\nO primeiro passo para o sucesso no tratamento de estados de choque é o reconhecimento PRECOCE da:",
     "options": [
@@ -199,6 +216,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-10",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente masculino de 70 anos, vítima de colisão automobilística, é admitido no pronto-socorro com rebaixamento do nível de consciência, apneia e trauma facial extenso. Observou-se que ele não possui dentes. A equipe inicia ventilação com bolsa-válvula-máscara enquanto prepara a intubação orotraqueal. Após duas tentativas sem sucesso, o paciente apresenta queda da saturação e sinais de barotrauma.\n\nCom base nas boas práticas de assistência ventilatória no politraumatizado, analise as afirmativas abaixo:\n\nI. Em pacientes edêntulos, a vedação da máscara pode ser comprometida, sendo recomendado o preenchimento do espaço entre gengiva e bochecha com gaze para melhorar a eficácia da ventilação.\nII. A intubação deve ser tentada repetidamente até o sucesso, mesmo sem ventilação entre as tentativas, para evitar perda de tempo.\nIII. A ventilação com pressão positiva é importante para oferecer melhor oxigenação, não oferece riscos significativos e pode ser usada livremente em qualquer paciente politraumatizado.\nIV. A ventilação com bolsa-válvula-máscara deve ser feita preferencialmente por duas pessoas, e a intubação deve ser otimizada para sucesso na primeira tentativa, com ventilação periódica entre tentativas para evitar hipóxia.\n\nEstá(ão) CORRETA(S) a(s) afirmativa(s):",
     "options": [
@@ -243,6 +262,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-12",
+    "topography": "2.1",
+    "topic": "Pneumonia hospitalar",
     "module": "Clínica Médica",
     "text": "Um homem de 67 anos de idade está internado há 12 dias na Unidade de Terapia Intensiva após acidente vascular cerebral isquêmico extenso. Encontra-se traqueostomizado e em ventilação mecânica. Há 48 horas, apresentou febre (38,5 °C), secreção purulenta abundante pela cânula e piora da oxigenação. O exame físico mostra crepitações em base direita. Os exames laboratoriais revelam leucocitose com desvio à esquerda e PCR de 22 mg/dL. A radiografia de tórax evidencia nova consolidação em lobo inferior direito. Culturas prévias: colonização por Klebsiella pneumoniae e Pseudomonas aeruginosa.\n\nNesse caso, a conduta antibiótica inicial MAIS adequada para esse paciente com pneumonia hospitalar grave é:",
     "options": [
@@ -264,6 +285,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-13",
+    "topography": "9",
+    "topic": "Anemia ferropriva",
     "module": "Clínica Médica",
     "text": "Uma mulher de 34 anos de idade refere fadiga, palpitações ocasionais e queda de cabelo nos últimos meses. Relata menstruações abundantes desde a adolescência. Não faz uso de medicações. Ao exame físico: palidez cutaneomucosa discreta, frequência cardíaca de 92 bpm, PA de 110/70 mmHg. Os exames laboratoriais revelaram:\n• Hemoglobina: 11,2 g/dL (VR: 12–16)\n• Hematócrito: 34%\n• VCM: 76 fL (VR: 80–96)\n• Ferritina sérica: 9 ng/mL (VR: > 30)\n• Ferro sérico: 32 µg/dL (VR: 50–150)\n• TIBC: aumentado\n\nNesse caso, a conduta inicial MAIS adequada é:",
     "options": [
@@ -285,6 +308,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-14",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Um homem de 52 anos de idade, com histórico de hipertensão arterial há 10 anos, apresenta controle pressórico irregular. Relata uso esporádico de losartana 50 mg/dia. No consultório, apresenta PA de 172/102 mmHg em duas medidas, realizadas com técnica adequada, após repouso de 5 minutos. O ECG mostra sinais de hipertrofia ventricular esquerda. Os exames laboratoriais revelam creatinina de 1,6 mg/dL e K de 5,2 mEq/L. O paciente refere tabagismo e histórico familiar de infarto precoce.\n\nSobre a hipertensão arterial sistêmica nesse paciente, considere as afirmativas:\n\nI. A presença de hipertrofia ventricular esquerda no ECG caracteriza lesão em órgão-alvo da HAS.\nII. A associação de creatinina elevada e potássio alto pode sugerir doença renal crônica ou estenose de artéria renal.\nIII. O uso isolado de losartana em baixa dose é suficiente para controle pressórico nesse paciente de alto risco cardiovascular.\nIV. Esse paciente deve ter sua terapia otimizada com combinação de anti-hipertensivos e medidas de mudança de estilo de vida.\n\nEstão CORRETAS as afirmativas:",
     "options": [
@@ -306,6 +331,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-15",
+    "topography": "6.1",
+    "topic": "Bursites e tendinopatias",
     "module": "Clínica Médica",
     "text": "Descreve CORRETAMENTE aspectos do reumatismo de partes moles a seguinte alternativa:",
     "options": [
@@ -327,6 +354,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-16",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Clínica Médica",
     "text": "Um homem de 46 anos de idade, obeso, tabagista, apresenta pirose e regurgitação há mais de 5 anos, em uso irregular de inibidor de bomba de prótons (IBP), com alívio parcial. Nos últimos meses, evoluiu com disfagia progressiva para sólidos. A endoscopia mostra esofagite erosiva grau C (classificação de Los Angeles) e estenose esofágica curta.\n\nNesse caso, a conduta MAIS adequada é:",
     "options": [
@@ -349,6 +378,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-17",
+    "topography": "14",
+    "topic": "Acidose e alcalose",
     "module": "Clínica Médica",
     "text": "Um homem de 72 anos de idade, portador de doença pulmonar obstrutiva crônica grave, em ventilação mecânica por exacerbação aguda, evolui com sonolência e confusão. A gasometria arterial revela:\n• pH: 7,22\n• PaCO₂: 72 mmHg\n• HCO₃⁻: 30 mEq/L\n• Na⁺: 138 mEq/L\n• K⁺: 5,8 mEq/L\n\nCom base na gasometria, a MELHOR classificação do distúrbio acidobásico (incluindo o padrão de compensação) é:",
     "options": [
@@ -374,6 +405,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-18",
+    "topography": "14",
+    "topic": "Intoxicações",
     "module": "Clínica Médica",
     "text": "Um homem de 24 anos de idade, previamente hígido, é encontrado em casa com sonolência, pupilas puntiformes e frequência respiratória de 6 incursões por minuto. Ao exame: PA de 100/60 mmHg, FC de 58 bpm, saturação de 82% em ar ambiente. Os familiares relatam que ele fazia uso recreativo de drogas e havia comprimidos de codeína próximos.\n\nNesse caso, a conduta inicial MAIS adequada é:",
     "options": [
@@ -396,6 +429,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-19",
+    "topography": "1.1",
+    "topic": "Epilepsia",
     "module": "Clínica Médica",
     "text": "Um homem de 42 anos de idade, residente de área rural, apresenta convulsões de início recente. A tomografia computadorizada de crânio evidencia múltiplas lesões hipodensas com realce em anel e edema perilesional difuso. A sorologia para parasitoses mostra IgG positiva para Taenia solium. O paciente não apresenta imunossupressão conhecida.\n\nNesse caso, a conduta terapêutica MAIS adequada é:",
     "options": [
@@ -417,6 +452,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-20",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Clínica Médica",
     "text": "Um homem de 58 anos de idade, tabagista e etilista crônico, apresenta hematêmese volumosa e melena há 12 horas. Está taquicárdico (FC de 110 bpm) e hipotenso (PA de 90/60 mmHg). Após estabilização inicial com acesso venoso calibroso, reposição volêmica e oxigenação, foi solicitada endoscopia digestiva alta de urgência, que evidenciou úlcera duodenal com vaso visível não sangrante.\n\nNesse caso, a conduta endoscópica MAIS indicada é:",
     "options": [
@@ -439,6 +476,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-21",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "Uma mãe que amamenta exclusivamente seu bebê de 4 meses relata dor intensa, vermelhidão e calor em um dos seios, sendo diagnosticada com mastite. Ela questiona o pediatra sobre a segurança de continuar amamentando.\n\nSobre o aleitamento materno e suas contraindicações, assinale a alternativa INCORRETA:",
     "options": [
@@ -460,6 +499,7 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-22",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Recém-nascido de 5 dias, a termo, saudável, apresenta múltiplas pápulas eritematosas com centro amarelado disseminadas em tronco e face, sem acometimento palmoplantar. Exames laboratoriais prévios normais, RN em aleitamento materno exclusivo, sem sinais sistêmicos.\n\nEm relação a este quadro, assinale a alternativa CORRETA:",
     "options": [
@@ -481,6 +521,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-23",
+    "topography": "1.4",
+    "topic": "Herpes simples",
     "module": "Pediatria",
     "text": "Pré-escolar de 3 anos apresenta febre, dor oral importante e múltiplas vesículas em língua, mucosa oral e gengiva, acompanhadas de halitose e linfonodomegalia cervical dolorosa. Em outro paciente da mesma creche, observou-se febre baixa, lesões vesiculosas em mucosa oral posterior e úlceras em mãos e pés.\n\nAssinale a alternativa CORRETA em relação ao diagnóstico diferencial e conduta:",
     "options": [
@@ -502,6 +544,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-24",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Um recém-nascido de 38 semanas de idade gestacional, com 12 horas de vida, apresenta icterícia. A mãe é O+ e o RN é A+. O teste de Coombs direto é positivo e a bilirrubina total é de 10 mg/dL.\n\nDe acordo com o Tratado de Pediatria Nelson, qual a conduta MAIS adequada neste momento?",
     "options": [
@@ -525,6 +569,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-25",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "Pré-escolar de 4 anos, com diagnóstico prévio de asma, é levado à emergência com sibilância difusa, uso de musculatura acessória e saturação de oxigênio de 90% em ar ambiente. A crise é classificada como moderada.\n\nQual a conduta INICIAL mais adequada?",
     "options": [
@@ -546,6 +592,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-26",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Sobre os parâmetros do crescimento infantil, é INCORRETO afirmar que:",
     "options": [
@@ -567,6 +615,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-27",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Um lactente de 12 meses recebe a vacina tríplice viral (sarampo, caxumba e rubéola). Os pais questionam sobre a aplicação da vacina contra a varicela.\n\nSobre a administração de vacinas de vírus vivos atenuados, assinale a alternativa CORRETA:",
     "options": [
@@ -589,6 +639,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-28",
+    "topography": "9",
+    "topic": "Trombocitopenias",
     "module": "Pediatria",
     "text": "Pré-escolar de 4 anos, previamente hígido, apresenta surgimento súbito de petéquias e equimoses, sem febre ou sinais sistêmicos. O hemograma revela plaquetopenia isolada (plaquetas = 15.000/mm³), com as demais séries normais, e há história de infecção viral há 2 semanas.\n\nQual o diagnóstico MAIS provável e qual a conduta inicial para este paciente?",
     "options": [
@@ -610,6 +662,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-29",
+    "topography": "11",
+    "topic": "Anemia ferropriva",
     "module": "Pediatria",
     "text": "Lactente de 18 meses, em aleitamento materno exclusivo e sem introdução de alimentos ricos em ferro, apresenta palidez e irritabilidade. O hemograma revela hemoglobina de 8,5 g/dL, VCM de 68 fL (baixo) e RDW de 18% (alto).\n\nQual o achado laboratorial a seguir é o MAIS precoce e sensível para o diagnóstico de deficiência de ferro, mesmo antes do desenvolvimento da anemia franca?",
     "options": [
@@ -631,6 +685,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-30",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Pediatria",
     "text": "Um escolar de 8 anos apresenta poliartrite migratória e cardite. O diagnóstico de febre reumática (FR) é feito com base nos critérios de Jones revisados.\n\nQual dos achados abaixo é considerado um critério MAIOR de Jones?",
     "options": [
@@ -653,6 +709,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-31",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Casal vem à consulta buscando atendimento por infertilidade há 15 meses. A paciente, nuligesta, de 32 anos, tem ciclos regulares, ausência de comorbidades, mas refere dismenorreia intensa. O marido, de 45 anos, sem comorbidades e sem vícios, tem um filho saudável de outro relacionamento.\n\nSobre esse caso, é CORRETO afirmar que:",
     "options": [
@@ -674,6 +732,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-32",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Um paciente apresenta espermograma com as seguintes características:\n• Volume: 3 mL\n• Concentração: 12 milhões/mL (referência OMS 2021: ≥ 16 milhões/mL)\n• Motilidade (A+B): 40% (referência: ≥ 30%)\n• Morfologia estrita de Kruger: 1% de formas normais (referência: ≥ 4%)\n\nCom base nesse caso hipotético, é CORRETO afirmar que o laudo do exame é o de:",
     "options": [
@@ -695,6 +755,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-33",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente com diagnóstico de síndrome dos ovários policísticos apresenta hirsutismo moderado e acne persistente, apesar do uso de contraceptivo oral combinado por 6 meses.\n\nQual das seguintes medicações pode ser considerada como terapia adjuvante mais APROPRIADA para melhorar esses sintomas?",
     "options": [
@@ -716,6 +778,7 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-34",
+    "topography": "11",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma menina de 7 anos é diagnosticada com puberdade precoce central idiopática.\n\nQual dos seguintes achados laboratoriais é MAIS consistente com essa condição?",
     "options": [
@@ -737,6 +800,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-35",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "O climatério abrange a transição em que o eixo hipotálamo-hipófise-gonadal sofre disfunções.\n\nQual das seguintes opções descreve CORRETAMENTE a fisiopatologia do fogacho (sintoma vasomotor — VMS) e a conduta terapêutica de PRIMEIRA LINHA, conforme as diretrizes atuais?",
     "options": [
@@ -758,6 +823,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-36",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual é o PRINCIPAL objetivo da cardiotocografia (CTG) anteparto, realizada no terceiro trimestre da gestação?",
     "options": [
@@ -779,6 +846,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-37",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 35 anos, G2PV1, IG de 36 semanas e 5 dias, com diagnóstico de pré-eclâmpsia grave. Foi indicado o uso do sulfato de magnésio para a prevenção de convulsões (eclâmpsia).\n\nSobre o manejo da intoxicação por sulfato de magnésio, qual achado clínico é o PRIMEIRO a se alterar, indicando nível sérico tóxico, e qual é o antídoto IMEDIATO?",
     "options": [
@@ -801,6 +870,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-38",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Um dos mecanismos fisiológicos mais importantes que levam ao início do trabalho de parto é a alteração na relação entre hormônios esteroides.\n\nQual dos seguintes eventos bioquímicos é NECESSÁRIO para o início das contrações uterinas e é característico do parto a termo?",
     "options": [
@@ -822,6 +893,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-39",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "De acordo com as diretrizes brasileiras de rastreamento do câncer do colo do útero, uma paciente de 25 anos, após dois exames citopatológicos (Papanicolaou) anuais consecutivos negativos, passa a realizar o rastreamento a cada três anos. No exame realizado aos 29 anos, o resultado é ASC-US (células escamosas atípicas de significado indeterminado).\n\nQual é a conduta clinicamente MAIS apropriada e recomendada para essa paciente, considerando o seu risco e a idade?",
     "options": [
@@ -845,6 +918,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-40",
+    "topography": "5.2",
+    "topic": "Diagnóstico de gravidez",
     "module": "Ginecologia e Obstetrícia",
     "text": "Os sinais e sintomas de gravidez são tradicionalmente classificados em presunção, probabilidade e certeza.\n\nQual das alternativas a seguir apresenta um achado que é classificado como SINAL DE PROBABILIDADE de gravidez?",
     "options": [
@@ -866,6 +941,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-41",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Dois municípios de uma mesma Região de Saúde negociam metas assistenciais e responsabilidades, usando o Mapa da Saúde e um instrumento jurídico para formalização.\n\nBaseado no Decreto nº 7.508, de 28 de junho de 2011, é CORRETO afirmar que:",
     "options": [
@@ -888,6 +965,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-42",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Diante de um surto de gastroenterite em um evento com mais de mil pessoas, uma equipe local inicia investigação. Considere as afirmativas abaixo e assinale V para as verdadeiras e F para as falsas, para investigação de surtos.\n\n( ) Definir caso (suspeito/provável/confirmado) e construir curva epidêmica orienta hipóteses de fonte e modo de transmissão.\n( ) Medidas de controle iniciais devem aguardar confirmação laboratorial para evitar ações desnecessárias.\n( ) Entrevistas padronizadas e linhas do tempo por exposição auxiliam na identificação de alimento implicado.\n( ) O relatório final deve incluir lições aprendidas e recomendações operacionais.\n\nAssinale a sequência CORRETA de respostas.",
     "options": [
@@ -909,6 +988,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-43",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "São afirmações compatíveis com a notificação compulsória, EXCETO:",
     "options": [
@@ -930,6 +1011,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-44",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Suspeita-se que a exposição ocupacional a solvente orgânico esteja associada a uma neuropatia periférica rara. Há orçamento limitado e interesse inicial em estimativa de associação.\n\nAssinale a alternativa que apresenta o delineamento de estudo MAIS apropriado neste caso.",
     "options": [
@@ -952,6 +1035,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-45",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Paciente com diabetes mellitus e hipertensão evolui com infarto agudo do miocárdio extenso, seguido de choque cardiogênico e parada cardiorrespiratória. Na Declaração de Óbito, a causa básica deve corresponder ________________, devendo a parte I descrever a cadeia causal em sequência temporal, culminando no óbito.\n\nAssinale a alternativa que preenche CORRETAMENTE a lacuna do texto.",
     "options": [
@@ -973,6 +1058,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-46",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "São atribuições e boas práticas coerentes com a Vigilância Sanitária de medicamentos, EXCETO:",
     "options": [
@@ -994,6 +1081,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-47",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Considere as afirmativas abaixo sobre os Sistemas de Informação em Saúde e assinale V para as verdadeiras e F para as falsas.\n\n( ) O SIM registra óbitos e respectivas causas, permitindo análises de mortalidade.\n( ) O SIH/SUS contempla autorizações de internação hospitalar do SUS; não cobre integralmente atendimentos ambulatoriais/APS.\n( ) O SINAN reúne agravos de notificação; não substitui o SIM para estatísticas de mortalidade.\n( ) O SIVEP-Gripe abrange SRAG por influenza/COVID-19, incluindo casos hospitalizados e óbitos.\n\nAssinale a correlação CORRETA.",
     "options": [
@@ -1016,6 +1105,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-48",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Sobre as medidas de associação e os desenhos de estudo, é CORRETO afirmar que:",
     "options": [
@@ -1037,6 +1128,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-49",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Trabalhador de limpeza hospitalar perfurou o dedo com agulha após descarte inadequado. Está sendo acompanhado na Atenção Primária à Saúde (APS), e não há notificação registrada.\n\nDiante do caso descrito, assinale a alternativa com a conduta MAIS adequada.",
     "options": [
@@ -1059,6 +1152,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-50",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Paciente beneficiário de plano de saúde procura hospital público por dor abdominal aguda e é internado pelo Sistema Único de Saúde (SUS). Após a alta, a direção do hospital pergunta qual deve ser a rotina assistencial e administrativa para casos semelhantes.\n\nAssinale a alternativa que apresenta a conduta MAIS adequada na situação descrita.",
     "options": [

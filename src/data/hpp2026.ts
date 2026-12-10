@@ -948,6 +948,7 @@ export const HPP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hpp2026-41",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Uma criança de 4 anos é trazida à emergência com febre baixa há 2 dias, coriza hialina, tosse seca e congestão nasal. No exame físico, encontra-se em bom estado geral, afebril no momento, sem exsudato, sem linfonodomegalias importantes. A mãe está preocupada porque aconteceram 3 episódios semelhantes este ano. Diante do quadro clínico, qual a conduta mais adequada?",
     "options": [
@@ -1161,6 +1162,7 @@ export const HPP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hpp2026-50",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Uma criança de 4 anos é levada ao ambulatório com uma lesão cutânea na mão que começou como um pequeno nódulo e, ao longo de algumas semanas, se tornou ulcerativa. Os pais relatam que a criança brinca frequentemente no jardim e manuseia plantas, especialmente roseiras. Durante o exame físico, a lesão apresenta bordas bem definidas, e há linfadenopatia regional. Considerando o histórico da criança e a apresentação clínica, qual é o diagnóstico mais provável?",
     "options": [
@@ -1354,6 +1356,7 @@ export const HPP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hpp2026-58",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Um adolescente de 15 anos é apresentado ao departamento de emergência com queixas de febre, mal-estar geral e erupção cutânea que começou nas mucosas e rapidamente se espalhou pela pele. Ao exame físico, observa-se a presença de lesões vesiculares e eritematosas, com descamação difusa nas áreas afetadas. O paciente também relata dor ocular e dificuldade para engolir. A história médica revela que ele começou a tomar um novo medicamento antibiótico há uma semana. Qual é a condição mais provável que esse paciente está apresentando?",
     "options": [
@@ -1588,6 +1591,7 @@ export const HPP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hpp2026-68",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre a fisiologia do ciclo menstrual é correto afirmar:",
     "options": [

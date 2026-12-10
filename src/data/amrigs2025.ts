@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const AMRIGS_2025_QUESTIONS: Question[] = [
   {
     "id": "amrigs2025-1",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Sobre a hipertensão arterial sistêmica, analise as assertivas a seguir:\nI. Para diagnóstico, indica-se a medição anual de pressão arterial se a pressão arterial aferida for inferior a 140/90 mmHg.\nII. O diagnóstico da hipertensão arterial sistêmica deve ser baseado na medição da pressão fora do consultório com monitorização ambulatorial da pressão arterial, desde que seja viável sua realização.\nIII. História prévia de pré-eclâmpsia em mulheres é fator de risco para hipertensão arterial sistêmica.\n\nQuais estão corretas?",
     "options": [
@@ -27,6 +29,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-2",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Clínica Médica",
     "text": "Sobre a dengue, analise as assertivas a seguir:\nI. Existem técnicas laboratoriais para identificação do vírus (até o 5º dia de início da doença) e pesquisa de anticorpos (a partir do 6º dia de início da doença).\nII. O tratamento inclui medidas de suporte, hidratação, repouso e antibioticoterapia.\nIII. O controle do vetor Aedes aegypti é o principal método para a prevenção.\n\nQuais estão corretas?",
     "options": [
@@ -49,6 +53,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-3",
+    "topography": "2.2",
+    "topic": "Dislipidemia",
     "module": "Clínica Médica",
     "text": "Em relação ao colesterol, analise as assertivas a seguir:\nI. Níveis elevados de HDL-C costumam estar relacionados a menor risco cardiovascular.\nII. Altos níveis de HDL-C decorrentes de algumas doenças genéticas podem não proteger de doença cardiovascular, provavelmente em razão das alterações metabólicas e lipídicas concomitantes.\nIII. Causas secundárias de HDL-C elevado incluem cirrose biliar primária, hipertireoidismo e alcoolismo sem cirrose.\n\nQuais estão corretas?",
     "options": [
@@ -71,6 +77,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-4",
+    "topography": "10",
+    "topic": "Leptospirose",
     "module": "Clínica Médica",
     "text": "Em relação à leptospirose, analise as assertivas a seguir:\nI. A penetração do Leptospira ocorre apenas a partir de lesões de pele imersa por longos períodos em água contaminada.\nII. O período de incubação pode variar de 1 a 30 dias e normalmente ocorre entre 7 e 14 dias após a exposição a situações de risco.\nIII. A antibioticoterapia está indicada em qualquer período da doença, mas sua eficácia costuma ser maior na 1ª semana do início dos sintomas.\n\nQuais estão corretas?",
     "options": [
@@ -92,6 +100,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-5",
+    "topography": "4.1",
+    "topic": "Nefropatia diabética",
     "module": "Clínica Médica",
     "text": "Em relação à nefropatia diabética, analise as assertivas a seguir:\nI. No estágio de nefropatia incipiente, ainda não há alteração na membrana basal glomerular nem no mesângio.\nII. A nefropatia clínica é caracterizada pela proteinúria persistente superior a 500 mg/24h, excreção urinária de albumina superior a 200 mg/L e declínio da taxa de filtração glomerular.\nIII. No estágio de doença renal crônica, estabelecida a proteinúria, os pacientes passam a perder gradativamente a função renal, e mais de 10% evoluem para a doença renal crônica.\n\nQuais estão corretas?",
     "options": [
@@ -115,6 +125,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-6",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Clínica Médica",
     "text": "Em relação ao rastreio para o câncer de próstata, analise as assertivas a seguir e assinale a alternativa correta.\nI. Homens a partir de 45 anos, mesmo sem apresentar sintomas, devem procurar o médico para avaliação individualizada, tendo como objetivo o diagnóstico precoce do câncer de próstata.\nII. Homens que integram o grupo de risco (raça negra ou com parentes de primeiro grau com câncer de próstata) devem começar seus exames mais precocemente, a partir dos 40 anos.\nIII. Após os 70 anos, somente homens com perspectiva de vida maior do que 10 anos poderão fazer essa avaliação.",
     "options": [
@@ -137,6 +149,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-7",
+    "topography": "7.1",
+    "topic": "Trombose venosa profunda",
     "module": "Clínica Médica",
     "text": "O escore de Wells é um modelo de predição clínica amplamente utilizado para auxílio no diagnóstico de Trombose Venosa Profunda (TVP). Qual das alternativas abaixo apresenta um achado clínico que NÃO aumenta a suspeição de diagnóstico de TVP?",
     "options": [
@@ -158,6 +172,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-8",
+    "topography": "6.1",
+    "topic": "Fibromialgia",
     "module": "Clínica Médica",
     "text": "Dor crônica difusa, subjetividade dos sintomas, preponderância em mulheres e falta de dados objetivos de imagem e de exames laboratoriais fazem com que a principal suspeita clínica seja de:",
     "options": [
@@ -179,6 +195,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-9",
+    "topography": "1.1",
+    "topic": "Esclerose múltipla",
     "module": "Clínica Médica",
     "text": "A presença de bandas oligoclonais no líquor sugere fortemente o diagnóstico de:",
     "options": [
@@ -200,6 +218,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-10",
+    "topography": "1.5",
+    "topic": "Hipotireoidismo",
     "module": "Clínica Médica",
     "text": "Em relação ao hipotireoidismo, analise as assertivas a seguir:\nI. Pode-se começar o tratamento de hipotireoidismo com a reposição de levotiroxina sódica na dose de 2 μg/kg/dia no adulto jovem e 1,5 μg/kg/dia total no idoso (sem antecedentes de cardiopatia).\nII. A medida do TSH sérico em pacientes jovens hipotireoideos só deve ser solicitada para avaliar a reposição hormonal após seis semanas de início do tratamento regular.\nIII. Drogas como anticonvulsivantes, rifampicina e sertralina podem acelerar o metabolismo da levotiroxina e, neste caso, a dose precisa ser ajustada.\n\nQuais estão corretas?",
     "options": [
@@ -222,6 +242,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-11",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Sobre o diabetes melito, analise as assertivas a seguir:\nI. A taxa de glicação da fração A1c da hemoglobina A (HbA1c) é expressa em porcentagem e se relaciona com a média das glicemias diárias nas últimas 3 semanas.\nII. É recomendada a meta de HbA1c <7,0% para indivíduos com qualquer tipo de diabetes, para prevenção de complicações macrovasculares em longo prazo, desde que não incorra em hipoglicemias graves e frequentes, exceto em idosos.\nIII. Em idosos com diabetes melito, com objetivo de evitar hipoglicemia, uma meta de HbA1c <8,0% deve considerar quando houver status funcional comprometido, síndrome de fragilidade, presença de comorbidades que limitem a expectativa de vida e/ou alteração da função cognitiva.\n\nQuais estão corretas?",
     "options": [
@@ -244,6 +266,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-12",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Clínica Médica",
     "text": "Em relação à retocolite ulcerativa, analise as assertivas a seguir:\nI. Os surtos agudos de retocolite ulcerativa podem ser controlados com derivados do ácido 5-aminossalicílico.\nII. Os que não responderem ao tratamento com derivados do ácido 5-aminossalicílico devem receber corticosteroides para indução da remissão da retocolite ulcerativa.\nIII. Pacientes com retocolite ulcerativa grave sem resposta ao uso de corticosteroide são candidatos ao uso de ciclosporina.\n\nQuais estão corretas?",
     "options": [
@@ -266,6 +290,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-13",
+    "topography": "14",
+    "topic": "Sepse e choque séptico",
     "module": "Clínica Médica",
     "text": "A Síndrome da Resposta Inflamatória Sistêmica (SIRS) é uma resposta complexa do organismo a uma série de insultos. Em relação aos critérios diagnósticos e características fisiopatológicas de SIRS, assinale a alternativa correta.",
     "options": [
@@ -288,6 +314,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-14",
+    "topography": "10",
+    "topic": "Malária",
     "module": "Clínica Médica",
     "text": "Em relação à malária, analise as assertivas a seguir:\nI. O diagnóstico confirmatório da malária baseia-se no encontro de parasitos no sangue. O método mais utilizado é a microscopia de gota espessa de sangue, colhida por punção digital e corada pelo método de Walker.\nII. A sorologia para pesquisa de anticorpos antiplasmodium não deve ser realizada no caso de suspeita de malária. Seu resultado é relacionado à exposição prévia e é restrito apenas a estudos científicos. Sua solicitação no contexto clínico leva à demora no diagnóstico e maior risco de complicações.\nIII. Pessoas com deficiência suspeita ou confirmada de glicose-6-fosfato-desidrogenase (G6PD), atividade abaixo de 30%, não deverão fazer uso de primaquina.\n\nQuais estão corretas?",
     "options": [
@@ -310,6 +338,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-15",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Clínica Médica",
     "text": "Em relação à osteoporose, analise as assertivas a seguir:\nI. O raloxifeno está aprovado para prevenção e tratamento da osteoporose da coluna vertebral em mulheres na pós-menopausa, sem sintomas climatéricos, promovendo redução significante de fraturas vertebrais, sem impacto na redução de outras fraturas.\nII. Pacientes com T-score igual ou menor do que -2,5 DP na coluna lombar, colo femoral, fêmur total ou rádio 33% devem ser considerados para terapia farmacológica.\nIII. O tratamento com altas doses de vitamina D (dose superior a 50.000 UI por semana) é recomendado para todas as mulheres em pós-menopausa, independentemente do nível sérico de vitamina D e do histórico de fraturas.\n\nQuais estão corretas?",
     "options": [
@@ -332,6 +362,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-16",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Em relação à doença pulmonar obstrutiva crônica, analise as assertivas a seguir:\nI. O diagnóstico funcional de obstrução ao fluxo aéreo se baseia na relação entre volume expiratório forçado no primeiro segundo e capacidade vital forçada (VEF1 e CVF, respectivamente), considerando-se anormal um valor inferior a 80%.\nII. A dosagem do nível sérico de alfa-1-antitripsina deve ser considerada para casos de enfisema pulmonar panlobular com predomínio basal de início precoce (antes da 4ª década), especialmente em não fumantes.\nIII. A teofilina é eficaz na redução de dispneia em estudos clínicos randomizados, mas o risco de toxicidade e a necessidade de monitorização do nível sérico limitam sua utilidade clínica.\n\nQuais estão corretas?",
     "options": [
@@ -354,6 +386,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-17",
+    "topography": "12",
+    "topic": "Polifarmácia",
     "module": "Clínica Médica",
     "text": "Um dos desafios no cuidado ao paciente idoso é reconhecer as particularidades que essa faixa etária apresenta em relação a outras. Qual das alternativas a seguir apresenta uma particularidade comum nos pacientes idosos e que requer atenção especial?",
     "options": [
@@ -376,6 +410,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-18",
+    "topography": "14",
+    "topic": "Anafilaxia",
     "module": "Clínica Médica",
     "text": "O angioedema é uma condição potencialmente grave, caracterizada pelo edema súbito de tecidos subcutâneos e submucosos. Em relação à fisiopatologia, diagnóstico e manejo do angioedema, assinale a alternativa correta.",
     "options": [
@@ -398,6 +434,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-19",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Homem, 21 anos, com quadro de alucinações auditivas e delírios persecutórios é levado à emergência. Como estava desconfiado e com comportamento desafiador, optou-se por administrar 1 ampola de haloperidol IM para buscar acalmá-lo. Em 30 minutos, necessitou mais uma dose. Duas horas após ter recebido a medicação, passou a ter sensação de desconforto, angústia e desassossego, mexendo o tronco, mantendo pés e braços agitados, e ficando mais ansioso e irritado. Referia não conseguir ficar parado, pedindo por socorro.\n\nConsiderando o caso apresentado, qual é a possível hipótese diagnóstica e a conduta a ser tomada, respectivamente?",
     "options": [
@@ -420,6 +458,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-20",
+    "topography": "12",
+    "topic": "Delirium",
     "module": "Clínica Médica",
     "text": "Mulher, 78 anos, estava em tratamento para hipertensão arterial, diabetes tipo 2, dislipidemia e incontinência urinária. Realizou cirurgia de revascularização miocárdica. No terceiro dia de pós-operatório, a paciente achava que estava em sua casa, referindo aguardar seu marido chegar do trabalho, não demonstrando ter ciência de que ele já era falecido. Em alguns momentos, parecia mais calma e lúcida, mas alternava esse comportamento com outros de desorganização e discurso incoerente. Durante o dia, tendia a ficar mais sonolenta. Na avaliação, a paciente não colaborava com o exame físico. Mostrava-se perplexa, assustando-se com sons do ambiente, via cachorros caminhando no quarto. Distraía-se com facilidade, não focando sua atenção nas perguntas feitas pelo médico. Durante a noite, ficou agitada, desorganizada, agressiva com a equipe, com tentativas de arrancar os cateteres. Paciente foi diagnosticada com delirium. Em relação ao quadro diagnóstico apresentado, assinale a alternativa INCORRETA.",
     "options": [
@@ -442,6 +482,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-21",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente em NPO em pós-operatório necessita receber volume adequado de líquidos e quantidade adequada de eletrólitos. Quais são os valores corretos das necessidades básicas (mEq/quilo/dia) de sódio e de potássio, respectivamente?",
     "options": [
@@ -464,6 +506,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-22",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "A doença de Crohn é caracterizada por um processo inflamatório que compromete o intestino e pode causar dor abdominal, diarreia e perda de peso. Sobre a doença de Crohn, assinale a alternativa correta.",
     "options": [
@@ -485,6 +529,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-23",
+    "topography": "7.1",
+    "topic": "Trombose venosa profunda",
     "module": "Cirurgia",
     "text": "Paciente adulto, em pós-operatório de grande cirurgia, apresenta edema generalizado em membro inferior direito e dor na panturrilha, mais acentuada à flexão do pé direito.\n\nConsiderando o caso apresentado, a hipótese diagnóstica mais provável é:",
     "options": [
@@ -507,6 +553,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-24",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Em pacientes adultos, obstruções intestinais em cólon causadas por doença neoplásica são mais comuns no:",
     "options": [
@@ -528,6 +576,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-25",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Cirurgia",
     "text": "Paciente adulto, sexo masculino, apresenta quadro de estenose pilórica. Considerando o quadro, assinale a alternativa que apresenta o diagnóstico mais provável.",
     "options": [
@@ -551,6 +601,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-26",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Cirurgia",
     "text": "Paciente com fibrilação atrial, com quadro de dor abdominal e história de colecistectomia prévia. A dor iniciou em epigástrio e irradiou para a região umbilical e fossa ilíaca direita. Apresenta temperatura axilar 37,5°C, acompanhada de náuseas e vômitos. Ao exame físico, apresentou dor à palpação abdominal e presença de sinal de Blumberg. Qual é a hipótese diagnóstica mais provável no caso?",
     "options": [
@@ -574,6 +626,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-27",
+    "topography": "3.3",
     "module": "Cirurgia",
     "text": "Pólipos de vesícula biliar são achados comuns em ecografias. Assinale a alternativa que apresenta uma indicação para tratamento cirúrgico nesse caso.",
     "options": [
@@ -596,6 +649,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-28",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Sobre as hérnias de hiato, é INCORRETO afirmar que:",
     "options": [
@@ -617,6 +672,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-29",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Sobre o tratamento da DRGE, assinale a alternativa correta.",
     "options": [
@@ -644,6 +701,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-30",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem, 72 anos, apresenta quadro de dor epigástrica há cerca de 90 dias. Na última semana, apresentou quadro de hemorragia digestiva baixa. EDA mostra lesão submucosa, com área de ulceração central, com cerca de 4 cm na região do corpo do estômago. Biópsia endoscópica não revela tumor. Tomografia computadorizada de abdome sugere diagnóstico de tumor do estroma gastrointestinal (GIST) de 8 cm no maior diâmetro. Considerando o caso apresentado, analise as assertivas a seguir:\nI. Biópsia percutânea guiada por tomografia computadorizada é o melhor método para definir o diagnóstico dessa lesão.\nII. O exame imunoistoquímico é fundamental para o diagnóstico desses tumores.\nIII. A profundidade da invasão na parede gástrica e a presença de linfonodos comprometidos são os principais fatores prognósticos para definir a sobrevida.\n\nQuais estão corretas?",
     "options": [
@@ -666,6 +724,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-31",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Cirurgia",
     "text": "Após sofrer acidente automobilístico, homem, 50 anos, vem à consulta com a necessidade de realizar procedimento cirúrgico de retirada do baço. Está muito preocupado com o risco de apresentar um quadro infeccioso e solicita informações sobre possíveis complicações infecciosas tardias. Considerando o caso em questão, analise as assertivas a seguir:\nI. O micro-organismo mais frequentemente envolvido é o S. pneumoniae.\nII. O período de maior risco para desenvolvimento da sepse pós-esplenectomia é durante os primeiros 12 meses após a retirada do baço, sendo muito rara após esse período.\nIII. A mortalidade por sepse pós-esplenectomia é maior nos indivíduos que fizeram a esplenectomia por trauma do que naqueles que realizaram a operação por doenças hematológicas.\n\nQuais estão corretas?",
     "options": [
@@ -692,6 +752,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-32",
+    "topography": "1.5",
+    "topic": "Nódulos tireoidianos",
     "module": "Cirurgia",
     "text": "Mulher, 18 anos, apresenta nódulo isolado em lobo direito da tireoide diagnosticado há 30 dias. Provas de função da tireoide normais. Ecografia demonstra lesão sólida com 2,5 cm de diâmetro. Assinale a alternativa que apresenta a melhor conduta para avaliação diagnóstica desse nódulo.",
     "options": [
@@ -714,6 +776,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-33",
+    "topography": "3.4",
     "module": "Cirurgia",
     "text": "Mulher, 78 anos, assintomática, realiza ecografia abdominal de rotina que detecta lesão de 12 mm de diâmetro localizada na cabeça do pâncreas. Exames laboratoriais normais. Tomografia computadorizada de abdome com contraste revela nódulo hipervascularizado na cabeça do pâncreas, sugestivo de um tumor neuroendócrino não funcionante. Considerando o caso em questão, analise as assertivas a seguir:\nI. Esse tipo de tumor se apresenta mais frequentemente associado a síndromes genéticas do que de maneira esporádica.\nII. A dosagem da cromogranina A é de auxílio diagnóstico nesses casos.\nIII. Indicação de ressecção cirúrgica está sempre indicada por tratar-se de um tumor invariavelmente maligno, com alto risco de desenvolver metástases.\n\nQuais estão corretas?",
     "options": [
@@ -736,6 +799,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-34",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Sobre o esôfago de Barrett, assinale a alternativa correta.",
     "options": [
@@ -757,6 +822,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-35",
+    "topography": "14",
+    "topic": "Intoxicações",
     "module": "Cirurgia",
     "text": "Sobre o atendimento à vítima de ingestão acidental de soda cáustica, assinale a alternativa correta.",
     "options": [
@@ -779,6 +846,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-36",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Sobre as hérnias hiatais paraesofágicas, assinale a alternativa correta.",
     "options": [
@@ -800,6 +869,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-37",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Sobre a hemorragia digestiva alta por úlcera péptica, assinale a alternativa que apresenta risco elevado de ressangramento.",
     "options": [
@@ -822,6 +893,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-38",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Cirurgia",
     "text": "Sobre os hormônios dos eixos enteroencefálico e enteroinsular e a cirurgia bariátrica, assinale a alternativa correta.",
     "options": [
@@ -845,6 +918,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-39",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Sobre as obstruções intestinais, assinale a alternativa correta.",
     "options": [
@@ -867,6 +942,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-40",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "A parede abdominal é formada por nove camadas de tecido que, dispostas da camada mais externa para a mais interna, apresentam a seguinte sequência: pele, tecido subcutâneo, fáscia superficial, músculo ______________, músculo______________, músculo______________, fáscia transversalis, tecido adiposo pré-peritoneal e peritônio. Assinale a alternativa que preenche, correta e respectivamente, as lacunas do trecho acima.",
     "options": [
@@ -888,6 +965,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-41",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Em relação ao sangramento uterino anormal em uma mulher na menacme, é correto afirmar que:",
     "options": [
@@ -910,6 +989,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-42",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 34 anos vem à consulta por sangramento uterino anormal há 2 meses. No exame físico especular, foi identificada uma lesão polipoide, friável, extruindo pelo colo uterino. A paciente tem dosagem de progesterona de 4 ng/ml (valores de normalidade após a ovulação = 5 a 20 ng/ml). A hipótese diagnóstica mais provável e a conduta adequada são, respectivamente:",
     "options": [
@@ -931,6 +1012,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-43",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 60 anos, pós-menopáusica, traz uma mamografia convencional de rotina que revela um novo agrupamento de microcalcificações pleomórficas numa pequena área da mama direita. Nega cirurgias prévias. A conduta mais adequada no caso consiste em:",
     "options": [
@@ -953,6 +1035,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-44",
+    "topography": "5.1",
+    "topic": "Climatério e menopausa",
     "module": "Ginecologia e Obstetrícia",
     "text": "São opções terapêuticas para os sintomas vasomotores da síndrome climatérica:\nI. Modificações de estilo de vida: roupas leves, temperatura ambiente mais baixa e não fumar.\nII. Terapia de reposição hormonal sistêmica.\nIII. Uso de inibidores seletivos da recaptação de serotonina e inibidores seletivos de recaptação da serotonina e noradrenalina.\n\nQuais estão corretas?",
     "options": [
@@ -975,6 +1059,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-45",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 31 anos está sendo investigada por amenorreia secundária. O exame de gravidez é negativo, não faz uso de medicamentos, nega alterações de peso, alterações neurológicas, saída de leite pelas mamas ou procedimento cirúrgico recente. O exame de prolactina, da tireoide e do hormônio estimulante do folículo estavam dentro da normalidade. Após ter utilizado 10 mg de acetato de medroxiprogesterona por via oral por 10 dias, a paciente teve um sangramento pela vagina, que durou só um dia. A hipótese diagnóstica mais provável é:",
     "options": [
@@ -997,6 +1083,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-46",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na colocação do dispositivo intrauterino de cobre, qual dos instrumentais abaixo é o mais utilizado para a apreensão do colo uterino de acordo com a técnica preconizada?",
     "options": [
@@ -1043,6 +1131,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-48",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre o tratamento para o condiloma vulvar acuminado, que pode ser realizado na unidade de saúde, é correto afirmar que:",
     "options": [
@@ -1065,6 +1155,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-49",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Durante o parto, no momento em que o feto desprende o ombro anterior, o médico deve:",
     "options": [
@@ -1087,6 +1179,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-50",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante de 10 semanas e 6 dias vem à consulta de pré-natal. Ela não apresenta fatores de risco ou queixas. Após a consulta, o médico agenda uma ultrassonografia para ser realizada em 1 semana. O tipo de ultrassonografia que ela deverá realizar é:",
     "options": [
@@ -1109,6 +1203,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-51",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "Considerando a figura abaixo, o diagnóstico mais provável e a conduta mais adequada são, respectivamente:",
     "options": [
@@ -1132,6 +1228,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-52",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma mulher de 24 anos foi submetida a parto cesáreo, há três dias, por parada do trabalho de parto. Após a cesárea, permaneceu 10 horas com sondagem vesical de demora. Hoje, vem à consulta por apresentar febre de 38,8°C. Nega tosse ou disúria. Ao exame físico, as mamas apresentam saída espontânea de leite. Não há dor na região costovertebral ou na incisão cutânea. O fundo uterino está acima da cicatriz umbilical e é doloroso. Considerando o caso apresentado, o diagnóstico mais provável e a conduta são, respectivamente:",
     "options": [
@@ -1154,6 +1252,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-53",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "O transporte de substâncias por meio da placenta ocorre por meio dos seguintes mecanismos:\nI. Difusão simples.\nII. Transporte ativo.\nIII. Pinocitose.\n\nQuais estão corretos?",
     "options": [
@@ -1175,6 +1274,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-54",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com 13 semanas de gestação gemelar, dicoriônica e diamniótica, vem para o pré-natal de rotina na unidade de saúde. No momento, não apresenta queixas. Nesse caso, o médico deve:",
     "options": [
@@ -1198,6 +1299,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-55",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "A figura abaixo mostra um embrião. Considerando a imagem apresentada, o diagnóstico mais provável é:",
     "options": [
@@ -1220,6 +1323,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-56",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Mulher, 22 anos, com diagnóstico de esquizofrenia paranoide teve alta de unidade psiquiátrica com a resolução dos sintomas psicóticos utilizando adequadamente um antipsicótico. Com o tempo, começou a apresentar perda da libido, oligomenorreia, aumento das mamas e galactorreia. Exames laboratoriais indicaram aumento de prolactina, sendo as demais causas excluídas. Entre os antipsicóticos abaixo, qual seria o causador mais provável do evento adverso relatado?",
     "options": [
@@ -1242,6 +1347,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-57",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Analise as seguintes assertivas a respeito da depressão pós-parto:\nI. Gravidez não planejada ou não desejada, complicações médicas ao longo da gestação, percepção de falta de suporte social (familiar ou do parceiro) e condições socioeconômicas desfavoráveis não são considerados fatores de risco para a condição.\nII. Entre os diagnósticos diferenciais, o blues, definido por disforia e sintomas depressivos leves, transitórios e autolimitados, é geralmente considerado um fenômeno normal, não requerendo nenhum tratamento além de validação, psicoeducação e suporte psicossocial.\nIII. Escalas de autoavaliação, como Postpartum Depression Screening Scale (PDSS) e Edinburgh Postnatal Depression Scale (EPDS), para triagem de mulheres com depressão pós-parto em serviços de atendimento primário mostram-se bastante úteis, aumentando a possibilidade de detecção de depressão pós-parto em comparação com a detecção espontânea durante avaliações clínicas de rotina.\nIV. Sertralina e paroxetina são considerados antidepressivos seguros para o período de amamentação.\n\nQuais estão corretas?",
     "options": [
@@ -1264,6 +1371,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-58",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "A figura abaixo representa as decíduas, os córions e o embrião. Assinale a alternativa que corresponde corretamente à estrutura indicada na imagem.",
     "options": [
@@ -1288,6 +1396,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-59",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 24 anos, com 8 semanas de gravidez, vem à consulta para saber como se prevenir contra a dengue. Considerando o questionamento da gestante, assinale a alternativa correta de acordo com o Manual de Prevenção da Dengue na Gestação (Ministério da Saúde, 2024).",
     "options": [
@@ -1310,6 +1420,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-60",
+    "topography": "5.2",
+    "topic": "Idade gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "A idade gestacional do embrião e do feto pode ser verificada através da ultrassonografia. Sendo assim, assinale a alternativa que indica o gráfico que melhor representa o erro na avaliação da idade gestacional.",
     "options": [
@@ -1332,6 +1444,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-61",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Considere o acompanhamento do nascimento, via parto vaginal, de um neonato cuja idade gestacional obstétrica é de 38 semanas. Apresenta teste rápido positivo para sífilis na admissão ao centro obstétrico. O recém-nascido (RN) é posicionado sobre o ventre materno e apresenta-se cianótico, com choro forte e tônus adequado. Diante do quadro apresentado, qual é a melhor conduta?",
     "options": [
@@ -1355,6 +1468,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-62",
+    "topography": "8",
     "module": "Pediatria",
     "text": "Ao nascimento, RN apresenta falo de 2,3 cm com fusão de saliências labioescrotais e gônadas impalpáveis. Qual é o diagnóstico de Anormalidade de Diferenciação Sexual (ADS) mais comum em RNs com genitália atípica?",
     "options": [
@@ -1377,6 +1491,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-63",
+    "topography": "11",
+    "topic": "Prematuridade",
     "module": "Pediatria",
     "text": "O seguimento ambulatorial do RN prematuro é uma extensão dos cuidados iniciados ainda na UTI neonatal. Em relação a esse acompanhamento, assinale a alternativa INCORRETA.",
     "options": [
@@ -1399,6 +1515,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-64",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "A enfermagem comunica ao médico que o teste do coraçãozinho de um RN com 37 semanas de idade gestacional fora feito com 26 horas de vida. O resultado foi 89% no membro superior direito e 92% no membro inferior esquerdo. Qual é a melhor conduta nesse caso?",
     "options": [
@@ -1421,6 +1539,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-65",
+    "topography": "11",
     "module": "Pediatria",
     "text": "O médico é chamado no alojamento conjunto para avaliar um RN a termo que nasceu há 20 horas e está sem diurese. Sobre a conduta nesse caso, assinale a alternativa correta.",
     "options": [
@@ -1442,6 +1561,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-66",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "João tem 8 anos, e Maria tem 11 anos. Ao exame físico, foi constatado que João apresenta crescimento testicular e aumento do comprimento peniano. Em Maria, nota-se a presença de broto mamário. Como são classificados os achados descritos em relação à escala de Turner (G e M) e às suas idades?",
     "options": [
@@ -1464,6 +1585,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-67",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Paulo tem 4 meses e 15 dias, e Carlos tem 10 meses e 15 dias. Paulo localiza som, rola na mesa de exame, faz busca ativa de objetos e os leva à boca, porém não os transfere de uma mão para outra. Carlos senta-se sem apoio, busca e transfere objetos de uma mão para outra, não brinca de “esconde, achou” e nem consegue duplicar sílabas. Considerando os achados descritos para as idades de Paulo e Carlos, conforme proposto na Caderneta da Criança do Ministério da Saúde, como são avaliados os seus desenvolvimentos?",
     "options": [
@@ -1485,6 +1608,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-68",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Em relação ao Transtorno do Espectro Autista (TEA), assinale a alternativa correta.",
     "options": [
@@ -1507,6 +1632,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-69",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "No lactente com tetralogia de Fallot, as crises hipoxêmicas normalmente decorrem de:",
     "options": [
@@ -1528,6 +1655,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-70",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Pediatria",
     "text": "Criança de 4 anos, no transoperatório de adenoidectomia, faz hipertermia de 41°C e apresenta baixo débito cardíaco. Imediatamente, é administrado dantrolene, pois inferiu-se corretamente que o gatilho foi:",
     "options": [
@@ -1550,6 +1679,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-71",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Pediatria",
     "text": "Criança de 2 anos, 12 kg, há 4 dias com picos febris associados à mialgia intensa e cefaleia retro-orbital, vem à consulta de urgência, pois iniciou com manchas de pele, descritas ao exame físico como púrpuras petequiais em tronco e membros, associadas à epistaxe. Não tem sinais de hipoperfusão, está sonolenta e com recusa alimentar. Considerando o caso apresentado, analise as assertivas a seguir:\nI. Os sinais e sintomas são sugestivos de arbovirose tipo dengue já na fase crítica, por existir sangramento.\nII. O exame laboratorial de eleição nesse momento para confirmar sua hipótese diagnóstica é a verificação sérica do antígeno-NS1.\nIII. O aporte hídrico intravenoso de manutenção deve ter a vazão de 35 mL/h.\n\nQuais estão corretas?",
     "options": [
@@ -1573,6 +1704,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-72",
+    "topography": "14",
+    "topic": "Intoxicações",
     "module": "Pediatria",
     "text": "Em decorrência das enchentes que assolaram o Rio Grande do Sul neste ano, o risco para acidentes ofídicos aumentou na população pediátrica. O tipo de acidente mais prevalente, nesse caso, é o:",
     "options": [
@@ -1595,6 +1728,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-73",
+    "topography": "11",
+    "topic": "Obesidade infantil",
     "module": "Pediatria",
     "text": "Raquel e Teresa têm 3 anos e 6 meses. Raquel pesa 16 kg, e Tereza, 17,5 kg, sendo que ambas estão com 100 cm de altura (1 metro). Considerando o gráfico abaixo, recomendado pela Organização Mundial de Saúde (OMS), os estados nutricionais de Raquel e Teresa são classificados como apresentando ______________ e ________________, respectivamente.",
     "options": [
@@ -1618,6 +1753,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-74",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Pediatria",
     "text": "Escolar, 6 anos, há 2 dias com dor abdominal difusa, há 1 dia com náuseas e vômitos e há 12h com febre e piora da dor, associadas à diarreia aguda, sem restos patológicos. Após ultrassonografia (US) abdominal, é encaminhado para apendicectomia de urgência. No transoperatório, evidencia-se secreção purulenta em cavidade abdominal. Considerando a situação clínica apresentada, é correto afirmar que:",
     "options": [
@@ -1640,6 +1777,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-75",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Criança, 7 anos, há 2 semanas em uso de fenitoína oral para tratamento de epilepsia de diagnóstico recente. Inicia com febre, linfadenopatia e rash pruriginoso de acometimento de cerca de 5% do tegumento cutâneo, associado a áreas de formação de bolhas, inclusive em mucosas. A principal hipótese diagnóstica é:",
     "options": [
@@ -1662,6 +1800,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-76",
+    "topography": "1.1",
+    "topic": "Meningite",
     "module": "Pediatria",
     "text": "Menina de três anos, previamente hígida, apresenta quadro clínico compatível com meningite bacteriana aguda e glicemia de 90 mg%. Ao ser submetida à punção lombar, qual das opções de análise de seu líquor é tipicamente mais compatível com a situação apresentada?",
     "options": [
@@ -1684,6 +1824,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-77",
+    "topography": "14",
+    "topic": "Emergências neurológicas",
     "module": "Pediatria",
     "text": "Sobre a escala de coma de Glasgow, na avaliação clínica e acompanhamento do nível de consciência do paciente, analise as assertivas a seguir:\nI. É utilizada tanto no coma traumático quanto no não traumático.\nII. Avalia quatro parâmetros: abertura ocular (com notas de 1 a 5), resposta verbal (com notas de 1 a 5), resposta motora (com notas de 0 a 4) e padrão respiratório (com notas de 0 a 1).\nIII. O melhor escore é 15 e o pior é 3 (que indica que o paciente está morto).\n\nQuais estão corretas?",
     "options": [
@@ -1705,6 +1847,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-78",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Menina de 2 anos de idade, previamente hígida, com febre, apresenta uma crise convulsiva. O caso pode ser classificado como convulsão febril simples se tiver as seguintes características:\nI. Crise generalizada e sem história de convulsão afebril prévia.\nII. Tiver duração inferior a 15 minutos e sem déficit neurológico prévio.\nIII. Não tiver recorrência dentro de 24h e não tiver infecção no sistema nervoso central.\n\nQuais estão corretas?",
     "options": [
@@ -1727,6 +1871,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-79",
+    "topography": "13",
+    "topic": "Depressão maior",
     "module": "Pediatria",
     "text": "Analise as assertivas a seguir a respeito de episódio depressivo na adolescência:\nI. Jovens tendem a apresentar inicialmente queixas físicas ou comportamentais que podem obscurecer os sintomas depressivos típicos observados em adultos.\nII. A apresentação clínica pode ser semelhante tanto na depressão unipolar como bipolar. A dificuldade diagnóstica ocorre em alguns casos, porque o transtorno bipolar geralmente se inicia com quadros depressivos, sem história prévia de sintomas maníacos, hipomaníacos ou mistos.\nIII. Algumas queixas como humor irritável ou rancoroso, tédio crônico ou perda de interesse em atividades previamente prazerosas, não querer mais sair com os amigos e queda na performance acadêmica devem alertar os clínicos para possível quadro depressivo.\nIV. Na depressão leve ou moderada, geralmente apresentam afeto reativo, ou seja, uma habilidade de se animar momentaneamente em resposta a eventos positivos, podendo, com certo esforço, esconder seus sintomas.\n\nQuais estão corretas?",
     "options": [
@@ -1748,6 +1894,7 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-80",
+    "topography": "13",
     "module": "Pediatria",
     "text": "Menino de 8 anos foi atendido em pronto atendimento por fratura do rádio após cair de uma árvore na rua de casa. A mãe relata que ele é bastante inquieto, não conseguindo ficar muito tempo em um lugar, que é “barulhento”, conversador e perturba a aula. Já recebeu diversos bilhetes da escola a respeito de seu comportamento, mas a professora relata que ele parece não querer desobedecer de propósito. Apresenta também deficiência de aprendizado, por ter dificuldades em realizar as tarefas de aula, e comete erros em seus trabalhos por descuido. A professora relatou que sua atenção se perde constantemente, e que precisa chamá-lo ou acenar, pois aparenta às vezes não ouvir, não conseguindo seguir as instruções propostas. O instrutor do futebol também percebeu problemas de concentração durantes os treinos. Além disso, esquece os materiais que deveria levar para escola. Seu quarto é bagunçado e ele perde suas coisas o tempo todo. Em função da preocupação com a criança, os pais iniciaram uma avaliação em que um dos testes demonstrou que seu QI está na faixa normal.\n\nConsiderando o caso de Transtorno de Déficit de Atenção e Hiperatividade (TDAH), qual é o diagnóstico mais provável?",
     "options": [
@@ -1769,6 +1916,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-81",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "De acordo com a Política Nacional de Atenção Básica definida na Portaria nº 2.436/2017, é uma atribuição específica do médico de família e comunidade na Estratégia Saúde da Família:",
     "options": [
@@ -1791,6 +1940,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-82",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Atenção Primária à Saúde (APS) é fundamental para o funcionamento eficaz dos sistemas de saúde e a promoção da saúde da população. Em relação aos princípios, estratégias, características, práticas e desafios da APS, assinale a alternativa correta.",
     "options": [
@@ -1812,6 +1963,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-83",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Analise as seguintes assertivas em relação aos princípios e diretrizes do Sistema Único de Saúde (SUS):\nI. A integralidade envolve a prestação contínua e articulada de ações e serviços preventivos, curativos, de promoção da saúde e de reabilitação em todos os níveis de complexidade.\nII. A regionalização implica a centralização dos serviços de saúde em grandes centros urbanos, para melhor controle e gestão dos recursos.\nIII. A participação social é garantida através de mecanismos como os conselhos e conferências de saúde, que permitem à população influenciar diretamente as políticas de saúde.\n\nQuais estão corretas?",
     "options": [
@@ -1835,6 +1988,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-84",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Analise as seguintes assertivas em relação ao território na organização local dos serviços da APS:\nI. Corresponde à área geográfica de abrangência de uma equipe de saúde, sendo um espaço de corresponsabilidade pela saúde entre população e serviço.\nII. Considera-se uma determinada realidade de saúde da população que nele vive, a qual está em permanente movimento, por isso denominada de processos saúde-doença.\nIII. É definido com base em critérios administrativos, assistenciais e organizacionais da população local, tendo dimensões econômicas, política, cultural e epidemiológica.\n\nQuais estão corretas?",
     "options": [
@@ -1856,6 +2011,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-85",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Vilmar, 62 anos, com hipertensão arterial sistêmica, diabético e com história de depressão, vem à consulta na Unidade de Saúde queixando-se de edema em ambos os tornozelos. Qual das medicações de uso contínuo utilizada pelo paciente é a causa mais provável do edema perimaleolar?",
     "options": [
@@ -1878,6 +2035,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-86",
+    "topography": "9",
+    "topic": "Anemia hemolítica",
     "module": "Clínica Médica",
     "text": "Qual dos seguintes achados laboratoriais é mais indicativo de anemia hemolítica?",
     "options": [
@@ -1901,6 +2060,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-87",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "São vacinas indicadas para gestantes e disponíveis no SUS:\nI. DTpa (tríplice bacteriana).\nII. Hepatite B.\nIII. Influenza.\nIV. Covid-19.\n\nQuais estão corretas?",
     "options": [
@@ -1924,6 +2085,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-88",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa que apresenta doenças ou agravos que se enquadram como situação de notificação compulsória imediata (até 24 horas) no Brasil.",
     "options": [
@@ -1946,6 +2109,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-89",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Analise as seguintes assertivas em relação ao Conselho Nacional de Saúde (CNS) e assinale V, se verdadeiras, ou F, se falsas.\n( ) É uma instância colegiada, deliberativa e permanente do SUS, integrante da estrutura organizacional do Ministério da Saúde.\n( ) Sua missão é fiscalizar, acompanhar e monitorar as políticas públicas de saúde nas suas mais diferentes áreas, levando as demandas da população ao poder público.\n( ) Tem por finalidade atuar na formulação e no controle da execução da Política Nacional de Saúde, inclusive nos aspectos econômicos e financeiros, nas estratégias e na promoção do processo de controle social.\n( ) É composto por conselheiras e conselheiros titulares e seus respectivos primeiros e segundos suplentes, que são representantes dos segmentos de usuários, trabalhadores, gestores do SUS e prestadores de serviços em saúde.\n( ) É responsável por realizar conferências e fóruns de participação social, além de aprovar o orçamento da saúde e acompanhar a sua execução, avaliando a cada quatro anos o Plano Nacional de Saúde.\n\nA ordem correta de preenchimento dos parênteses, de cima para baixo, é:",
     "options": [
@@ -1968,6 +2133,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-90",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um estudo, o Número Necessário para Tratar (NNT) foi calculado como 12 para prevenção de AVC. Qual é a interpretação mais correta nesse caso?",
     "options": [
@@ -1990,6 +2157,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-91",
+    "topography": "15",
+    "topic": "Bioestatística",
     "module": "Saúde Coletiva",
     "text": "Analise as situações abaixo:\nI. Assumir que um valor-p pequeno implica em relevância clínica significativa.\nII. Acreditar que o valor-p pode medir a magnitude do efeito observado.\nIII. Pensar que o valor-p de um estudo determina a probabilidade da hipótese nula ser verdadeira.\n\nQuais são erros comuns na interpretação do valor-p?",
     "options": [
@@ -2011,6 +2180,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-92",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um forest plot, um estudo individual apresenta um quadrado pequeno com um intervalo de confiança amplo. Isso sugere que o estudo:",
     "options": [
@@ -2033,6 +2204,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-93",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um estudo de caso-controle, qual é o maior desafio para evitar o viés de seleção?",
     "options": [
@@ -2054,6 +2227,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-94",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Uma Razão de Verossimilhança Positiva (RVP) de 1 significa que:\nI. O teste não altera a probabilidade pré-teste da doença.\nII. O teste é inútil para confirmar a presença da doença.\nIII. A sensibilidade e a especificidade do teste são iguais.\n\nQuais estão corretas?",
     "options": [
@@ -2075,6 +2250,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-95",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Qual das seguintes características distingue uma coorte histórica de um estudo de caso-controle quando ambos estão investigando a mesma doença?",
     "options": [
@@ -2119,6 +2296,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-97",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "O que é um teste “padrão-ouro”?",
     "options": [
@@ -2140,6 +2319,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-98",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Em um estudo sobre a eficácia de um novo teste de triagem para câncer de bexiga, apesar de a mortalidade por câncer de bexiga permanecer constante, os pacientes que foram diagnosticados precocemente por exames regulares apresentaram uma sobrevida média de 5 anos, enquanto os diagnosticados após o surgimento de sintomas tiveram uma sobrevida de 2 anos. Qual é a explicação mais provável?",
     "options": [
@@ -2162,6 +2343,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-99",
+    "topography": "13",
+    "topic": "TEPT",
     "module": "Clínica Médica",
     "text": "No atendimento a vítimas de catástrofes, violências ou acidentes, algumas abordagens podem ser adotadas para auxiliar na prevenção do desenvolvimento de transtornos mentais após eventos traumáticos, principalmente o Transtorno de Estresse Pós-Traumático (TEPT). São abordagens recomendadas as mencionadas a seguir, EXCETO:",
     "options": [
@@ -2184,6 +2367,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-100",
+    "topography": "13",
+    "topic": "Transtorno bipolar",
     "module": "Clínica Médica",
     "text": "O uso de lítio é a terapia mais eficaz nos transtornos do humor. Tem eficácia reconhecida contra depressão e mania, além de ter ação antissuicida em longo prazo em pacientes com transtorno bipolar. No entanto, a medicação apresenta janela terapêutica estreita, exigindo maior atenção e monitoramento das interações medicamentosas para prevenir quadros de intoxicação. Qual das medicações abaixo NÃO causa elevação dos níveis séricos de lítio?",
     "options": [

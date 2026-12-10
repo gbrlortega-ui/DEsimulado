@@ -725,6 +725,8 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-31",
+    "topography": "2.2",
+    "topic": "Arritmias",
     "module": "Pediatria",
     "text": "Escolar de 8 anos, sexo masculino, com episódios recorrentes de palpitações e desconforto no peito nas últimas horas. Os pais negam histórico prévio de problemas cardíacos ou episódios semelhantes. No momento da avaliação, o paciente está ansioso e relata sentir o coração \"batendo muito rápido\". Ele parece desconfortável e agitado, mas colabora com o atendimento quando solicitado. Ao exame físico, FC = 187 bpm, PA = 98 x 56 (70) mmHg, tempo de enchimento capilar de 2 segundos, pulsos periféricos cheios e simétricos, FR = 32 ipm, SatO₂ = 98% em ar ambiente, sem desconforto respiratório. No monitor cardíaco, nota-se o seguinte ritmo: Com base no fluxograma de avaliação de taquicardias do PALS (Pediatric Advanced Life Support), qual é a conduta mais apropriada a ser realizada inicialmente para esse paciente?",
     "options": [
@@ -844,6 +846,8 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-36",
+    "topography": "14",
+    "topic": "Anafilaxia",
     "module": "Pediatria",
     "text": "Sem nada referir anteriormente, lactente de 8 meses dá entrada em serviço de emergência com quadro de vômitos, urticária e angioedema ocular bilateral, iniciados imediatamente após a ingestão de ovo cozido. A criança encontra-se eutrófica, sem história de outras condições patológicas e vem sendo amamentada ao seio materno sem qualquer restrição alimentar da nutriz. Administrada adrenalina intramuscular com resolução dos sintomas e\n\nmantida em observação por algumas horas. Em relação às recomendações necessárias no momento da alta, assinale a alternativa correta.",
     "options": [
@@ -866,6 +870,7 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-37",
+    "topography": "11",
     "module": "Pediatria",
     "text": "J.P.G. é um menino de 10 anos que apresenta histórico de infecções respiratórias bacterianas frequentes desde os 3 anos de idade, incluindo sinusites, otites médias e dois episódios de pneumonia comunitária. Há cerca de 2 anos, mantém tratamento regular para asma (corticoide inalatório em baixas doses associado a broncodilatador de longa duração) e corticoide tópico nasal para os sintomas da rinite alérgica. Nos últimos 6 meses, apresentou episódios recorrentes de diarreia, com resultado positivo para o antígeno de Giardia lamblia. Ao exame físico, encontra-se no escore z de zero (IMC), sinais de infecção respiratória superior; à inspeção abdominal, leve distensão e aumento do ruído hidroaéreo, sem visceromegalias ou linfadenopatia visível. Carteira vacinal completa. Considerando as principais hipóteses etiológicas que justifiquem os sintomas de J.P.G, assinale a alternativa que apresenta apenas instrumentos laboratoriais relevantes para a investigação.",
     "options": [
@@ -911,6 +916,8 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-39",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Recém-nascido a termo e adequado para a idade gestacional (39 semanas) apresenta hipotonia e apneia logo após o nascimento. Realizados clampeamento imediato do cordão umbilical e transferência para o berço aquecido. Após as manobras iniciais, verificou-se FC = 80 bpm e ausência de respiração espontânea; iniciada ventilação com pressão positiva (VPP) com máscara facial e balão autoinflável em ar ambiente. Após 30 segundos de VPP, constatou-se FC = 60 bpm e respiração irregular. Qual é a medida indicada neste caso?",
     "options": [
@@ -957,6 +964,7 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-41",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Pré-escolar de 5 anos, sexo masculino, com quadro de claudicação, dor na perna direita e redução da mobilidade há 24 h. Seu estado geral é bom, sem febre ou sinais de toxemia. Há uma semana apresentou quadro gripal com duração de 5 dias e melhora espontânea, com administração de sintomáticos. Ao exame físico, encontra-se em posição antálgica do joelho direito e rotação externa do membro inferior ipsilateral, sem outras alterações. A abordagem diagnóstico-terapêutica neste caso deve ser:",
     "options": [
@@ -1003,6 +1011,8 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-43",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Pediatria",
     "text": "Lactente de 6 meses de idade comparece à unidade de pronto atendimento com queixa de febre há 72 horas, acompanhada de tosse e secreção nasal. Ao exame encontra-se irritado, em regular estado geral, com hiperemia conjuntival intensa e secreção ocular, otoscopia com membranas timpânicas opacas e hiperemiadas bilateralmente sem abaulamento, presença de linfonodos cervicais anteriores bilaterais de 1 a 1,5 cm móveis e fibroelásticos, exantema maculopapular difuso em tronco, membros e face. Ausculta respiratória com murmúrios vesiculares universalmente audíveis com roncos difusos. Ritmo cardíaco regular em 2 tempos, bulhas normofonéticas sem sopros. Abdômen flácido e indolor à palpação. Considerando a principal hipótese diagnóstica, a conduta adequada é:",
     "options": [
@@ -1194,6 +1204,7 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-51",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Homem transgênero de 25 anos, ainda não submetido à cirurgia de redesignação de gênero, comparece à consulta com queixa de corrimento e prurido genital intenso. Em amenorreia desde o início do uso de testosterona há 6 meses. Ao exame físico cuidadoso, presença de escoriações em vulva, conteúdo vaginal amarelo fluido abundante, hipotrofismo e presença de múltiplas diminutas erosões esparsas, orifício externo do colo puntiforme, pH alcalino. A hipótese diagnóstica mais provável é:",
     "options": [
@@ -1311,6 +1322,7 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-56",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma paciente de 52 anos, sem histórico familiar de câncer de mama, apresentou-se com massa palpável na mama esquerda há aproximadamente 2 meses. Os exames de imagem revelaram lesão espiculada de 1,7 cm na mama esquerda (Bi-Rads 5). A avaliação clínica e ultrassonográfica da axila não mostrou evidências de comprometimento linfonodal. A biópsia por agulha grossa diagnosticou carcinoma invasivo do tipo não especial (SOE), grau histológico 3. A imuno-histoquímica da neoplasia mostrou receptores de estrogênio e progesterona negativos, Ki-67 de 70% e HER2 positivo (3+). Assinale a alternativa que apresenta a melhor abordagem terapêutica para esta paciente.",
     "options": [
@@ -1570,6 +1582,8 @@ export const HIAE_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hiae2025-67",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Manuel, um paciente diabético de longa data, veio à UBS hoje porque não está se sentido muito bem; está tonto, com a visão estranha e fazendo mais xixi que o habitual; nega outras\n\nqueixas. Veio, também, porque iniciou o uso de insulina NPH, há 10 dias, e precisa fazer o controle glicêmico na UBS. Foi encaminhado para a sala de avaliação, onde foi feita a medida da sua glicemia – sendo encontrado o valor de 288 mg/dL - realizado um exame na sua urina, cujo resultado foi cetonúria negativa. Diante desse quadro, qual alternativa descreve a conduta acertada?",
     "options": [

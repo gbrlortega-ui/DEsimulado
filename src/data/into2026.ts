@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const INTO_2026_QUESTIONS: Question[] = [
   {
     "id": "into2026-1",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "Mulher, 71 anos, procurou a emergência por dor torácica opressiva desencadeada ao subir escadas, com início há 90 minutos e alívio parcial em repouso. Antecedentes: hipertensão arterial, DRC estágio 3, dislipidemia e ex-tabagista. ECG da admissão reproduzido a seguir.\n\nAssinale a alternativa com a conduta mais adequada.",
     "options": [
@@ -29,6 +31,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-2",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Homem, 68 anos, portador de cardiomiopatia isquêmica com ICFEr (FEVE 25%), chega ao pronto-socorro com dispneia em repouso, oligúria e piora do edema em membros inferiores. Ao exame: PA 85 x 55 mmHg, FC 118 bpm, FR 28 irpm, saturação 89% em O₂ nasal 2 L/min, turgência jugular aumentada, crepitações bibasais, extremidades frias e tempo de enchimento capilar prolongado.\n\nConsiderando o perfil hemodinâmico do paciente como tipo C, qual conduta terapêutica inicial é mais adequada?",
     "options": [
@@ -52,6 +56,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-3",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Mulher, 62 anos, diabética tipo 2 há 10 anos, interrompeu as medicações há 6 semanas. Referia usar NPH 2x/dia, metformina e gliclazida. Chega ao pronto-socorro com poliúria, polidipsia, náuseas e perda ponderal de 6% em 1 mês. Ao exame: mucosas secas, PA 100 x 65 mmHg, FC 104 bpm. Glicemia capilar = 460 mg/dL; cetonúria: traços.\n\nQual medicação antidiabética deve ser evitada nesse contexto clínico?",
     "options": [
@@ -75,6 +81,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-4",
+    "topography": "2.2",
+    "topic": "Endocardite infecciosa",
     "module": "Clínica Médica",
     "text": "Mulher, 69 anos, é admitida na Emergência por febre há 8 dias e piora da dispneia há 2 dias, sem outros sintomas. Portadora de prótese valvar mitral mecânica implantada há 6 anos; encontrava-se em classe funcional NYHA I antes da piora recente. Exame cardíaco com bulhas normofonéticas e clique metálico de prótese; demais achados sem novidades, exceto temperatura axilar de 38,2 °C. ECG, radiografia de tórax e ecocardiograma transtorácico sem alterações.\n\nConsiderando a principal hipótese diagnóstica, qual exame de imagem deve ser solicitado?",
     "options": [
@@ -98,6 +106,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-5",
+    "topography": "9",
+    "topic": "Leucemias",
     "module": "Clínica Médica",
     "text": "Homem, 81 anos, sofreu queda em casa e fraturou o colo do fêmur esquerdo há 3 dias, estando internado para correção cirúrgica. AP: HAS em uso de losartana. Exame físico: dor à mobilização do membro inferior E e equimose em face lateral da coxa; pequenos linfonodos cervicais e axilares (0,5-1 cm), móveis e indolores. Exames laboratoriais pré-operatórios: Hb = 12,9 g/dL; Ht = 39%; plaquetas = 262.000/mm³; leucócitos = 58.700/mm³ (contagem diferencial = 2.900 neutrófilos/mm³; 55.000 linfócitos/mm³; 450 eosinófilos/mm³; 350 monócitos/mm³); DHL = 310 U/L (VN 120-246); ácido úrico = 5,1 mg/dL; PCR = 1,1 mg/dL; Cr = 1,0 mg/dL; Ureia = 41 mg/dL.\n\nAssinale a alternativa correta:",
     "options": [
@@ -120,6 +130,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-6",
+    "topography": "3.2",
+    "topic": "Encefalopatia hepática",
     "module": "Clínica Médica",
     "text": "Homem, 45 anos, etilista ativo, com cirrose hepática Child-Pugh C12 e ascite, é trazido ao pronto-socorro por sonolência e desorientação há 48 horas. Há antecedente de episódio semelhante há dois meses, na ocasião precipitado por constipação. Nega sangramento digestivo, febre ou uso de benzodiazepínicos. Exame: asterixis presente, sonolento porém desperta ao chamado, sem rigidez de nuca. Eletrólitos e hemograma sem alterações significativas; TC de crânio sem alterações agudas.\n\nQual das seguintes alternativas está correta?",
     "options": [
@@ -143,6 +155,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-7",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Clínica Médica",
     "text": "Homem, 34 anos, previamente hígido, residente em Salvador (BA), há 5 dias com febre alta contínua, cefaleia intensa, mialgia e artralgias. Hoje iniciou dispneia leve. Exame: PA 100 x 62 mmHg, FC 96 bpm, FR 28 irpm, SpO₂ 93% em ar ambiente, 38,7 °C. Hemograma: Hb = 15,1 g/dL, Ht = 46%, leucócitos = 3.900/mm³, plaquetas = 72.000/mm³. Ultrassom pulmonar: linhas B difusas bilaterais sem consolidação.\n\nA conduta mais adequada é:",
     "options": [
@@ -166,6 +180,7 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-8",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Preencha corretamente as lacunas com os nomes dos fármacos associados às seguintes descrições: __________ 1: Antibiótico macrolídeo de meia-vida longa, com alta penetração intracelular, que se liga à subunidade 50S do ribossomo e é usado em pneumonias atípicas e uretrite por Chlamydia trachomatis. __________ 2: Cefalosporina de 3ª geração com boa penetração no LCR e eliminação predominantemente biliar, indicada em meningite bacteriana e gonorreia.\n\nAs lacunas são corretamente preenchidas, respectivamente, por:",
     "options": [
@@ -189,6 +204,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-9",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "Mulher, 52 anos, é levada ao pronto-socorro por cefaleia em trovoada de início súbito (menos de 1 minuto) há 45 minutos, acompanhada de breve síncope. Ao exame: PA 185 x 105 mmHg, Glasgow 15, rigidez de nuca; sem déficits focais. TC de crânio: hemorragia subaracnoidea. Angio-TC: aneurisma de artéria comunicante anterior. Prescritas: analgesia (dipirona/morfina), controle pressórico com nicardipina EV, nimodipina VO, e fenitoína. A neurocirurgia informa disponibilidade de sala para clipagem em 1-2 horas.\n\nQual medida realizada reduz especificamente a chance de isquemia cerebral tardia?",
     "options": [
@@ -212,6 +229,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-10",
+    "topography": "12",
+    "topic": "Delirium",
     "module": "Clínica Médica",
     "text": "Mulher, 79 anos, frágil e hipertensa, internada por pielonefrite. No 2º dia, evolui com agitação, desorientação e inversão do ciclo sono–vigília. Exame: estado geral regular, confusa, desidratada +/4+, PA 152x 70 mmHg, FC 96 bpm, FR 20 irpm, SatO₂ 95% em O₂ a 2 L/min. Ausculta com roncos difusos. Sem uso de álcool ou benzodiazepínicos.\n\nQual é o tratamento medicamentoso mais adequado para a alteração comportamental?",
     "options": [
@@ -234,6 +253,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-11",
+    "topography": "16",
+    "topic": "Nutrição cirúrgica",
     "module": "Clínica Médica",
     "text": "Em relação à terapia nutricional no paciente crítico, assinale a alternativa correta:",
     "options": [
@@ -257,6 +278,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-12",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente vítima de colisão auto x ônibus é trazido pelos bombeiros à sala de trauma com colar cervical. À monitorização: frequência cardíaca de 140 bpm, pressão arterial de 80 x 40 mmHg, frequência respiratória de 36 ipm, saturação de oxigênio (com máscara de O₂) de 84%. Apresenta instabilidade pélvica, equimose na parede abdominal na projeção do cinto de segurança e fratura exposta de tornozelo esquerdo sem sangramento ativo.\n\nQual a primeira conduta a ser tomada?",
     "options": [
@@ -280,6 +303,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-13",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Homem, 63 anos, IMC 32. No 2º dia de pós-operatório de colecistectomia videolaparoscópica eletiva por colelitíase. Refere dor leve em hipocôndrio direito e febre baixa. Exame: T axilar 37,8 °C, sem taquicardia, eupneico e anictérico. Feridas em bom aspecto. Abdome discretamente distendido, RHA presentes, sem defesa/irritação peritoneal e sem dor à palpação superficial. Registros de enfermagem mostram temperatura axilar oscilando entre 36,6-37,9 °C, com três medidas > 37 °C. Profilaxia antibiótica feita na indução e suspensa no D1.\n\nQual a conduta mais adequada?",
     "options": [
@@ -303,6 +328,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-14",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Assinale a alternativa que apresenta corretamente como evitar a dor crônica no pós-operatório de herniorrafia inguinal.",
     "options": [
@@ -326,6 +353,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-15",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Homem, 55 anos, comparece no pronto-socorro com quadro de dor abdominal, vômitos, icterícia, febre, colúria e oligúria com início há 3 dias. Portador de hipertensão arterial sistêmica e hipertrigliceridemia e em uso de omelsartana e rosuvastatina. Apresenta antecedente de prostatectomia radical robótica há 2 anos. Ao exame físico, apresentou temperatura 38,2 °C, ictérico ++/4+, FC de 110 ipm, PA de 130 x 75 mmHg, Sat. O₂ de 94% em ar ambiente. Exames laboratoriais: Hb = 13,5 g/dL; Plaquetas = 160.000/mm³; Leucograma = 15.500/mm³; Bilirrubina total = 6,0 mg/dL; Bilirrubina direta = 4,5 mg/dL; TGO/AST = 120 U/L; TGP/ALT = 110 U/L; GGT = 350 U/L; K⁺ = 3,0 mEq/L; Cr = 2,2 mg/dL; Ur = 80 mg/dL. A ultrassonografia abdominal demonstrou vesícula biliar normodistendida, com paredes espessadas e cálculos até 10 mm, sem líquido perivesicular, presença de dilatação de vias biliares intra e extra-hepáticas, com hepatocolédoco de 10 mm associado a cálculos de até 8 mm em seu interior.\n\nQual o diagnóstico e o grau pelos critérios de Tóquio?",
     "options": [
@@ -349,6 +378,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-16",
+    "topography": "6.2",
+    "topic": "Lesões do manguito rotador",
     "module": "Cirurgia",
     "text": "A tendinite dos rotadores é a principal causa de dor no ombro e caracteriza-se, ao exame físico, por:",
     "options": [
@@ -372,6 +403,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-17",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Em relação à Doença do Refluxo Gastroesofágico (DRGE), assinale a alternativa correta.",
     "options": [
@@ -395,6 +428,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-18",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "A tomografia computadorizada de abdome de um paciente em seguimento de pancreatite, realizada 5 semanas após o evento, evidenciou uma área circunscrita bem definida, arredondada, contendo líquido e restos pancreáticos necróticos localizado no corpo do pâncreas.\n\nEsse achado é compatível com:",
     "options": [
@@ -418,6 +453,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-19",
+    "topography": "7.1",
+    "topic": "Aneurisma de aorta abdominal",
     "module": "Cirurgia",
     "text": "Homem, 65 anos, foi submetido à correção aberta de aneurisma roto da aorta abdominal infrarrenal com instabilidade hemodinâmica. Houve necessidade de clampeamento temporário de aorta supracelíaca e ligadura do óstio da artéria mesentérica inferior; com sucesso técnico. No pós-operatório, necessitou do uso de fármacos vasoativos para manutenção da pressão arterial, em redução progressiva. No 2º pós-operatório houve redução progressiva da ventilação mecânica até a extubação, porém com quadro de distensão abdominal, associada ao desconforto à palpação abdominal, sem sinais de irritação peritoneal e redução de ruídos hidroaéreos. Os exames laboratoriais revelaram Hb = 9,6 g/dL; leucócitos = 13.400, sendo 80% de neutrófilos; gasometria arterial: pH = 7,32, creatinina = 1,7.\n\nDiante do quadro, qual a conduta recomendada?",
     "options": [
@@ -441,6 +478,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-20",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Clínica Médica",
     "text": "Homem, 32 anos, é admitido em UTI, após controle endoscópico de hemorragia digestiva alta secundária a varizes esofágicas provenientes de cirrose alcoólica. Paciente Child B, apresenta-se em estabilização hemodinâmica progressiva e os exames a seguir: Hb = 6,0 g/dL, plaquetas = 65.000/mm³ e INR = 2,5, creatinina = 2,0 mg/dL.\n\nA melhor prescrição nesse caso, dentre as opções abaixo, é:",
     "options": [
@@ -464,6 +503,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-21",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "O aleitamento materno é a melhor opção para a alimentação de lactentes, mas em situações em que ela não é possível, as fórmulas lácteas são alternativas para garantir o aporte nutricional adequado.\n\nConsiderando as recomendações do Ministério da Saúde do Brasil sobre as fórmulas lácteas para lactentes, qual das seguintes afirmações está correta?",
     "options": [
@@ -487,6 +528,7 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-22",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Thales, 13 anos, comparece ao consultório pediátrico com queixa de que demora para pegar no sono, sente incômodo nas pernas, que piora ao deitar-se à noite e melhora com massagem ou quando se movimenta. Não apresenta outras queixas ou comorbidades.\n\nQual é o exame complementar mais indicado nesse caso?",
     "options": [
@@ -510,6 +552,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-23",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Pediatria",
     "text": "Dálton, 4 anos, há 5 dias voltou de uma viagem a uma fazenda com diarreia líquida. Evoluiu com redução do volume urinário, dor abdominal difusa e algum edema ocular. Hoje apresentou sangue em uma das evacuações e \"manchas avermelhadas\" não pruriginosas em nádegas e membros inferiores. No momento, apresenta-se em regular estado geral, prostrado e subfebril (temperatura: 37 °C). Pressão arterial 125 x 80 mmHg, FC 110 bpm, FR 24 ipm. Presença de petéquias e equimoses em membros inferiores e edema nas pernas e pés. Abdome doloroso à palpação difusa, sem massas palpáveis.\n\nEm relação à investigação laboratorial, espera-se encontrar:",
     "options": [
@@ -532,6 +576,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-24",
+    "topography": "11",
+    "topic": "Calendário vacinal",
     "module": "Pediatria",
     "text": "Augusto, 15 meses de idade, é levado à unidade básica de saúde para uma consulta de rotina e o pediatra indica a realização das vacinas preconizadas para essa idade.\n\nDe acordo com o Programa Nacional de Imunizações, qual vacina deve receber, considerando-se que recebeu todas as vacinas recomendadas até os 12 meses de idade?",
     "options": [
@@ -555,6 +601,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-25",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Pediatria",
     "text": "Aioros, 7 anos, vem acompanhado por sua avó que se revela preocupada. O paciente reside com a avó, o avô e seu irmão mais velho, de 20 anos, que foi diagnosticado com tuberculose há cerca de 3 semanas. O irmão está realizando tratamento. após diagnóstico, mas a avó gostaria de saber o que fazer com seu neto menor. Ao exame, paciente encontra-se assintomático, sem perda de peso e cartão vacinal completo com presença de cicatriz de BCG em seu braço.\n\nA melhor conduta nesse caso é:",
     "options": [
@@ -578,6 +626,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-26",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Elisa, 3 anos de idade, deu entrada no PS infantil com quadro de tosse e febre há um dia. Há 6 horas, a menor começou a apresentar tosse ladrante, cansaço, rouquidão, estridor, e a febre chegou a 40 °C. Ao exame físico de entrada, apresentou-se em mau estado geral, toxemiada, taquidispneica, cianótica, taquicárdica e febril, com os seguintes sinais vitais: FC = 185, FR = 54, SatO2 = 78% (em ar ambiente), temperatura = 40,1 °C e PA = 98 mmHg x 56 mmHg. A paciente recebeu uma inalação com adrenalina e dose de dexametasona IM, sem que houvesse resposta clínica.\n\nNo tocante ao caso relatado, assinale a alternativa que apresenta a conduta mais indicada.",
     "options": [
@@ -601,6 +651,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-27",
+    "topography": "11",
+    "topic": "Síndrome do desconforto respiratório neonatal",
     "module": "Pediatria",
     "text": "Lucas, recém-nascido, 37 semanas de idade gestacional, parto cesáreo, sem indicação obstétrica. Apgar de 6 e 8 no primeiro e quinto minutos. Após os procedimentos de reanimação, com 10 minutos de vida, apresenta desconforto respiratório com batimento de asa nasal, tiragem intercostal e retração diafragmática. A saturação de oxigênio pré-ductal é de 90% com FC de 120 bpm e FR de 72 irpm.\n\nQual a conduta mais adequada?",
     "options": [
@@ -624,6 +676,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-28",
+    "topography": "11",
+    "topic": "Icterícia neonatal",
     "module": "Pediatria",
     "text": "Mãe tem tipagem sanguínea O Rh negativo com anticorpos anti-D 1/128. Recém-nascido com idade gestacional de 38 semanas, tipagem sanguínea A Rh positivo, com 18 horas de vida apresenta icterícia Zona V, hemoglobina de 8.5 mg/dL e bilirrubina indireta de 20 mg/dL.\n\nQual é a conduta mais apropriada?",
     "options": [
@@ -648,6 +702,7 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-29",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Amanda, 3 anos de idade, com quadro gripal em tratamento, evoluindo afebril e em bom estado geral, apresenta claudicação há 1 dia, evitando andar e poupando o membro inferior esquerdo quando anda. Ao exame físico, nota-se limitação da mobilização ativa e passiva do quadril esquerdo, sem outras alterações.\n\nCom base nessas informações, assinale o diagnóstico ortopédico mais provável.",
     "options": [
@@ -671,6 +726,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-30",
+    "topography": "9",
+    "topic": "Anemia falciforme",
     "module": "Pediatria",
     "text": "Patrícia, 12 anos de idade, admitida por dispneia progressiva, cansaço e astenia nos últimos 3 dias. Tem antecedente pessoal de doença hematológica (foi adotada e os pais não sabem referir exatamente o histórico prévio), com quadros anteriores de dor intensa, infecções respiratórias e edema de dedos das mãos. Apresenta, neste momento, os seguintes sinais vitais: PA 98 x 66 mmHg; FC 101 bpm, FR 18 irpm e temperatura de 37°C. Ao exame físico, encontra-se pálida, sem alterações à ausculta pulmonar, com presença de um sopro sistólico audível em todo o precórdio e exame abdominal inocente. Exames laboratoriais demonstram: Hb = 4,5 g/dLl; reticulócitos corrigidos de 0,1%; plaquetas = 180.000/mm³ e leucócitos totais = 8.000/mm³.\n\nDentre os seguintes, qual é o mais provável contribuidor para o quadro descrito?",
     "options": [
@@ -694,6 +751,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-31",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante na 40ª semana de gestação é internada para a indução do parto. Para tal procedimento, foi utilizado o Índice de Bishop. O objetivo do uso desse índice é:",
     "options": [
@@ -716,6 +775,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-32",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante, 37 anos, G2P1, com 32 semanas de gestação, foi diagnosticada com placenta prévia total por ultrassonografia morfológica. Comparece ao pronto atendimento com sangramento vaginal moderado, sem dor. Exame físico com PA de 110 x 70 mmHg, sem sinais de choque. Frequência cardíaca fetal de 145 bpm.\n\nQual o manejo mais adequado?",
     "options": [
@@ -738,6 +799,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-33",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante, 31 anos, com 28 semanas de gestação, foi diagnosticada com diabetes melito gestacional controlado exclusivamente com dieta nas últimas 2 semanas. Apresenta os seguintes controles de glicemia capilar da última semana: Jejum = 105 a 115 mg/dL; 1 hora após o café da manhã = 135 a 172 mg/dL; 1 hora após o almoço = 110 a 120 mg/dL; 1 hora após o jantar = 140 a 168 mg/dL. A ecografia obstétrica recente mostra um peso fetal estimado no percentil 60.\n\nCom base nos dados apresentados, a conduta recomendada é:",
     "options": [
@@ -761,6 +824,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-34",
+    "topography": "1.5",
+    "topic": "Hipertireoidismo",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante, 28 anos, comparece à consulta do pré-natal com queixa de insônia, palpitações, fadiga, ansiedade e perda de peso. Na avaliação dos exames de pré-natal, observa-se que o valor do TSH está abaixo de 0,1 µUI/L e do T4L está igual a 4,0 ng/dL (acima do valor de referência do laboratório).\n\nQual o diagnóstico mais provável?",
     "options": [
@@ -784,6 +849,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-35",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Secundigesta, 39 semanas, em trabalho de parto com 8 cm de dilatação, realiza cardiotocografia. O traçado mostra:",
     "options": [
@@ -808,6 +875,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-36",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 29 anos, foi diagnosticada com sífilis. Ela tem um título de VDRL persistentemente elevado de 1/32, apesar do tratamento com penicilina benzatina 2,4 milhões de UI por semana durante um total de 3 semanas. Ela queixa-se de leve tontura e marcha descordenada faz 6 meses.\n\nQual dos seguintes exames é o melhor para diagnosticar neurossífilis?",
     "options": [
@@ -831,6 +900,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-37",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 64 anos, retorna em consulta, assintomática, com resultados dos últimos exames realizados. Já conhecida de consultas anteriores, é uma senhora ativa, branca, magra e tabagista. Sua densitometria óssea apresenta um T-score de -2,72 desvios padrões em coluna lombar.\n\nAssinale qual o diagnóstico e conduta recomendada, respectivamente.",
     "options": [
@@ -854,6 +925,7 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-38",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 58 anos, realizou mamografia que revelou microcalcificações pleomórficas agrupadas de 2 mm no Quadrante Supero-Medial (QSM) da mama direita. Foi realizada biópsia com agulhamento que demonstrou tratar-se de carcinoma intraductal in situ com margens livres de mais de 3 mm. Os receptores estrogênicos e de progesterona eram positivos e o HER 2 negativo.\n\nAssinale a alternativa que apresenta a conduta correta.",
     "options": [
@@ -877,6 +949,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-39",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 30 anos, G2P1, 1 parto pré-termo anterior por restrição de crescimento fetal e alteração da vitalidade fetal com 31 semanas. Comparece ao consultório para iniciar pré-natal com atraso menstrual de 9 semanas. Refere náuseas e vômitos. Nega outras queixas clínicas e obstétricas.\n\nAlém da propedêutica pré-natal de rotina, qual deve ser a orientação para esta paciente?",
     "options": [
@@ -900,6 +974,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-40",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 43 anos, com 3 filhos vivos, foi submetida à colposcopia e biópsia de colo uterino por colpocitologia oncótica NIC 3. A biópsia revelou carcinoma epidermoide in situ. O exame ginecológico era normal e os paramétrios livres. Foi submetida à histerectomia total abdominal. O exame anatomopatológico revelou corpo uterino normal e colo com carcinoma epidermoide invasivo com mais de 5 mm de profundidade.\n\nPode-se concluir que:",
     "options": [
@@ -923,6 +999,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-41",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "As Redes de Atenção à Saúde (RAS) são determinantes para assegurar a integralidade do cuidado dos usuários do sistema de saúde, caracterizando uma atenção contínua, com a coordenação integrada entre os níveis de atenção e a centralização dos cuidados na atenção primária.\n\nSobre as RAS, é correto afirmar:",
     "options": [
@@ -946,6 +1024,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-42",
+    "topography": "7.2",
+    "topic": "Hanseníase",
     "module": "Clínica Médica",
     "text": "Homem, 40 anos de idade, está em tratamento para hanseníase dimorfo-virchowiana há 2 meses com poliquimioterapia multibacilar. Refere, há três dias, \"caroços\" dolorosos na face, tronco e membros, associados a febre de 38,5°C, edema nas mãos e pés, e dor no trajeto dos nervos ulnares bilateralmente.\n\nQual é a conduta mais adequada?",
     "options": [
@@ -969,6 +1049,7 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-43",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Uma paciente jovem comparece ao consultório com queixas de lesões cutâneas, eritematosas, acompanhadas de pápulas e vesículas, nas áreas expostas ao sol, como face, braços e pescoço. Ela relata que essas lesões surgiram após uma viagem para uma área rural, onde passou algum tempo ao ar livre, e que as lesões são intensamente pruriginosas. Ao exame, observam-se lesões ulceradas de bordas elevadas e bem delimitadas em algumas áreas, com presença de crostas e escoriações secundárias ao prurido.\n\nConsiderando o contexto clínico e epidemiológico, qual é o diagnóstico mais provável?",
     "options": [
@@ -992,6 +1073,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-44",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "A medicina com base em evidências (MBE) é um paradoxo que mudou a forma de se praticar a medicina no mundo. O artigo de 1996, de David Sackett, intitulado “Evidence based medicine: what it is and what it isn't”, define a conceitualização primordial do conceito. Na pandemia de covid, esse conceito foi posto à prova com diversos profissionais de saúde lançando mão de terapias hoje sabidamente ineficazes para o tratamento da infecção por SARS-CoV-2. Um dos tratamentos mais polêmicos foi o uso de ivermectina em quadros com gravidade variável. A respeito da MBE e do uso de ivermectina para a covid, é correto afirmar que o(a)",
     "options": [
@@ -1015,6 +1098,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-45",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um estudo mostrou que uma nova vacina reduziu a incidência de uma doença em 80% em uma população.\n\nCom base nessa situação hipotética, é correto afirmar que esse é um exemplo de um tipo de medida epidemiológica denominado:",
     "options": [
@@ -1038,6 +1123,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-46",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre as diretrizes organizativas do Sistema Único de Saúde (SUS), assinale a alternativa correta.",
     "options": [
@@ -1061,6 +1148,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-47",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um hospital está avaliando a inclusão do teste pesquisa de antígeno urinário de pneumococo para pacientes com pneumonia. Esse teste tem sensibilidade de 70%, especificidade de 98%, razão de verossimilhança positiva de 35, razão de verossimilhança negativa de 0,31.\n\nEm relação a este teste, é correto afirmar que:",
     "options": [
@@ -1084,6 +1173,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-48",
+    "topography": "13",
+    "topic": "Depressão maior",
     "module": "Clínica Médica",
     "text": "Homem, 36 anos de idade, em tratamento para o primeiro episódio depressivo com fluoxetina 20 mg de manhã. Após 12 semanas de tratamento nesta dose, refere melhora significativa dos sintomas, mas continua acordando mais cedo do que o habitual e ainda não tem energia para retomar as atividades físicas que praticava antes do início do quadro.\n\nAssinale a alternativa que apresenta a conduta mais adequada para a continuidade do tratamento.",
     "options": [
@@ -1107,6 +1198,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-49",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Uma equipe da Estratégia Saúde da Família (ESF), em um município rural, identificou um aumento significativo de casos de diarreia aguda em uma comunidade local. Durante as visitas domiciliares, constatou-se que a maioria das famílias utilizava água de um poço sem tratamento, enquanto outras armazenavam água em recipientes destampados. A equipe notificou a vigilância ambiental, que realizou análises da água e confirmou a presença de coliformes fecais em níveis elevados.\n\nCom base no caso apresentado e considerando as ações integradas entre a vigilância ambiental e a Atenção Primária à Saúde (APS), assinale a alternativa correta.",
     "options": [
@@ -1130,6 +1223,8 @@ export const INTO_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "into2026-50",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Segundo a Portaria nº 2.436, de 21 de setembro de 2017, a Equipe de Saúde da Família deve ser composta:",
     "options": [

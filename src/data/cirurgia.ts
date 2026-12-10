@@ -117,6 +117,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2024-67',
+    topography: '11',
     module: 'Cirurgia',
     text: 'Neonato masculino com malformação de parede abdominal extensa (vísceras expostas). Qual a conduta indicada?',
     image: '/images/tp2024-67.webp',
@@ -326,6 +327,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2024-78',
+    topography: '3.1',
     module: 'Cirurgia',
     text: 'Disfagia progressiva (3 meses), perda ponderal > 20%, tabagista e etilista. Qual o principal diagnóstico?',
     options: [
@@ -457,6 +459,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2023-65',
+    topography: '3.1',
     module: 'Cirurgia',
     text: 'Paciente de 60 anos vem ao ambulatório com queixas de dor epigástrica e emagrecimento de 20 quilos nos últimos dois meses. Ao exame físico apresenta massa abdominal palpável em epigástrio, indolor, desidratado e anêmico. Após receber hidratação e repor eletrólitos, foi submetido a endoscopia digestiva alta, que demonstrou tumor de estômago obstrutivo não permitindo a passagem do aparelho ao duodeno. Qual dos sintomas e/ou sinais é característico do câncer de estômago obstrutivo descrito?',
     options: [
@@ -819,6 +822,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2022-64',
+    topography: '3.1',
     module: 'Cirurgia',
     text: 'As neoplasias do esôfago em seu terço distal têm como principais fatores de risco:',
     options: [
@@ -1104,6 +1108,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2022-79',
+    topography: '4.2',
     module: 'Cirurgia',
     text: 'Sobre a criptorquidia (testículo não identificado em bolsa), é correto afirmar:',
     options: [
@@ -1464,6 +1469,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2025-79',
+    topography: '11',
     module: 'Cirurgia',
     text: 'Recém-nascido do sexo masculino, parto normal expulsivo, sem acompanhamento pré-natal, 12 hours de vida, com abdome distendido, irritado e ausência de eliminação de mecônio. Visivel malformação da impressão anal no períneo com impossibilidade de passagem de sonda Levine de 6 French. Qual a melhor conduta inicial a ser tomada para este recém-nascido?',
     options: [
@@ -1480,6 +1486,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2025-80',
+    topography: '11',
     module: 'Cirurgia',
     text: 'Lactente, sexo masculino, primogênito, com 20 dias de vida, é levado ao pronto atendimento infantil devido a episódios frequentes de vômitos não biliosos, em jato, ocorrendo logo após as mamadas. A mãe refere que a criança permanece irritada e chorosa após os episódios, retornando ao seio materno a cada hora. Ao exame físico, notam-se hiperperistalse gástrica e massa palpável no quadrante superior direito do abdome. O diagnóstico mais provável é:',
     options: [
@@ -1514,6 +1521,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2021-62',
+    topography: '4.2',
     module: 'Cirurgia',
     text: 'Menino, 2 anos, é trazido à consulta de rotina com relato de que um dos testículos não está na bolsa escrotal. Não há história de trauma ou cirurgia prévia. A mãe relata que nunca prestou atenção se os testículos estavam antes na bolsa escrotal. Exame físico: testículo direito palpável na região inguinal, testículo esquerdo tópico; boa exposição da glande. A conduta é:',
     options: [
@@ -2111,6 +2119,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2026-75',
+    topography: '11',
     module: 'Cirurgia',
     text: 'RN a termo, com peso adequado para a idade gestacional, apresentou, na sala de parto, sialorreia intensa. Na primeira tentativa de amamentação no peito da mãe, engasgou e ficou cianótico. Ato seguido, na admissão, a enfermagem relatou dificuldade em progressão de sonda oroenteral prescrita. Neste caso, qual o próximo passo para a confirmação da suspeita diagnóstica?',
     options: [
@@ -2127,6 +2136,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2026-76',
+    topography: '4.2',
     module: 'Cirurgia',
     text: 'Menino de 2 anos, nascido a termo e com desenvolvimento adequado para a idade, é levado à Unidade Básica de Saúde para consulta de puericultura. A mãe relata que, desde o nascimento, acha que o testículo direito não está presente no escroto. Ao exame físico, observa-se bolsa testicular direita hipodesenvolvida, sem testículo palpável. O testículo esquerdo encontra-se normal, em posição habitual. Qual é a conduta mais adequada neste momento?',
     options: [
@@ -2253,6 +2263,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2019-63',
+    topography: '3.1',
     module: 'Cirurgia',
     image: '/images/tp2019-63.webp',
     text: 'Homem, 68 anos, apresenta há 4 meses dificuldade para engolir, inicialmente apenas alimentos mais sólidos e atualmente até para beber água. Refere perda de 8kg neste período e sensação de fraqueza. Antecedentes pessoais: tabagista (4 cigarros de palha ao dia, por mais de 20 anos), etilista (2 doses de pinga ao dia, parou logo que os sintomas se iniciaram), e morou em zona rural na infância. Realizado exame contrastado do esôfago, a seguir.\n\nA hipótese diagnóstica e a respectiva justificativa são:',
@@ -2579,6 +2590,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   // ---- Teste de Progresso 2020 — Consórcio SP 1, outubro (gabarito oficial) ----
   {
     id: 'tp2020-101',
+    topography: '3.1',
     module: 'Cirurgia',
     image: '/images/tp2020-101.webp',
     text: 'Paciente, 57 anos, masculino, branco, natural e residente da cidade São Paulo, classe média, queixa-se de dificuldade para engolir os alimentos, e que vem piorando nos últimos 3 meses. Refere que, de início, começou a ter dificuldades para engolir alimentos como carnes, pães e alimentos mais duros, necessitando tomar água para facilitar a deglutição, e que no último mês tem dificuldade para engolir até alimentos pastosos. Emagreceu de 15kg nos últimos 3 meses, fumante 10 cigarros dia, etilista social, hipertenso, hiperuricemia, já tendo feito tratamento para refluxo gastroesofágico várias vezes. Faz uso de Alopurinol 100 mg/dia, Losartana 100 mg/dia e Omeprazol 40 mg/dia de forma irregular. Mãe falecida por neoplasia de mama aos 58 anos e pai falecido de neoplasia de próstata aos 81 anos e história de infarto agudo do miocárdio aos 65 anos. Exame físico: descorado moderadamente, hidratado, eupneico, afebril, anictérico, acianótico. Aparelho cardiocirculatório com ausculta apresentando coração rítmico, com duas bulhas normofonetas. Aparelho respiratório com murmúrio vesicular presente bilateralmente, sem ruídos adventícios, tensão arterial de 140/90 mmHg, IMC = 30. Abdome plano, flácido, sem massas e sem dores à palpação superficial e profunda, com diástase de retos abdominais e cicatriz em região umbilical de cirurgia de herniorrafia umbilical, ausência de viceromegalias e adenopatias. Endoscopia relata neoplasia permeável ao aparelho de 32 a 36cm da Arcada Dentária Superior.\n\nAssinale a alternativa correta:',
@@ -2923,6 +2935,7 @@ export const CIRURGIA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2020-120',
+    topography: '11',
     module: 'Cirurgia',
     text: 'AMSP, 15 dias de vida, natural e procedente de Aparecida de Goiânia - GO, apresenta vômitos desde o nascimento. A mãe refere que o filho apresenta história de vômitos não-biliosos após as mamadas, de início no primeiro dia de vida, associados a perda de peso, irritação seguida de sonolência. Procurou postos de saúde por 3 vezes, no município de origem. Na última consulta foi encaminhado ao Hospital do município, onde foi diagnosticado Doença do Refluxo Gastroesofágico e prescrito domperidona e ranitidina. Não houve melhora do quadro clínico e a mãe, por recursos próprios, procurou o pronto-socorro de pediatria do hospital de referência da macrorregião. O pediatra avalia que a criança não tem febre, tosse, diarreia e eliminações fisiológicas preservadas. Mãe G1P1A0. Não fez o pré-natal. Parto normal e domiciliar. Avaliação do recém-nascido foi realizada com 7 dias de vida, quando seu peso foi aferido em 3.600g, perímetro cefálico de 38cm, estatura de 50cm. A mãe não possui sorologias. Em aleitamento materno desde o nascimento e há 5 dias iniciou mamadeira com fórmula infantil por achar que o filho não estava sendo sustentado com “seu leite”. Exame físico: peso: 2.600g, frequência cardíaca de 120 batimentos por minuto, frequência respiratória de 15 incursões por minuto (fazendo pausas). Saturação de oxigênio (oximetria pulso) de 82-95% em ar ambiente. Paciente em regular estado geral, desidratado moderado, hipocorado +/4+, acianótico, anictérico, afebril. Desnutrido grave. Hipoativo. Sem sinais meníngeos. Ausculta cardíaca com sopro sistólico +/6+ e respiratória sem alteração. Abdome escavado, com excesso de pele (diminuição do tecido subcutâneo), com ruído hidroaéreo presente, flácido, indolor. Pequena massa móvel em epigástrio. Sem visceromegalias. Foi colhida uma gasometria arterial com pH 7.57, pressão parcial de dióxido de carbono de 40.4 mmHg, pressão parcial de oxigênio de 47.7 mmHg, bicarbonato de 38 mEq/L e excesso de base (BE) de 14.3. Sódio sérico de 137 mEq/L, potássio 2.8 mEq/L, e Cloreto de 75 mEq/L. Hemograma completo normal para a idade. Proteína C reativa de 0,6.\n\nDiante do caso clínico exposto acima, assinale a principal hipótese diagnóstica:',
     options: [

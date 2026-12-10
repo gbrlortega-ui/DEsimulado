@@ -307,6 +307,7 @@ export const CLINICA_QUESTIONS: Question[] = [
   },
   {
     id: 'tp2024-37',
+    topography: '2.2',
     module: 'Clínica Médica',
     text: 'Hipertensão pulmonar é uma condição hemodinâmica grave com múltiplas causas, que pode se apresentar como dispneia aos esforços, dor precordial, tontura e/ou síncope. Diante da suspeita de hipertensão pulmonar, diversos são os exames que podem ser utilizados para a investigação. Dentre os citados abaixo, qual o principal exame utilizado para avaliação inicial de uma suspeita de hipertensão pulmonar?',
     options: [

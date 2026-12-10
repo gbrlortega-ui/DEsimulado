@@ -701,6 +701,8 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-31",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Paciente de 14 anos, sexo feminino, acompanhada da mãe e refere história de há 15 dias ter iniciado tosse seca e esporádica, associada à rinorreia e febre baixa (não aferida). Refere que houve melhora dos sintomas, exceto da tosse, que há 2 dias passou a ser paroxística, súbita, incontrolável, com tossidas rápidas e curtas (cinco a dez), em uma única expiração associada a episódios de vômitos, após a tosse. Mãe nega que a adolescente tenha problemas de saúde prévios, nega alergias e refere vacinação atualizada. A adolescente reside com a mãe, pai e um irmão de 10 meses de idade. Nega sintomas em familiares e refere que todos estão com as vacinas atualizadas.\n\nConsiderando que foi colhido exame apropriado e iniciado tratamento indicado para suspeita do caso sintomático, qual conduta é a mais indicada para os comunicantes deste caso?",
     "options": [
@@ -745,6 +747,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-33",
+    "topography": "7.2",
     "module": "Clínica Médica",
     "text": "Mulher de 43 anos vem à Unidade de Saúde da Família (USF) para coleta de citologia oncótica de colo de útero e a enfermeira percebe que ela apresenta uma lesão na unha do hálux do pé direito. Solicita, então, uma avaliação da médica de família e comunidade que conversa com a paciente e a mesma conta que solicitou a sua manicure que cortasse a sua unha que estava oca, há 3 meses. Não procurou atendimento na USF para esta condição, pois achou que ao cortar esta unha, iria crescer uma nova. No entanto, percebeu há 15 dias, que cada vez mais a unha tem ficado oca.\n\nQual o diagnóstico mais provável desta condição?",
     "options": [
@@ -1169,6 +1172,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-51",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 55 anos, nuligesta, menopausada há 7 anos, sem comorbidades, sem antecedentes familiares de câncer, comparece em retorno de consulta ginecológica para checar exames solicitados. Exame físico realizado há 15 dias sem alterações dignas de nota. Exames laboratoriais de rotina normais. Laudo da mamografia descreve área de assimetria focal em região central no terço profundo de mama direita, BI RADS 0. Paciente refere que última mamografia realizada foi há 5 anos e não tem as grafias guardadas.\n\nQual a conduta mais apropriada nesse caso?",
     "options": [
@@ -1213,6 +1217,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-53",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 47 anos de idade, G4P4A0, tabagista e sem outras comorbidades refere aparecimento de nódulo doloroso em região periareolar da mama direita há 4 dias. Refere que há algumas horas houve drenagem de secreção purulenta. Tem antecedente familiar positivo para câncer: tia paterna com câncer de ovário aos 67 anos de idade e mãe com câncer de mama aos 72 anos de idade. Inspeção estática representada na figura.\n\nQual o diagnóstico mais provável?",
     "options": [
@@ -1259,6 +1264,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-55",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 33 anos, foi submetida a cirurgia para ooforoplastia devido a massa anexial benigna. Evoluiu bem no pós-operatório imediato, mas apresentou dor na região inguinal direita que progrediu continuamente. Há 8 meses vem apresentando dor intensa no local, acompanhada de alodínia, formigamento, dor à exposição ao frio e episódios súbitos e repentinos de dor, ambos muito intensos. Tem antecedente de apendicectomia e colecistectomia. A ultrassonografia transvaginal e transabdominal não identificou alterações anatômicas significativas.\n\nCom base nestas informações, qual a opção terapêutica mais adequada?",
     "options": [
@@ -1350,6 +1356,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-59",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Menina de 5 anos, comparece ao consultório com queixa de sangramento genital há 3 dias. O sangramento foi de pequena quantidade, vermelho vivo, sem presença de coágulos, e foi notado na roupa íntima, na roupa de cama e na higiene da criança após a primeira urina da manhã. A mãe relata que a criança queixava-se de dor e coceira na região genital na última semana, e observou presença de secreção amarelada, sem odor na genitália externa. Nega queixas urinárias ou infecções recentes. Exame físico geral: Mamas M1, Pelos P1, sem anormalidades. Exame da genitália externa: padrão pré-púbere, presença de hiperemia e secreção branca de aspecto homogêneo.\n\nQual a conduta neste caso?",
     "options": [
@@ -1675,6 +1682,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-73",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Homem, 25 anos, há 6 dias com febre de início súbito (até 39° C), cefaleia, mialgia intensa e mal-estar. Após 3 dias notou lesões de pele, não pruriginosas, nas mãos e pés, com posterior desenvolvimento de petéquias, sem prurido; edema de mãos e pés, sem outras alterações. Nega contato com animais silvestres ou domésticos. Frequentemente trabalha em áreas rurais aos finais de semana e noites. Nega uso de medicamentos. Exame físico: consciente, orientado, temperatura axilar 38,5°C, PA: 100 x 60 mmHg, frequência cardíaca: 120 bpm, frequência respiratória: 24 RPM, saturação de oxigênio: 93% em ar ambiente; exantema maculopapular difuso, com presença de petéquias, sem prurido; edema de mãos e pés, sem outras alterações. Exames laboratoriais: leucócitos: 3.000 células/ul, 85% neutrófilos, plaquetas: 150.000/ul. TGO: 240 U/L (VN: 10 a 49), TGP: 160 U/L (VN: 10 a 49). Teste rápido para HIV: negativo; Teste rápido para sífilis: negativo; Teste treponêmico: negativo; IgM para toxoplasmose: negativo; IgG para toxoplasmose: positivo; IM: negativo; Radiografia de tórax: sem alterações.\n\nConsiderando a principal hipótese diagnóstica, qual o tratamento indicado?",
     "options": [
@@ -1950,6 +1958,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-85",
+    "topography": "4.2",
     "module": "Cirurgia",
     "text": "Menino, 8 meses de idade, vem encaminhado pelo pediatra para avaliação especializada, devido ao fato de não ter encontrado o testículo direito em bolsa escrotal. Criança nascida a termo, sem problemas de saúde. Exame físico geral sem anormalidades. Testículo esquerdo está tópico e aparentemente normotrófico. A bolsa escrotal direita está vazia.\n\nQual a medida mais adequada para condução deste paciente?",
     "options": [
@@ -2132,6 +2141,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-93",
+    "topography": "11",
     "module": "Cirurgia",
     "text": "Menino, 20 dias de vida, é levado pela sua mãe ao pediatra em uma unidade hospitalar, com queixas de vômitos em jatos, com conteúdo de leite, inicialmente discretos e no momento mais intensos, que iniciaram há 3 dias. A mãe relata que criança chora muito, perdeu peso e que evacua muito pouco. Na avaliação o pediatra suspeita de um quadro de suboclusão intestinal sugestiva de estenose hipertrófica do piloro.\n\nQual o achado de gasometria mais compatível com esse caso?",
     "options": [
@@ -2175,6 +2185,7 @@ export const USPRP_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "usprp2025-95",
+    "topography": "11",
     "module": "Cirurgia",
     "text": "Menino, 5 dias de vida. Internado em pós-operatório de colostomia em duas bocas por anomalia anorretal caracterizado por genitália de fenótipo masculino e imperfuração anal. Submetido a colostomia no primeiro dia de vida, sem intercorrências. Evoluiu com febre, distensão abdominal e queda do estado geral. Exame físico: febril, em regular estado geral. Hidratado, corado, eupneico. Colostomia funcionante, bom aspecto de ferida operatória. Aceitando leite materno. Abdome discretamente distendido. Massa palpável em flanco direito.\n\nQual o provável foco de infecção?",
     "options": [

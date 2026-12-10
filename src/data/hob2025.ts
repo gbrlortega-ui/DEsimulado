@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const HOB_2025_QUESTIONS: Question[] = [
   {
     "id": "hob2025-1",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "O Infarto Agudo do Miocárdio (IAM) é uma emergência médica caracterizada pela morte do tecido cardíaco devido à interrupção do suprimento sanguíneo, geralmente causada pela obstrução de uma artéria coronária. Assim:\n\nI. A Angina e o Infarto Agudo do Miocárdio sem Supradesnivelamento do Segmento ST (IAMSSST) tem fisiopatologias semelhantes, ambas resultando da isquemia miocárdica devido ao desbalanço entre a oferta e o consumo de oxigênio. II. No Infarto Agudo do Miocárdio com Supradesnivelamento do Segmento ST (IAMCSST), a ruptura de uma placa aterosclerótica leva a uma obstrução total do fluxo sanguíneo, resultando em morte celular e infarto transmural. III. A presença de uma placa aterosclerótica estável é a principal causa de eventos cardiovasculares, independentemente de sua composição ou grau de estenose.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -25,6 +27,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-2",
+    "topography": "2.2",
+    "topic": "Arritmias",
     "module": "Clínica Médica",
     "text": "O Bloqueio Atrioventricular (BAV) de segundo grau é uma condição cardíaca que implica em falha na condução dos impulsos elétricos do átrio para os ventrículos, resultando em um padrão de ritmo irregular. É classificado em dois tipos: Mobitz I (Wenckebach) e Mobitz II. O que descreve corretamente o bloqueio atrioventricular de segundo grau do tipo Mobitz I (Wenckebach) é:",
     "options": [
@@ -46,6 +50,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-3",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "De acordo com a Diretriz Brasileira de Hipertensão da Sociedade Brasileira de Cardiologia (SBC) de 2016, a pressão arterial de um paciente que apresenta uma pressão sistólica de 155 mmHg e diastólica de 95 mmHg é:",
     "options": [
@@ -66,6 +72,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-4",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Os betabloqueadores desempenham um papel crucial no manejo da insuficiência cardíaca, não apenas ajudando a controlar os sintomas, mas também aumentando a sobrevida dos pacientes. Das situações abaixo, de acordo com as diretrizes de tratamento, o que deve ser considerado ao se introduzir betabloqueadores em um paciente com insuficiência cardíaca é:",
     "options": [
@@ -86,6 +94,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-5",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Maria, 17 anos, tem histórico de diabetes tipo 1 diagnosticado há cinco anos. Nos últimos dias, relata aumento da sede, da frequência urinária e perda de peso de cerca de 4 kg. A mãe menciona que Maria tem se sentido mais cansada e confusa nos últimos dias. Exame físico: Frequência cardíaca de 110 bpm; pressão arterial de 90/50 mmHg; frequência respiratória de 28 irpm; mucosas secas, redução do turgor cutâneo, olhos encovados, abdômen distendido e sensível à palpação, sem defesa. Respiração de Kussmaul evidente e hálito cetônico perceptível. Exames laboratoriais: glicemia capilar de 500 mg/dL, pH de 7.25, bicarbonato de 12 mEq/L, cetonas no sangue e hipocalemia moderada. O diagnóstico mais provável para Maria é:",
     "options": [
@@ -106,6 +116,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-6",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "O Diabetes Mellitus (DM) é uma doença crônica caracterizada pela hiperglicemia resultante de defeitos na secreção de insulina, na ação da insulina ou em ambos. Essa condição tem se tornado um dos maiores desafios de saúde pública global, afetando milhões de pessoas em todo o mundo. Dessa forma, avalie as afirmações como verdadeiras (V) ou falsas (F):\n\nI. A herança do DM tipo 1 é exclusivamente monogênica, com alta predisposição familiar, semelhante ao diabetes tipo 2. II. O anticorpo anti-insulina deve ser solicitado para todos os pacientes com DM tipo 1, independentemente de já estar em uso de insulina. III. O DM tipo 1 é caracterizado pela destruição das células beta pancreáticas, levando a uma deficiência grave de insulina.\n\nA alternativa que contém a ordem CORRETA é:",
     "options": [
@@ -126,6 +138,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-7",
+    "topography": "1.5",
+    "topic": "Hipotireoidismo",
     "module": "Clínica Médica",
     "text": "O hipotireoidismo é uma condição clínica caracterizada pela deficiência na produção de hormônios tireoidianos, levando a uma desaceleração do metabolismo em diversas funções corporais. Sua apresentação clínica pode variar amplamente, desde sintomas leves e inespecíficos até manifestações graves, dependendo do grau de deficiência hormonal e do momento em que a doença se manifesta na vida do paciente. O sintoma característico do hipotireoidismo é:",
     "options": [
@@ -167,6 +181,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-9",
+    "topography": "8",
+    "topic": "Síndrome de Cushing",
     "module": "Clínica Médica",
     "text": "A Síndrome de Cushing (SC) é um distúrbio endócrino caracterizado pelo excesso de glicocorticoides no organismo, levando a uma série de manifestações clínicas como ganho de peso, hipertensão arterial, alterações no metabolismo da glicose e alterações na pele. Sobre a Síndrome de Cushing, é CORRETO afirmar:",
     "options": [
@@ -187,6 +203,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-10",
+    "topography": "8",
+    "topic": "Feocromocitoma",
     "module": "Clínica Médica",
     "text": "Paciente, sexo masculino, 45 anos, chega ao pronto-socorro queixando-se de episódios recorrentes de dor de cabeça intensa, sudorese profusa e batimentos cardíacos acelerados. Ele relata que esses episódios ocorrem de forma súbita e duram cerca de 30 minutos, seguidos por uma sensação de fadiga. Ao exame físico, a pressão arterial do paciente é de 180/110 mmHg, e a frequência cardíaca é de 110 bpm. O paciente menciona que, nos últimos meses, tem sentido também palpitações. A principal suspeita diagnóstica com base nas informações do caso clínico é:",
     "options": [
@@ -207,6 +225,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-11",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "A pancreatite é uma condição inflamatória do pâncreas, um órgão vital responsável pela produção de enzimas digestivas e hormônios como a insulina. Essa inflamação pode ocorrer de forma aguda, com sintomas súbitos e intensos, ou crônica, caracterizada por episódios recorrentes e danos progressivos ao órgão. Assim, avalie as proposições:\n\nI. Durante o exame físico, é possível encontrar dor abdominal intensa e difusa, além de sinais de distensão abdominal e alterações nos sinais vitais, como febre e taquicardia. II. O exame físico de um paciente com Pancreatite Aguda sempre revela sinais típicos e específicos, como dor localizada exclusivamente na região epigástrica. III. Todos os pacientes com Pancreatite Aguda apresentarão icterícia visível, com esclera amarelada, independentemente da gravidade da condição.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -226,6 +246,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-12",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Clínica Médica",
     "text": "A Doença do Refluxo Gastroesofágico (DRGE) é uma condição comum caracterizada pelo retorno do conteúdo gástrico ao esôfago, causando uma variedade de sintomas que podem ser classificados como típicos ou atípicos. O sintoma considerado típico da DRGE é:",
     "options": [
@@ -245,6 +267,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-13",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Clínica Médica",
     "text": "Victória, 28 anos, apresenta queixas de dor abdominal intermitente há seis meses, acompanhada de diarreia frequente, às vezes com presença de sangue nas fezes. Ela relata episódios de febre baixa e perda de peso de cerca de 5 kg no último mês. A dor abdominal é mais intensa no quadrante inferior direito e está associada à ingestão de alimentos. Maria também menciona fadiga constante e episódios de náusea. Ao exame físico, observa-se sensibilidade abdominal difusa, sem defesa ou rigidez. Ela não apresenta alterações significativas nos sinais vitais. Os exames laboratoriais mostram anemia leve e elevação de marcadores inflamatórios. A característica mais compatível com a Doença de Crohn (DC), com base no caso clínico apresentado, é:",
     "options": [
@@ -265,6 +289,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-14",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Clínica Médica",
     "text": "A infecção por Helicobacter pylori (H. pylori) é uma das principais causas de úlcera péptica, afetando milhões de pessoas em todo o mundo. O mecanismo essencial para a formação de úlceras pépticas associadas à infecção por H. pylori é:",
     "options": [
@@ -285,6 +311,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-15",
+    "topography": "3.1",
+    "topic": "Síndrome do intestino irritável",
     "module": "Clínica Médica",
     "text": "A Síndrome do Intestino Irritável (SII) é um distúrbio funcional do trato gastrointestinal que impacta significativamente a qualidade de vida dos pacientes. A característica CORRETA é:",
     "options": [
@@ -305,6 +333,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-16",
+    "topography": "3.2",
+    "topic": "Hepatites virais",
     "module": "Clínica Médica",
     "text": "A hepatite é uma inflamação do fígado que pode ser causada por diversos fatores, incluindo infecções virais, consumo excessivo de álcool, toxicidade de medicamentos e doenças autoimunes. Dessa forma, avalie as afirmações como verdadeiras (V) ou falsas (F):\n\nI. O Vírus da Hepatite B (HBV) é o único vírus de Hepatite cujo genoma é composto por DNA. II. O risco de evolução para Carcinoma Hepatocelular (CHC) é maior em pacientes com Hepatite B crônica, especialmente em grupos de maior risco, como homens de origem asiática com mais de 40 anos. III. A Hepatite B não apresenta risco de reativação após a cura da infecção, uma vez que o vírus é completamente eliminado do organismo.\n\nAssim, a alternativa CORRETA é:",
     "options": [
@@ -325,6 +355,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-17",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "A Alfa-1 Antitripsina (AAT) é uma proteína essencial que atua como um inibidor de proteases, protegendo os tecidos do corpo contra a ação destrutiva de enzimas como a elastase. Sobre a AAT, é CORRETO afirmar:",
     "options": [
@@ -345,6 +377,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-18",
+    "topography": "4.1",
+    "topic": "Síndrome nefrótica",
     "module": "Clínica Médica",
     "text": "As doenças glomerulares são um grupo de condições que afetam o glomérulo renal, levando a alterações significativas na função renal e no sedimento urinário. Assim, é CORRETO afirmar:",
     "options": [
@@ -366,6 +400,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-19",
+    "topography": "4.1",
+    "topic": "Distúrbios hidroeletrolíticos",
     "module": "Clínica Médica",
     "text": "A hiponatremia hiposmolar pode ser classificada em três categorias com base no estado de volume: hipovolêmica, euvolêmica e hipervolêmica. Sobre a hiponatremia hiposmolar, é CORRETO afirmar:",
     "options": [
@@ -386,6 +422,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-20",
+    "topography": "7.1",
+    "topic": "Doença arterial periférica",
     "module": "Clínica Médica",
     "text": "A Síndrome do Roubo da Subclávia (SRS) é uma condição relativamente rara, mas significativa, que pode levar a Acidente Vascular Cerebral (AVC), especialmente em jovens, predominantemente em homens tabagistas. É CORRETA a alternativa:",
     "options": [
@@ -406,6 +444,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-21",
+    "topography": "11",
+    "topic": "ITU pediátrica",
     "module": "Pediatria",
     "text": "A Infecção do Trato Urinário (ITU) é uma condição comum na pediatria, afetando crianças de todas as idades, desde recém-nascidos até adolescentes. Caracterizada pela presença de microrganismos patogênicos na urina, a ITU pode provocar sintomas como dor ao urinar, febre e irritabilidade. Assim, avalie as proposições:\n\nI. A Escherichia coli é a bactéria mais comum responsável pelas infecções do trato urinário em crianças, representando até 95% dos casos em meninas. II. O bacilo da tuberculose é o agente mais comum responsável por infecções do trato urinário em crianças. III. O Proteus spp é frequentemente associado a quadros obstrutivos de infecções do trato urinário em crianças.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -426,6 +466,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-22",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "A puberdade é um período crítico de desenvolvimento que marca a transição da infância para a adolescência, sendo regulada por uma complexa interação hormonal. Sobre a puberdade e o eixo Hipotálamo-Hipófise-Gonadal (HHG), é CORRETO afirmar:",
     "options": [
@@ -446,6 +488,7 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-23",
+    "topography": "11",
     "module": "Pediatria",
     "text": "João, lactente, seis meses, começou a apresentar sintomas como diarreia frequente, vômitos e irritabilidade após a introdução de fórmulas à base de leite de vaca em sua dieta. Sua mãe notou que os sintomas pioravam sempre que ele consumia esses produtos. Preocupada, levou João ao pediatra que suspeitou de Alergia à Proteína do Leite de Vaca (APLV), e recomendou a exclusão também dos derivados de sua alimentação. Em contrapartida, Ana, adolescente, 15 anos, começou a sentir desconforto abdominal, inchaço e diarreia sempre que consumia leite ou produtos lácteos. Após consulta, foi diagnosticada com Intolerância à lactose, sendo aconselhada a seguir uma dieta isenta desse nutriente. O que distingue corretamente a APLV da Intolerância à lactose é:",
     "options": [
@@ -470,6 +513,7 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-24",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A hipoglicemia é um dos distúrbios metabólicos mais comuns em neonatos e uma preocupação significativa na prática pediátrica. Sobre a manutenção da glicemia neonatal e a prevenção da hipoglicemia, é CORRETO afirmar:",
     "options": [
@@ -490,6 +534,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-25",
+    "topography": "14",
+    "topic": "Anafilaxia",
     "module": "Pediatria",
     "text": "A Anafilaxia é uma reação alérgica severa e potencialmente fatal que pode se manifestar com uma ampla variedade de sintomas. Sobre as manifestações clínicas dessa patologia, é CORRETO afirmar:",
     "options": [
@@ -510,6 +556,7 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-26",
+    "topography": "8",
     "module": "Pediatria",
     "text": "A Hiperplasia Adrenal Congênita (HAC) é um grupo de distúrbios genéticos que afetam a biossíntese de hormônios esteroides pelas glândulas adrenais. Dessa forma, avalie as afirmações como verdadeiras (V) ou falsas (F):\n\nI. A forma não clássica da HAC é detectada logo após o nascimento e se caracteriza por uma significativa perda de sal, levando a uma crise potencialmente letal que requer tratamento imediato. II. Na forma clássica da HAC por deficiência da 21-hidroxilase, a atividade enzimática da 21-hidroxilase é significativamente prejudicada, resultando em produção insuficiente de aldosterona e cortisol, o que pode levar à crise de perda de sal a partir do 8º dia de vida. III. A menina afetada pela forma clássica da HAC pode apresentar genitália ambígua devido à virilização intrauterina, que pode variar desde clitoromegalia até uma genitália externa de aspecto masculino.\n\nAssim, a alternativa CORRETA é:",
     "options": [
@@ -530,6 +577,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-27",
+    "topography": "11",
+    "topic": "Síndrome do desconforto respiratório neonatal",
     "module": "Pediatria",
     "text": "Maria, recém-nascida a termo, de cesariana eletiva sem trabalho de parto. Ao nascimento, apresenta taquipneia com frequência respiratória de 80 respirações por minuto, saturação de oxigênio levemente diminuída (92%) e ausculta pulmonar sem ruídos adventícios. A radiografia de tórax mostra hiperinsuflação, horizontalização das costelas e presença de líquido nos pulmões. Sobre o caso, a condição clínica mais provável é:",
     "options": [
@@ -550,6 +599,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-28",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Pediatria",
     "text": "A Febre Reumática (FR) é uma complicação séria decorrente de uma infecção por estreptococos do grupo A, geralmente manifestando-se algumas semanas após a faringite estreptocócica. Este processo inflamatório pode afetar várias camadas do coração, resultando em uma condição conhecida como Pancardite. Sobre a Febre Reumática Aguda (FRA) e suas manifestações cardíacas, é CORRETO afirmar:",
     "options": [
@@ -570,6 +621,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-29",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "As pneumonias em crianças podem ser causadas por uma variedade de agentes infecciosos, sendo os vírus e as bactérias os principais responsáveis. De acordo com o tema, é CORRETO afirmar:",
     "options": [
@@ -590,6 +643,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-30",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "A vacina contra a Hepatite B é uma das principais medidas de saúde pública para prevenir a infecção pelo seu vírus, que pode causar doenças hepáticas graves. Sobre a vacina contra a Hepatite B, é CORRETO afirmar:",
     "options": [
@@ -610,6 +665,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-31",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "O aleitamento materno é um dos pilares fundamentais da saúde infantil e da nutrição. A Organização Mundial da Saúde (OMS) recomenda a amamentação exclusiva nos primeiros seis meses de vida, seguida pela introdução de alimentos complementares, mantendo o aleitamento até os dois anos ou mais. Assim, avalie as proposições:\n\nI. Mães com tuberculose pulmonar bacilífera podem amamentar, desde que usem máscara e adotem precauções de contato com a criança, pois não há transmissão da tuberculose pelo leite humano. II. O reflexo de sucção nos bebês é plenamente desenvolvido ao nascer, permitindo a amamentação imediatamente após o parto, independentemente da idade gestacional. III. A lactogênese fase I ocorre exclusivamente após o parto, quando a produção de leite materno se inicia.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -630,6 +687,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-32",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "O tratamento domiciliar da asma em crianças é uma abordagem fundamental para o manejo eficaz da doença, garantindo que os cuidadores estejam bem informados e preparados para agir durante as crises. Sobre o tratamento domiciliar da asma em crianças, é CORRETO afirmar:",
     "options": [
@@ -651,6 +710,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-33",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Pediatria",
     "text": "Recém-nascido, sexo masculino, duas semanas de vida, é trazido à consulta devido a icterícia que começou no segundo dia de vida. A mãe relata que a gestação foi acompanhada por múltiplas consultas e exames, sem diagnóstico de Sífilis. No exame físico, observam-se hepatomegalia, esplenomegalia e secreção nasal serossanguinolenta. O bebê apresenta baixo peso ao nascer e petéquias difusas. A manifestação precoce mais característica da Sífilis Congênita que o bebê pode apresentar é:",
     "options": [
@@ -671,6 +732,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-34",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "A Ventilação com Pressão Positiva (VPP) é uma técnica essencial na reanimação neonatal, especialmente em recém-nascidos que apresentam dificuldade respiratória ou apneia. A frequência recomendada de ventilações por minuto durante a VPP em recém-nascidos é:",
     "options": [
@@ -691,6 +754,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-35",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Criança, 5 anos, é levada ao consultório pediátrico pela mãe, que relata febre baixa por um dia, seguida por erupção cutânea que começou nas bochechas, dando à criança uma aparência de “face esbofeteada”, e se espalhou para os braços e tronco, com um padrão rendilhado, e sem queixas de sintomas respiratórios ou gastrointestinais. A característica clássica do Exantema associado ao Eritema Infeccioso é:",
     "options": [
@@ -712,6 +777,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-36",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "As cardiopatias congênitas são malformações estruturais do coração e dos grandes vasos que estão presentes desde o nascimento. Elas representam um dos tipos mais comuns de defeitos congênitos e afetam cerca de 1 a 2% dos recém-nascidos. Avalie as afirmações como verdadeiras (V) ou falsas (F).\n\nI. A insuficiência cardíaca pediátrica é frequentemente causada por cardiopatias congênitas, especialmente em lactentes. II. Na insuficiência cardíaca de baixo débito, o coração não consegue manter um débito adequado, geralmente devido a disfunções sistólicas ventriculares. III. Os principais sinais clínicos de insuficiência cardíaca em crianças incluem taquidispneia, irritabilidade e déficit de crescimento pôndero-estatural.\n\nDessa forma, a alternativa CORRETA é:",
     "options": [
@@ -732,6 +799,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-37",
+    "topography": "11",
+    "topic": "Sepse neonatal",
     "module": "Pediatria",
     "text": "A sepse neonatal é uma condição crítica que pode levar a sérias complicações e ao óbito em recém-nascidos. Essa infecção pode ser classificada em precoce e tardia, dependendo do momento de seu surgimento e da origem dos patógenos. O principal agente responsável pela sepse neonatal precoce é:",
     "options": [
@@ -752,6 +821,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-38",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "A aspiração de corpos estranhos é uma emergência comum em pediatria e pode levar a complicações sérias, como obstrução das vias aéreas e pneumonias de repetição. Os sintomas iniciais, como tosse, podem ser seguidos por um período assintomático que pode durar dias ou semanas. A conduta apropriada ao se deparar com um corpo estranho visível na orofaringe de uma criança é:",
     "options": [
@@ -772,6 +843,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-39",
+    "topography": "11",
+    "topic": "Refluxo gastroesofágico",
     "module": "Pediatria",
     "text": "João, lactente, três meses, é levado ao consultório pela mãe devido a episódios frequentes de regurgitação após as mamadas. A mãe relata que as regurgitações ocorrem várias vezes ao dia, mas João está ganhando peso adequadamente e não apresenta irritabilidade. No exame físico, o lactente parece saudável, ativo e sem sinais de desidratação. A mãe menciona que, apesar das regurgitações, ele está se alimentando bem e não teve episódios de vômito bilioso ou hematêmese. Com relação a este caso, é CORRETO afirmar:",
     "options": [
@@ -792,6 +865,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-40",
+    "topography": "3.1",
+    "topic": "Doença celíaca",
     "module": "Pediatria",
     "text": "A doença celíaca é uma condição autoimune desencadeada pela ingestão de glúten em indivíduos geneticamente predispostos. Considerando os sinais e sintomas típicos da doença celíaca, a condição CORRETA é:",
     "options": [
@@ -812,6 +887,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-41",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "O trauma, uma das principais causas de morte em jovens e adultos, exige uma abordagem sistemática e eficiente para garantir a sobrevivência e minimizar complicações. O Suporte de Vida Avançado no Trauma (ATLS), desenvolvido pela American College of Surgeons, fornece diretrizes práticas e padronizadas para a avaliação e manejo inicial de vítimas de trauma. Assim, avalie as proposições:\n\nI. A reposição volêmica agressiva e contínua é suficiente para garantir o controle definitivo da hemorragia, tornando desnecessária a transferência ao centro cirúrgico. II. A hemorragia é a principal causa de morte prevenível após o trauma, sendo essencial o controle da hemorragia externa e o diagnóstico dos sangramentos internos. III. Na etapa de respiração e ventilação, a ausculta pulmonar é utilizada para avaliar o fluxo de ar nos pulmões e a percussão torácica ajuda a identificar anormalidades específicas.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -832,6 +909,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-42",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente, 30 anos, chega ao pronto-socorro após um acidente de carro. Ele está consciente e orientado, mas apresenta uma frequência cardíaca de 110 bpm e respiração rápida. A pressão arterial está levemente diminuída, e ele relata sentir-se um pouco tonto. Não há sinais evidentes de sangramento externo. A classificação da hemorragia deste paciente com base nos sinais clínicos apresentados é de:",
     "options": [
@@ -853,6 +932,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-43",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Paciente, 28 anos, chegou ao pronto-socorro após um ferimento por arma branca na região cervical, apresentando estridor, enfisema subcutâneo e hemorragia pulsátil. Com base nos sinais clínicos apresentados, a conduta mais apropriada é:",
     "options": [
@@ -873,6 +954,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-44",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "As queimaduras são lesões cutâneas resultantes da exposição a agentes térmicos, químicos, elétricos ou radiológicos, podendo variar em gravidades leves ou graves. Elas são classificadas em graus, dependendo da profundidade e da extensão do dano à pele e aos tecidos subjacentes. Sobre as queimaduras de terceiro grau, é CORRETO afirmar:",
     "options": [
@@ -892,6 +975,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-45",
+    "topography": "16",
+    "topic": "Abdome agudo",
     "module": "Cirurgia",
     "text": "Os sinais clínicos são fundamentais na avaliação em pacientes com dor abdominal e podem ajudar a diagnosticar condições específicas. Cada um está associado a diferentes patologias, permitindo que os médicos realizem diagnósticos diferenciais mais precisos. Com relação ao sinal clínico associado à condição indicada, é CORRETO afirmar:",
     "options": [
@@ -912,6 +997,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-46",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "A apendicite aguda é uma das emergências cirúrgicas mais comuns, caracterizada pela inflamação do apêndice vermiforme. Essa condição geralmente se manifesta com dor abdominal que, frequentemente, começa na região periumbilical e migra para o quadrante inferior direito. Dessa forma, avalie as afirmações como verdadeiras (V) ou falsas (F).\n\nI. No escore de Alvarado, uma pontuação de seis pontos é considerada de alto risco para apendicite, exigindo cirurgia imediata. II. O escore de Alvarado é utilizado para avaliar a probabilidade de apendicite aguda com base em sintomas, sinais clínicos e resultados laboratoriais. III. Uma pontuação total de 0 a 3 indica que a apendicite é pouco provável e que devem ser investigadas outras patologias.\n\nAssim, a alternativa CORRETA é:",
     "options": [
@@ -932,6 +1019,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-47",
+    "topography": "3.3",
+    "topic": "Colecistite aguda",
     "module": "Cirurgia",
     "text": "Paciente, 45 anos, se apresenta ao pronto-socorro com dor abdominal no quadrante superior direito que começou há 5 horas. Ele relata febre, náuseas e vômitos. Ao exame, a dor é intensa e contínua, com irradiação para o ombro direito. Com base nessas informações, a condição mais provável é:",
     "options": [
@@ -952,6 +1041,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-48",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Cirurgia",
     "text": "A Trombose Arterial Mesentérica (TAM) é uma condição grave que resulta da obstrução das Artérias Mesentéricas, levando à Isquemia Intestinal. Sobre a TAM, é CORRETO afirmar:",
     "options": [
@@ -972,6 +1063,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-49",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Durante a realização de uma laparoscopia, o cirurgião opta pela Técnica de Hasson para a criação do pneumoperitônio. Sobre a técnica, é CORRETO afirmar:",
     "options": [
@@ -992,6 +1085,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-50",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "A Técnica de Lichtenstein para reparo de hérnias inguinais revolucionou o tratamento cirúrgico dessa condição ao introduzir o uso de tela protética, permitindo um reparo sem tensão na parede inguinal. Dessa forma, é CORRETO afirmar:",
     "options": [
@@ -1012,6 +1107,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-51",
+    "topography": "7.1",
+    "topic": "Isquemia arterial aguda",
     "module": "Cirurgia",
     "text": "A Oclusão Arterial Aguda (OAA) é uma emergência médica caracterizada pela interrupção súbita do fluxo sanguíneo em uma ou mais artérias, levando à Isquemia Tecidual. Assim, avalie as proposições:\n\nI. Os êmbolos são sempre formados a partir de trombos que se originam no coração e se deslocam para outras partes do corpo. II. A Trombose Arterial é frequentemente causada pela ruptura de placas ateroscleróticas, levando à formação de trombos que obstruem o fluxo sanguíneo. III. A OAA é sempre mais exuberante em casos de trombose do que em casos de embolia.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -1032,6 +1129,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-52",
+    "topography": "4.2",
+    "topic": "Câncer de próstata",
     "module": "Cirurgia",
     "text": "O câncer de próstata é uma das neoplasias mais comuns entre homens, e seu tratamento varia conforme o risco e o estágio da doença. A escolha terapêutica deve considerar não apenas o estágio do câncer, mas também as características individuais do paciente, como idade e saúde geral. A opção de tratamento recomendada para pacientes com câncer de próstata em estágio de risco intermediário desfavorável é:",
     "options": [
@@ -1052,6 +1151,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-53",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Paciente diagnosticado com diverticulite, apresenta um abscesso pericólico confinado ao mesentério com 3 cm de diâmetro. De acordo com a classificação de Hinchey, o estágio da doença e o tratamento recomendado são, repectivamente:",
     "options": [
@@ -1072,6 +1173,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-54",
+    "topography": "6.2",
+    "topic": "Fraturas",
     "module": "Cirurgia",
     "text": "As lesões vasculares em extremidades são uma preocupação crítica em casos de trauma, pois podem levar a complicações graves, incluindo choque hemorrágico e isquemia. Das situações clínicas a seguir, a que deve levantar a suspeita de lesão da artéria braquial é:",
     "options": [
@@ -1093,6 +1196,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-55",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "A úlcera péptica perfurada é uma condição clínica grave que se caracteriza pela dor abdominal intensa e súbita, resultando de uma liberação abrupta do conteúdo gástrico no abdômen. O manejo adequado e a identificação precoce são fundamentais para melhorar o prognóstico do paciente. É uma característica típica de úlcera péptica perfurada que libera conteúdo gástrico no abdômen:",
     "options": [
@@ -1113,6 +1218,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-56",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "As aderências intestinais, comumente conhecidas como bridas, são faixas de tecido fibroso que se formam entre as alças intestinais ou entre o intestino e outras estruturas abdominais após cirurgias ou processos inflamatórios. Dessa forma, avalie as afirmações como verdadeiras (V) ou falsas (F).\n\nI. A principal causa de obstrução intestinal alta são as aderências intestinais (bridas), frequentemente formadas após cirurgias abdominais. II. O principal fator de risco para a formação de bridas é a cirurgia abdominal prévia, especialmente em procedimentos realizados no abdômen inferior, como apendicectomia e cirurgias ginecológicas. III. O tratamento inicial para obstrução intestinal causada por bridas é geralmente conservador, com medidas de suporte e observação rigorosa, sendo que 41 a 73% dos casos podem se resolver sem necessidade de cirurgia.\n\nAssim, a alternativa CORRETA é:",
     "options": [
@@ -1133,6 +1240,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-57",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "O volvo gástrico é uma condição rara, mas potencialmente grave, caracterizada pela rotação do estômago ao longo de seu eixo, resultando em obstrução da saída gástrica. A manifestação clínica classicamente associada ao volvo gástrico agudo é:",
     "options": [
@@ -1153,6 +1262,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-58",
+    "topography": "7.1",
+    "topic": "Aneurisma de aorta abdominal",
     "module": "Cirurgia",
     "text": "A tríade clássica do Aneurisma de Aorta Abdominal Roto que está presente em cerca de 50% dos casos está na alternativa:",
     "options": [
@@ -1173,6 +1284,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-59",
+    "topography": "3.1",
+    "topic": "Doença inflamatória intestinal",
     "module": "Cirurgia",
     "text": "As fístulas são comunicações anormais entre superfícies epitelizadas, podendo se formar entre órgãos do mesmo sistema ou entre sistemas diferentes. Elas são frequentemente adquiridas, resultado de traumas, intervenções cirúrgicas ou condições patológicas subjacentes. Um dos mais comuns predisponentes ao desenvolvimento de fístulas adquiridas é:",
     "options": [
@@ -1193,6 +1306,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-60",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "A sutura é uma técnica essencial na cirurgia para promover a cicatrização de feridas e lesões. Existem diversos métodos de sutura, cada um com suas características, vantagens e desvantagens. Sobre a sutura contínua, é CORRETO afirmar:",
     "options": [
@@ -1212,6 +1327,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-61",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "O ciclo menstrual é um processo fisiológico complexo e cíclico que ocorre nas mulheres em idade reprodutiva, com o objetivo de preparar o organismo para uma possível gravidez. Assim, avalie as proposições:\n\nI. A fase folicular inicia-se no primeiro dia da menstruação e se estende até o pico do Hormônio Luteinizante (LH), momento em que ocorre a ovulação. II. Durante a fase folicular, o aumento dos níveis do Hormônio Folículo-Estimulante (FSH) estimula o recrutamento e desenvolvimento dos folículos ovarianos, que passam a produzir estradiol e inibina B. III. O folículo dominante, que se destaca durante o desenvolvimento folicular, possui uma maior quantidade de receptores de FSH e maior atividade da enzima aromatase, permitindo que ele continue seu desenvolvimento mesmo com a diminuição dos níveis de FSH.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -1232,6 +1349,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-62",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Maria, 28 anos, procura atendimento ginecológico queixando-se de irregularidade menstrual há seis meses e crescimento de pelos em excesso na face e no peito. Ela menciona que a menstruação, antes regular, agora ocorre a cada dois ou três meses. Ao exame físico, notam-se pelos escuros e grossos na região do queixo e na linha média do abdômen. Sobre o hirsutismo e a Síndrome dos Ovários Policísticos (SOP), é CORRETO afirmar:",
     "options": [
@@ -1253,6 +1372,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-63",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "A endometriose é uma condição ginecológica comum, caracterizada pela presença de tecido endometrial fora da cavidade uterina, o que pode causar dor intensa, infertilidade e outros sintomas. O diagnóstico dessa doença pode ser desafiador, exigindo uma combinação de anamnese detalhada, exame físico cuidadoso e, muitas vezes, exames complementares. Sobre o tema, é CORRETO afirmar:",
     "options": [
@@ -1273,6 +1394,7 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-64",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "O sistema Breast Imaging Reporting and Data System (BI-RADS) é uma ferramenta amplamente utilizada na avaliação de imagens mamárias, permitindo a categorização de achados e a padronização da comunicação entre os profissionais de saúde. De acordo com o BI-RADS 3, é CORRETO afirmar:",
     "options": [
@@ -1293,6 +1415,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-65",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "Ana, 25 anos, comparece ao consultório ginecológico queixando-se de corrimento vaginal que começou há cerca de duas semanas. Ela relata que, inicialmente, não se incomodou com o corrimento, mas agora está preocupada, pois notou que o odor piora após o coito e durante a menstruação. Ana descreve o corrimento como branco e homogêneo, mas sem coceira ou ardor. Exame físico: a mucosa vaginal não apresenta sinais de inflamação, como eritema ou edema, o corrimento é observado como branco-acinzentado e homogêneo, e apresenta um pH vaginal elevado. Sua condição é:",
     "options": [
@@ -1313,6 +1437,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-66",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Sobre a Incontinência Urinária aos Esforços (IUE), avalie as afirmações como verdadeiras (V) ou falsas (F):\n\nI. A IUE é exclusivamente causada por anormalidades estruturais na bexiga, sem relação com a função esfincteriana ou suporte pélvico. II. A IUE é frequentemente desencadeada por atividades que aumentam a pressão intra-abdominal, como tossir, espirrar ou pular. III. Fatores de risco significativos para o desenvolvimento de IUE incluem o parto vaginal, o número de gestações e o pe-envelhecimento tecidual.\n\nDessa forma, a alternativa CORRETA é:",
     "options": [
@@ -1333,6 +1459,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-67",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Ginecologia e Obstetrícia",
     "text": "A infecção por Chlamydia trachomatis é uma das Infecções Sexualmente Transmissíveis (ISTs) mais comuns globalmente, especialmente entre jovens e adultos sexualmente ativos. A alternativa que melhor descreve a cervicite por Chlamydia trachomatis é:",
     "options": [
@@ -1354,6 +1482,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-68",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "A Doença Inflamatória Pélvica (DIP) é uma infecção do trato genital superior que pode ter consequências graves para a saúde reprodutiva da mulher, incluindo infertilidade e dor pélvica crônica. Sobre essa patologia, é CORRETO afirmar:",
     "options": [
@@ -1374,6 +1504,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-69",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Os pólipos endometriais são lesões benignas que podem causar sintomas como sangramento uterino anormal. A decisão sobre a remoção desses pólipos depende da presença de sintomas e da avaliação do risco de malignidade. Uma indicação para a remoção de pólipos endometriais assintomáticos é:",
     "options": [
@@ -1394,6 +1526,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-70",
+    "topography": "5.1",
+    "topic": "Prolapso genital",
     "module": "Ginecologia e Obstetrícia",
     "text": "O músculo levantador do ânus é uma estrutura essencial para a sustentação do assoalho pélvico, desempenhando um papel fundamental na continência urinária e fecal, além de contribuir para a função sexual. O que descreve corretamente as porções que compõem o músculo levantador do ânus são:",
     "options": [
@@ -1414,6 +1548,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-71",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "O Trabalho de Parto Prematuro (TPP) é definido como o início de contrações uterinas regulares que resultam em dilatação do colo do útero antes da 37ª semana de gestação. Assim, avalie as proposições:\n\nI. O histórico prévio de parto prematuro é o principal fator de risco para um novo parto prematuro, aumentando em 25% a chance de recorrência, geralmente na mesma idade gestacional. II. Infecções do sistema genital e urinário, como bacteriúria assintomática, cistite e pielonefrite, estão associadas a um maior risco de trabalho de parto prematuro. III. A vaginose bacteriana foi relacionada não apenas ao parto prematuro, mas também ao abortamento espontâneo, à rotura prematura de membranas e à corioamnionite.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -1434,6 +1570,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-72",
+    "topography": "5.2",
+    "topic": "Rotura prematura de membranas",
     "module": "Ginecologia e Obstetrícia",
     "text": "A conduta correta na avaliação de uma gestante com ruptura prematura de membranas em idade gestacional a termo (≥ 37 semanas) é:",
     "options": [
@@ -1454,6 +1592,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-73",
+    "topography": "5.2",
+    "topic": "Hemorragia pós-parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "A Hemorragia Pós-Parto (HPP) é uma das principais causas de morbidade e mortalidade materna em todo o mundo. A prevenção da HPP deve ser iniciada durante o pré-natal e se estender ao parto, através de uma série de intervenções que visam identificar fatores de risco e implementar medidas preventivas eficazes. É essencial na prevenção da Hemorragia Pós-Parto durante o terceiro período do trabalho de parto:",
     "options": [
@@ -1474,6 +1614,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-74",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "A rotura uterina é uma complicação obstétrica rara, mas potencialmente fatal, que ocorre principalmente em mulheres com cesárea anterior, especialmente durante o trabalho de parto. O sinal ou sintoma que indica uma possível rotura uterina em uma gestante em trabalho de parto é:",
     "options": [
@@ -1494,6 +1636,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-75",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Ginecologia e Obstetrícia",
     "text": "A sífilis é uma Infecção Sexualmente Transmissível causada pela bactéria Treponema pallidum, que se apresenta em diferentes estágios, cada um com características clínicas específicas. É característica da sífilis primária:",
     "options": [
@@ -1515,6 +1659,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-76",
+    "topography": "5.2",
+    "topic": "Eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "A eclâmpsia é uma das complicações mais graves da hipertensão gestacional e da pré-eclâmpsia, caracterizando-se por convulsões tônico-clônicas generalizadas que ocorrem em gestantes e puérperas. Dessa forma, avalie as seguintes afirmações como verdadeiras (V) ou falsas (F).\n\nI. A eclâmpsia só pode ser diagnosticada durante o trabalho de parto, não havendo casos que ocorram antes ou após o parto. II. Convulsões focais são a apresentação mais comum da eclâmpsia, e casos de convulsões tônico-clônicas generalizadas não são típicos. III. A eclâmpsia pode surgir mesmo antes do diagnóstico de pré-eclâmpsia e deve ser considerada em qualquer crise convulsiva na gestação na ausência de outras causas.\n\nAssim, a alternativa CORRETA é:",
     "options": [
@@ -1535,6 +1681,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-77",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "A toxoplasmose é uma infecção causada pelo parasita toxoplasma gondii, que pode ter consequências sérias durante a gestação, principalmente quando a infecção materna ocorre de forma aguda ou recente. A conduta terapêutica em casos de toxoplasmose materna aguda durante a gestação é:",
     "options": [
@@ -1555,6 +1703,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-78",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Durante a gestação, o manejo do Diabetes Mellitus (DM) é crucial para a saúde materna e fetal. A insulina é reconhecida como a terapia farmacológica de primeira escolha, independentemente do tipo de diabetes que a gestante apresenta, seja diabetes tipo 1, tipo 2 ou Diabetes Mellitus Gestacional (DMG). A terapia farmacológica com insulina deve ser iniciada em uma gestante com DMG:",
     "options": [
@@ -1575,6 +1725,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-79",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "De acordo com as diretrizes do Ministério da Saúde e outros protocolos, é recomendado que gestações de risco habitual sejam acompanhadas antes de considerar a indução do parto:",
     "options": [
@@ -1595,6 +1747,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-80",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "O abortamento é um evento que afeta muitas gestantes e pode ser classificado de diversas maneiras, sendo fundamental compreender essas definições para direcionar as condutas clínicas adequadas. Sobre o abortamento, é CORRETO afirmar:",
     "options": [
@@ -1615,6 +1769,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-81",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Os Sistemas de Informação em Saúde são parte da estrutura dos Sistemas de Saúde e têm como propósito geral facilitar a formulação e avaliação das políticas, planos e programas de saúde. Assim, avalie as proposições:\n\nI. O Sistema Nacional de Agravos de Notificação (SINAN) é a principal fonte de dados para a vigilância epidemiológica. II. O Sistema de Informações sobre Mortalidade (SIM) não permite a construção de indicadores de saúde, pois essa construção é elaborada através do Sistema Nacional de Vigilância Epidemiológica (SNVE). III. O Sistema de Informações sobre Nascidos Vivos (SINASC) fornece dados importantes para a avaliação de riscos à saúde materno-infantil.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -1637,6 +1793,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-82",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A conceituação CORRETA do índice de envelhecimento é:",
     "options": [
@@ -1657,6 +1815,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-83",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A definição CORRETA de “imunogenicidade” no contexto da epidemiologia é:",
     "options": [
@@ -1677,6 +1837,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-84",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Adolescente, 15 anos, comparece à Unidade Básica de Saúde, desacompanhada, procurando atendimento médico. Durante a consulta, relata interesse em iniciar uso de anticoncepcional oral, pois já tinha uma vida sexual ativa. O médico questiona o uso de preservativos e orienta a paciente, que refere utilizar proteção em todas as suas relações. Ao final da consulta, ele solicita que ela compareça novamente à Unidade acompanhada por um responsável, e que só assim poderá prescrever o anticoncepcional. Dessa forma, é CORRETO afirmar que:",
     "options": [
@@ -1698,6 +1860,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-85",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Um trabalhador de uma indústria de baterias apresenta sintomas de intoxicação por chumbo. A primeira ação que deve ser tomada pela equipe de saúde é:",
     "options": [
@@ -1718,6 +1882,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-86",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "No período da República Velha, o Brasil enfrentou surtos de doenças infecciosas devido às condições precárias de higiene e saneamento. Dessa forma, avalie as afirmações como verdadeiras (V) ou falsas (F).\n\nI. A nomeação de Oswaldo Cruz como Diretor Geral de Saúde Pública em 1903 foi uma resposta direta à Revolta da Vacina. II. A campanha de vacinação compulsória contra a Varíola em 1904 foi bem recebida pela população, sem resistência significativa. III. O modelo sanitarista-campanhista centrava suas ações em vigilância sanitária, notificação de doenças, vacinação obrigatória, saneamento e higiene urbana.\n\nAssim, a alternativa CORRETA é:",
     "options": [
@@ -1738,6 +1904,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-87",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O que melhor define a razão de dependência é:",
     "options": [
@@ -1758,6 +1926,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-88",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A definição CORRETA de “Coeficiente de Prevalência” em epidemiologia é:",
     "options": [
@@ -1778,6 +1948,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-89",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Paciente, 45 anos, residente da área rural, apresenta sintomas de hipertensão e diabetes não controlados. Ele procura atendimento na Unidade Básica de Saúde (UBS) mais próxima. A abordagem correta para o tratamento inicial deste paciente no contexto da Atenção Primária à Saúde (APS) do SUS é:",
     "options": [
@@ -1798,6 +1970,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-90",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um estudo foi realizado para avaliar a eficácia de uma nova vacina contra a gripe em uma população de idosos. Os participantes foram divididos aleatoriamente em dois grupos: um recebeu a vacina e o outro recebeu um placebo. Após um ano, a incidência de gripe foi comparada entre os dois grupos. O tipo de estudo epidemiológico utilizado foi:",
     "options": [
@@ -1818,6 +1992,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-91",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Ecologia dos Sistemas de Saúde, um estudo conduzido por White e colaboradores em 1961 e repetido por Green e colaboradores em 2001, é um dos artigos mais citados na área da Atenção Primária à Saúde (APS). Assim, avalie as proposições:\n\nI. Entre 1.000 pessoas ao longo de um mês, aproximadamente 250 procuram ajuda formal na APS. II. Menos de uma pessoa, em média, necessita de um hospital-escola. III. A maioria das pessoas que procuram ajuda formal na APS são internadas em hospitais regionais.\n\nEstá CORRETO o que se afirma em:",
     "options": [
@@ -1837,6 +2013,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-92",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "O nível de prevenção caracterizado por ações que evitam práticas involuntariamente incorretas, como o Burnout em médicos, é:",
     "options": [
@@ -1858,6 +2036,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-93",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O modelo utilizado para representar a prevalência de uma doença é:",
     "options": [
@@ -1877,6 +2057,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-94",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O que melhor descreve um surto em epidemiologia é:",
     "options": [
@@ -1897,6 +2079,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-95",
+    "topography": "10",
+    "topic": "Zika",
     "module": "Saúde Coletiva",
     "text": "Gestante, 11 semanas, procura a UBS referindo quadro de febre baixa, erupção cutânea pruriginosa e conjuntivite não purulenta. A arbovirose mais provável e a principal preocupação associada é:",
     "options": [
@@ -1918,6 +2102,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-96",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Saúde Coletiva",
     "text": "A atenção à saúde da criança envolve diversas práticas e orientações para garantir seu desenvolvimento saudável. Dessa forma, avalie as seguintes afirmações como verdadeiras (V) ou falsas (F):\n\nI. A primeira consulta do recém-nascido deve ocorrer idealmente até o décimo quarto dia de vida. II. O Ministério da Saúde recomenda que sejam realizadas pelo menos doze consultas de rotina para crianças até o primeiro ano de vida.\n\nIII. A vacinação é uma parte essencial do cuidado com a saúde da criança.\n\nAssim, a alternativa CORRETA é:",
     "options": [
@@ -1938,6 +2124,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-97",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "A alternativa que apresenta um exemplo de índice multidimensional é:",
     "options": [
@@ -1958,6 +2146,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-98",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "A relação CORRETA entre o Receiver Operator Characteristic Curve (ROC) e a Acurácia de um teste diagnóstico é:",
     "options": [
@@ -1978,6 +2168,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-99",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante, 32 anos, 30 semanas de gestação, apresenta pressão arterial de 160/100 mmHg em duas medições consecutivas com intervalo de 4 horas. A classificação de risco gestacional e a conduta recomendada é:",
     "options": [
@@ -1998,6 +2190,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-100",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Paciente realiza acompanhamento de saúde em Unidade Básica, fazendo tratamento para hipertensão, diabetes e transtorno afetivo bipolar do tipo I. Comparece à unidade para solicitar seu prontuário, uma vez que mudou de região e necessita iniciar acompanhamento em outra referência. A conduta CORRETA para esse caso é:",
     "options": [

@@ -995,6 +995,7 @@ export const CESUPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cesupa2025-43",
+    "topography": "11",
     "module": "Pediatria",
     "text": "C.A.S.S., 10 meses, deu entrada na unidade de pronto atendimento acompanhada da mãe, a qual relata que há 3 dias menor iniciou quadro de febre com temperatura aferida variando entre 38–39 °C, associada à diarreia leve. Hoje, já não apresentou mais febre, porém, mãe observou o surgimento de manchas vermelhas pelo corpo, que iniciaram no tronco e se espalharam, o que a deixou preocupada e por isso procurou o pronto atendimento, sem qualquer outra queixa associada. Ao exame físico, criança em bom estado geral, auscultas pulmonar e cardíaca dentro da normalidade; ao exame da pele, observa-se exantema máculo-papular, que desaparecem à compressão, presentes no tronco, membros e face, não descamativo e não pruriginoso.\n\nApós avaliação, qual o diagnóstico e agente etiológico correto:",
     "options": [
@@ -1016,6 +1017,7 @@ export const CESUPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "cesupa2025-44",
+    "topography": "10",
     "module": "Pediatria",
     "text": "Síndrome de Loffler é uma pneumonia eosinofílica, caracterizada por infiltrados pulmonares migratórios .\n\nAlguns parasitas são capazes de provocar esse tipo de alteração, por terem passagem pulmonar em seu ciclo biológico, EXCETO:",
     "options": [

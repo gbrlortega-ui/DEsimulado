@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const HCPA_2025_QUESTIONS: Question[] = [
   {
     "id": "hcpa2025-1",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Durante o evento climático no Rio Grande do Sul em maio de 2024, o Programa de Triagem Neonatal do RS solicitou às unidades hospitalares de referência em nascimento a coleta do Teste do Pezinho ainda no ambiente hospitalar, para evitar que não fosse feito em razão do alagamento ou destruição de Postos de Saúde das regiões afetadas. Assinale a alternativa que contempla a doença e um possível falso resultado em uma coleta precoce do teste (antes do 3º dia) em recém-nascido a termo, com peso de nascimento de 3.000 g, nascido em maternidade do SUS e cuja mãe não apresenta patologias nem faz uso de medicamentos contínuos.",
     "options": [
@@ -27,6 +29,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-2",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Gestante com 39 semanas de gestação procurou a Emergência Obstétrica por não estar sentindo o feto mexer-se naquele dia. Com a confirmação da diminuição dos batimentos fetais ao Doppler, foi realizada cesariana. O recém-nascido, sem malformações aparentes, apresentou cianose e flacidez e não chorou. Após o clampeamento imediato do cordão, foi levado ao berço de reanimação, secado, estimulado e avaliado, tendo sido constatada ausência dos batimentos cardíacos. O neonato não respondeu às manobras de reanimação avançada, seguindo com ausência de frequência cardíaca até o décimo minuto após o nascimento. Diante do quadro, qual a conduta mais adequada?",
     "options": [
@@ -49,6 +53,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-3",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Pediatria",
     "text": "Recém-nascido com 7 dias de vida, internado por sífilis congênita, vinha recebendo tratamento com penicilina G cristalina desde o primeiro dia. Os exames laboratoriais revelaram VDRL sérico de 1:2, VDRL no líquor 1:2, líquor com proteínas totais de 69 mg/dl, 35 leucócitos/mm³ e glicose de 60 mg/dl. O raio X de ossos longos estava normal. A enfermagem informou que não conseguia mais acesso vascular intravenoso periférico na criança. Segundo as diretrizes brasileiras para o manejo dessa condição, qual a conduta mais adequada para a finalização do tratamento?",
     "options": [
@@ -71,6 +77,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-4",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Pediatria",
     "text": "Gestante de 26 anos, trazida ao Centro Obstétrico em franco trabalho de parto, deu luz a um neonato a termo do sexo feminino, com peso de nascimento de 2.830 g. As sorologias do pré-natal e da admissão à maternidade (teste rápido para sífilis, HIV, hepatite B e toxoplasmose IgM e IgG) eram negativas. A paciente informou à equipe médica que seu marido, com diagnóstico de infecção por HIV há 2 anos, submetia-se a tratamento regular com TARV e que eles mantinham relações sexuais com uso de PrEP (profilaxia pré-exposição). Ao serem analisados os documentos trazidos pelo marido, constatou-se que o resultado do exame de carga viral, em amostra coletada há 35 dias, evidenciava 250 cópias/mm³.\n\nCom base no quadro, assinale a assertiva correta.",
     "options": [
@@ -93,6 +101,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-5",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 33 dias foi trazida à consulta de puericultura. Era filha de pais não consanguíneos e tinha 2 irmãos hígidos; a mãe de 37 anos não apresentou intercorrências no pré-natal. Ao exame, foi identificada hipotonia generalizada. Suspeitou-se de síndrome genética. O teste de triagem neonatal, coletado na UBS, não revelou alterações.\n\nCom base no caso, assinale a assertiva correta.",
     "options": [
@@ -116,6 +125,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-6",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "Mãe de lactente de 3 meses (em aleitamento materno exclusivo) consultou por acreditar que está com pouco leite. Informou sentir as mamas menos cheias em razão de o filho querer mamar com mais frequência. A criança encontrava-se em bom estado geral, com peso adequado, embora o ganho ponderal tenha desacelerado no último mês, causando um leve desvio para baixo na curva de peso para a idade. Qual a orientação inicial mais adequada para a situação?",
     "options": [
@@ -137,6 +148,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-7",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Em consulta de puericultura de um lactente de 6 meses (em aleitamento materno exclusivo) detectou-se, à oroscopia, a erupção do primeiro incisivo central direito. Assinale a alternativa que contempla a mais adequada orientação sobre higiene oral para o caso.",
     "options": [
@@ -158,6 +171,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-8",
+    "topography": "11",
+    "topic": "Alimentação complementar",
     "module": "Pediatria",
     "text": "Que orientação, dentre as abaixo, é a mais adequada para introdução da alimentação complementar para um lactente nascido a termo e saudável?",
     "options": [
@@ -179,6 +194,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-9",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Durante consulta de rotina, mãe de 32 anos (que está amamentando a filha de 15 meses)\n\nperguntou se a vacinação contra dengue estava indicada para toda a família, incluindo o filho de 12 anos e o marido de 40 anos, que apresentara dengue na forma clínica há 3 meses. Ela informou que, em sua cidade, a Prefeitura havia liberado a vacina até os 59 anos. Seguindo regulamentação do Ministério da Saúde e da ANVISA, qual a orientação correta para a família em relação à vacina contra dengue?",
     "options": [
@@ -201,6 +218,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-10",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "Lactente de 18 meses, previamente hígida, com episódios recorrentes de otite média aguda (OMA), foi trazida à consulta em razão de novo episódio, o quarto neste ano. A família era cuidadosa quanto à diminuição dos fatores de risco para OMA (não fumar perto da criança, não dar mamadeira em decúbito e não ofertar chupetas). As vacinas estavam em dia. Após discussão com a família sobre o impacto negativo dos episódios recorrentes na saúde global da criança, recomendou-se a colocação de tubos de ventilação. Que alternativa, dentre as abaixo, é o desfecho primário esperado para essa medida terapêutica?",
     "options": [
@@ -222,6 +241,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-11",
+    "topography": "11",
+    "topic": "Desnutrição",
     "module": "Pediatria",
     "text": "Lactente de 2 anos, com pneumonia sendo tratada com antibióticos, foi trazido à Emergência por quadro de diarreia. Devido ao estado nutricional, foi indicada internação. Ao exame físico, apresentava-se eupneico, emagrecido e desidratado (grau 2), com saturação de oxigênio de 99%. As medidas antropométricas revelaram peso de 8.240 g (peso/idade: Z -3,6), altura de 76,5 cm (altura/idade: Z -4,14), peso/altura: Z -2,15; IMC de 14 kg/m² (Z -1,39); perímetro braquial de 11,4 cm (perímetro braquial/idade: Z -3,76) e perímetro cefálico de 47 cm (Z -1,11). Conforme o Training course on the inpatient management of severe acute malnutrition: clinical instructor’s guide, da Organização Mundial da Saúde (2021), assinale a assertiva correta sobre o manejo do paciente desnutrido.",
     "options": [
@@ -243,6 +264,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-12",
+    "topography": "11",
+    "topic": "Asma infantil",
     "module": "Pediatria",
     "text": "Criança de 2 anos e 1 mês foi internada na Enfermaria proveniente da Emergência. Na lista de problemas, constava “quarto episódio de internação por bronquiolite viral aguda” (vírus isolado no primeiro episódio de sibilância: rinovírus). Revisando outros aspectos da história, verificou-se que a criança nascera a termo, tinha crescimento e desenvolvimento adequados, estava com as vacinas em dia e vinha em uso de hidratante para dermatite atópica.\n\nFrequentava a pré-escola em turno integral desde os 4 meses. Os pais eram hígidos, e o irmão de 12 anos fazia uso regular de formoterol, budesonida e tiotrópio inalatórios. A mãe relatou que o quadro agudo atual havia começado com coriza e tosse produtiva. Teve um pico febril de 37,9° C na chegada ao hospital, há 24 horas. Ao exame físico, apresentava bom estado geral, frequência respiratória de 38 mpm, tiragem subcostal leve e sibilos polifônicos expiratórios bilaterais. Oxímetro de pulso mostrou saturação de 96%, com suplementação de oxigênio por cânula nasal de baixo fluxo a 0,4 l/min. Radiografia de tórax revelou hiperinsuflação bilateral e opacidades intersticiais peri-hilares. Na prescrição da Emergência, estavam registrados os seguintes itens: (1) dieta por via oral; (2) oxigênio por cânula nasal de baixo fluxo a 0,4 l/min; (3) aspiração nasal, se necessário. Que modificação na prescrição médica deve ser feita por ocasião da admissão do paciente na Enfermaria?",
     "options": [
@@ -265,6 +288,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-13",
+    "topography": "9",
+    "topic": "Anemia hemolítica",
     "module": "Pediatria",
     "text": "Menino de 3 anos foi trazido à consulta por episódios intermitentes de icterícia e anemia, geralmente precipitados após infecções virais. Em seu histórico, constavam icterícia neonatal e transfusão sanguínea aos 8 meses, devido a anemia grave. Ao exame físico, foram observadas icterícia e palidez cutânea, sem esplenomegalia palpável.\n\nOs principais resultados dos exames laboratoriais encontram-se abaixo.\n• Hemoglobina: 6,5 g/dl\n• Hematócrito: 19%\n• VCM: levemente aumentado\n• Esquizócitos: presentes\n• Policromasia: presente\n• Anisocitose e reticulocitose: presentes\n• Bilirrubina indireta: aumentada\n• Teste de Coombs direto: negativo\n• Teste de fragilidade osmótica: normal\n• Eletroforese de hemoglobina: normal\n\nQual o diagnóstico mais provável?",
     "options": [
@@ -286,6 +311,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-14",
+    "topography": "11",
+    "topic": "Desenvolvimento neuropsicomotor",
     "module": "Pediatria",
     "text": "Pais procuraram orientação sobre o uso do tablet pelo filho de 4 anos: a mãe considerava o uso do dispositivo inadequado por acreditar que excesso de exposição às telas poderia causar problemas de rendimento escolar e sonolência; o pai dizia que lera, em algum lugar, que o contato precoce com informações no dispositivo seria um fator positivo para o desenvolvimento cognitivo. Com base nessa consulta acerca das vantagens e desvantagens das telas para a saúde infantil, que recomendação, dentre as abaixo, não tem respaldo da Sociedade Brasileira de Pediatria?",
     "options": [
@@ -307,6 +334,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-15",
+    "topography": "13",
     "module": "Pediatria",
     "text": "Paciente de 7 anos, com diagnóstico de transtorno do espectro autista (TEA) em nível I de suporte, sempre apresentou sintomas de hiperatividade. Os prejuízos no desempenho escolar vinham aumentando, principalmente após o ingresso no Ensino Fundamental, mesmo com terapia comportamental adequada. Com a hipótese de transtorno de déficit de atenção e hiperatividade (TDAH) como comorbidade, assinale a assertiva correta.",
     "options": [
@@ -329,6 +357,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-16",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Pediatria",
     "text": "Assinale a assertiva correta sobre hipertensão arterial sistêmica em crianças e adolescentes.",
     "options": [
@@ -350,6 +380,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-17",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Paciente de 10 anos foi trazido à Emergência de um hospital terciário com queixa de dor em região distal da coxa direita, associada a edema e calor local. A mãe negou histórico de traumas e informou sobre febre intermitente e perda de peso nos últimos 2 meses.\n\nRadiografia de fêmur/coxa direita demonstrou lesão osteolítica e reação periostal em aspecto de triângulo de Codman no fêmur distal. Diante da história, do exame físico e do raio X ósseo do paciente, qual a conduta mais adequada?",
     "options": [
@@ -372,6 +403,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-18",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Pediatria",
     "text": "Menina de 12 anos foi trazida pela mãe à Emergência por dor articular e cansaço. Relatou a ocorrência de dor sequencial no joelho direito, tornozelo esquerdo, tornozelo direito, cotovelo esquerdo e punhos bilateralmente na última semana e de dispneia há 2 dias. Descreveu episódio de “dor de garganta” há 3 semanas. Ao exame físico, encontrava-se febril (38,5° C), com artrite nos sítios referidos, rash no tronco com margens eritematosas circulares e centro pálido e sopro sistólico em foco mitral com irradiação axilar. Em relação à principal hipótese diagnóstica, assinale a assertiva correta.",
     "options": [
@@ -394,6 +427,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-19",
+    "topography": "2.1",
+    "topic": "Tabagismo",
     "module": "Pediatria",
     "text": "Assinale a assertiva incorreta sobre cigarros eletrônicos e adolescência.",
     "options": [
@@ -415,6 +450,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-20",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Pediatria",
     "text": "Adolescente feminina, de 13 anos e 6 meses, procurou o Ambulatório de Pediatria. Ao iniciar a consulta, o pediatra perguntou se algum familiar ou responsável a acompanhava. Ela informou que procurara esse atendimento sem comunicar aos pais porque desejava que a consulta fosse realizada sob sigilo médico. Tinha interesse em saber sobre sua saúde e em falar sobre sexualidade. Seguindo as orientações da Sociedade Brasileira de Pediatria, da Federação Brasileira das Associações de Ginecologia e Obstetrícia e do Código de Ética Médica, que conduta, dentre as abaixo, é a mais adequada?",
     "options": [
@@ -436,6 +473,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-21",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a assertiva correta sobre a assistência pré-natal.",
     "options": [
@@ -457,6 +496,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-22",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a assertiva correta sobre condutas preventivas em Obstetrícia.",
     "options": [
@@ -479,6 +520,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-23",
+    "topography": "5.2",
+    "topic": "Eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta com 30 semanas de gestação, sem histórico de epilepsia, veio à UPA queixando-se de cefaleia e visão turva. À avaliação inicial, a pressão arterial era de 160/110 mmHg.\n\nEnquanto a enfermeira chamava o médico, a paciente teve uma convulsão tônico-clônica.\n\nImediatamente recebeu 4,0 g de sulfato de magnésio intravenoso para tratamento de eclâmpsia, e o quadro foi estabilizado. Após 15 minutos, novo episódio convulsivo ocorreu. Em situações como essa, a conduta mais adequada para reduzir a chance de novas convulsões é administrar, por via intravenosa,",
     "options": [
@@ -500,6 +543,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-24",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com gestação gemelar de 32 semanas consultou por prurido generalizado, mas principalmente nas palmas das mãos e solas dos pés, que piorava à noite, além de dor no quadrante superior direito do abdômen, náuseas e diminuição do apetite. Submetera-se a tratamento de bacteriúria assintomática há 15 dias. Negou ter sintomas urinários no momento. Sentia dor à palpação lombar bilateralmente. Ao exame, não havia lesões de pele. Apresentava sinais vitais estáveis (incluindo temperatura de 36° C e pressão arterial de 120/70 mmHg), batimentos cardiofetais de 140 bpm e ausência de dinâmica uterina e dilatação cervical. Exames laboratoriais iniciais revelaram hematócrito de 30%, hemoglobina de 10 g/dl, leucócitos de 8.000/mm³ sem desvio, plaquetas de 200.000/mm³, glicemia de 84 mg/dl, AST de 52 U/l, ALT de 70 U/l, bilirrubina total de 1,4 mg/dl, bilirrubina direta de 0,7 mg/dl e tempo de protrombina de 12 segundos. O EQU indicou esterase leucocitária positiva.\n\nCom relação ao diagnóstico mais provável, assinale a assertiva correta.",
     "options": [
@@ -522,6 +566,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-25",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do parágrafo abaixo.\n\nGestante de 35 anos, G2C1, com 29 semanas de gestação, veio ao Centro Obstétrico por sangramento vaginal de pequeno a moderado volume. Negou dor abdominal e episódios anteriores de sangramento. Ao exame, verificaram-se sinais vitais normais, ausência de contrações uterinas e feto com vitalidade. Considerando-se o quadro clínico, a principal hipótese diagnóstica é........... Durante o exame físico, deve-se evitar a realização de........... O exame de imagem recomendado para confirmar o diagnóstico é........... Se a principal hipótese diagnóstica for confirmada, deve-se investigar também a possibilidade de...........",
     "options": [
@@ -544,6 +590,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-26",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a assertiva correta sobre gestação gemelar.",
     "options": [
@@ -566,6 +613,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-27",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 28 anos, G1P0, com 32 semanas de gestação, apresentou febre (38º C), calafrios, mialgia, astenia e dor retro-orbitária, quadro iniciado há 3 dias. No quarto dia, foram registradas hipotensão (pressão arterial de 80/50 mmHg), dor abdominal intensa, letargia e ascite. O hemograma indicou hemoglobina de 14,5 g/dl, hematócrito de 50%, leucócitos de 2.300/mm³, plaquetas de 70.000/mm³, AST de 35 U/l e creatinina de 0,9 mg/dl. Os batimentos cardiofetais estavam presentes (148 bpm). Qual a conduta inicial mais adequada?",
     "options": [
@@ -588,6 +637,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-28",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 28 anos, G3P2, com 38 semanas de gestação, procurou atendimento no hospital de sua cidade por contrações uterinas dolorosas e regulares nas 2 últimas horas. Ao exame obstétrico, os batimentos cardiofetais estavam normais, a dinâmica uterina era de 5 contrações/10 minutos com “puxos”; ao toque, havia 10 cm de dilatação, com a cabeça fetal no plano +3 de De Lee e a sutura lambdoide em posição subpúbica. Assinale a assertiva correta sobre a assistência ao trabalho de parto.",
     "options": [
@@ -610,6 +661,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-29",
+    "topography": "5.1",
+    "topic": "Planejamento reprodutivo",
     "module": "Ginecologia e Obstetrícia",
     "text": "Multípara de 30 anos, G2C1, com 28 semanas de gestação, solicitou ao pré-natalista que fosse realizada ligadura tubária durante o parto. Em casos como esse, como o médico deve proceder?",
     "options": [
@@ -631,6 +684,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-30",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta de 16 anos foi atendida em consulta pré-natal de gestação com evolução normal. Que orientação, dentre as abaixo, deve ser dada à paciente em relação à prevenção de uma nova gestação logo após a atual?",
     "options": [
@@ -653,6 +708,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-31",
+    "topography": "11",
     "module": "Ginecologia e Obstetrícia",
     "text": "Menina de 4 anos foi trazida à consulta por apresentar desenvolvimento de mamas e pelos pubianos, quadro iniciado há 3 meses segundo familiares. Ao exame físico, foram constatados mamas e pelos no estágio 3 de Tanner. Exames laboratoriais e funcionais levaram ao diagnóstico de puberdade precoce dependente de gonadotrofinas. Assinale a assertiva correta com base no diagnóstico.",
     "options": [
@@ -675,6 +731,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-32",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 40 anos, G1P1, veio ao Posto de Saúde para realizar exame citopatológico (CP) de colo de útero. O exame não era realizado há 4 anos. Negou diagnóstico prévio de HPV e informou não ter feito a vacina. Qual a conduta mais adequada com base no exame especular reproduzido abaixo?",
     "options": [
@@ -698,6 +755,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-33",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 17 anos, com vida sexual ativa, referiu, na consulta, que seus ciclos menstruais variavam de 25-34 dias, com 4 dias de sangramento, acompanhado de dismenorreia. Foi realizado exame especular no 19º dia do ciclo (imagem abaixo). Com base nesse exame, o que se esperaria encontrar ao exame ultrassonográfico do endométrio e do ovário?",
     "options": [
@@ -721,6 +779,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-34",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a assertiva correta sobre a contracepção.",
     "options": [
@@ -743,6 +803,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-35",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a assertiva correta sobre a sífilis.",
     "options": [
@@ -764,6 +826,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-36",
+    "topography": "5.1",
+    "topic": "Endometriose",
     "module": "Ginecologia e Obstetrícia",
     "text": "Nulípara de 32 anos (menarca aos 12 anos), com ciclos menstruais regulares, veio à consulta por quadro de dismenorreia e dor pélvica crônica. Fazia uso de pílula anticoncepcional de forma errática, apresentando melhora dos sintomas nestes períodos. Sem queixas urinárias ou intestinais, informou manter dieta equilibrada e fazer exercícios físicos (3 vezes/semana). O exame físico não revelou anormalidades. Trouxe ultrassonografia pélvica transvaginal, mostrando um cisto folicular de 15 mm. A conduta inicial é prescrever",
     "options": [
@@ -786,6 +850,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-37",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente feminina, de 55 anos, veio à consulta queixando-se de perda involuntária de urina associada à urgência, além de noctúria. Negou perda aos esforços. Qual dos exames abaixo deve ser solicitado para firmar o diagnóstico?",
     "options": [
@@ -808,6 +874,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-38",
+    "topography": "5.1",
+    "topic": "Câncer de endométrio",
     "module": "Ginecologia e Obstetrícia",
     "text": "Assinale a assertiva correta sobre o câncer pélvico ginecológico.",
     "options": [
@@ -830,6 +898,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-39",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 46 anos, ainda na menacme, veio à consulta na UBS queixando-se de mastalgia na mama direita. Ao exame físico, não foram palpadas linfadenopatias suspeitas nas regiões axilares ou fossas supraclaviculares. Palpou-se nódulo elástico de 6 cm, no quadrante superolateral da mama direita, doloroso, não fixo a planos profundos ou pele. A mamografia identificou nódulo com bordas regulares no quadrante superolateral da mama direita, classificado como BI-RADS zero. À ultrassonografia mamária complementar, foi evidenciada uma lesão cística de 5,5 cm, bem delimitada e com conteúdo anecoico na mesma localização, classificada como BI-RADS 2. A conduta mais adequada é",
     "options": [
@@ -852,6 +921,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-40",
+    "topography": "15",
+    "topic": "Saúde da mulher",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente feminina, de 23 anos, veio à Emergência na manhã de hoje em busca de orientação considerando o ocorrido há 2 dias. Relatou ter ido a uma festa com amigas, mas não recordava o que havia acontecido, a não ser que acordara, na manhã seguinte, sem roupas ao lado de um homem desconhecido. Assustada, foi embora para casa, onde se manteve escondida e em profundo sofrimento, sem compartilhar com ninguém a situação. Em relação ao caso, assinale a assertiva correta sobre o atendimento a ser prestado pela equipe multidisciplinar na Emergência.",
     "options": [
@@ -874,6 +945,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-41",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Paciente feminina, de 45 anos, com diabetes melito tipo 2, submetida a colecistectomia laparoscópica há 10 dias, retornou ao Ambulatório referindo dor constante no local da incisão, vermelhidão e calor ao redor da ferida operatória. Ao exame, apresentava febre de 38,5º C, secreção purulenta no sítio cirúrgico, endurecimento e sinais inflamatórios ao redor da incisão. Hemograma evidenciou leucocitose com desvio à esquerda. Qual a conduta mais adequada?",
     "options": [
@@ -896,6 +969,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-42",
+    "topography": "14",
+    "topic": "Queimaduras",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 45 anos, foi trazido à Emergência após ter sido exposto ao fogo direto no local de trabalho por aproximadamente 25 segundos. À admissão, apresentava queimaduras visíveis em cerca de 30% da superfície corporal, predominantemente em braços, tórax e face, frequência cardíaca de 126 bpm, pressão arterial de 95/55 mmHg, frequência respiratória de 28 mpm e saturação de oxigênio de 89%. As vias aéreas estavam comprometidas, com sinais de inalação de fumaça. Foi imediatamente entubado para proteção das vias aéreas. Qual das intervenções abaixo é a prioritária para o manejo inicial?",
     "options": [
@@ -919,6 +994,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-43",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 52 anos, em acompanhamento ambulatorial devido a uma insuficiência renal crônica avançada, foi incluído na lista de espera para transplante renal há 18 meses após passar por várias avaliações e tratamentos. Em razão da ampla publicidade do duplo transplante de um apresentador de televisão, ele expressou, durante a consulta, sua preocupação sobre a transparência e justiça do sistema de alocação dos órgãos no Brasil, questionando como os critérios de prioridade eram determinados e se seu tempo de espera era considerado justo em comparação com o de outros pacientes na lista. De acordo com a legislação brasileira, que critério, dentre os abaixo, é considerado o mais importante na priorização dos pacientes na lista de espera para transplante renal?",
     "options": [
@@ -941,6 +1018,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-44",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Cirurgia",
     "text": "Paciente feminina, de 35 anos, com diagnóstico de diabetes melito tipo 1 desde os 15 anos, foi internada por cetoacidose. Em seu histórico, constavam episódios depressivos recorrentes, transtorno por uso de álcool moderado dos 22 aos 28 anos e mãe com transtorno por uso de benzodiazepínicos. Passou a queixar-se de dor crônica em queimação nos membros inferiores com padrão de polineuropatia, tendo solicitado medicação analgésica. Já havia utilizado morfina injetável em outras internações para alívio de suas dores. Em relação à prescrição de morfina injetável para a paciente, assinale a assertiva correta.",
     "options": [
@@ -963,6 +1042,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-45",
+    "topography": "16",
+    "topic": "Trauma abdominal",
     "module": "Cirurgia",
     "text": "Assinale a assertiva correta sobre a ultrassonografia à beira-leito na avaliação do paciente com trauma contuso toracoabdominal.",
     "options": [
@@ -985,6 +1066,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-46",
+    "topography": "7.1",
+    "topic": "Trombose venosa profunda",
     "module": "Cirurgia",
     "text": "Paciente feminina, de 58 anos, com história de hipertensão arterial sistêmica de longa data e insuficiência renal crônica em hemodiálise, veio à consulta por edema do membro inferior esquerdo com evolução de 6 dias. A avaliação complementar com eco-Doppler colorido venoso confirmou a suspeita de trombose venosa profunda proximal. Assinale a assertiva correta sobre a opção terapêutica adequada para a paciente.",
     "options": [
@@ -1008,6 +1091,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-47",
+    "topography": "16",
+    "topic": "Isquemia mesentérica",
     "module": "Cirurgia",
     "text": "Assinale a assertiva correta sobre a isquemia mesentérica crônica.",
     "options": [
@@ -1029,6 +1114,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-48",
+    "topography": "14",
+    "topic": "Trauma",
     "module": "Cirurgia",
     "text": "Assinale a assertiva correta sobre o trauma vascular de extremidades.",
     "options": [
@@ -1050,6 +1137,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-49",
+    "topography": "1.5",
+    "topic": "Nódulos tireoidianos",
     "module": "Cirurgia",
     "text": "Paciente feminina, de 40 anos, veio à consulta por ter sido identificado, durante avaliação clínica de rotina, nódulo de tireoide. Não apresentava história prévia de doença tireoidiana ou exposição à radiação.\n\nCom base no quadro, assinale a assertiva correta.",
     "options": [
@@ -1071,6 +1160,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-50",
+    "topography": "3.1",
+    "topic": "DRGE",
     "module": "Cirurgia",
     "text": "Assinale a assertiva incorreta sobre a doença do refluxo gastroesofágico (DRGE).",
     "options": [
@@ -1092,6 +1183,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-51",
+    "topography": "3.2",
+    "topic": "Hepatocarcinoma",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 58 anos, com cirrose por HCV, sem história de etilismo, realizou tomografia computadorizada de abdômen contrastada. No laudo, constava: Há 2 nódulos hepáticos, um no segmento III medindo 2,7 cm e outro no segmento VI medindo 2,3 cm, ambos com realce heterogêneo pelo contraste na fase arterial e diminuição do realce pelo contraste nas fases portal e tardia. Não há sinais de invasão vascular ou linfonodomegalias intra-abdominais. Fígado de bordos rombos, ascite moderada, esplenomegalia (baço com 18 cm) e extensa circulação colateral porto-sistêmica. Tomografia computadorizada de tórax estava normal. Exames laboratoriais indicaram albumina de 2,2 g/dl (valor de referência - VR: 3,5-5,2 g/dl), INR de 1,6, bilirrubina total de 1,7 mg/dl (VR: 0,2-1,2 mg/dl) e alfafetoproteína de 87 ng/ml (VR: < 10 ng/ml). Considerando o quadro clínico, qual dos tratamentos abaixo está indicado?",
     "options": [
@@ -1114,6 +1207,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-52",
+    "topography": "7.2",
+    "topic": "Melanoma",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 45 anos, consultou por apresentar uma lesão de pele na região dorsal do antebraço direito, que vinha crescendo lentamente nos últimos meses. Ao exame, a lesão era assimétrica, com mais de 6 mm de diâmetro, bordas irregulares e diversas cores. Qual o principal fator de risco para o desenvolvimento desse tipo de lesão cutânea?",
     "options": [
@@ -1136,6 +1231,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-53",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 50 anos, consultou por desconforto e aumento de volume na região inguinal direita, que piorava durante o exercício. O exame físico confirmou a presença de uma hérnia inguinal redutível. O paciente realizava atividade física regularmente e não apresentava comorbidades relevantes. Considerando o quadro clínico, qual a opção terapêutica mais adequada no momento?",
     "options": [
@@ -1162,6 +1259,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-54",
+    "topography": "4.2",
+    "topic": "Câncer de próstata",
     "module": "Cirurgia",
     "text": "Assinale a assertiva correta sobre metástases ósseas.",
     "options": [
@@ -1184,6 +1283,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-55",
+    "topography": "6.2",
     "module": "Cirurgia",
     "text": "Assinale a assertiva correta sobre rupturas agudas do tendão calcâneo (tendão de Aquiles).",
     "options": [
@@ -1206,6 +1306,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-56",
+    "topography": "2.1",
+    "topic": "Derrame pleural",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 65 anos, com história de doença pulmonar obstrutiva crônica, tabagismo e diabetes melito (amputação do antepé direito há 2 anos), foi internado com quadro de perfuração gástrica por úlcera de estresse, sendo operado de urgência. Evoluiu com abscesso peritoneal, necessitando de laparotomia para lavagem da cavidade. Continuava apresentando picos febris e leucograma com desvio à esquerda. Nova tomografia computadorizada evidenciou presença de coleção peritoneal subdiafragmática direita e derrame pleural volumoso à direita com áreas loculadas. Que conjunto de condutas, dentre as abaixo, seria adequado neste momento?",
     "options": [
@@ -1228,6 +1330,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-57",
+    "topography": "3.1",
+    "topic": "Fissura anal",
     "module": "Cirurgia",
     "text": "Paciente feminina, de 34 anos, teve diagnóstico confirmado de fissura anal de localização anterior, com evolução de 8 semanas.\n\nCom base no quadro, assinale a assertiva correta.",
     "options": [
@@ -1249,6 +1353,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-58",
+    "topography": "4.2",
+    "topic": "Hiperplasia prostática benigna",
     "module": "Cirurgia",
     "text": "Paciente masculino, de 68 anos, procurou a UPA queixando-se de dificuldade extrema para urinar (apenas pequeno volume de urina era liberado com muito esforço), quadro iniciado no dia anterior. Informou ser tabagista com índice tabágico de 80 maços-ano. Desde os 50 anos, vinha observando enfraquecimento do jato urinário e aumento do número de vezes que acordava para urinar com a sensação de que não esvaziava a bexiga ao fim da micção. Negou febre ou ardência durante a micção. Trouxe resultado de exame de PSA solicitado na UBS. Ao exame físico, a palpação abdominal revelou bexiga distendida e sensível, e o toque retal, próstata aumentada de tamanho e de consistência firme, sem nódulos. A incidência do quadro clínico do paciente está relacionada com os seguintes fatores:",
     "options": [
@@ -1270,6 +1376,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-59",
+    "topography": "3.1",
+    "topic": "Câncer colorretal",
     "module": "Cirurgia",
     "text": "Assinale a assertiva correta sobre o câncer colorretal em pacientes com menos de 50 anos.",
     "options": [
@@ -1291,6 +1399,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-60",
+    "topography": "4.2",
+    "topic": "Torção testicular",
     "module": "Cirurgia",
     "text": "Menino de 12 anos apresentou quadro de dor testicular aguda à esquerda de grande intensidade com 5 horas de evolução, não associado a trauma, tendo sido encaminhado à Emergência. Após avaliação inicial, o cirurgião plantonista solicitou ultrassonografia com Doppler, porém esse exame em caráter de urgência não está disponível no hospital.\n\nConsiderando o quadro clínico, qual a conduta mais adequada?",
     "options": [
@@ -1313,6 +1423,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-61",
+    "topography": "1.5",
+    "topic": "Hipertireoidismo",
     "module": "Clínica Médica",
     "text": "Paciente feminina, de 32 anos, procurou a UBS queixando-se de sensação de corpo estranho no olho, diplopia, lacrimejamento e borramento visual. Negou comorbidades. Considerando-se a hipótese diagnóstica mais provável, assinale a alternativa que contempla os achados de história e exame físico esperados.",
     "options": [
@@ -1335,6 +1447,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-62",
+    "topography": "2.2",
+    "topic": "Síndrome coronariana aguda",
     "module": "Clínica Médica",
     "text": "Paciente de 67 anos, com hipertensão arterial, diabetes melito e história de tabagismo, foi trazido à Emergência de um hospital terciário por dor torácica opressiva iniciada há aproximadamente 2 horas, que se irradiava para o braço esquerdo, associada a sudorese e náuseas. Informou que a dor surgira enquanto realizava uma caminhada leve. À admissão, apresentava pressão arterial de 140/90 mmHg, frequência cardíaca de 137 bpm e saturação de oxigênio de 96%. O exame físico não revelou anormalidades significativas. Exames laboratoriais iniciais indicaram níveis ligeiramente elevados de troponina T ultrassensível. O eletrocardiograma em repouso, feito no momento da chegada, está reproduzido abaixo.\n\nConsiderando o caso clínico, assinale a alternativa que contempla o diagnóstico e o manejo adequado.",
     "options": [
@@ -1359,6 +1473,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-63",
+    "topography": "7.1",
+    "topic": "Dissecção de aorta",
     "module": "Clínica Médica",
     "text": "Paciente masculino, de 70 anos, com hipertensão de longa data, apresentou quadro súbito de dor torácica retroesternal, de forte intensidade, tendo sido trazido à Emergência. À admissão, apresentava saturação de oxigênio de 96%. Foram realizados eletrocardiografia de repouso e raio X de tórax (imagens abaixo). O resultado da dosagem de troponina estava normal, e a dosagem de D-dímeros indicou 1.900 ng/ml (valor de referência: 500 ng/ml). Qual o provável diagnóstico e qual a investigação complementar?",
     "options": [
@@ -1382,6 +1498,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-64",
+    "topography": "2.2",
+    "topic": "Fibrilação atrial",
     "module": "Clínica Médica",
     "text": "Paciente feminina, de 82 anos, com hipertensão arterial e diabetes melito, veio à consulta queixando-se de cansaço e palpitações, quadro iniciado há 1 semana. Tinha história de infarto do miocárdio há 5 anos. Negou desmaios, mas referiu quedas eventuais. Exames recentes não mostraram isquemia ou insuficiência cardíaca. Ao exame físico, apresentava pulsos irregulares e cheios, pressão arterial de 130/80 mmHg, pulmões limpos e ausência de sopros cardíacos. Eletrocardiograma evidenciou fibrilação atrial, frequência cardíaca de 102 bpm, QRS estreito, QTc de 0,43 ms, zona inativa anterior e ausência de sinais de isquemia aguda. Assinale a assertiva correta sobre o tratamento mais adequado.",
     "options": [
@@ -1405,6 +1523,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-65",
+    "topography": "1.4",
+    "topic": "Herpes simples",
     "module": "Clínica Médica",
     "text": "Paciente masculino, de 24 anos, veio à consulta dermatológica queixando-se de leve ardência na região lateral esquerda do lábio superior. Referiu que, logo após o início dos sintomas, constatou a presença de erupção com vesículas agrupadas formando um “cacho”. Já havia apresentado episódio semelhante no mesmo local há 1 ano. Assinale a assertiva correta sobre o caso.",
     "options": [
@@ -1427,6 +1547,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-66",
+    "topography": "8",
+    "topic": "Obesidade",
     "module": "Clínica Médica",
     "text": "Assinale a assertiva correta sobre o tratamento da obesidade tendo como base resultados de ensaios clínicos randomizados.",
     "options": [
@@ -1449,6 +1571,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-67",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Clínica Médica",
     "text": "Paciente masculino, de 21 anos, procurou, às 20 horas, o médico voluntário do abrigo em que se encontrava após a enchente em Porto Alegre, queixando-se de cansaço, mal-estar, náuseas e 2 episódios de vômito. Informou que teve diagnóstico de diabetes melito confirmado há 1 ano, que trouxera ao abrigo suas canetas de insulina (com prescrição de insulina glargina 24 UI antes do café e lispro conforme contagem de carboidratos), mas que esqueceu de aplicar algumas doses. Referiu ter peso de 62 kg e altura de 178 cm. Ao exame, encontrava-se em regular estado geral, corado, desidratado, com pressão arterial de 102/68 mmHg, frequência cardíaca de 110 bpm, frequência respiratória de 28 mpm e glicemia capilar de 490 mg/dl. Demais aspectos do exame físico não revelaram alterações. Qual a conduta mais adequada no momento?",
     "options": [
@@ -1471,6 +1595,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-68",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Clínica Médica",
     "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do parágrafo abaixo.\n\nPaciente masculino, de 65 anos, procurou atendimento médico por dor epigástrica em queimação, com intensidade moderada, irradiada para o dorso, com alívio após as refeições. Apresentou episódios de despertar noturno pela dor. Referiu uso frequente de ibuprofeno e nimesulida por osteoartrose de quadril. Negou a ocorrência de pirose, disfagia, emagrecimento, hematêmese ou melena. Exames recentes não indicaram anemia. O quadro clínico é sugestivo de.........., estando indicada avaliação diagnóstica com........... Confirmada a presença de.........., deve-se...........",
     "options": [
@@ -1493,6 +1619,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-69",
+    "topography": "3.2",
+    "topic": "Esteatose hepática/MASLD",
     "module": "Clínica Médica",
     "text": "Paciente feminina, de 52 anos, com hipertensão arterial sistêmica (em tratamento com hidroclorotiazida e enalapril) e dislipidemia (em tratamento com atorvastatina), trouxe à consulta resultados de exames laboratoriais de rotina, que identificaram elevação de aminotransferases (AST de 59 U/l e ALT de 74 U/l), glicemia de jejum de 184 de mg/dl, HbA1c de 6,1%, ferritina de 483 ng/ml, além de ultrassonografia abdominal, que revelou esteatose hepática moderada. Não tinha história de consumo de álcool, e as sorologias para hepatites B e C foram negativas. Estava assintomática. Ao exame físico, apresentava pressão arterial de 142/94 mmHg, circunferência abdominal de 102 cm, peso de 89 kg, altura de 165 cm (IMC de 32 kg/m2), abdômen globoso e hepatimetria de 14 cm na linha hemiclavicular.\n\nCom base no quadro, assinale a assertiva correta sobre MASLD (Metabolic disfunction-associated steatotic liver disease).",
     "options": [
@@ -1515,6 +1643,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-70",
+    "topography": "9",
     "module": "Clínica Médica",
     "text": "Paciente feminina, de 24 anos, sem histórico de doenças crônicas e previamente assintomática, procurou a UBS por sentir-se fraca e cansada. Relatou quadro de congestão de vias aéreas superiores, tosse seca, dor no corpo e febre baixa não mensurada, ocorrido há 2 semanas. Na ocasião, fizera uso de 2 doses de dipirona (500 mg por via oral) e não procurara atendimento. Houve melhora dos sintomas das vias aéreas e cessação da sensação de febre. Ao exame clínico, os sinais vitais eram normais. Foram evidenciadas mucosas levemente descoradas; a ausculta pulmonar revelou sibilos expiratórios discretos, sem outros achados positivos. O hemograma indicou hemoglobina de 10 g/dl, hipocromia e microcitose, leucócitos totais de 3.400/mm3 (1.300 neutrófilos/mm3 e 1.100 linfócitos/mm3) e 98.000 plaquetas/mm3. Exames básicos de bioquímica tiveram resultados normais, e testes rápidos para hepatites e vírus da imunodeficiência humana, disponíveis na UBS, foram negativos. Em relação ao quadro clínico, assinale a assertiva correta.",
     "options": [
@@ -1537,6 +1666,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-71",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Clínica Médica",
     "text": "Paciente feminina, de 73 anos, veio à consulta de rotina queixando-se de dor lombar, iniciada há aproximadamente 2 semanas após uma queda da própria altura em casa. Relatou fazer atividade física regularmente e tentar manter hábitos de vida saudáveis, tendo como base uma dieta vegana. Não havia história de fraturas prévias. A menopausa ocorrera aos 43 anos, sem uso de terapia de reposição hormonal. Submetia-se a tratamento para câncer de mama com inibidor de aromatase há 2 anos e negou uso de outros medicamentos. Trouxe raio X de coluna recente, evidenciando fratura moderada de T12 e L1. Diante do quadro, qual a conduta inicial mais adequada?",
     "options": [
@@ -1559,6 +1690,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-72",
+    "topography": "10",
+    "topic": "Leptospirose",
     "module": "Clínica Médica",
     "text": "Paciente masculino, de 25 anos, previamente hígido, veio à Emergência por mal-estar, mialgias, febre de 39°C e tosse, quadro progressivo iniciado há 5 dias. Ao exame físico, apresentava-se ictérico e com sufusão conjuntival. Referiu que seu bairro e sua casa em Porto Alegre foram inundados há cerca de 14 dias devido às chuvas e que teve contato com água e lama. Considerando o caso e a principal hipótese diagnóstica, assinale a assertiva correta.",
     "options": [
@@ -1581,6 +1714,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-73",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Clínica Médica",
     "text": "Durante as inundações da região metropolitana de Porto Alegre, paciente masculino, de 70 anos, que havia ficado exposto à água por mais de 12 horas, apresentou parada cardiorrespiratória logo após ser resgatado. Foram iniciadas as manobras de ressuscitação conforme as recomendações da American Heart Association (AHA).\n\nCom base no caso, assinale a assertiva correta.",
     "options": [
@@ -1603,6 +1738,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-74",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Paciente feminina, de 55 anos, veio à UBS para revisão do controle da pressão arterial e da dislipidemia. Com história de hipertensão desde os 45 anos, vinha em uso de enalapril (20 mg, 2 vezes/dia), hidroclorotiazida (25 mg/dia) e atorvastatina (40 mg/dia). Negou outras comorbidades. O exame físico indicou peso de 86 kg, altura de 156 cm e pressão arterial 128/78 mmHg; demais aspectos sem particularidades. Trouxe resultados de exames recentes, semelhantes aos anteriores: glicemia de 98 mg/dl, HbA1c de 5,6%, creatinina de 1,5 mg/dl (TFG de 42 ml/min/1,73 m2), albuminúria em amostra de 56 mg/l, colesterol total de 156 mg/dl, HDL de 38 mg/dl e triglicerídios de 152 mg/dl. Com base nos dados clínicos e laboratoriais, qual a conduta mais adequada?",
     "options": [
@@ -1625,6 +1762,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-75",
+    "topography": "8",
+    "topic": "SIADH",
     "module": "Clínica Médica",
     "text": "Paciente masculino, de 65 anos, com doença pulmonar obstrutiva crônica (DPOC) avançada e câncer de pulmão de pequenas células recentemente diagnosticado, foi trazido à Emergência por ter apresentado uma crise convulsiva tônico-clônica generalizada. Em seu histórico, constavam perda de peso significativa, mal estar e fraqueza profunda nas últimas semanas. Ao exame físico, encontrava-se confuso, taquipneico, com frequência respiratória de 30 mpm. A tomografia computadorizada de crânio foi considerada normal.\n\nOs resultados dos exames laboratoriais iniciais encontram-se abaixo.\n• Sódio sérico: 120 mEq/l (VR: 135-145 mEq/l)\n• Potássio sérico: 3,2 mEq/l (VR: 3,5-5,1 mEq/l)\n• Cálcio sérico: 10,0 mg/dl (VR: 8,2-10,2 mg/dl)\n• Albumina sérica: 2,8 g/dl (VR: 3,5-5,2 g/dl)\n• Leucócitos: 10.000/mm³ (VR: 3.600-11.000/mm³)\n• Hemoglobina: 9,0 g/dl (VR: 11-16 g/dl)\n• Plaquetas: 250.000/mm³ (VR: 150.000-400.000/mm³)\n• Gasometria arterial: pH 7,32 (VR: 7,35-7,45); PCO₂ 60 mmHg (VR: 35-45 mmHg); PO₂ 85 mmHg (VR: 80-100 mmHg)\n\nQual a causa mais provável para a crise convulsiva?",
     "options": [
@@ -1647,6 +1786,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-76",
+    "topography": "2.1",
+    "topic": "Pneumotórax",
     "module": "Clínica Médica",
     "text": "Com base na análise da radiografia reproduzida ao lado, realizada em incidência anteroposterior e em posição ortostática, é possível afirmar que",
     "options": [
@@ -1669,6 +1810,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-77",
+    "topography": "2.1",
+    "topic": "Asma",
     "module": "Clínica Médica",
     "text": "Paciente masculino, de 38 anos, com asma desde a infância, consultou por piora dos sintomas nos últimos meses, com eliminação de escarro espesso com tampões mucosos. À avaliação complementar, foram constatados piora do distúrbio ventilatório obstrutivo, IgE de 1.200 UI/ml e eosinófilos no sangue periférico de 900/mm3. Tomografia computadorizada de tórax evidenciou algumas bronquiectasias centrais com impactações mucoides e opacidades em dedo de luva. Qual a mais provável complicação clínica nessa situação?",
     "options": [
@@ -1691,6 +1834,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-78",
+    "topography": "13",
+    "topic": "TEPT",
     "module": "Clínica Médica",
     "text": "Paciente feminina, de 30 anos, buscou atendimento na UBS, acompanhada pelo marido, por vir apresentando insônia, irritabilidade, anedonia e choro fácil. Relatou que não conseguia sair sozinha e vinha tendo crises de ansiedade frequentes, especialmente à noite, antes de deitar-se, sintomas iniciados há 10 dias, logo após ter sido resgatada numa estrada em razão de sua casa situar-se em região totalmente alagada pelas chuvas. Referiu ter ficado 3 dias abrigada em uma escola e, há 1 semana, ter ido morar com a sogra, por não conseguir retornar para sua casa por medo. Que conduta, dentre as abaixo, o médico da UBS deve priorizar?",
     "options": [
@@ -1713,6 +1858,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-79",
+    "topography": "6.1",
+    "topic": "Artrite séptica",
     "module": "Clínica Médica",
     "text": "Paciente masculino, de 55 anos, veio à Emergência por dor no joelho direito, iniciada há 2 dias, e sensação de febre (não aferida) nas últimas 12 horas. Negou trauma e episódios semelhantes prévios. Informou ser portador de hipertensão arterial sistêmica e diabetes melito tipo 2 em tratamento com hidroclorotiazida e metformina. Ao exame físico, constataram-se artrite com eritema e dor à mínima mobilização do joelho direito, úlcera secretiva no hálux direito e eritema de dorso do pé direito. Em relação à principal hipótese diagnóstica, assinale a assertiva correta.",
     "options": [
@@ -1735,6 +1882,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-80",
+    "topography": "6.1",
     "module": "Clínica Médica",
     "text": "Trabalhador rural, de 37 anos, veio à consulta queixando-se de dor em dedo do pé esquerdo há 2 semanas. Negou trauma ou comorbidades. Relatou episódios de diarreia recorrentes nos últimos meses. Ao exame físico, havia dor à palpação e à mobilização, edema e eritema do terceiro pododáctilo esquerdo, além de onicodistrofia e pitting ungueal em mãos e pés. Diante do quadro, assinale a alternativa que confirma o diagnóstico e aumenta a chance de acometimento axial.",
     "options": [
@@ -1758,6 +1906,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-81",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Assinale a assertiva correta sobre estudos de revisão sistemática.",
     "options": [
@@ -1780,6 +1930,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-82",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um novo antibiótico está sendo avaliado para tratamento de traqueobronquite bacteriana, apresentando menor curso e maior comodidade posológica em relação ao tratamento padrão (comparador), que tem cerca de 90% de eficácia (desfecho “taxa de cura”). O grupo pesquisador desenhou um ensaio clínico randomizado e propôs que uma efetividade de 81% seja definida como “não inferior” (Risco Relativo de 0,9 como margem de não inferioridade).\n\nCom base nas informações e na análise da figura, assinale a assertiva correta sobre estudos de não inferioridade.",
     "options": [
@@ -1802,6 +1954,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-83",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Em um estudo prospectivo avaliando eventos adversos de um novo medicamento, 15 dos participantes da pesquisa que receberam o medicamento apresentaram epigastralgia e 45 dos que receberam o medicamento não apresentaram tal sintoma. Dos 80 participantes que não tomaram o novo medicamento, apenas 2 apresentaram epigastralgia. Assinale a assertiva correta sobre o efeito adverso “epigastralgia” nesse estudo.",
     "options": [
@@ -1824,6 +1978,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-84",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um estudo de coortes prospectivo descreve que a coorte com uso de equipamentos de proteção individual (EPI) têm um risco relativo de 0,45, quando comparada à coorte sem uso de EPI, para acidentes de trabalho com dano moderado a grave.\n\nCom base no estudo, assinale a assertiva correta.",
     "options": [
@@ -1846,6 +2002,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-85",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Até agosto de 2024, os casos de Mpox na região da República Democrática do Congo e em países vizinhos totalizaram 15.600 com 537 mortes associadas, número maior do que o registrado em todo ano de 2023. Por essa razão, a Organização Mundial da Saúde declarou Mpox como nova Emergência em Saúde Pública de importância internacional. No Brasil, desde o início de 2024, já foram registrados 709 casos, com maior concentração na região Sudeste, principalmente nos estados de São Paulo e Rio de Janeiro. A respeito dessa situação, assinale a assertiva correta.",
     "options": [
@@ -1867,6 +2025,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-86",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Um serviço para ser considerado de Atenção Primária à Saúde necessita apresentar alguns atributos, os quais podem ser divididos em essenciais ou derivados. Em uma UBS em condições precárias de atendimento, tais como horário limitado de agendamento, ausência de prontuários para registro das consultas e não disponibilidade de materiais para procedimentos cirúrgicos ambulatoriais, quais atributos estão sendo comprometidos respectivamente?",
     "options": [
@@ -1889,6 +2049,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-87",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do parágrafo abaixo.\n\nOs recursos financeiros do Sistema Único de Saúde, na esfera federal, são originários da.......... e fiscalizados pelo(a)..........; as receitas geradas são creditadas diretamente no...........",
     "options": [
@@ -1911,6 +2073,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-88",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Na regulamentação do Sistema Único de Saúde - SUS (Lei nº 8.080/1990), há referência à oferta de serviços pela iniciativa privada. Assinale a assertiva correta sobre a participação complementar dos serviços privados no SUS.",
     "options": [
@@ -1933,6 +2097,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-89",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Determinado município de 20 mil habitantes possui 2 Equipes de Saúde da Família; 1 Hospital geral com 10 leitos clínicos, 3 cirúrgicos, 3 obstétricos, 3 pediátricos e 6 psiquiátricos; e 1 Ambulatório de especialidades. Em 2022, apresentou taxa de mortalidade infantil de 14/1.000 nascidos vivos, predominantemente no componente pós-neonatal, e altas taxas de internação hospitalar por Condições Sensíveis à Atenção Primária à Saúde (hipertensão arterial sistêmica, gastroenterites e infecção do trato urinário em adultos e por asma nos com menos de 18 anos). Considerando que está sendo planejada a reestruturação de seu Plano Municipal de Saúde, assinale a alternativa que contempla o investimento na força de trabalho mais adequado para esse município.",
     "options": [
@@ -1955,6 +2121,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-90",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Os determinantes sociais, tais como Status Socioeconômico (SES), Índice de Vulnerabilidade Social (IVS) e Índice de Desenvolvimento Social (IDS), atuam sobre o risco e a mortalidade das doenças crônico-degenerativas na população. Assinale a assertiva correta sobre os determinantes sociais.",
     "options": [
@@ -1977,6 +2145,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-91",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Saúde Coletiva",
     "text": "Paciente de 26 anos, com seu primogênito de 13 dias de vida, procurou a UBS por estar tendo dificuldades com a amamentação. Há 3 dias, referiu a ocorrência de dor e sangramento pelo mamilo da mama esquerda durante a amamentação, razão pela qual vinha extraindo o leite dessa mama manualmente e mantendo a amamentação apenas na mama direita. A dor e a vermelhidão tinham piorado nos últimos 2 dias. Negou febre, prurido ou sensação de queimação nos mamilos, mas relatou sudorese intensa e calafrios durante a noite. Ao exame, a temperatura axilar era 37,5º C. A mama esquerda apresentava área com eritema, calor e endurecimento sem flutuação; o mamilo era plano, estava com eritema e apresentava fissuras. A criança encontrava-se saudável e, desde a alta hospitalar, já havia ganhado 320 g. Além da analgesia e orientação da pega, assinale a alternativa que contempla o diagnóstico, a conduta e as orientações adequadas para a mãe.",
     "options": [
@@ -1999,6 +2169,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-92",
+    "topography": "10",
+    "topic": "Infecções sexualmente transmissíveis",
     "module": "Saúde Coletiva",
     "text": "Paciente masculino, de 25 anos, veio à UBS com queixa de lesão ulcerada no pênis, surgida há cerca de 1 semana, levemente dolorosa e com discreta secreção. Referiu ser este o primeiro episódio. Era sexualmente ativo, não tinha parceira(o) fixo(a) nem fazia uso de preservativos em todas as relações. Negou outros sintomas. A UBS não dispunha de microscopia. O médico recomendou ao paciente comunicar-se com seus contatos e solicitou-lhe sorologias. Qual(is) o(s) diagnóstico(s) mais provável(eis) e a conduta mais apropriada?",
     "options": [
@@ -2021,6 +2193,7 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-93",
+    "topography": "7.2",
     "module": "Saúde Coletiva",
     "text": "Paciente masculino, de 37 anos, veio à consulta na UBS por apresentar descamação no couro cabeludo de limites imprecisos, lesões descamativas na região do supercílio, na glabela, nos sulcos paranasais e mentoniano e nas regiões retroauriculares. Relatou que as lesões eram recorrentes e melhoravam no verão. Nunca fizera tratamento. Qual dos esquemas de tratamento abaixo é o mais apropriado?",
     "options": [
@@ -2042,6 +2215,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-94",
+    "topography": "9",
+    "topic": "Anemia megaloblástica",
     "module": "Saúde Coletiva",
     "text": "Paciente masculino, de 48 anos, veio à consulta ambulatorial queixando-se de sensação de letargia iniciada há pelo menos 3 semanas, associada à sensação de irritabilidade. Informou ter dificuldade em sair da cama pela manhã, algo diferente de seu padrão usual. Ao ser perguntado, disse estar se sentindo um pouco triste e desanimado. Referiu um episódio depressivo prévio, aos 34 anos. Para o diabetes melito tipo 2, fazia uso de metformina (850 mg, 3 vezes/dia) de forma regular; para o hipotireoidismo, de levotiroxina (100 mg/dia). A hemoglobina glicada aferida há 20 dias teve como resultado 6,0%; o hemograma não indicou alterações. Não fazia uso de outros medicamentos, nem outras condições de saúde foram identificadas. Assinale a alternativa com a principal hipótese diagnóstica que deverá conduzir a investigação do quadro no momento.",
     "options": [
@@ -2064,6 +2239,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-95",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Paciente feminina, negra, de 44 anos, consultou na UBS queixando-se de forte ansiedade, tristeza, choro fácil, pensamentos de desvalia, irritabilidade, cansaço excessivo, sensação de esgotamento e de incapacidade de executar as atividades de forma adequada, dificuldade de concentração e atenção, cefaleia e distúrbio do sono. Informou que trabalhava na mesma empresa há 5 anos, que iniciara como recepcionista e que fora promovida em poucos meses para auxiliar de escritório. Há 4 anos havia assumido a chefia do setor, que contava com 10 funcionários e alta demanda de trabalho. Desde então, vinha sofrendo cobranças excessivas e desrespeitosas de sua chefia imediata, inclusive com comentários em relação a sua etnia. Naquela época, começaram os sintomas descritos. Com base no relato, o médico da UBS prescreveu fluoxetina. A paciente retornou à UBS após 2 meses de uso do medicamento e relatou que a situação piorara drasticamente: solicitara um aumento salarial compatível com a função exercida que culminou com sua demissão imediatamente após o afastamento de 14 dias por doença. Diante do exposto, qual a primeira conduta a ser tomada?",
     "options": [
@@ -2086,6 +2263,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-96",
+    "topography": "13",
+    "topic": "Dependência química",
     "module": "Saúde Coletiva",
     "text": "Assinale a assertiva correta sobre as intervenções breves em pessoas com uso problemático de álcool.",
     "options": [
@@ -2108,6 +2287,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-97",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Saúde Coletiva",
     "text": "Primigesta de 25 anos, com 6 semanas de gestação, procurou uma UBS em Porto Alegre para o pré-natal. Não havia registro das vacinações prévias. Assinale a assertiva que contempla o conjunto de vacinas que a gestante deve receber antes do parto.",
     "options": [
@@ -2130,6 +2311,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-98",
+    "topography": "7.2",
+    "topic": "Dermatite de contato",
     "module": "Saúde Coletiva",
     "text": "Dermatose ocupacional é caracterizada por qualquer doença de pele, unhas e anexos, desencadeada ou agravada por atividades ocupacionais. As doenças podem ser classificadas de acordo com os mecanismos etiológicos: agentes mecânicos, de natureza física, biológica ou química. Com base nessa informação, associe as lesões de pele (coluna da esquerda) aos agentes causadores mais prováveis (coluna da direita).\n\nColuna da esquerda:\n1 - Eritema pérnio\n2 - Miliária\n3 - Dermatite de contato alérgica\n4 - Dermatite de contato irritativa\n5 - Queimadura química\n\nColuna da direita:\n( ) Detergentes\n( ) Sulfato de níquel\n( ) Hidróxido de sódio (soda cáustica)\n( ) Frio\n( ) Calor\n\nA sequência numérica correta, de cima para baixo, da coluna da direita, é",
     "options": [
@@ -2152,6 +2335,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-99",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "A notificação de incidentes ocorridos na assistência ao paciente (eventos adversos) é uma das maneiras de identificar falhas. A partir da análise das situações notificadas, os serviços de saúde podem planejar sistemas de cuidados mais seguros. Assinale a assertiva correta sobre sistemas de notificação de incidentes.",
     "options": [
@@ -2174,6 +2359,8 @@ export const HCPA_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hcpa2025-100",
+    "topography": "15",
+    "topic": "Ética médica",
     "module": "Saúde Coletiva",
     "text": "Homem de 21 anos sofreu picada de cobra (espécie não identificada) no membro inferior esquerdo (MIE) que causou lesão necrótica extensa e profunda. Após 24 horas, foi internado na UTI com alteração da coagulação, celulite extensa no MIE, sepse e necessidade de ventilação mecânica. No sétimo dia, passou a apresentar anúria, acidose, insuficiência renal aguda e hiperpotassemia, evoluindo com parada cardiorrespiratória refratária e indo a óbito. Assinale a assertiva correta sobre o fornecimento do atestado de óbito.",
     "options": [

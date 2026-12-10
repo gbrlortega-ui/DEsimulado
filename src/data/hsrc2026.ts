@@ -421,6 +421,7 @@ export const HSRC_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hsrc2026-18",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Um lactente de 10 meses de idade apresenta nódulo doloroso eritematoso na região glútea, evoluindo com flutuação central e febre baixa. Não há sinais sistêmicos de gravidade. O médico pediatra suspeita de furúnculo. A conduta inicial mais adequada nesse caso é",
     "options": [
@@ -838,6 +839,7 @@ export const HSRC_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hsrc2026-35",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Cláudia, 46 anos de idade, enfermeira, realizou biópsia de nódulo mamário de 1,8 cm, confirmando carcinoma ductal invasivo, receptor hormonal positivo, HER2 negativo. Estadiamento clínico mostra T1cN0M0 e boa reserva funcional. A paciente deseja preservar a mama, se possível. De acordo com as diretrizes atuais da FEBRASGO (2023) e da National Comprehensive Cancer Network (2024), a melhor conduta cirúrgica inicial nesse caso é",
     "options": [

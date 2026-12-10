@@ -5,6 +5,8 @@ import { Question } from '../types';
 export const IDOR_2026_QUESTIONS: Question[] = [
   {
     "id": "idor2026-1",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Mulher de 32 anos, tabagista, apresenta história de níveis pressóricos persistentemente elevados em ambientes externos, embora os mesmos estejam sempre dentro da normalidade durante as consultas médicas. Comparece à consulta de retorno trazendo resultado da monitorização residencial da pressão arterial, que evidencia pressão arterial repetidas vezes acima de 130 x 80 mmHg.\n\nCom base nos dados apresentados, o diagnóstico provável é:",
     "options": [
@@ -27,6 +29,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-2",
+    "topography": "2.2",
+    "topic": "Valvopatias",
     "module": "Clínica Médica",
     "text": "Homem de 64 anos comparece à consulta com a clínica médica em decorrência de dispneia aos esforços. Ao exame físico, é observado sopro diastólico (2+/6+) mais audível no segundo espaço intercostal, na região paraesternal à direita, além da presença de pulso arterial amplo e pulsatilidade da úvula.\n\nDiante do exposto, o sinal clínico descrito na úvula do paciente e a patologia valvar associada são:",
     "options": [
@@ -49,6 +53,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-3",
+    "topography": "2.1",
+    "topic": "Fibrose pulmonar",
     "module": "Clínica Médica",
     "text": "Homem de 65 anos, tabagista, se encontra em acompanhamento com pneumologista em decorrência de dispneia aos esforços e tosse seca. Nega quaisquer outros sinais e/ou sintomas, bem como comorbidades, exposições ambientais (além do tabagismo) e medicações de uso contínuo. Ao exame físico, apresenta crepitações em velcro bibasais e hipocratismo digital. Laboratorialmente, apresenta marcadores reumatológicos negativos. O laudo da espirometria assinala padrão restritivo, enquanto a tomografia computadorizada de tórax de alta resolução evidencia a presença de opacidades periféricas, localizadas predominantemente nas bases pulmonares e associadas a faveolamento e bronquiectasias de tração.\n\nDiante do exposto, a hipótese diagnóstica mais adequada é:",
     "options": [
@@ -70,6 +76,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-4",
+    "topography": "10",
+    "topic": "Dengue",
     "module": "Clínica Médica",
     "text": "Mulher de 29 anos, previamente hígida, comparece ao departamento de emergência em decorrência de epistaxe e gengivorragia. Refere ter iniciado, há cerca de quatro dias, quadro de febre alta, prostração, mialgias difusas e cefaleia retro-orbitária. Ao exame físico, a paciente se apresenta em regular estado geral, taquicárdica e com sinais de sangramento recente na cavidade nasal. Laboratorialmente, apresenta aumento da velocidade de hemossedimentação e plaquetopenia.\n\nCom base no caso clínico, visando à confirmação da hipótese diagnóstica mais provável, o exame a ser solicitado é:",
     "options": [
@@ -92,6 +100,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-5",
+    "topography": "4.1",
+    "topic": "Distúrbios ácido-base",
     "module": "Clínica Médica",
     "text": "Homem de 60 anos, ex-tabagista há 6 meses, quando foi diagnosticado com câncer de bexiga e submetido a cistectomia com ureterossigmoidostomia, comparece ao departamento de emergência em decorrência de dispneia e mal-estar geral. Ao exame físico, o paciente se encontra taquidispneico e hipocorado. Laboratorialmente, apresenta nível sérico de sódio de 138 mEq/L, cloro de 116 mEq/L e potássio de 4 mEq/L. A gasometria arterial evidencia pH de 7,2, com PaO2 de 120 mmHg, PaCO2 de 30 mmHg, bicarbonato de 14 mmol/L e BE de -8.\n\nCom base no exposto, a provável causa do distúrbio ácido-básico apresentado é:",
     "options": [
@@ -115,6 +125,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-6",
+    "topography": "4.1",
+    "topic": "Doença renal crônica",
     "module": "Clínica Médica",
     "text": "Homem de 58 anos, hipertenso e diabético, comparece à consulta com a nefrologia, encaminhado por seu cardiologista assistente, em decorrência de alterações observadas em exames laboratoriais recentemente realizados. O exame físico do paciente se encontra dentro da normalidade. Exames laboratoriais:\n\n• Hemoglobina: 10,2 g/dL\n• VCM: 82 fL\n• CHCM: 32 g/dL\n• Leucócitos: 4.560/mm³, diferencial normal\n• Plaquetas: 232.000/mm³\n• Creatinina: 1,8 mg/dL\n• Ureia: 62 mg/dL\n• Potássio: 3,7 mEq/L\n• Sódio: 138 mEq/L\n• Cálcio: 8,2 mg/dL\n• Fósforo: 2,7 mg/dL\n• Albumina: 3,4 g/dL\n• Globulina: 3,0 g/dL\n• Albuminúria: 200 mg/g\n\nÉ realizado cálculo estimativo da taxa de filtração glomerular através da equação de CKD-EPI, obtendo-se resultado de 43 mL/min/1,73 m².\n\nDiante do exposto, o dado que favorece a hipótese de que a azotemia do paciente é devida a doença renal crônica e a correta classificação de seu estágio são:",
     "options": [
@@ -137,6 +149,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-7",
+    "topography": "1.1",
+    "topic": "Esclerose múltipla",
     "module": "Clínica Médica",
     "text": "Mulher de 24 anos comparece à unidade de emergência em decorrência de perda visual bilateral de evolução há cerca de quatro dias. Ao exame físico, além do déficit visual, é observada hipoestesia em ambos os membros inferiores. Laboratorialmente, apresenta aumento da velocidade de hemossedimentação. Teste rápido de HIV e VDRL são negativos. Uma tomografia computadorizada do crânio se encontra dentro da normalidade. É aventada a hipótese de doença do espectro da neuromielite óptica, sendo solicitada ressonância magnética do encéfalo e das órbitas e programada realização de punção lombar.\n\nCom base na suspeita diagnóstica corretamente aventada, infere-se que:",
     "options": [
@@ -159,6 +173,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-8",
+    "topography": "2.1",
+    "topic": "Pneumonia comunitária",
     "module": "Clínica Médica",
     "text": "Mulher de 68 anos, hipertensa e diabética, comparece ao departamento de emergência em decorrência de tosse produtiva e dor pleurítica. Nega alergias, comorbidades pulmonares, uso de agentes imunossupressores, hospitalizações prévias ou uso de antibioticoterapia recente. Ao exame físico, se encontra lúcida, orientada, taquipneica (frequência respiratória de 32 irpm), taquicárdica (frequência cardíaca de 108 bpm), normotensa, com crepitações pulmonares em terço médio à direita. Laboratorialmente, apresenta leucocitose com neutrofilia, aumento da proteína C reativa, ureia de 75 mg/dL e creatinina de 1,5 mg/dL. Eletrólitos séricos se encontram dentro da normalidade. É realizada a radiografia de tórax abaixo demonstrada.\n\nCom base no caso descrito, a melhor conduta é:",
     "options": [
@@ -182,6 +198,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-9",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Clínica Médica",
     "text": "Homem de 28 anos, previamente hígido, se encontra internado em enfermaria de clínica médica em decorrência de dor em coluna toracolombar de início há cerca de 1 mês e meio, que apresentou piora progressiva nas últimas 3 semanas, evoluindo com fraqueza dos membros inferiores. Apresenta, ainda, espasmos musculares em membros inferiores, perda ponderal não quantificada, febre e sudorese noturna. Nega tabagismo, etilismo e uso de drogas ilícitas. Ao exame físico, observa-se força grau 0 em membros inferiores, não havendo alterações ao exame cardiovascular. Exame laboratorial evidencia aumento proeminente da velocidade de hemossedimentação e da proteína C reativa. Ressonância magnética da coluna vertebral evidencia irregularidades tanto da placa terminal, quanto da face anterior dos corpos vertebrais, com edema e realce da medula óssea envolvendo T12 e L1, gerando compressão da medula espinhal local, além da presença de coleções líquidas heterogêneas estendendo-se para o músculo psoas bilateralmente. Os achados do exame de imagem são compatíveis com espondilodiscite associada a abscessos paravertebrais.\n\nDiante do exposto, a provável hipótese etiológica do quadro e o tratamento indicado são:",
     "options": [
@@ -204,6 +222,7 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-10",
+    "topography": "3.2",
     "module": "Clínica Médica",
     "text": "Mulher de 32 anos, previamente hígida, se encontra internada em decorrência de dor abdominal, icterícia, disartria e distonia. Apresenta, ainda, distúrbio do sono e humor deprimido. Nega etilismo, tabagismo e uso de drogas ilícitas. Ao exame físico, se encontra hipocorada (2+/4+), ictérica (2+/4+) e com hepatoesplenomegalia, estando disártrica e com tremor de \"bater asas\". Laboratorialmente, observa-se hemoglobina de 8 g/dL, VCM de 88 fL, CHCM 32 g/dL, reticulócitos de 9%, ALT de 140 UI/L, AST de 420 UI/L e 120.000 plaquetas/mm³. Ultrassonografia de abdome confirma a presença de hepatoesplenomegalia. É realizada avaliação oftalmológica com exame de lâmpada de fenda que revela achado compatível com anéis de Kayser-Fleischer.\n\nDiante do exposto, a respeito do diagnóstico provável, infere-se que:",
     "options": [
@@ -226,6 +245,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-11",
+    "topography": "16",
+    "topic": "Feridas",
     "module": "Cirurgia",
     "text": "Homem de 37 anos, previamente hígido, foi submetido há 10 dias a apendicectomia por via aberta (laparotomia). Relata que a ferida cirúrgica está fechada, sem dor intensa, secreção ou sinais inflamatórios exuberantes. Ao exame físico, observa-se incisão limpa, com leve eritema ao redor e bordas firmes, sem flutuação, deiscências ou presença de secreção purulenta.\n\nConsiderando o tempo pós-operatório e o processo normal de cicatrização, o estágio predominante da cicatrização da incisão cirúrgica nesse momento é:",
     "options": [
@@ -247,6 +268,7 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-12",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem de 58 anos é diagnosticado com adenocarcinoma gástrico. A endoscopia digestiva alta mostra uma lesão úlcero-infiltrante localizada no terço proximal do estômago (cárdia e fundo gástrico), sendo procedida biópsia cujo laudo é compatível com adenocarcinoma. A tomografia computadorizada de abdome de estagiamento evidencia linfonodos regionais aumentados, sem sinais de metástases hepáticas ou peritoneais. O paciente tem bom estado clínico e função cardiopulmonar preservada.\n\nConsiderando a localização tumoral e o objetivo de tratamento curativo, a estratégia cirúrgica mais adequada quanto à extensão da gastrectomia e do esvaziamento linfonodal seria:",
     "options": [
@@ -269,6 +291,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-13",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "No 4º dia pós-operatório de uma herniorrafia inguinal indireta recidivada à direita, com colocação de prótese pela técnica de Lichtenstein (aberta), o paciente apresenta dor e edema no testículo direito. O exame físico revela testículo direito doloroso, não apresentando a incisão cirúrgica sinais flogísticos.\n\nA hipótese mais provável é:",
     "options": [
@@ -291,6 +315,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-14",
+    "topography": "1.5",
+    "topic": "Câncer de tireoide",
     "module": "Cirurgia",
     "text": "Mulher de 42 anos procura atendimento médico após notar um nódulo indolor na região anterior do pescoço. O ultrassom de tireoide mostra nódulo sólido hipoecoico de 2,5 cm de diâmetro, localizado no lobo direito, com presença de microcalcificações e margens irregulares. A punção aspirativa por agulha fina (PAAF) é compatível com carcinoma papilífero de tireoide. Não há linfonodomegalias cervicais palpáveis, e a tomografia computadorizada da região cervical e tórax não evidencia metástases.\n\nO tratamento cirúrgico mais adequado para esta paciente é:",
     "options": [
@@ -317,6 +343,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-15",
+    "topography": "3.3",
+    "topic": "Pancreatite biliar",
     "module": "Cirurgia",
     "text": "Mulher de 48 anos, previamente hígida, é admitida no pronto-socorro com quadro de dor abdominal em andar superior, náuseas e vômitos há 24 horas. Exames laboratoriais revelam elevação de amilase e lipase séricas, além de leve aumento de bilirrubinas e transaminases. A ultrassonografia de abdome mostra vesícula biliar com múltiplos cálculos, tendo o colédoco calibre normal. O diagnóstico de pancreatite aguda biliar leve é confirmado. A paciente evolui bem com tratamento clínico conservador, apresentando melhora progressiva do quadro.\n\nA conduta mais adequada em relação à possível indicação de colecistectomia no caso seria:",
     "options": [
@@ -339,6 +367,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-16",
+    "topography": "16",
+    "topic": "Trauma torácico",
     "module": "Cirurgia",
     "text": "Paciente de 19 anos, vítima de acidente automobilístico, ao dar entrada na unidade de emergência apresenta-se francamente dispneico e hipotenso. Ao exame físico, além da hipotensão arterial crítica (68 x 40 mmHg), taquicardia (134 bpm), taquipneia (32 irpm) e dessaturação (saturação periférica de O2 de 88% em máscara de O2 com reservatório), há turgência jugular patológica e redução da expansibilidade torácica à direita, onde o murmúrio vesicular é inaudível e a percussão revela timpanismo local; as bulhas cardíacas são normofonéticas.\n\nA conduta indicada nesse momento é:",
     "options": [
@@ -361,6 +391,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-17",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Mulher de 52 anos é encaminhada ao centro cirúrgico para ser submetida a histerectomia total por laparoscopia. O procedimento inicia-se às 8 horas da manhã, sendo realizada indução anestésica (anestesia geral) com uso de midazolam, fentanil, rocurônio e propofol. A paciente é posicionada em decúbito dorsal e Trendelenburg, sendo realizada a incisão transumbilical e passagem de trocarte de 12 mm pela técnica de Hasson, com insuflação de CO2. Após a passagem dos trocartes e do manipulador uterino, a paciente evolui com bradicardia de 34 bpm e hipotensão arterial de 60 x 30 mmHg, sendo necessário interromper o procedimento para tratar o quadro.\n\nA principal hipótese explicativa para o ocorrido é:",
     "options": [
@@ -383,6 +415,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-18",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Mulher de 48 anos foi internada para realização de cirurgia eletiva de abdominoplastia. No pré-operatório, os exames estavam todos normais, sendo a paciente classificada como risco cirúrgico ASA I. Foi realizada a indução anestésica, sob anestesia geral, com sevoflurano, fentanil, propofol e atracúrio. A cirurgia iniciou sem intercorrências, porém após 1 hora de ato anestésico-cirúrgico, desenvolveu-se quadro de taquicardia, sudorese profusa, aumento da capnometria, rigidez muscular e hipertermia (41,5 ºC).\n\nDiante do exposto, além de hidratação intravenosa vigorosa e resfriamento ativo da paciente, a melhor conduta para o caso é:",
     "options": [
@@ -405,6 +439,7 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-19",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Paciente de 56 anos é atendida por quadro de sangramento e dor perianal persistente há aproximadamente 2 meses. Relata pequena quantidade de sangue vermelho vivo nas fezes, o que atribuiu a hemorroidas. Todavia, o sangramento aumentou em frequência e intensidade, passando a ser acompanhado por dor contínua na região anal. A paciente relata ainda constipação com fezes em fita. Refere ser tabagista há 30 anos. Ao exame físico, apresenta lesão ulcerada e vegetante na borda anal, com 3 cm de diâmetro, sendo endurecida e de contornos irregulares. A biópsia da lesão confirma, ao exame histopatológico, um carcinoma escamoso.\n\nA etiologia mais comum desse tipo de câncer está relacionada à:",
     "options": [
@@ -427,6 +462,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-20",
+    "topography": "1.1",
+    "topic": "TCE",
     "module": "Cirurgia",
     "text": "Homem de 85 anos, hipertenso há longa data e revascularizado há 15 anos, é trazido à unidade de emergência por familiares, em função de quadro de diminuição da interação social, dificuldade de se alimentar e sonolência diurna. Durante o atendimento, a acompanhante refere que, há duas semanas, o paciente foi atendido na UPA e liberado após queda da própria altura no banheiro, com evidências de possível TCE (traumatismo cranioencefálico). Ao exame físico, o paciente encontra-se afebril, estável hemodinamicamente e eupneico, estando evidentemente sonolento, falando frases desconexas; sinais vitais estáveis. O paciente vem em uso regular de pantoprazol 40 mg/dia, AAS 100 mg/dia, clopidogrel 75 mg/dia e olmesartana 20 mg duas vezes/dia. É realizada ressonância magnética de encéfalo, que revela o achado mostrado na figura abaixo.\n\nO diagnóstico mais adequado do caso é:",
     "options": [
@@ -449,6 +486,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-21",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Adolescente de 15 anos chega desacompanhada para consulta ginecológica de primeira vez. Solicita início de método contraceptivo por ter iniciado vida sexual há 5 meses.\n\nA conduta que deve ser adotada de forma mais segura e correta é:",
     "options": [
@@ -471,6 +510,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-22",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 30 anos, G0P0A0, sobrepeso, chega para consulta de rotina com vistas à realização de exames de acompanhamento anual. Durante a coleta da anamnese, a paciente refere dificuldade para perder peso e para engravidar, além de apresentar acnes frequentes em região mandibular, no tronco, colo e dorso. Ao exame físico, apresenta lesões cutâneas escurecidas e aveludadas na região cervical e axilas.\n\nApós a realização da coleta do preventivo, a conduta que deve ser realizada é:",
     "options": [
@@ -493,6 +534,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-23",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 28 anos, G0P0A0, retorna para avaliação ginecológica trazendo resultados de exames de rotina. A ultrassonografia transvaginal e os exames laboratoriais não revelam alterações, enquanto o exame citopatológico de colo uterino evidencia resultado ASCUS. Os últimos exames preventivos, realizados há 3 e 1 anos, não mostravam alterações.\n\nO seguimento mais adequado para a paciente, com base nas indicações do Ministério da Saúde, deve ser:",
     "options": [
@@ -515,6 +558,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-24",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 20 anos chega à consulta ginecológica queixando-se de corrimento vaginal malcheiroso e em grande quantidade. Relata surgimento do quadro após o período menstrual, tendo o corrimento coloração acinzentada e odor fétido intenso. Nega prurido ou sintomas associados.\n\nO agente etiológico mais provável do quadro é:",
     "options": [
@@ -536,6 +581,7 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-25",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 48 anos apresenta nódulo indolor na mama direita, detectado há 3 meses, após trauma local. Apresenta histórico familiar de câncer de mama em tia materna (aos 41 anos de idade). Mamografia evidencia assimetria focal no quadrante superior externo da mama direita, classificada como BI-RADS 0.\n\nVisando à melhor investigação do quadro, o próximo passo deve ser a realização de:",
     "options": [
@@ -558,6 +604,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-26",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 28 anos comparece à unidade de emergência com história de atraso menstrual há 2 meses, referindo que fez teste de beta-hCG sérico com resultado positivo. Relata sangramento vaginal e dor em baixo ventre do tipo cólica. Ao exame físico, apresenta abdome doloroso à palpação profunda em hipogástrio, sem sinais de irritação peritoneal; toque vaginal com orifício cervical interno aberto, com sangramento vaginal de moderada quantidade. Foi realizada ultrassonografia transvaginal na unidade de emergência, sendo evidenciada imagem sugestiva de restos ovulares.\n\nO diagnóstico correto do caso é:",
     "options": [
@@ -579,6 +627,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-27",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O acompanhamento pré-natal é fundamental para o transcorrer adequado da gestação. A ultrassonografia morfológica do segundo trimestre, realizada entre 20 e 24 semanas, tem como principal objetivo:",
     "options": [
@@ -601,6 +651,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-28",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com 35 semanas de gestação apresenta dor abdominal e sangramento vaginal intenso, com coágulos. Ao exame, a pressão arterial se encontra em 150 x 100 mmHg, sendo o útero hipertônico, com BCF de 100 bpm e toque vaginal com 3 cm de dilatação.\n\nA hipótese diagnóstica correta e conduta indicada são:",
     "options": [
@@ -622,6 +674,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-29",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 40 semanas de idade gestacional, primigesta, foi admitida em trabalho de parto às 13h00, momento em que a atividade uterina (AU) era 2/10’/50’’, havendo 5 cm de dilatação, feto em -3 de DeLee e BCF normais. Às 16h00, estava com AU 3/10’/50’’, 7 cm de dilatação, feto em -2 de DeLee e BCF normais. Às 20h00, a AU era 4/10’/60’’, sendo o toque vaginal exatamente igual ao das 16h00.\n\nO diagnóstico correto é:",
     "options": [
@@ -644,6 +698,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-30",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma gestante de 27 anos, com 12 semanas de idade gestacional, apresenta sorologia positiva para toxoplasmose IgG e IgM. A conduta indicada é:",
     "options": [
@@ -666,6 +722,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-31",
+    "topography": "11",
+    "topic": "Diarreia aguda",
     "module": "Pediatria",
     "text": "Criança com 4 anos é trazida à unidade de emergência pela mãe, em função de diarreia e febre há três dias. Mãe nega vômitos, sangue ou muco nas fezes, bem como quaisquer outros sintomas associados. Criança apresenta sede intensa, solicitando líquidos. Sua saturação de O2 é de 98%, o tempo de enchimento capilar de 1 segundo e as mucosas coradas e hidratadas. A criança segue urinando normalmente, sem alterações à ausculta pulmonar e cardíaca, além de ter pressão arterial normal.\n\nA conduta mais acertada para o caso é:",
     "options": [
@@ -688,6 +746,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-32",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Lactente do sexo masculino com 2 meses chega à unidade de emergência trazido pela mãe, que se queixa de que o bebê se encontra com coriza e cansaço para mamar há dois dias. Nega febre ou sintomas associados. Ao exame físico, a criança está normocorada e hidratada, tendo ausculta pulmonar com sibilos difusos e esforço respiratório leve a moderado, com saturação periférica de oxigênio de 95%.\n\nA melhor orientação para o caso é:",
     "options": [
@@ -710,6 +770,7 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-33",
+    "topography": "11",
     "module": "Pediatria",
     "text": "O sarampo é uma doença viral potencialmente grave, que pode evoluir com agravamento do quadro e sequelas.\n\nExistem diversos estudos que relacionam a morbidade e mortalidade do sarampo à deficiência de vitamina:",
     "options": [
@@ -732,6 +793,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-34",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Mãe chega desesperada à unidade de emergência com filha de 6 anos engasgada com bala dura. A criança não consegue falar e apresenta dificuldade intensa para respirar; tenta tossir, mas não consegue. A criança apresenta olhar assustado, lábios arroxeados e leva mão ao pescoço.\n\nA conduta imediata deve ser:",
     "options": [
@@ -754,6 +817,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-35",
+    "topography": "3.1",
+    "topic": "Doença celíaca",
     "module": "Pediatria",
     "text": "Nos últimos anos, tem-se percebido um aumento no número de casos de doença celíaca. Sobre esta condição patológica, infere-se que:",
     "options": [
@@ -776,6 +841,7 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-36",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Chega para consulta, no ambulatório de pediatria de um hospital-escola, uma mãe trazendo seu filho de 7 anos, por orientação de pediatra que o acompanha há meses, para investigação de possível síndrome congênita. A criança é obesa, tem baixa estatura, hipogonadismo, atraso no desenvolvimento psicomotor, olhos amendoados e boca triangular. Mãe relata história de hipotonia importante ao nascimento.\n\nA síndrome mais provável de estar presente no caso é:",
     "options": [
@@ -798,6 +864,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-37",
+    "topography": "11",
+    "topic": "Alimentação complementar",
     "module": "Pediatria",
     "text": "Além de possuir baixo teor de cálcio, ferro, zinco, vitaminas C, D e E, e possuir excesso de cálcio, fósforo, sódio, cloro e potássio, o leite de vaca não modificado apresenta nível elevado de proteínas, principalmente caseína, o que pode sobrecarregar os rins do lactente.\n\nPor esse motivo, o leite de vaca só pode ser oferecido à criança acima de:",
     "options": [
@@ -820,6 +888,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-38",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "A síndrome de Down, condição caracterizada pela trissomia do cromossomo 21, apresenta muitas possíveis complicações relacionadas. Entre elas, encontram-se as cardiopatias congênitas.\n\nDentre as opções listadas, a cardiopatia congênita mais comumente presente na síndrome em apreço é:",
     "options": [
@@ -842,6 +912,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-39",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Pediatria",
     "text": "O diagnóstico de febre reumática, uma importante complicação da infecção da cavidade oral por estreptococos beta-hemolíticos do grupo A, é baseado nos critérios de Jones, os quais são divididos em critérios maiores e menores.\n\nDentre as opções abaixo, aquela que representa um critério menor para o diagnóstico de febre reumática é:",
     "options": [
@@ -864,6 +936,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-40",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "Lactente com 1 ano e dez meses apresenta quadro gripal há 24 horas. Ao exame físico, a criança está febril (39,3 °C) e apresenta exantema em tronco. Ela apresentou, há 30 minutos, crise tônico-clônica generalizada com duração de 30 segundos. Avó questiona sobre a necessidade de realização de tomografia computadorizada de crânio. No momento, não há quaisquer alterações ao exame neurológico. Há histórico de que o pai da criança apresentou quadro de convulsão febril na primeira infância.\n\nA orientação mais correta a ser dada à família é que:",
     "options": [
@@ -886,6 +960,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-41",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Estratégia Saúde da Família (eSF) é considerada a principal forma de organização da Atenção Básica no Sistema Único de Saúde (SUS).\n\nSegundo a Política Nacional de Atenção Básica, as equipes de eSF devem ser compostas minimamente por:",
     "options": [
@@ -908,6 +984,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-42",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Em relação aos diferentes desenhos de pesquisa em epidemiologia, o modelo conhecido como estudo ecológico pode ser descrito como:",
     "options": [
@@ -930,6 +1008,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-43",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A Política Nacional de Atenção Básica (PNAB) dá as orientações de organização da atenção primária a nível nacional.\n\nAlém dos princípios do SUS, a PNAB sinaliza como responsabilidade da atenção básica operacionalizar algumas diretrizes, entre elas:",
     "options": [
@@ -952,6 +1032,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-44",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Indicadores de saúde constituem instrumentos essenciais para descrever as condições de vida e doença de uma população, bem como para avaliar o desempenho dos serviços de saúde.\n\nOs principais grupos de indicadores empregados em análises populacionais englobam:",
     "options": [
@@ -974,6 +1056,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-45",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Sobre os testes diagnósticos, suas métricas e sua validade, afirma-se corretamente que:",
     "options": [
@@ -996,6 +1080,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-46",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A vigilância epidemiológica depende da identificação oportuna de agravos relevantes para a saúde pública e de sua notificação por profissionais médicos, tanto no SUS quanto no setor suplementar, sendo uma etapa indispensável para o desencadeamento de ações de controle, investigação e prevenção.\n\nCom base na normativa vigente sobre sistemas de notificação, uma condição que exige notificação imediata, realizada em até 24 horas após o atendimento é:",
     "options": [
@@ -1018,6 +1104,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-47",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Visando aumentar a detecção oportuna de sífilis, a gestão de saúde de um município decide oferecer ativamente testes para a doença em todas as suas unidades de saúde, para qualquer paciente que aceite realiza-lo.\n\nUma consequência esperada dessa medida seria:",
     "options": [
@@ -1041,6 +1129,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-48",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Para preencher a Declaração de Óbito de um paciente com doença pulmonar obstrutiva crônica que evoluiu com óbito devido a uma insuficiência respiratória aguda causada por uma pneumonia, a causa básica, a causa antecedente e a causa imediata seriam, respectivamente:",
     "options": [
@@ -1067,6 +1157,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-49",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "O diagnóstico clínico busca identificar a doença que acomete o paciente, sendo que, em muitos casos, os exames complementares auxiliam na confirmação ou exclusão de hipóteses diagnósticas.\n\nEm relação à validação de testes diagnósticos, a probabilidade de o paciente realmente ter a doença, considerando um resultado positivo já obtido no exame, chama-se:",
     "options": [
@@ -1089,6 +1181,8 @@ export const IDOR_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "idor2026-50",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "A articulação entre diferentes serviços e ações de saúde, de forma integrada e orientada para um mesmo objetivo, independentemente do ponto de atenção utilizado, representa o atributo da Atenção Primária à Saúde de:",
     "options": [

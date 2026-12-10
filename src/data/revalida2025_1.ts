@@ -270,6 +270,7 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-12",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Recém-nascido a termo, do sexo masculino, nascido de parto via vaginal, Apgar 9/10, apresenta salivação excessiva e muco no canto da boca após o nascimento. Durante a amamentação, apresenta regurgitação, cianose, tosse e insuficiência respiratória. Na sala de parto, não foi realizada passagem de sonda pelas narinas, nem pela boca. A ultrassonografia pré-natal evidenciava polidrâmnio. Considerando o caso descrito, assinale a alternativa que apresenta o diagnóstico provável.",
     "options": [
@@ -530,6 +531,8 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-23",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Pediatria",
     "text": "Agrupadas no acrônimo TORCHSZ, as infecções congênitas e/ou perinatais são causas de significativa morbimortalidade neonatal. Os sinais e sintomas dessas enfermidades são similares, porém algumas características são mais sugestivas de determinada doença. A partir do exposto, assinale a alternativa que relaciona corretamente sinais e sintomas e/ou achados de exames complementares com a doença.",
     "options": [
@@ -789,6 +792,7 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-34",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Menina de 14 anos vai à consulta na unidade básica de saúde (UBS), acompanhada de sua mãe, relatando preocupação, pois todas as suas amigas da mesma faixa etária já menstruaram, exceto ela. A paciente apresenta as mamas desenvolvidas e alguns pelos pubianos e, durante a consulta, apresenta muitas dúvidas em relação à menstruação. Nesse caso, após orientar a menina sobre ciclo menstrual e sobre métodos contraceptivos, a conduta adequada é",
     "options": [
@@ -835,6 +839,7 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-36",
+    "topography": "10",
     "module": "Clínica Médica",
     "text": "Mulher de 45 anos foi levada para consulta na casa de saúde indígena da capital do estado, com febre (até 39°C), tosse, dor de garganta, cefaleia, mialgia e artralgia iniciados há cerca de 36 horas. Outros 5 pacientes da mesma comunidade indígena apresentaram quadro semelhante no mesmo período. No dia da consulta, a paciente começou a se queixar de leve falta de ar. Ao exame físico apresentava parâmetros dentro da normalidade, exceto pela febre (39 °C) e por estertores crepitantes na base pulmonar direita. Frequência respiratória de 22 irpm e pressão arterial é de 120 x 80 mmHg. Considerando o caso apresentado, assinale a alternativa que indica, respectivamente, a hipótese diagnóstica e a conduta mais adequada.",
     "options": [
@@ -1169,6 +1174,7 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-50",
+    "topography": "10",
     "module": "Saúde Coletiva",
     "text": "Homem de 42 anos, pescador que mora próximo a um lago, é atendido em uma unidade básica de saúde (UBS) no norte de Minas Gerais. Ele relata dor abdominal intermitente, cansaço, febre baixa, hiporexia, episódios de diarreia há cerca de um mês e áreas de prurido em membros inferiores. No exame físico, apresenta hepatoesplenomegalia e distensão abdominal. Nos membros inferiores há lesões sugestivas de estrófulos. O hemograma mostra eosinofilia. Aguarda resultado de exame parasitológico de fezes pelo método Kato-Katz.\n\nNesse caso, qual deverá ser a conduta de acordo com o resultado do exame?",
     "options": [
@@ -1383,6 +1389,8 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-59",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher procura orientação na atenção primária preocupada com risco de câncer de mama. Pede orientação sobre quando deve iniciar rastreamento por mamografia. Relata que sua mãe teve câncer de mama aos 45 anos. Está assintomática e suas mamas não apresentam anormalidades ao exame.\n\nNesse caso, considerando-se o uso racional de exames complementares e a segurança da paciente, qual é a conduta mais adequada?",
     "options": [
@@ -1573,6 +1581,7 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-67",
+    "topography": "1.5",
     "module": "Pediatria",
     "text": "Menino de 4 anos é levado por sua mãe a uma unidade básica de saúde (UBS) para consulta. Ela refere que a criança apresenta, desde seu nascimento, uma tumoração no pescoço, cujo volume está aumentando. O exame físico releva tumoração arredondada de 1,5 cm de diâmetro, indolor, com pele íntegra, em linha média da região cervical anterior e móvel com o movimento de protrusão da língua. A mãe nega processos inflamatórios ou saída de secreção locais.\n\nConsiderando essa situação, assinale a alternativa que apresenta a principal hipótese diagnóstica.",
     "options": [
@@ -1738,6 +1747,7 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-74",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 35 anos procura atendimento na unidade básica de saúde com ultrassonografia transvaginal que revela uma imagem cística anecóica, em seu ovário direito, medindo aproximadamente 6 cm no maior diâmetro, com contornos regulares e paredes finas, sem septações, conteúdo sólido ou vascularização interna. A paciente está assintomática, possui ciclos menstruais regulares e fluxo normal. Nega doenças crônicas ou cirurgias prévias.\n\nDiante dessa situação, a conduta adequada é",
     "options": [
@@ -1760,6 +1770,7 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-75",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 35 anos, contente por sua primeira gravidez, começa o pré-natal na unidade básica de saúde (UBS) de seu bairro. Durante a consulta de enfermagem, é identificado, no exame das mamas, um nódulo na mama direita. Quando informada sobre esse achado, a paciente relata que sua mãe teve câncer de mama aos 38 anos.\n\nDiante desse quadro, a conduta médica indicada é",
     "options": [
@@ -2046,6 +2057,8 @@ export const REVALIDA_2025_1_QUESTIONS: Question[] = [
   },
   {
     "id": "revalida-2025-1-87",
+    "topography": "14",
+    "topic": "Emergências pediátricas",
     "module": "Pediatria",
     "text": "Menino de 6 anos é levado ao pronto-socorro pediátrico por sua mãe, que relata que a criança introduziu um objeto metálico pequeno no nariz enquanto brincava. O paciente apresenta obstrução nasal à direita, sem outros sintomas significativos. Radiografia em mentonaso dos seios da face revela uma imagem radiopaca circular com duplo contorno em fossa nasal direita. Nesse caso, qual é a conduta médica adequada?",
     "options": [

@@ -671,6 +671,7 @@ export const DANTE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "dante2026-29",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem, de 50 anos de idade, foi encaminhado ao ambulatório de Cirurgia Geral após alteração em endoscopia digestiva alta. Nega comorbidades prévias. Está assintomático e o exame físico está normal. A endoscopia realizada demonstrava lesão subepitelial de 2,5cm em grande curvatura de corpo gástrico. Prosseguiu investigação com ultrassonografia endoscópica, que evidenciou formação originária da quarta camada, sendo realizada biópsia com imunohistoquímica e identificação de positividade para DOG-1. Foram solicitados os exames complementares pertinentes, que não mostraram outras alterações.\n\nQual é a conduta indicada para esse paciente?",
     "options": [
@@ -716,6 +717,7 @@ export const DANTE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "dante2026-31",
+    "topography": "16",
     "module": "Cirurgia",
     "text": "Mulher, de 35 anos de idade, encontra-se em sala cirúrgica para realização de colecistectomia videolaparoscópica por colelitíase sintomática.\n\nPara confecção do pneumoperitônio, o gás a ser utilizado e a pressão estabelecida no insuflador devem ser, respectivamente:",
     "options": [
@@ -857,6 +859,7 @@ export const DANTE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "dante2026-37",
+    "topography": "8",
     "module": "Pediatria",
     "text": "Recém-nascido de 11 dias de vida, com sexo fenotípico feminino, é levado à Unidade Básica de Saúde para avaliação de teste do pezinho alterado, com elevação significativa da 17-hidroxiprogesterona (17-OHP). A mãe relata que, desde o 7º dia de vida, a bebê apresenta vômitos em jato, letargia progressiva, diminuição da sucção e perda de peso significativa. Ao exame físico, a criança encontra-se letárgica, com mucosas secas, tempo de enchimento capilar aumentado, pressão arterial de 60x30mmHg e frequência cardíaca de 180bpm. Apresenta genitália ambígua caracterizada por clitoromegalia e fusão parcial dos grandes lábios, sem gônadas palpáveis e sem hepatomegalia. Não há consanguinidade nem história familiar de mortes neonatais ou malformações.\n\nCom base nas informações clínicas e laboratoriais, qual é o diagnóstico mais provável?",
     "options": [
@@ -1501,6 +1504,7 @@ export const DANTE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "dante2026-64",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 29 anos comparece à unidade de emergência com quadro de dor pélvica que se iniciou subitamente há 1 hora, associada a náuseas e episódios de vômito, sem melhora após uso de sintomático. É nuligesta, não possui comorbidades, nega cirurgias abdominais prévias e relata que os hábitos urinário e intestinal estão normais. Usa dispositivo intrauterino hormonal (levonorgestrel 52mg) como método contraceptivo. Ao exame, tem fácies de dor, abdome doloroso em fossa ilíaca direita, com sinal de descompressão brusca positivo. Foram realizados exames laboratoriais, que evidenciaram: hemoglobina 12,2g/dL; leucócitos 5.490/mm³; plaquetas 230.000/mm³; razão normalizada internacional de 1,01 e hormônio gonadotrofina coriônica humano (B-HCG) indetectável. A paciente traz ressonância magnética de pelve realizada há 1 mês, que pode ser vista na imagem a seguir:\n\nQual é a principal hipótese diagnóstica e a conduta a ser realizada?",
     "options": [

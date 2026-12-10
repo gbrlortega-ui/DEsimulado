@@ -7,6 +7,8 @@ import { Question } from '../types';
 export const MACKENZIE_2026_QUESTIONS: Question[] = [
   {
     "id": "mackenzie2026-1",
+    "topography": "2.1",
+    "topic": "Fibrose pulmonar",
     "module": "Clínica Médica",
     "text": "Mulher, 34 anos, apresenta tosse seca e dispneia há 8 semanas, associadas à lesão cutânea infiltrada em asa nasal sugestiva de lúpus pérnio. Nega febre, calafrios e sudorese noturna. Radiografia de tórax sugestiva de alargamento da região hilar, complementada por tomografia computadorizada de tórax, que revela linfadenopatia mediastinal e nódulos com distribuição perilinfática nos lobos superiores.\n\nA prova de função pulmonar foi compatível com distúrbio restritivo leve. Na sequência da investigação, realizou-se broncoscopia com EBUS: o lavado broncoalveolar (BAL) foi negativo para BAAR, GeneXpert e prata-metenamina de Grocott (GMS).\n\nA punção aspirativa transbrônquica guiada por EBUS (EBUS-TBNA) de linfonodo mediastinal demonstrou granulomas epitelioides não caseosos, com células gigantes multinucleadas e ausência de necrose.\n\nCom base nos dados clínicos, radiológicos e histopatológicos, o diagnóstico mais provável é de",
     "options": [
@@ -31,6 +33,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-2",
+    "topography": "4.1",
+    "topic": "Glomerulonefrite",
     "module": "Clínica Médica",
     "text": "A nefropatia por IgA é uma das formas mais comuns de glomerulonefrite no mundo. Pode ocorrer em qualquer faixa etária, mas apresenta maior incidência entre a segunda e a terceira décadas de vida. O achado característico é a demonstração, na imunofluorescência da biópsia renal, de depósitos de IgA na região mesangial.\n\nEm relação ao tema, avalie as afirmativas a seguir.\nI. A hematúria microscópica é característica da doença, sendo tipicamente dismórfica à sedimentoscopia.\nII. Episódios de hematúria macroscópica podem ocorrer em associação com infecções de vias aéreas superiores.\nIII. A síndrome nefrótica constitui uma apresentação frequente da doença.\n\n\nEstá correto o que se afirma em",
     "options": [
@@ -54,6 +58,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-3",
+    "topography": "2.2",
+    "topic": "Valvopatias",
     "module": "Clínica Médica",
     "text": "Com relação à Semiologia Cardíaca, avalie as afirmativas a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n( ) Na estenose aórtica, o sopro é sistólico em diamante (crescendo–decrescendo), audível principalmente no foco aórtico, com irradiação típica para a fúrcula e as carótidas, podendo estar associado ao fenômeno de Gallavardin, presença de B4 e pulso parvus et tardus.\n( ) Na insuficiência aórtica, o sopro é diastólico aspirativo, melhor audível no foco aórtico acessório, com o paciente sentado e inclinado para frente (anteflexão do tronco) e em expiração forçada, com intensidade aumentada pela manobra de handgrip, podendo estar associado à B3, ao sopro de Austin Flint e a pulso em martelo d’água (Corrigan).\n( ) Na cardiomiopatia hipertrófica, o sopro é sistólico, audível em bordo esternal inferior esquerdo, com intensidade que aumenta durante a manobra de Valsalva ou ortostatismo e diminui com o agachamento, podendo estar associado à B4 e à presença de pulso bisferiens.\n\nAs afirmativas são, respectivamente,",
     "options": [
@@ -78,6 +84,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-4",
+    "topography": "9",
+    "topic": "Síndrome de lise tumoral",
     "module": "Clínica Médica",
     "text": "A Síndrome de Lise Tumoral representa uma emergência metabólica potencialmente fatal no paciente oncológico, sendo classicamente associada a terapias que induzem rápida destruição celular.\n\nSobre a Síndrome de Lise Tumoral, assinale a afirmativa correta.",
     "options": [
@@ -102,6 +110,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-5",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Um homem de 60 anos comparece à consulta de acompanhamento. Ele tem histórico de hipertensão arterial e insuficiência cardíaca com fração de ejeção reduzida (FEVE = 35%). Usa atualmente enalapril e metoprolol. Há três meses, seu médico introduziu uma novo medicamento para melhorar o controle pressórico e reduzir os sintomas de congestão.\n\nDesde então, o paciente relata dor e aumento do volume mamário bilateral, que lhe causa constrangimento. Nega secreção pelo mamilo, alterações cutâneas ou dor em outras regiões. O exame físico mostra pressão arterial de 122/70 mmHg, frequência cardíaca de 66 bpm, melhora do edema de membros inferiores e testículos sem alterações.\n\nO mecanismo de ação do medicamento mais provavelmente responsável pelo efeito adverso descrito, é",
     "options": [
@@ -125,6 +135,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-6",
+    "topography": "1.1",
     "module": "Clínica Médica",
     "text": "Durante o exame neurológico de um paciente adulto, foram observados:\n• estrabismo divergente ao teste de motricidade ocular;\n• assimetria da mímica facial;\n• elevação assimétrica do palato mole à fonação.\n\nCom base nesses achados de nervos cranianos, avalie as afirmativas a seguir.\nI. A paralisia do III par craniano pode cursar com estrabismo divergente, podendo estar associada à ptose e à midríase.\nII. Na lesão central do VII par craniano, ocorre acometimento de toda a hemiface ipsilateral; já a lesão periférica tende a poupar os movimentos da musculatura frontal e o fechamento ocular.\nIII. O comprometimento dos nervos IX e X pode se manifestar por elevação assimétrica do palato e alteração da voz (disfonia).\n\n\nEstá correto o que se afirma em",
     "options": [
@@ -172,6 +183,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-8",
+    "topography": "4.1",
+    "topic": "Lesão renal aguda",
     "module": "Clínica Médica",
     "text": "Um homem de 75 anos apresenta deterioração progressiva da função renal acompanhada de alterações cutâneas, três semanas após ter sido submetido a reparo eletivo de aneurisma de aorta abdominal. Tem antecedentes de hipertensão arterial, tabagismo e doença arterial periférica.\n\nO exame físico revela livedo reticularis em membros inferiores e dor em pododáctilos com coloração azulada, apesar de pulsos periféricos palpáveis. A investigação laboratorial mostra elevação progressiva da creatinina sérica e eosinofilia.\n\nA urinálise evidencia discreta leucocitúria, sem proteinúria significativa. A biópsia renal mostra fendas alongadas, em forma de agulhas, e vazias no interior de arteríolas ocluídas. Nesse caso, o diagnóstico mais provável é",
     "options": [
@@ -196,6 +209,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-9",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "Mulher de 60 anos, com longa história de hipertensão arterial mal controlada e tabagismo, é levada ao pronto-socorro após desenvolver cefaleia súbita, intensa, descrita como “a pior de sua vida”, durante subida de escada. Logo após o início da dor, apresentou breve perda de consciência.\n\nNo momento da avaliação, encontra-se sonolenta, com fotofobia, cefaleia difusa intensa e rigidez de nuca. O exame neurológico não identificou déficit focal. Sinais vitais: PA 186 x 106 mmHg e FC 88 bpm. A tomografia computadorizada de crânio sem contraste foi inconclusiva. A punção lombar revelou líquor xantocrômico, com aumento difuso do número de hemácias em todos os tubos coletados.\n\nAssinale o mecanismo mais provável para a condição apresentada.",
     "options": [
@@ -219,6 +234,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-10",
+    "topography": "9",
     "module": "Clínica Médica",
     "text": "Uma mulher de 30 anos procura o pronto-socorro devido a episódios recorrentes de cólicas abdominais, intensificados nos últimos dias, acompanhados de fadiga persistente. Refere ainda episódios ocasionais de dormência em mãos e pés, além de dificuldade de concentração. Recentemente, tratou infecção de vias aéreas com antibióticos e analgésicos. Nega febre, vômitos, diarreia, icterícia, mialgia ou alteração do hábito intestinal. Não faz uso de álcool nem tabaco, e segue dieta restritiva para controle de peso.\n\nAo exame, apresenta-se ansiosa, porém orientada. O abdome é discretamente doloroso à palpação profunda, sem sinais de irritação peritoneal. O exame neurológico mostra redução da sensibilidade dolorosa em distribuição tipo “bota e luva”. Exames laboratoriais revelam hiponatremia leve, albumina normal e ausência de proteinúria. Apesar de negar queixas urinárias irritativas, a paciente relata episódios frequentes de escurecimento da coloração da urina.\n\nO exame complementar mais adequado para confirmar a hipótese diagnóstica inicial é realizar",
     "options": [
@@ -243,6 +259,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-11",
+    "topography": "6.1",
+    "topic": "Vasculites",
     "module": "Clínica Médica",
     "text": "Um homem de 39 anos procura atendimento ambulatorial por congestão nasal persistente e dor facial há 6 meses. Nas últimas semanas, passou a apresentar tosse com hemoptise e dispneia progressiva. Refere também febre baixa recorrente, fadiga e perda de 5 kg nesse período.\n\nAo exame físico, observam-se úlceras na mucosa nasal, estertores crepitantes difusos em ambos os pulmões e púrpura palpável nos membros inferiores. Os exames laboratoriais revelam anemia normocítica, creatinina de 2,3 mg/dL e hematúria com cilindros hemáticos. A radiografia de tórax evidencia múltiplos nódulos, alguns cavitados, associados a opacidades bilaterais em regiões hilo pulmonares.\n\nEsses achados sugerem, entre as hipóteses diagnósticas, uma vasculite primária associada a autoanticorpos dirigidos contra antígenos, que estão presentes no seguinte tipo celular:",
     "options": [
@@ -266,6 +284,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-12",
+    "topography": "3.2",
+    "topic": "Hepatites virais",
     "module": "Clínica Médica",
     "text": "Um homem de 28 anos vem à consulta para avaliação clínica e traz dúvidas em relação a exames pré-admissionais recentes. Refere sentir-se bem e estar assintomático. Nega história prévia de icterícia, uso de drogas intravenosas ou transfusão sanguínea.\n\nA sorologia para hepatite B revelou:\n• HBsAg: negativo;\n• Anti-HBs: positivo;\n• Anti-HBc: negativo;\n• HBeAg: negativo;\n• Anti-HBe: negativo.\n\nDentre as opções a seguir, assinale a que melhor descreve a situação sorológica desse paciente em relação à hepatite B.",
     "options": [
@@ -289,6 +309,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-13",
+    "topography": "2.1",
+    "topic": "Câncer de pulmão",
     "module": "Clínica Médica",
     "text": "Um homem de 70 anos procura atendimento ambulatorial devido à tosse persistente e a uma fadiga, nos últimos 3 meses. Relata também perda de peso não intencional e alguns episódios de tosse acompanhados de hemoptise. É tabagista crônico, com carga de 45 maços/ano.\n\nNega febre ou infecções respiratórias recentes.\n\nAo exame físico, observa-se redução do murmúrio vesicular no terço superior do hemitórax direito.\n\nA tomografia de tórax evidencia massa cavitada localizada no lobo superior direito. Foi agendada broncoscopia para investigação diagnóstica complementar.\n\nExames laboratoriais revelam:\n• Hemoglobina: 13,4 g/dL (VR: 13,5–17,5 g/dL);\n• Leucócitos: 7.200/mm³ (VR: 4.000–11.000/mm³);\n• Plaquetas: 275.000/mm³ (VR: 150.000–450.000/mm³);\n• Sódio sérico: 139 mEq/L (VR: 135–145 mEq/L);\n• Potássio sérico: 4,1 mEq/L (VR: 3,5–5,0 mEq/L);\n• Cálcio sérico: 12,5 mg/dL (VR: 8,5–10,5 mg/dL);\n• Albumina sérica: 4,0g/dl (VR: 3,5-5,0 g/dL);\n• Paratormônio: 5 pg/mL (VR: 15–65 pg/mL);\n• Creatinina sérica: 0,9 mg/dL (VR: 0,7–1,3 mg/dL).\n\nCom base nesse quadro clínico, o diagnóstico mais provável é",
     "options": [
@@ -313,6 +335,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-14",
+    "topography": "3.1",
+    "topic": "Diarreia aguda",
     "module": "Clínica Médica",
     "text": "Uma mulher de 60 anos procura o pronto-socorro com quadro de dor abdominal tipo cólica em quadrante inferior e diarreia há quatro dias. Refere de seis a sete evacuações diárias, aquosas, sem muco ou sangue. Relata náuseas, mas sem vômitos ou febre. Os sintomas iniciaram cerca de uma semana após o término de um tratamento de dez dias com clindamicina para abscesso dentário. Nega doenças intestinais prévias, viagens recentes ou contato com pessoas com sintomas semelhantes.\n\nNo exame físico, encontra-se afebril, com dor à palpação no quadrante inferior esquerdo, sem sinais de irritação peritoneal. Exames laboratoriais mostram função renal preservada e hemograma sem alterações significativas.\n\nDos agentes a seguir, assinale o mais provável responsável pelo quadro clínico dessa paciente.",
     "options": [
@@ -336,6 +360,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-15",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Clínica Médica",
     "text": "Um homem de 39 anos procura atendimento devido à dor epigástrica em queimação e episódios de diarreia aquosa. Os sintomas vêm se mantendo há mais de um ano e pioram em jejum, apresentando melhora parcial com uso de antiácidos. Nos últimos três meses, houve piora dos sintomas preexistentes, associada a perda ponderal de 6 kg. O exame físico não revelou alterações relevantes.\n\nA endoscopia digestiva alta evidenciou múltiplas úlceras no duodeno e jejuno proximal.\n\nDiante desses achados endoscópicos, deve-se solicitar exame laboratorial de dosagem de",
     "options": [
@@ -359,6 +385,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-16",
+    "topography": "6.1",
+    "topic": "Lúpus eritematoso sistêmico",
     "module": "Clínica Médica",
     "text": "Sobre as manifestações clínicas e laboratoriais do lúpus eritematoso sistêmico (LES), avalie as afirmativas a seguir.\nI. O envolvimento das membranas serosas, como pleurite ou pericardite, pode ocorrer como manifestação da doença.\nII. A trombocitose (plaquetas > 450.000/mm³) é considerada critério hematológico característico do LES.\nIII. A proteinúria persistente (> 0,5 g/24h) não é reconhecida como manifestação renal da doença.\n\n\nEstá correto o que se afirma em",
     "options": [
@@ -382,6 +410,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-17",
+    "topography": "3.4",
+    "topic": "Câncer de pâncreas",
     "module": "Clínica Médica",
     "text": "Um homem de 64 anos procura atendimento ambulatorial por fadiga progressiva e perda ponderal não voluntária de 6 kg, nos últimos 2 meses. Relata náuseas ocasionais e desconforto abdominal difuso, sem relação com alimentação ou evacuação, e nega sangramentos. A filha notou coloração amarelada discreta na pele recentemente. Tabagista há 40 anos, faz uso ocasional de bebidas alcoólicas aos fins de semana.\n\nAo exame, apresenta icterícia, sem dor ou massas palpáveis. Exames laboratoriais mostram padrão colestático discreto. A tomografia abdominal evidencia lesão tumoral na cabeça do pâncreas com dilatação da via biliar. A biópsia por ultrassom endoscópico confirma adenocarcinoma pancreático.\n\nDos fatores a seguir, assinale o mais associado ao desenvolvimento desse tipo de tumor.",
     "options": [
@@ -405,6 +435,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-18",
+    "topography": "8",
+    "topic": "Insuficiência adrenal",
     "module": "Clínica Médica",
     "text": "Mulher de 38 anos, com diagnóstico prévio de hipotireoidismo em uso de levotiroxina, com exames recentes (TSH e T4 livre) dentro da normalidade, procura atendimento ambulatorial por fadiga intensa, perda de 4 kg nos últimos 2 meses e náuseas recorrentes.\n\nAo exame físico, destaca-se hiperpigmentação difusa da pele, mais evidente em áreas expostas ao Sol. Nega febre, tosse ou sudorese noturna.\n\nOs exames laboratoriais revelam:\n• sódio sérico de 128 mEq/L;\n• potássio de 6,1 mEq/L;\n• cortisol plasmático matinal de 2 µg/dL (valor de referência: 5–25 µg/dL);\n• hemoglobina de 13,2 g/dL;\n• leucócitos totais normais com eosinofilia leve (800/µL);\n• proteína C-reativa dentro da normalidade.\n\nCom base nesses achados, a fisiopatologia mais provável da condição apresentada é",
     "options": [
@@ -429,6 +461,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-19",
+    "topography": "6.1",
+    "topic": "Esclerose sistêmica",
     "module": "Clínica Médica",
     "text": "Uma mulher de 35 anos apresenta episódios recorrentes de mudança de coloração e dor nos dedos das mãos, ao serem expostos ao frio. Refere que os dedos ficam inicialmente pálidos e dormentes, depois arroxeados, tornando-se em seguida eritematosos e dolorosos.\n\nRelata, ainda, fadiga, rigidez em mãos e punhos, pirose e disfagia de condução para alimentos sólidos. Ao exame, observa-se espessamento cutâneo na região das mãos, com esclerodactilia e redução da abertura oral. O exame físico pulmonar, cardiovascular e abdominal é normal. Exames laboratoriais revelam fator antinuclear (ANA) positivo, com padrão centromérico na imunofluorescência.\n\nO diagnóstico mais provável é",
     "options": [
@@ -452,6 +486,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-20",
+    "topography": "9",
+    "topic": "Anemia ferropriva",
     "module": "Clínica Médica",
     "text": "Homem de 60 anos apresenta quadro de cansaço aos esforços há 4 meses, dor abdominal e sangramento persistente nas fezes. O exame físico revela mucosas descoradas e massa palpável em quadrante inferior esquerdo.\n\nDiante da hipótese de anemia ferropriva associada a sangramento gastrointestinal crônico, esperam-se da cinética do ferro as seguintes características:",
     "options": [
@@ -476,6 +512,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-21",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "O paciente é um homem de 62 anos, obeso (IMC 34), hipertenso controlado com losartana e diabético tipo 2 em uso de metformina. Ele foi indicado para colecistectomia eletiva devido à colelitíase sintomática recorrente.\n\nNa consulta pré-operatória, apresenta dispneia leve aos grandes esforços, sem dor torácica. Ao exame físico, PA 135 x 80 mmHg, FC 78 bpm, ausculta cardíaca normal, saturação O₂ 97% em ar ambiente. O ECG mostra hipertrofia ventricular esquerda. O paciente não apresenta história de infarto, angina instável ou insuficiência cardíaca descompensada.\n\nNesse caso, a conduta mais adequada em relação à avaliação do risco cirúrgico será",
     "options": [
@@ -499,6 +537,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-22",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Cirurgia",
     "text": "Uma mulher de 78 anos, portadora de hipertensão controlada, apresenta colelitíase sintomática e foi indicada para colecistectomia eletiva. Relata fadiga aos mínimos esforços, histórico de duas quedas nos últimos 6 meses e perda de peso não intencional de 5 kg no último ano.\n\nNo exame físico:\n• IMC 20 kg/m²;\n• pressão arterial 128/70 mmHg;\n• FC 74 bpm;\n• ausculta cardíaca normal.\n\nA avaliação laboratorial está dentro da normalidade.\n\nPara essa paciente, a conduta mais adequada quanto à avaliação de risco cirúrgico é",
     "options": [
@@ -522,6 +562,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-23",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "O paciente é um homem de 58 anos com diagnóstico de adenocarcinoma de cólon direito, que foi indicado para colectomia eletiva. Relata perda de 12% do peso corporal nos últimos 3 meses, inapetência e fadiga. IMC atual: 18 kg/m².\n\nAo exame físico, apresenta atrofia muscular difusa e hipoalbuminemia (2,8 g/dL). Não há evidências de sepse ou obstrução intestinal aguda.\n\nNesse caso, a conduta mais adequada em relação ao suporte nutricional pré-operatório será",
     "options": [
@@ -546,6 +588,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-24",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Sua equipe é a responsável por um paciente de 62 anos, submetido, há 7 dias, à colectomia esquerda por neoplasia. Evolui com febre, taquicardia, dor abdominal difusa e saída de secreção purulenta pela ferida operatória.\n\nExame físico: abdome distendido, defesa involuntária difusa. Hemograma mostra leucocitose. Nesse caso, a principal complicação cirúrgica e a conduta imediata adequada são, respectivamente,",
     "options": [
@@ -570,6 +614,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-25",
+    "topography": "2.1",
+    "topic": "Embolia pulmonar",
     "module": "Cirurgia",
     "text": "Paciente feminina, de 48 anos, obesa, foi submetida à histerectomia abdominal há 6 dias. Evolui com dispneia súbita, taquicardia, dor torácica pleurítica e saturação de O₂ em 84%. Exame físico: estertores discretos à ausculta pulmonar.\n\nNesse caso, a complicação cirúrgica mais provável e a conduta inicial mais adequada são",
     "options": [
@@ -593,6 +639,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-26",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Paciente, 70 anos, foi submetido à gastrectomia subtotal por câncer gástrico. No 4º dia de pós-operatório, apresenta febre (39 °C), taquicardia, hipotensão (PA 85 x 60 mmHg), taquipneia e alteração do nível de consciência. O exame físico revela pele fria, extremidades mal perfundidas, débito urinário reduzido.\n\nNesse caso, a principal hipótese diagnóstica e a conduta inicial imediata a ser adotada são",
     "options": [
@@ -616,6 +664,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-27",
+    "topography": "16",
+    "topic": "Perfuração de víscera oca",
     "module": "Cirurgia",
     "text": "No Serviço de Emergência, dá entrada uma mulher de 60 anos que apresenta dor torácica súbita e intensa após episódio de vômitos repetidos. O exame físico mostra taquicardia, febre, enfisema subcutâneo cervical. Na TC de tórax, há extravasamento de contraste do esôfago distal para mediastino.\n\nNesse caso, a principal hipótese diagnóstica e a conduta inicial mais adequada são",
     "options": [
@@ -639,6 +689,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-28",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Paciente, sexo masculino, de 58 anos, tabagista e etilista, com história clínica de esôfago de Barrett, diagnosticado há 5 anos. Refere disfagia progressiva para sólidos, odinofagia e emagrecimento de 2 kg em 3 meses. Uma endoscopia mostra lesão estenosante no terço distal do esôfago. A biópsia teve, como diagnóstico histopatológico, adenocarcinoma.\n\nA melhor conduta terapêutica com intenção curativa será",
     "options": [
@@ -662,6 +713,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-29",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva alta",
     "module": "Cirurgia",
     "text": "Homem de 52 anos, etilista crônico, cirrótico por hepatite C, é admitido no pronto-socorro com hematêmese volumosa e instabilidade hemodinâmica. A endoscopia digestiva alta mostra sangramento ativo de varizes esofágicas de grosso calibre.\n\nDiante desse caso, a conduta inicial mais apropriada será",
     "options": [
@@ -686,6 +739,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-30",
+    "topography": "3.1",
+    "topic": "Úlcera péptica",
     "module": "Cirurgia",
     "text": "Paciente de 44 anos apresenta dor epigástrica intensa, diarreia crônica e perda ponderal. Endoscopia mostra múltiplas úlceras duodenais distais. Dosagem sérica: gastrina = 1.500 pg/mL (VR < 150). Teste de secretina positivo (elevação paradoxal da gastrina). Uma TC de abdome sugere nódulo pancreático na cabeça.\n\nA conduta mais adequada, nesse caso, será",
     "options": [
@@ -709,6 +764,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-31",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Uma paciente de 63 anos apresenta emagrecimento de 12 kg em 3 meses, anorexia e plenitude pós-prandial precoce. Uma endoscopia digestiva alta mostra lesão vegetante e infiltrativa no antro gástrico. A biópsia caracteriza um adenocarcinoma gástrico. TC de abdome mostra ausência de metástases à distância e doença restrita ao estômago.\n\nA conduta cirúrgica mais apropriada para o caso será",
     "options": [
@@ -732,6 +788,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-32",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Paciente de 58 anos, submetido a laparotomia por apendicite complicada há 10 anos, apresenta dor abdominal difusa, vômitos biliosos, distensão abdominal e ausência de evacuação há 36h.\n\nExame físico: abdome distendido, timpanismo difuso, sem sinais peritoneais. RX de abdome mostra níveis hidroaéreos em alças delgadas e ausência de ar no cólon.\n\nDiante desse caso, a conduta inicial mais adequada será",
     "options": [
@@ -755,6 +813,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-33",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Na emergência do seu hospital dá entrada uma mulher de 75 anos, com história de constipação crônica, que apresenta distensão abdominal progressiva, dor difusa e vômitos. Uma telerradiografia do abdome mostra distensão de alça sigmoide em “grão de café”. Não há sinais clínicos de peritonite.\n\nDiante desse quadro, a sua conduta inicial será",
     "options": [
@@ -778,6 +838,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-34",
+    "topography": "16",
+    "topic": "Apendicite aguda",
     "module": "Cirurgia",
     "text": "No hospital, você é chamado para um parecer no serviço de Obstetrícia. A paciente é uma gestante de 28 semanas, com dor abdominal difusa iniciada em epigástrio, migrando para hipocôndrio direito. Tem febre baixa e uma leucocitose moderada. Realiza-se uma USG, que mostra o apêndice aumentado de 10 mm, sem líquido livre.\n\nDiante desse caso, a sua conduta será indicar",
     "options": [
@@ -801,6 +863,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-35",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Você atende a um paciente, de 36 anos, que foi submetido à gastrectomia vertical (Sleeve) há 2 anos. Queixa-se de parestesia em extremidades, dificuldade de marcha e língua dolorosa. O hemograma mostra anemia macrocítica.\n\nA principal hipótese diagnóstica é deficiência de",
     "options": [
@@ -824,6 +888,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-36",
+    "topography": "1.5",
+    "topic": "Nódulos tireoidianos",
     "module": "Cirurgia",
     "text": "Sua paciente é uma mulher de 42 anos que apresenta um nódulo tireoidiano de 2,5 cm, detectado em ultrassonografia. O exame mostra nódulo sólido, hipoecoico, com microcalcificações e margens irregulares. Não há linfonodos palpáveis.\n\nDiante desse caso, a melhor conduta inicial será",
     "options": [
@@ -847,6 +913,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-37",
+    "topography": "7.2",
+    "topic": "Melanoma",
     "module": "Cirurgia",
     "text": "Paciente de 45 anos apresenta lesão pigmentada irregular, 1,8 mm de espessura (Breslow) em região plantar. Não há linfonodomegalias palpáveis.\n\nDiante desse caso, a conduta cirúrgica indicada é",
     "options": [
@@ -871,6 +939,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-38",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Homem de 52 anos, obeso, etilista crônico, apresenta hérnia umbilical de 4 cm, redutível, assintomática, descoberta em exame de rotina.\n\nA conduta recomendada, segundo as diretrizes cirúrgicas, é",
     "options": [
@@ -894,6 +964,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-39",
+    "topography": "3.3",
+    "topic": "Colangite aguda",
     "module": "Cirurgia",
     "text": "Mulher de 48 anos chega ao pronto-socorro com febre alta, icterícia e dor em hipocôndrio direito. Na avaliação, apresenta pressão arterial (PA) 85 × 50 mmHg e confusão mental.\n\nRealizou exame físico doloroso em hipocôndrio direito, sem sinais peritoneais.\n\nDiante desse caso, a conduta prioritária será",
     "options": [
@@ -917,6 +989,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-40",
+    "topography": "8",
+    "topic": "Feocromocitoma",
     "module": "Cirurgia",
     "text": "Você atende a uma mulher de 42 anos que apresenta crises recorrentes de cefaleia, palpitações e sudorese intensa. PA em repouso: 180 x 110 mmHg. Exames de catecolaminas urinárias: elevadas. TC de abdome mostra massa de 4 cm em adrenal direita.\n\nDiante desse quadro, a conduta cirúrgica adequada é",
     "options": [
@@ -940,6 +1014,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-41",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Pediatria",
     "text": "Lactente de 18 meses é trazido para atendimento ambulatorial com sangramento intestinal vivo, indolor e intermitente, há aproximadamente 6 meses. Não há perda ponderal.\n\nHemograma apresenta anemia microcítica e hipocrômica. Está em bom estado geral e o exame físico é normal.\n\nA hipótese diagnóstica para o caso é",
     "options": [
@@ -963,6 +1039,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-42",
+    "topography": "3.1",
+    "topic": "Doença celíaca",
     "module": "Pediatria",
     "text": "Pré-escolar de 3 anos, com diarreia crônica, distensão abdominal e baixo peso, é submetido à investigação e o diagnóstico de doença celíaca é confirmado.\n\nO tratamento nesse caso é",
     "options": [
@@ -985,6 +1063,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-43",
+    "topography": "4.1",
+    "topic": "Síndrome nefrítica",
     "module": "Pediatria",
     "text": "Escolar de 8 anos é trazido à emergência com queixa de inapetência, “urina escura e inchaço nas pernas e face”, de início há uma semana, associados à oligúria. Realizou tratamento para impetigo duas semanas antes do início dos sintomas. Ao exame, encontra-se em regular estado geral, com edema em membros inferiores e periorbitário, e hipertensão arterial.\n\nA hipótese diagnóstica, nesse caso, é",
     "options": [
@@ -1008,6 +1088,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-44",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Um escolar de 9 anos, sexo masculino, é trazido à consulta pediátrica de rotina, e sua mãe questiona quando ele deverá receber a vacina de papilomavírus humano (HPV), no Sistema Único de Saúde.\n\nDe acordo com as recomendações do Programa Nacional de Imunizações do Ministério da Saúde, a vacinação contra o HPV, nesse caso,",
     "options": [
@@ -1031,6 +1113,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-45",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Durante consulta de puericultura de um lactente de 7 meses, ao conferir a história imunológica, você identifica que foi administrada uma dose da vacina de Influenza aos 6 meses de vida.\n\nDe acordo com as recomendações do Programa Nacional de Imunizações, a orientação sobre a vacinação de Influenza no caso apresentado é",
     "options": [
@@ -1054,6 +1138,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-46",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Pediatria",
     "text": "Menino, 7 meses, é trazido para consulta pediátrica de rotina, e a mãe quer saber quando será a próxima dose da vacina meningocócica no Sistema Único de Saúde. Ela traz a Caderneta de Vacinação do menor e, até o momento, foram administradas duas doses da vacina meningocócica C (a primeira aos 3 e a segunda aos 5 meses de vida).\n\nSobre a vacinação contra meningite, seguindo a recomendação do Programa Nacional de Imunizações vigente a partir de julho de 2025, nesse caso, a orientação é",
     "options": [
@@ -1077,6 +1163,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-47",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Pediatria",
     "text": "Lactente de 12 meses é trazido à consulta pediátrica porque a mãe, que coabita com ele, recebeu diagnóstico de tuberculose pulmonar (forma bacilífera), há 10 dias. O menor está assintomático, recebeu BCG ao nascer, tem radiografia de tórax normal e prova tuberculínica de 7 mm.\n\nA conduta para o lactente é",
     "options": [
@@ -1100,6 +1188,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-48",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Um lactente de 2 meses é internado com tosse paroxística precedida de sintomas gripais, e o diagnóstico de coqueluche é confirmado.\n\nA antibioticoterapia de primeira escolha para o tratamento da coqueluche deve ser feita com",
     "options": [
@@ -1123,6 +1212,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-49",
+    "topography": "10",
+    "topic": "Tuberculose",
     "module": "Pediatria",
     "text": "Um lactente de 10 meses é trazido ao ambulatório de Pediatria porque está apresentando febre e tosse há aproximadamente um mês, além de perda de peso (não aferida) no período. Já realizou tratamento por duas vezes, com antibioticoterapia oral, desde o início dos sintomas, sem melhora. A radiografia de tórax atual demonstra adenomegalia hilar à direita. A mãe, que é a cuidadora do menor, recebeu diagnóstico de tuberculose pulmonar há uma semana (baciloscopia do escarro +++). A prova tuberculínica do lactente em questão é de 9 mm, seu exame físico é normal, e encontra-se abaixo do Z score -3 nas curvas peso para idade e índice de massa corporal para idade.\n\nDe acordo com o Sistema de Pontuação para Diagnóstico de tuberculose em Crianças do Ministério da Saúde, o somatório foi de",
     "options": [
@@ -1146,6 +1237,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-50",
+    "topography": "11",
+    "topic": "Pneumonia infantil",
     "module": "Pediatria",
     "text": "A frequência respiratória (FR) deve sempre ser aferida em caso de criança com infecção respiratória aguda, visando o diagnóstico de pneumonia adquirida na comunidade.\n\nNa ausência de febre ou sibilância, no momento do exame físico, a FR classificada como taquipneia, de acordo com a faixa etária, é",
     "options": [
@@ -1169,6 +1262,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-51",
+    "topography": "11",
+    "topic": "Convulsão febril",
     "module": "Pediatria",
     "text": "As crises convulsivas febris são aquelas que ocorrem em crianças neurologicamente normais com menos de 6 anos de idade.\n\nSobre a convulsão febril, é correto afirmar que",
     "options": [
@@ -1191,6 +1286,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-52",
+    "topography": "9",
+    "topic": "Leucemias",
     "module": "Pediatria",
     "text": "Pré-escolar de 3 anos é trazido à emergência com queixa de dor óssea em membros inferiores, de início há aproximadamente 30 dias, que vem apresentando piora progressiva. Além da queixa álgica, apresenta febre associada.\n\nAo exame, apresenta palidez, petéquias e equimoses difusas, hepatoesplenomegalia e linfomegalias generalizadas. O hemograma realizado evidencia anemia, hiperleucocitose (50 mil leucócitos/mm³), presença de blastos e trombocitopenia.\n\nDe acordo com os dados apresentados, o diagnóstico mais provável é",
     "options": [
@@ -1214,6 +1311,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-53",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "A bronquiolite viral aguda (BVA) é uma infecção viral que acomete as vias aéreas de pequeno calibre dos lactentes. É uma das principais causas de morbimortalidade e internação hospitalar, dentre as afecções respiratórias no primeiro ano de vida.\n\nAcerca do diagnóstico da BVA, é correto afirmar que",
     "options": [
@@ -1237,6 +1336,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-54",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 1 mês de vida apresenta vômitos há 15 dias, não biliosos, em jato, que ocorrem 30 minutos após a mamada. A mãe se queixa de que ele apresenta uma fome insaciável, apesar dos vômitos. Ao exame do abdome, há uma tumoração móvel na topografia paramediana do quadrante superior direito.\n\nA hipótese diagnóstica, nesse caso, é",
     "options": [
@@ -1260,6 +1360,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-55",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A melanose pustulosa transitória neonatal é uma dermatose benigna que acomete 1 a 4% dos recém-nascidos.\n\nSobre a doença em questão, é correto afirmar que",
     "options": [
@@ -1282,6 +1383,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-56",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Lactente de 18 meses é trazido à emergência com febre há 3 dias, evoluindo com pápulas e vesículas distribuídas em região oral, mãos e pés (principalmente em palmas e plantas).\n\nA hipótese diagnóstica para o caso é",
     "options": [
@@ -1305,6 +1407,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-57",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A hipertensão arterial sistêmica é um problema de saúde pública mundial, que tem sofrido um aumento da prevalência nos casos pediátricos, principalmente associado ao sobrepeso e obesidade nessa faixa etária.\n\nNa faixa etária de 1 a 13 anos, a hipertensão arterial sistêmica é definida como um valor da média da pressão arterial sistólica e/ou diastólica, aferida em três ou mais ocasiões diferentes, maior ou igual ao",
     "options": [
@@ -1328,6 +1431,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-58",
+    "topography": "11",
+    "topic": "Cardiopatias congênitas",
     "module": "Pediatria",
     "text": "O teste do coraçãozinho foi realizado em um recém-nascido a termo com 24 horas de vida e evidenciou saturação no membro superior direito de 96% e no membro inferior esquerdo de 95%.\n\nEsse resultado está",
     "options": [
@@ -1351,6 +1456,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-59",
+    "topography": "11",
+    "topic": "Obesidade infantil",
     "module": "Pediatria",
     "text": "Dois irmãos, um de 4 anos e outro de 9 anos, são trazidos à consulta pediátrica de rotina, sem queixas. Seus dados antropométricos foram aferidos e plotados nos gráficos de crescimento. O menino de 4 anos encontrava-se com o índice de massa corporal (IMC) entre o escore Z +1 e +2; o de 9 anos, com o IMC acima do escore Z +3.\n\nAs classificações do IMC do menino de 4 anos e do de 9 anos são, respectivamente, de",
     "options": [
@@ -1375,6 +1482,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-60",
+    "topography": "7.2",
+    "topic": "Escabiose",
     "module": "Pediatria",
     "text": "Escolar de 8 anos apresenta lesões papulovesiculares eritematosas, muito pruriginosas, acometendo espaços interdigitais, axilas, punhos e regiões interglúteas. A mãe apresenta lesões semelhantes.\n\nA hipótese diagnóstica, nesse caso, é",
     "options": [
@@ -1398,6 +1507,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-61",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Parturiente em expulsivo optou por parir em posição de quatro apoios. Após a liberação do polo cefálico, observou-se retração da cabeça contra o períneo (sinal da tartaruga) e falha da restituição da cabeça.\n\nApós chamar por ajuda, a primeira conduta a ser tomada, nesse caso, é",
     "options": [
@@ -1422,6 +1533,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-62",
+    "topography": "5.2",
+    "topic": "Puerpério",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 26 anos, primípara, 7 semanas após parto vaginal sem intercorrências, refere que há 1 mês apresenta humor persistentemente deprimido, tem perda de interesse pelas atividades, sente culpa excessiva, fadiga, redução do apetite e insônia de manutenção.\n\nRefere dificuldade relevante para cuidar do recém-nascido e para retomar atividades habituais. Escore da Escala de Depressão Pós-natal de Edimburgo EPDS = 17 no dia de hoje. Nega uso de álcool ou drogas. Exame do estado mental: colaborativa, discurso coerente, orientada no tempo e no espaço, sem agitação psicomotora; sinais vitais normais.\n\nA conduta terapêutica mais apropriada, nesse momento, é",
     "options": [
@@ -1445,6 +1558,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-63",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante em trabalho de parto. O exame clínico e a ultrassonografia intraparto sugerem insinuação da cabeça fetal com deslocamento da sutura sagital em direção ao púbis, como mostram as imagens.\n\nAssinale a opção que descreve corretamente o achado, na ordem apresentada.",
     "options": [
@@ -1469,6 +1584,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-64",
+    "topography": "5.2",
+    "topic": "Assistência ao parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primípara a termo tem indicação de cesariana eletiva por feto em apresentação pélvica. No momento da internação na maternidade, encontrava-se com bolsa íntegra, fora de trabalho de parto. Trazia, de seu pré-natal, cultura vaginorretal para Streptococcus agalactiae negativa.\n\nEm relação à necessidade de antibioticoprofilaxia nessa cesariana, é correto afirmar que",
     "options": [
@@ -1492,6 +1609,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-65",
+    "topography": "14",
+    "topic": "Emergências obstétricas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 32 anos, G3P2, 39 semanas, em trabalho de parto ativo. Durante o exame, a bolsa se rompe espontaneamente com saída abundante de líquido claro. Imediatamente após a ruptura, a ausculta revela bradicardia fetal sustentada em torno de 70 bpm. Ao exame vaginal, o médico percebe estrutura pulsátil à frente da apresentação fetal em posição cefálica alta.\n\nA conduta mais adequada, para esse caso, é",
     "options": [
@@ -1515,6 +1634,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-66",
+    "topography": "5.2",
+    "topic": "Abortamento",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 28 anos, G2P1, 17 semanas de gestação, procura emergência obstétrica com quadro de sangramento transvaginal de pequena intensidade associado à cólica uterina. Ao exame especular, observa-se o colo uterino aparentemente fechado. A ultrassonografia evidenciou o concepto sem batimentos cardíacos, compatível com morte fetal. Hemodinâmica estável.\n\nA melhor conduta para esse caso é",
     "options": [
@@ -1538,6 +1659,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-67",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 26 anos, G2P1, iniciou pré-natal no 2º trimestre com VDRL reagente 1:64 e FTA-ABS positivo. Foi tratada adequadamente com penicilina benzatina em dose compatível com a fase da doença. Após 3 meses, apresenta VDRL 1:16, e no 6º mês de gestação, o VDRL é 1:8. O FTA-ABS permanece positivo.\n\nAssinale a interpretação correta desse seguimento sorológico.",
     "options": [
@@ -1562,6 +1685,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-68",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 29 anos, G2P1, realiza pré-natal de rotina e apresenta sorologia positiva para HTLV-1, confirmada em dois testes diferentes. Evolui sem intercorrências durante a gestação, chegando ao parto com recém-nascido saudável.\n\nEm relação à orientação quanto ao aleitamento materno, assinale a afirmativa correta.",
     "options": [
@@ -1585,6 +1710,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-69",
+    "topography": "5.2",
+    "topic": "Diabetes gestacional",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 32 anos, G2P1, 29 semanas, em seguimento pré-natal, apresenta TOTG 75 g de dextrosol com os seguintes resultados: jejum: 90 mg/dL, 1 h: 185 mg/dL, 2 h: 150 mg/dL. Foi orientada a iniciar plano alimentar fracionado. No controle glicêmico domiciliar, trouxe ao seu médico os seguintes valores médios de glicemia: jejum: 102-108 mg/dL, 2 h pós-prandial:\n\n135-148 mg/dL.\n\nConsiderando o quadro, a conduta correta a ser adotada é",
     "options": [
@@ -1608,6 +1735,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-70",
+    "topography": "5.2",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 22 anos, G1P0, procura a emergência com quadro de emagrecimento, sudorese intensa, palpitações, taquicardia e hipertensão arterial. Refere também sangramento transvaginal irregular há 3 semanas, de moderada intensidade.\n\nAo exame físico, apresenta tireoide sem aumento palpável e útero aumentado.\n\nUltrassonografia obstétrica é compatível com a imagem a seguir:\n\nAssinale o mecanismo fisiopatológico mais provável para explicar os sintomas dessa paciente.",
     "options": [
@@ -1632,6 +1760,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-71",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 29 anos, HIV+, carga viral indetectável, CD4 560 células por mm³, em uso de tenofovir/lamivudina/efavirenz (uma vez que apresentou intolerância ao dolutegravir).\n\nRelata sangramento menstrual abundante e deseja um método altamente eficaz de longa duração, com mínimo de interações medicamentosas e que melhore o padrão de sangramento.\n\nConsiderando a condição da paciente e seu desejo, a melhor opção contraceptiva é",
     "options": [
@@ -1656,6 +1786,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-72",
+    "topography": "5.1",
+    "topic": "Câncer de colo uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 34 anos, assintomática, imunocompetente, útero in situ. Ingressou no programa primário de rastreio de câncer de colo uterino mediante análise de HPV-DNA do Ministério da Saúde. A amostra coletada veio positiva em painel estendido para HPV de alto risco não 16/18. A paciente não tem história prévia de lesões ou rastreios alterados.\n\nA melhor conduta é",
     "options": [
@@ -1679,6 +1811,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-73",
+    "topography": "5.1",
+    "topic": "Contracepção",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 27 anos, G1P0, usuária de DIU de cobre há 2 anos, procura a emergência relatando atraso menstrual de 6 semanas, náuseas e mamas doloridas. Ao exame especular, observa-se colo íntegro, com fio do DIU visível no orifício externo. O teste rápido de gravidez é positivo. A conduta diagnóstica imediata é",
     "options": [
@@ -1702,6 +1836,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-74",
+    "topography": "5.1",
+    "topic": "Tricomoníase",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 24 anos, nuligesta, procura atendimento na clínica da família queixando-se de corrimento vaginal abundante, amarelado, bolhoso, com odor desagradável, associado a prurido vulvar e dispareunia. Ao exame especular, observa-se colo hiperemiado com aspecto em “morango”. Foi realizada coleta de secreção vaginal para análise a fresco em soro fisiológico.\n\nAssinale o achado laboratorial compatível com o diagnóstico mais provável desse caso.",
     "options": [
@@ -1726,6 +1862,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-75",
+    "topography": "5.1",
+    "topic": "Sangramento uterino anormal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 17 anos procura consulta por ausência de menstruação desde a puberdade.\n\nRefere desenvolvimento mamário desde os 13 anos e presença de pelos pubianos normais.\n\nNega galactorreia, hirsutismo ou sintomas vasomotores. Ao exame físico, a genitália externa apresenta-se normal. Ultrassonografia pélvica mostra útero ausente e ovários normais.\n\nO diagnóstico mais provável é",
     "options": [
@@ -1748,6 +1886,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-76",
+    "topography": "5.1",
+    "topic": "Doença inflamatória pélvica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 23 anos, previamente saudável, procura pronto-socorro com dor abdominal em hipocôndrio direito há 3 dias, irradiada para ombro direito, de forte intensidade, associada a febre baixa e a corrimento vaginal purulento. Nega litíase biliar prévia.\n\nAo exame, apresenta dor à palpação do hipocôndrio direito sem icterícia. O exame ginecológico revela dor à mobilização do colo uterino. Ultrassonografia de abdome superior mostra vesícula biliar de paredes finas, sem cálculos, vias biliares sem dilatação.\n\nO diagnóstico mais provável é",
     "options": [
@@ -1771,6 +1911,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-77",
+    "topography": "15",
+    "topic": "Saúde da mulher",
     "module": "Ginecologia e Obstetrícia",
     "text": "Adolescente de 15 anos procura o pronto atendimento acompanhada da mãe, relatando que sofreu violência sexual há cerca de 12 horas. Refere penetração vaginal sem uso de preservativo. Ao exame, encontra-se emocionalmente abalada, sem sinais de trauma grave.\n\nMenstruações regulares, sendo a última menstruação há 20 dias. Não faz uso de anticoncepção hormonal.\n\nA conduta imediata mais adequada nesse caso é",
     "options": [
@@ -1795,6 +1937,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-78",
+    "topography": "16",
+    "topic": "Pré-operatório",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 28 anos, G2P1, internada para cesariana eletiva a termo. Durante o ato cirúrgico, houve falha na checagem pré-operatória e foi realizada histerectomia total em vez de apenas a cesariana planejada. Após o procedimento, constatou-se que a paciente não apresentava nenhuma indicação para retirada do útero.\n\nA classificação correta desse evento, em termos de segurança do paciente, é",
     "options": [
@@ -1818,6 +1962,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-79",
+    "topography": "5.1",
+    "topic": "Câncer de endométrio",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 49 anos, obesa (IMC 36) e diabética tipo 2, procura atendimento com queixa de menstruações irregulares e abundantes nos últimos 8 meses, associadas a episódios de sangramento intermenstrual. Refere fadiga progressiva e palpitações ocasionais. Ao exame, apresenta palidez cutâneo-mucosa. Ultrassonografia transvaginal mostra endométrio medindo 14 mm.\n\nA conduta inicial mais adequada, nesse caso, é",
     "options": [
@@ -1841,6 +1987,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-80",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 24 anos, nulípara, com história familiar de câncer de mama e ovário em parentes de primeiro grau, realizou testagem genética que confirmou mutação patogênica no gene BRCA1. Está assintomática e deseja saber quais medidas pode adotar para reduzir seu risco de câncer de mama.\n\nDas opções a seguir, assinale a que representa a estratégia de prevenção primária mais eficaz do câncer de mama para essa paciente.",
     "options": [
@@ -1865,6 +2012,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-81",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Desde 2018, o Brasil conta com a Política Nacional de Vigilância em Saúde (PNVS), essencial para que doenças sigam prevenidas e controladas em todo o país.\n\nAs principais ações da PNVS são",
     "options": [
@@ -1889,6 +2038,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-82",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "Em relação ao rastreamento do câncer de colo do útero no Brasil, assinale a afirmativa correta, conforme as diretrizes do Ministério da Saúde (INCA, 2023).",
     "options": [
@@ -1912,6 +2063,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-83",
+    "topography": "15",
+    "topic": "Saúde do idoso",
     "module": "Saúde Coletiva",
     "text": "A população brasileira está envelhecendo rapidamente: o número de idosos mais que dobrou em poucas décadas e a idade média da população aumentou significativamente. Com isso, temos o desafio de garantir um envelhecimento saudável com prevenção de doenças, acompanhamento médico adequado e cuidado integrado.\n\nTendo em mente essas informações, considere que um idoso de 75 anos apresenta queixas de perda de memória, e dificuldade de realizar as atividades diárias.\n\nA abordagem mais apropriada para avaliar a capacidade funcional desse paciente é",
     "options": [
@@ -1935,6 +2088,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-84",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Saúde Coletiva",
     "text": "O rastreamento de osteoporose em mulheres pós-menopáusicas com densitometria óssea (DXA) é indicado a partir da seguinte situação/idade, segundo as diretrizes brasileiras (SBOT, 2023):",
     "options": [
@@ -1958,6 +2113,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-85",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O objetivo principal da regionalização do SUS é",
     "options": [
@@ -1981,6 +2138,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-86",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Sobre os Conselhos de Saúde, previstos na legislação do SUS, assinale a afirmativa correta.",
     "options": [
@@ -2004,6 +2163,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-87",
+    "topography": "15",
+    "topic": "Rastreamento",
     "module": "Saúde Coletiva",
     "text": "O Ministério da Saúde mudou as diretrizes em relação ao rastreamento de câncer de mama, diante do aumento de casos nas mulheres mais jovens.\n\nConsiderando as diretrizes atuais para a prevenção do câncer de mama, a recomendação mais apropriada para uma mulher de 40 anos, com história familiar de câncer de mama em uma tia materna, mas sem outros fatores de risco conhecidos, é",
     "options": [
@@ -2028,6 +2189,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-88",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Saúde Coletiva",
     "text": "Uma gestante de 26 anos, G2P1A0 com 12 semanas, inicia pré natal na ESF (Estratégia da Saúde da Família).\n\nSegundo as diretrizes do Programa de Humanização no Pré-Natal e Nascimento (PHPN) e da Rede Cegonha, assinale a opção correta em relação ao número mínimo de consultas e intervenções obrigatórias para um pré-natal considerado adequado.",
     "options": [
@@ -2051,6 +2214,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-89",
+    "topography": "8",
+    "topic": "Diabetes mellitus tipo 1 e 2",
     "module": "Clínica Médica",
     "text": "Homem de 54 anos, IMC 30 kg/m², diagnóstico recente de Diabetes Tipo 2 (HbA1c = 8,1%).\n\nSem comorbidades, sem uso de medicações. Pressão arterial: 128/78 mmHg.\n\nApós aconselhamento sobre dieta e atividade física, a conduta inicial farmacológica mais adequada, segundo as diretrizes mais recentes, deve ser iniciar",
     "options": [
@@ -2074,6 +2239,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-90",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Mulher de 60 anos, hipertensa há 10 anos, DM2 controlado com metformina. PA média: 148 x 92 mmHg. TFG 58mL/min/1,73 m².\n\nA melhor classe medicamentosa para iniciar ou intensificar o tratamento anti-hipertensivo é a de",
     "options": [
@@ -2098,6 +2265,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-91",
+    "topography": "1.2",
+    "topic": "Retinopatia diabética",
     "module": "Clínica Médica",
     "text": "Mulher de 58 anos, DM2 há 12 anos, relata visão borrada progressiva. HbA1c: 7,8%, PA:\n\n136/84 mmHg, TFG:78 mL/min.\n\nO exame oftalmológico confirma retinopatia diabética não proliferativa.\n\nA estratégia preventiva mais eficaz, para retardar a progressão dessa complicação, é",
     "options": [
@@ -2121,6 +2290,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-92",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Uma Unidade Básica de Saúde (UBS) inicia acompanhamento de um adolescente com asma leve persistente. O médico revisa o tratamento prescrito no pronto-socorro e orienta o uso regular de corticoide inalatório, agendando seguimento periódico.\n\nEssa situação ilustra predominantemente o seguinte atributo essencial da Atenção Primária:",
     "options": [
@@ -2144,6 +2315,7 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-93",
+    "topography": "15",
     "module": "Saúde Coletiva",
     "text": "Um homem negro de 55 anos, sem histórico familiar de câncer de próstata, comparece ao Núcleo de Apoio à Saúde da Família (NASF) buscando orientações sobre como reduzir seu risco de desenvolver a doença. Ele está preocupado com o fator racial de risco e deseja adotar medidas de prevenção primária baseada em evidências. Ele relata dieta rica em gorduras saturadas, sobrepeso e baixo consumo de vegetais.\n\nConsiderando os princípios da Medicina Preventiva e um maior nível de evidência disponível para redução do câncer de próstata clinicamente significativo, das seguintes orientações, assinale a que deve ser enfatizada pelo profissional de saúde como a estratégia de prevenção primária mais robusta.",
     "options": [
@@ -2167,6 +2339,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-94",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Um homem de 55 anos, com histórico de Diabetes tipo 2 e dislipidemia, apresenta pressão arterial de 160 x 100 mmHg em uma consulta de rotina. Ele é fumante e tem um estilo de vida sedentário.\n\nO principal objetivo do tratamento da hipertensão arterial nesse paciente é",
     "options": [
@@ -2190,6 +2364,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-95",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Pesquisadores avaliaram, em 2024, a relação entre exposição a agrotóxicos e incidência de linfoma em uma população rural, comparando grupos expostos e não expostos, e acompanhando-os por 10 anos.\n\nAssinale a opção que apresenta o delineamento e a principal vantagem desse estudo.",
     "options": [
@@ -2214,6 +2390,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-96",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "As Unidades de Assistência de Alta Complexidade em Oncologia (UNACON) e os Centros de Assistência de Alta Complexidade (CACON) desempenham um papel fundamental no tratamento dos diversos tipos de câncer no SUS.\n\nA principal diferença entre essas unidades, em termos de atendimento oncológico, reside no fato de que",
     "options": [
@@ -2238,6 +2416,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-97",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "Uma equipe da Atenção Primária identifica um aumento expressivo de quedas na população de idosos, após troca de medicamentos benzodiazepínicos na rede municipal.\n\nA ação prioritária da equipe da AP deve ser",
     "options": [
@@ -2263,6 +2443,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-98",
+    "topography": "15",
+    "topic": "Imunização",
     "module": "Saúde Coletiva",
     "text": "Uma residente em Medicina Preventiva está em uma Unidade Básica de Saúde (UBS) e recebe uma paciente de 16 anos, imunocompetente, que nunca foi vacinada contra o Papilomavírus Humano (HPV). Além disso, a residente é questionada sobre o esquema vacinal para um paciente transplantado renal de 35 anos, que também não recebeu nenhuma dose.\n\nConsiderando as diretrizes atuais do Programa Nacional de Imunização (PNI), assinale a opção que apresenta as recomendações para esses 2 casos.",
     "options": [
@@ -2287,6 +2469,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-99",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Uma das competências da Atenção Primária à Saúde (APS) é o cuidado da gestante de forma integral. Durante o período da gravidez, é natural e esperado que a paciente apresente ganho de peso.\n\nSabe-se, no entanto, que se houver excesso de ganho de peso nesse período, aumenta o risco de Diabetes gestacional.\n\nO ganho de peso recomendado para uma mulher com IMC pré-gestacional entre 25 e 30 kg/m², para todo o período gestacional, deve estar entre",
     "options": [
@@ -2310,6 +2494,8 @@ export const MACKENZIE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "mackenzie2026-100",
+    "topography": "1.3",
+    "topic": "Amigdalite/faringoamigdalite",
     "module": "Clínica Médica",
     "text": "Uma mulher de 25 anos tem diagnóstico confirmado de faringoamigdalite estreptocócica, sem histórico de alergias.\n\nO tratamento antimicrobiano de primeira escolha, segundo as diretrizes atuais, é",
     "options": [

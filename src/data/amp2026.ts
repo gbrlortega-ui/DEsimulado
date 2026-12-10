@@ -30,6 +30,7 @@ export const AMP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "amp2026-2",
+    "topography": "11",
     "module": "Pediatria",
     "text": "A hérnia diafragmática congênita é a protrusão do conteúdo abdominal para dentro do tórax através de anomalia do diafragma. Sobre isso analise as afirmativas abaixo.\nI – Em 90% dos casos ocorre na porção posterolateral do diafragma, chamada de hérnia de Bochdalek, sendo a maioria do lado esquerdo.\nII – As hérnias anteriores são chamadas de H. de Morgagni e são bem menos comuns.\nIII – A principal causa de morbimortalidade é a hipoplasia pulmonar.\n\nAssinale a alternativa correta.",
     "options": [
@@ -397,6 +398,7 @@ export const AMP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "amp2026-17",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Lactente com um mês de vida apresenta placas eritematodescamativas arredondadas, com crostas amareladas aderidas a uma base eritematosa em região retroauricular, pescoço, períneo e couro cabeludo. Bom estado geral, sem sinais de desconforto ou presença de febre. Qual o agente etiológico mais provável do caso?",
     "options": [
@@ -858,6 +860,7 @@ export const AMP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "amp2026-36",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente 40 anos, refere ter sentido nódulo em mama direita há 1 mês, com crescimento rápido. Não tem história familiar de câncer de mama. Ao exame físico, apresenta mamas de grande volume, com nódulo de aproximadamente 3 cm em quadrante súpero-externo de mama esquerda, de consistência firme, bordos irregulares e aderido a planos profundos. Apresenta mamografia e ultrassom de mamas BIRADS 4, e foi submetida a biópsia com diagnóstico de carcinoma mamário invasor triplo-negativo, Estádio Clínico T2N0M0. Em relação a esse caso, assinale a alternativa correta.",
     "options": [
@@ -1270,6 +1273,8 @@ export const AMP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "amp2026-53",
+    "topography": "2.1",
+    "topic": "Câncer de pulmão",
     "module": "Clínica Médica",
     "text": "Paciente de 62 anos, tabagista de longa data, apresenta dispneia progressiva, tosse e edema facial que piora em decúbito dorsal. Ao exame, observa-se pletora facial, dilatação de veias cervicais e colaterais torácicas anteriores. A tomografia computadorizada de tórax mostra massa mediastinal com compressão da veia cava superior. Sobre a síndrome da veia cava superior, assinale a alternativa correta.",
     "options": [
@@ -1292,6 +1297,7 @@ export const AMP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "amp2026-54",
+    "topography": "9",
     "module": "Clínica Médica",
     "text": "As células neoplásicas podem produzir uma variedade de produtos capazes de estimular respostas hormonais, hematológicas, dermatológicas, reumatológicas, renais e neurológicas. Dentre as síndromes paraneoplásicas mais comuns, considere as alternativas a seguir e indique a correta.",
     "options": [
@@ -1539,6 +1545,7 @@ export const AMP_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "amp2026-64",
+    "topography": "14",
     "module": "Cirurgia",
     "text": "Paciente de 65 anos, pós-operatório de cirurgia abdominal de grande porte, está internado em UTI com sepse e necessidade de ventilação mecânica. Durante a internação, apresenta hiperglicemia persistente com glicemia capilar entre 200 e 250 mg/dL. A equipe avalia a melhor estratégia para controle glicêmico. Considerando as evidências atuais sobre controle da glicose em pacientes críticos, assinale a alternativa correta.",
     "options": [

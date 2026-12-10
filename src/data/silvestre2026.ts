@@ -6,6 +6,8 @@ import { Question } from '../types';
 export const SILVESTRE_2026_QUESTIONS: Question[] = [
   {
     "id": "silvestre2026-1",
+    "topography": "14",
+    "topic": "Parada cardiorrespiratória",
     "module": "Clínica Médica",
     "text": "No manejo da Parada Cardiorrespiratória por ritmo de Taquicardia Ventricular sem pulso / Fibrilação Ventricular refratária, a Amiodarona é indicada como medicamento de escolha em casos de não reversão após as manobras iniciais. Assinale a alternativa que apresenta o número de doses e a posologia correta para o uso desta medicação:",
     "options": [
@@ -28,6 +30,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-2",
+    "topography": "9",
+    "topic": "Anemia ferropriva",
     "module": "Clínica Médica",
     "text": "Quais são os achados laboratoriais típicos em um paciente com anemia ferropriva?",
     "options": [
@@ -49,6 +53,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-3",
+    "topography": "1.1",
+    "topic": "AVC",
     "module": "Clínica Médica",
     "text": "Homem, 66 anos, hipertenso e diabético, início há 5 horas, subitamente, de paresia em dimídio esquerdo associado a afasia motora. NIHSS calculado = 15. Exames complementares: Eletrocardiograma: Fibrilação atrial, Frequência cardíaca 95 bpm. Tomografia computadorizada sem contraste: sem hemorragia, discreta hipodensidade em núcleo lentiforme direito. Angio-Tomografia de crânio: oclusão proximal da Artéria cerebral média (ACM) direita, bom preenchimento por colaterais. Exames laboratoriais: glicemia 130 mg/dL, creatinina 0,9 mg/dL, plaquetas 210.000/mm³, INR 1,0. Diante do diagnóstico de Acidente Vascular encefálico isquêmico, neste cenário, qual a conduta mais adequada neste momento?",
     "options": [
@@ -71,6 +77,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-4",
+    "topography": "9",
+    "topic": "Anemia megaloblástica",
     "module": "Clínica Médica",
     "text": "M.N.B, sexo masculino, 74 anos, apresenta queixas de perda de memória, astenia e parestesias em membros inferiores. Portador de dislipidemia em uso de Atorvastatina 10 mg/dia. Passado de gastrectomia subtotal há 10 anos. Exames laboratoriais revelam hemoglobina 7,4 g/dL, Volume corpuscular médio (VCM) de 119 fL e hipersegmentação de neutrófilos. Assinale a alternativa que presenta, respectivamente, a causa mais provável dos sintomas e o tratamento mais apropriado para o paciente:",
     "options": [
@@ -93,6 +101,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-5",
+    "topography": "9",
+    "topic": "Transfusão sanguínea",
     "module": "Clínica Médica",
     "text": "Mulher de 69 anos, portadora de hipertensão arterial sistêmica e insuficiência cardíaca de fração ejeção normal, com diagnóstico de mielofibrose primária e necessidade de suporte transfusional semanal, procura o ambulatório de hematologia para transfusão de concentrado de hemácias. Após 30 minutos do início da infusão, a paciente apresenta febre de 38,4°C, dispneia e dessaturação. A radiografia de tórax evidencia infiltrado alveolar bilateral difuso. Não havia icterícia, dor abdominal, náuseas ou alteração da cor da urina. Nesse caso, a reação transfusional está mais provavelmente associada a:",
     "options": [
@@ -115,6 +125,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-6",
+    "topography": "9",
+    "topic": "Trombocitopenias",
     "module": "Clínica Médica",
     "text": "Paciente do sexo feminino, 68 anos, comparece a consulta ambulatorial com quadro de fadiga intensa e gengivorragia ocasional ao escovar os dentes de início há 5 dias. Ao exame físico, petéquias e equimoses na pele mais evidentes nas nádegas e nos membros inferiores, associado a ausência de hepatoesplenomegalia ou linfadenopatias. Nega uso de medicamentos. O hemograma demonstra hemoglobina 13 g/dL, leucócitos 8.350 / mm³ e plaquetas 47.000 / mm³. O diagnóstico mais provável desta paciente e o tratamento recomendado são, respectivamente:",
     "options": [
@@ -136,6 +148,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-7",
+    "topography": "6.1",
+    "topic": "Espondilite anquilosante",
     "module": "Clínica Médica",
     "text": "J.L.S, 29 anos, sexo masculino, portador de Espondilite anquilosante, em acompanhamento ambulatorial regular no Hospital Silvestre. Qual dos achados abaixo provavelmente não será observado neste paciente:",
     "options": [
@@ -158,6 +172,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-8",
+    "topography": "6.1",
+    "topic": "Artrite reumatoide",
     "module": "Clínica Médica",
     "text": "Mulher de 48 anos está em seguimento ambulatorial devido a quadro de poliartrite simétrica de grandes e pequenas articulações iniciada há 6 meses. Exames complementares evidenciando parâmetros de atividade inflamatória elevados e fator reumatóide fortemente positivo. Diante do principal diagnóstico neste caso, qual das medicações abaixo é considerada modificadora do curso da doença:",
     "options": [
@@ -179,6 +195,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-9",
+    "topography": "6.1",
     "module": "Clínica Médica",
     "text": "L.M.R, 63 anos, sexo masculino, apresentando quadro insidioso de fraqueza muscular proximal e distal assimétricas, rouquidão e disfagia. Ao exame, apresenta atrofia dos músculos flexores profundos dos dedos e da região anterior das pernas. Exames laboratoriais evidenciando aumento das enzimas musculares. Eletroneuromiografia com miopatia próximal e distal. Iniciado tratamento com corticoterapia e imunossupressores, sem melhora relevante. Diante desse quadro, a principal hipótese diagnóstica é:",
     "options": [
@@ -200,6 +217,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-10",
+    "topography": "2.2",
+    "topic": "Valvopatias",
     "module": "Clínica Médica",
     "text": "L.F., homem de 52 anos, admitido na emergência do Hospital Adventista Silvestre com relato de episódio de síncope, enquanto jogava futebol. Durante anamnese dirigida, referiu dor precordial aos moderados esforços, em aperto, que melhora em poucos minutos em repouso. O exame do aparelho cardiovascular revelou ritmo cardíaco regular, em três tempos, às custas de B4, com bulhas normo-fonéticas e sopro sistólico, de intensidade 4+/6+ na altura de segundo espaço intercostal em região paraesternal direita, que reduz com a manobra de Valsalva; revelou, também, sopro sistólico 3+/6+, agudo, na altura de quinto espaço intercostal em linha hemiclavicular esquerda. O eletrocardiograma demonstra sinais de importante hipertrofia de ventrículo esquerdo. Em relação ao caso apresentado, o diagnóstico mais provável é de:",
     "options": [
@@ -222,6 +241,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-11",
+    "topography": "2.1",
+    "topic": "DPOC",
     "module": "Clínica Médica",
     "text": "Mulher de 52 anos, passado de doença pulmonar desconhecida quando mais jovem, vem apresentando, há alguns meses, episódios de tosse seca, associados a períodos de dispneia aos esforços. Tabagista com carga tabágica de 35 maços/ano e etilismo social. O exame físico mostra obesidade, IMC = 34 kg/m², taquipneia, murmúrio vesicular diminuído principalmente em bases, crepitações e alguns sibilos. A prova de função respiratória mostra capacidade vital forçada (CVF) = 2,00 (normal: 3,31), volume expiratório no primeiro segundo (VEF1s) = 1,70 (normal: 2,86) e, após o uso de broncodilatador, CVF= 2,10 e VEF1s = 1,74. Em relação ao caso apresentado, a melhor definição do tipo de distúrbio ventilatório e de uma doença a ele relacionada, respectivamente, são:",
     "options": [
@@ -244,6 +265,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-12",
+    "topography": "4.1",
+    "topic": "Glomerulonefrite",
     "module": "Clínica Médica",
     "text": "Paciente de 39 anos de idade, internada no Hospital silvestre apresentando quadro de disfunção renal de instalação rápida associado a anasarca e oligoanúria. Parecer para nefrologia que indicou biópsia renal, evidenciando glomerulonefrite crescêntica com imunofluorescência de padrão pauci-imune. Neste caso, o exame imunológico que melhor se correlaciona ao quadro nefrológico descrito é:",
     "options": [
@@ -266,6 +289,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-13",
+    "topography": "2.2",
+    "topic": "Hipertensão arterial sistêmica",
     "module": "Clínica Médica",
     "text": "Em paciente com estenose unilateral hemodinamicamente significativa de artéria renal com hipertensão renovascular, além do quadro de Hipertensão Arterial Sistêmica secundária espera-se observar:",
     "options": [
@@ -288,6 +313,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-14",
+    "topography": "9",
+    "topic": "Síndrome de lise tumoral",
     "module": "Clínica Médica",
     "text": "A rasburicase, fármaco muito utilizado na onco-hematologia, é utilizada para reduzir o nível sérico de:",
     "options": [
@@ -310,6 +337,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-15",
+    "topography": "4.2",
+    "topic": "Câncer de próstata",
     "module": "Clínica Médica",
     "text": "O.L.S., sexo masculino, 72 anos, referindo quadro de dor lombar e fraqueza progressiva em membros inferiores, evoluindo para impossibilidade de deambular nos últimos três dias. Ao exame físico, nota-se força muscular muito reduzida em membros inferiores, gerando movimento sem vencer a gravidade, e com nível sensitivo na altura de T11. A radiografia da coluna torácica evidencia múltiplas lesões osteoblásticas com erosão de pedículos vertebrais. Nesse caso, o exame que mais provavelmente auxiliará na investigação etiológica inicial é:",
     "options": [
@@ -333,6 +362,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-16",
+    "topography": "2.2",
+    "topic": "Insuficiência cardíaca",
     "module": "Clínica Médica",
     "text": "Paciente GNF, 49 anos, apresentou quadro de Infarto agudo do miocárdio há cerca de 6 meses. Desde então vem apresentando dispneia aos moderados esforços e edema em Membros inferiores. Solicitado Ecocardiograma transtorácico que demonstrou hipocinesia difusa do ventrículo esquerdo, mais pronunciada em parede anterior e Fração de ejeção do Ventrículo esquerdo = 32%. Assinale a alternativa que apresenta o esquema terapêutico que contém apenas medicações com capacidade de reduz mortalidade cardiovascular neste paciente:",
     "options": [
@@ -355,6 +386,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-17",
+    "topography": "8",
+    "topic": "Insuficiência adrenal",
     "module": "Clínica Médica",
     "text": "Mulher de 44 anos é portadora de artrite reumatóide e usuária crônica de Prednisona 20 mg/dia, com boa adesão ao tratamento. Admitida com quadro de colecistite aguda com indicação cirúrgica. Na tentativa de evitar insuficiência adrenal aguda, o anestesista administrou hidrocortisona endovenosa na indução anestésica. Quais sinais clínicos e laboratoriais levantariam a suspeita dessa complicação?",
     "options": [
@@ -377,6 +410,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-18",
+    "topography": "2.2",
+    "topic": "Febre reumática",
     "module": "Clínica Médica",
     "text": "Em relação a febre reumática aguda, qual desses NÃO é considerado critério maior de acordo com os Critérios de Jones:",
     "options": [
@@ -398,6 +433,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-19",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Clínica Médica",
     "text": "Em relação à Pancreatite aguda, podemos afirmar que:",
     "options": [
@@ -418,6 +455,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-20",
+    "topography": "2.2",
+    "topic": "Doença arterial coronariana crônica",
     "module": "Clínica Médica",
     "text": "Em qual dos cenários clínicos abaixo a cirurgia de revascularização do miocárdio é melhor em termos de mortalidade do que o tratamento percutâneo (angioplastia coronariana) na cardiopatia isquêmica:",
     "options": [
@@ -440,6 +479,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-21",
+    "topography": "3.2",
     "module": "Cirurgia",
     "text": "Paciente 36 anos, obesa, em tratamento para depressão, uso de ACO e inibidor de GLP-1, evolui com dores na região superior do abdome e massa palpável. Tomografia computadorizada evidencia adenoma hepático de 14 cm envolvendo todo o lobo esquerdo. O cirurgião indicou hepatectomia esquerda anatômica e serão ressecados os seguintes seguimentos:",
     "options": [
@@ -462,6 +502,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-22",
+    "topography": "4.2",
+    "topic": "Torção testicular",
     "module": "Cirurgia",
     "text": "Paciente 14 anos, sexo masculino, levado a emergência por sua mae referindo dor testicular a esquerda. Exame físico difícil pois paciente estava pouco colaborativo, sendo observada a ectoscopia discreto edema de bolsa escrotal. Refere ter jogado bola no dia anterior mas nega história de trauma. A conduta mais acertada para esse caso é:",
     "options": [
@@ -483,6 +525,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-23",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Mulher 70 anos, em pos operatório de fratura de fêmur após queda da própria altura e uso de analgésicos regulares, evolui com dor abdominal, distensão importante com parada de eliminação de fezes. Nunca realizou colonoscopia e possui abdominoplastia prévia. A hipótese mais provável é:",
     "options": [
@@ -505,6 +549,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-24",
+    "topography": "3.1",
+    "topic": "Diverticulose/diverticulite",
     "module": "Cirurgia",
     "text": "Na classificação de Hinchey para diverticulite aguda, o abscesso pericolico corresponde a:",
     "options": [
@@ -526,6 +572,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-25",
+    "topography": "3.4",
+    "topic": "Pancreatite aguda",
     "module": "Cirurgia",
     "text": "Em um caso grave e raro de pancreatite hemorrágica, qual sinal semiológico pode ser esperado:",
     "options": [
@@ -547,6 +595,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-26",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Mulher de 50 anos, portadora de carcinoma papilífero de tireoide submetida a tireoidectomia total sem intercorrências. Já no quarto, evolui com rouquidão e dispneia progressiva, pouco tempo após a cirurgia. Nesse caso qual seria a conduta mais correta?",
     "options": [
@@ -569,6 +619,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-27",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem, 67 anos, hipertenso, tabagista, apresentando disfagia progressiva e perda de peso. Endoscopia mostra lesão vegetante em terço médio do esôfago. Para estadiamento da lesão, o melhor exame é:",
     "options": [
@@ -591,6 +642,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-28",
+    "topography": "3.3",
+    "topic": "Coledocolitíase",
     "module": "Cirurgia",
     "text": "Paciente com quadro de colelitíase conhecida, evoluindo com dor em andar superior do abdome que cede com analgésicos orais, associada a vômitos volumosos sem outros sintomas sistêmicos. Ao exame é possível identificar icterícia 2+/4+ e colúria. A que complicação esse quadro se relaciona?",
     "options": [
@@ -613,6 +666,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-29",
+    "topography": "7.1",
+    "topic": "Aneurisma de aorta abdominal",
     "module": "Cirurgia",
     "text": "Paciente idosa e hipertensa, em acompanhamento na clínica da família, é examinada pelo médico que encontra massa pulsátil em região periumbilical. Solicitada tomografia de abdome que confirma a presença de um aneurisma de aorta abdominal medindo 6 cm em seu maior diâmetro, sendo necessário realizar:",
     "options": [
@@ -633,6 +688,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-30",
+    "topography": "16",
+    "topic": "Obstrução intestinal",
     "module": "Cirurgia",
     "text": "Paciente 89 anos, portadora de Alzheimer, trazida ao hospital por familiares após vômitos volumosos e distensão abdominal. Cuidadores não sabem informar quando foi a última evacuação. Ao exame paciente encontra-se hipotensa, pouco interativa, com sinais de broncoaspiração, sendo prontamente realizadas invasões para estabilização do quadro com necessidade de aminas vasoativas. Gasometria arterial mostra acidose metabólica com lactato aumentado. Realizada tomografia de abdome que identificou o sinal do grão de café. Neste caso o diagnóstico mais provável e a conduta são:",
     "options": [
@@ -654,6 +711,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-31",
+    "topography": "3.2",
+    "topic": "Peritonite bacteriana espontânea",
     "module": "Cirurgia",
     "text": "Paciente portador de cirrose por vírus C, apresentando ascite refrataria com necessidade de paracenteses de alivio recorrentes evoluindo com piora do padrão da encefalopatia e dispneia. Realizada paracentese de alivio e diagnostica com saída de cerca de 6L de liquido castanho. Analise do liquido com 273 PMN/ mm³. O diagnóstico mais provável nesse caso é de:",
     "options": [
@@ -676,6 +735,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-32",
+    "topography": "3.2",
     "module": "Cirurgia",
     "text": "Com relação a doença policística do fígado, assinale a alternativa incorreta:",
     "options": [
@@ -701,6 +761,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-33",
+    "topography": "16",
+    "topic": "Pós-operatório",
     "module": "Cirurgia",
     "text": "Após uma cirurgia de derivação gástrica, paciente obeso de 38 anos apresenta quadro de fraqueza, palpitações e sudorese cerca de 1h após as refeições, sendo diagnosticado com:",
     "options": [
@@ -725,6 +787,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-34",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Cirurgia",
     "text": "Homem 58 anos, com dor e aumento do volume da região inguinal direita há 16h, com identificação de hérnia encarcerada no exame físico. Foi submetido a hernioplastia aberta onde foi identificado o apêndice inflamado dentro do saco herniario. Esse achado recebe o nome de:",
     "options": [
@@ -746,6 +810,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-35",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Homem 66 anos, etilista, com perda de peso e plenitude pos prandial progressivos. Realizou endoscopia que mostrou lesão infiltrativa no corpo gástrico. Biopsia revela carcinoma gástrico do tipo difuso de Lauren. Sobre essa classificação, assinale a alternativa correta:",
     "options": [
@@ -767,6 +832,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-36",
+    "topography": "3.1",
     "module": "Cirurgia",
     "text": "Sobre o câncer gástrico, na presença de nódulo palpável em região periumbilical dá-se o nome de:",
     "options": [
@@ -788,6 +854,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-37",
+    "topography": "4.2",
+    "topic": "Câncer renal",
     "module": "Cirurgia",
     "text": "Paciente masculino 55 anos, em investigação de lesão sugestiva de carcinomarenal com invasão de veia cava inferior. Neste caso a melhor conduta é:",
     "options": [
@@ -810,6 +878,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-38",
+    "topography": "3.1",
+    "topic": "Hemorragia digestiva baixa",
     "module": "Cirurgia",
     "text": "Numa criança de 8 anos apresentando episódios de sangramento intestinal indolor com colonoscopia normal, a principal hipótese diagnostica é:",
     "options": [
@@ -831,6 +901,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-39",
+    "topography": "2.1",
+    "topic": "Derrame pleural",
     "module": "Cirurgia",
     "text": "Após uma esofagectomia, uma drenagem torácica aumentada de aspecto leitoso e volume superior a 1L/dia, com analise bioquímica com triglicerídeos de 300mg/dL deve corresponder a:",
     "options": [
@@ -853,6 +925,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-40",
+    "topography": "8",
+    "topic": "Feocromocitoma",
     "module": "Cirurgia",
     "text": "Paciente com feocromocitoma que sera submetido a cirurgia necessita de preparo em qual sequência?",
     "options": [
@@ -874,6 +948,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-41",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Uma criança de 2 anos vem à consulta de rotina. Ela sempre acompanhou o percentil 25 de estatura desde os 6 meses, porém na avaliação atual encontra-se no percentil 3, enquanto peso e perímetro cefálico permanecem nos percentis habituais. A criança é saudável, sem queixas. Qual é a conduta mais adequada?",
     "options": [
@@ -896,6 +972,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-42",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Assinale a opção que indica o distúrbio do equilíbrio ácido-base esperado em casos de estenose pilórica:",
     "options": [
@@ -917,6 +994,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-43",
+    "topography": "16",
+    "topic": "Hérnias",
     "module": "Pediatria",
     "text": "Um lactente de 4 meses é trazido ao pronto atendimento por aumento de volume intermitente na região inguinal direita, mais evidente quando chora. No exame físico, observa-se massa redutível e indolor no canal inguinal. Qual é a conduta mais adequada?",
     "options": [
@@ -937,6 +1016,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-44",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Uma criança de 6 anos apresenta história de febre baixa e sintomas respiratórios leves há 5 dias. Hoje, surge eritema malar intenso (“face esbofeteada”) e exantema reticulado em tronco e membros. A mãe está grávida de 20 semanas. Qual é a abordagem mais adequada?",
     "options": [
@@ -959,6 +1039,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-45",
+    "topography": "11",
+    "topic": "Diarreia aguda",
     "module": "Pediatria",
     "text": "Menina de 5 anos de idade levada à Clínica da Família, com inapetência, dor abdominal e episódios ocasionais de diarreia há um mês. Família não tem água encanada em casa. Caso o exame parasitológico de fezes revelar Ascaris lumbricoides e Giardia lamblia. O melhor esquema terapêutico?",
     "options": [
@@ -981,6 +1063,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-46",
+    "topography": "7.2",
     "module": "Pediatria",
     "text": "Adolescente de 13 anos apresenta lesões eritematosas em alvo (“target”), principalmente em dorso das mãos e pés, algumas com centro purpúrico. Há história de infecção respiratória recente por Mycoplasma pneumoniae. Não há comprometimento mucoso. Qual é a conduta inicial mais apropriada?",
     "options": [
@@ -1002,6 +1085,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-47",
+    "topography": "1.1",
+    "topic": "Cefaleias",
     "module": "Pediatria",
     "text": "Uma adolescente de 16 anos relata episódios de cefaleia pulsátil unilateral, precedidos por fenômenos visuais que duram cerca de 20 minutos e desaparecem antes do início da dor. O sintoma mais característico relatado é a presença de “luzes em zig-zag” no campo visual.\n\nEstes fenômenos são melhor classificados como:",
     "options": [
@@ -1024,6 +1109,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-48",
+    "topography": "11",
+    "topic": "Refluxo gastroesofágico",
     "module": "Pediatria",
     "text": "Lactente, sexo masculino, 2 meses de idade, em aleitamento materno exclusivo, é levada à emergência com relato de regurgitação frequente; com choro concomitante, desde que saiu da maternidade. Nasceu com 3.200g; atualmente pesa 4.050 g. Os pais mostram-se muito angustiados. Ao exame físico, não foram detectados sinais de anormalidade. Diante das informações, qual a principal suspeita diagnóstica para o lactente?",
     "options": [
@@ -1045,6 +1132,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-49",
+    "topography": "11",
+    "topic": "Refluxo gastroesofágico",
     "module": "Pediatria",
     "text": "Identifique qual das alternativas listadas indica uma orientação importante para esse caso:",
     "options": [
@@ -1066,6 +1155,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-50",
+    "topography": "11",
+    "topic": "Aleitamento materno",
     "module": "Pediatria",
     "text": "A amamentação com leite materno é fundamental, porém algumas doenças virais contraindicam a amamentação. Em relação a amamentação em doenças virais, esta é contraindicada em caso de:",
     "options": [
@@ -1088,6 +1179,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-51",
+    "topography": "10",
+    "topic": "Sífilis",
     "module": "Pediatria",
     "text": "O Ministério da Saúde estabelece protocolos para o manejo adequado da sífilis congênita. De acordo com a o Ministério da Saúde identifique a alternativa INCORRETA:",
     "options": [
@@ -1109,6 +1202,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-52",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Menino de 11 anos, chega ao consultório de endocrinologia pediátrica com seus pais, que estão preocupados, pois o filho é o \"menor da turma\". Sem doenças de base, apenas bronquiolite aos 2 meses sem necessidade de internação. Ao exame f: E 1,31 m (metros) - 1 DP (desvio padrão), 26kg, testículo de 3 mL e pênis de aspecto infantil. Rx de punhos com idade óssea compatível com 8 anos. No caso acima, para confirmar o diagnóstico, o próximo passo é:",
     "options": [
@@ -1131,6 +1226,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-53",
+    "topography": "8",
     "module": "Pediatria",
     "text": "Recém-nascido, sexo feminino, 2 meses, nascido de parto normal em casa. Vem a segunda consulta ambulatorial, e é internada para avaliação, já que tem dificuldade para mamar e desde o nascimento ganhou 400 gramas. Ao exame hipoativa e chama atenção hipertrofia de clitóris. Exames laboratoriais iniciais evidenciam glicemia 39mg/dl, Na 129 mEq/L, K 7,0 mmol/L, sem outras alterações. Qual a principal hipótese diagnóstica?",
     "options": [
@@ -1152,6 +1248,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-54",
+    "topography": "11",
+    "topic": "Púrpura de Henoch-Schönlein",
     "module": "Pediatria",
     "text": "Paciente feminina, 6 anos, procura atendimento de emergência com queixa de dor, com edema de tornozelos há 6 dias, e aparecimento progressivo de lesões avermelhadas nas pernas e pés. Há 2 dias vem apresentando dor abdominal de moderada. História de quadro gripal há 2 semanas, autolimitado. Ao exame encontra-se em bom estado geral, sinais vitais preservados, dor leve à palpação difusa do abdome, púrpuras e petéquias palpáveis e membros inferiores e de artrite tornozelos. Sem outras alterações. Sobre a principal hipótese diagnóstica, assinale e alternativa CORRETA:",
     "options": [
@@ -1173,6 +1271,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-55",
+    "topography": "11",
     "module": "Pediatria",
     "text": "Assinale a alternativa que apresenta o diagnóstico associado ao achado da radiografia:",
     "options": [
@@ -1196,6 +1295,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-56",
+    "topography": "11",
+    "topic": "Puericultura",
     "module": "Pediatria",
     "text": "Qual o exame em que o recém-nascido é submetido a flexão da coxa sobre o quadril, seguida de abdução e extensão da coxa, podendo ou não existir uma alteração do movimento sentida pelo examinador?",
     "options": [
@@ -1218,6 +1319,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-57",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Um lactente de sete meses vem a emergencia trazido pelos pais apresentando quadro de tosse, chiado, dificuldade para respirar e taquipneia, sem cianose iniciado pela manhã. Qual seria o principal diagnóstico a ser pensado?",
     "options": [
@@ -1239,6 +1342,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-58",
+    "topography": "11",
+    "topic": "Bronquiolite",
     "module": "Pediatria",
     "text": "Ainda considerando o caso descrito na questão anterior, em que consiste o tratamento a ser prescrito nesse caso?",
     "options": [
@@ -1260,6 +1365,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-59",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Pediatria",
     "text": "Criança de 6 anos chega a emergência com quadro clinico de vômitos, sinais de desidratação, hálito cetônico, história de perda de peso, associada a poliúria e a polidipsia. Qual a conduta inicial?",
     "options": [
@@ -1281,6 +1388,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-60",
+    "topography": "8",
+    "topic": "Cetoacidose diabética",
     "module": "Pediatria",
     "text": "O edema cerebral é a mais temida complicação ao tratamento. Assinale a alternativa com sinais de alerta que possam indicar o quadro:",
     "options": [
@@ -1302,6 +1411,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-61",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O entrelaçamento fetal é mais comum quando os fetos se encontram na seguinte combinação de apresentação:",
     "options": [
@@ -1323,6 +1434,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-62",
+    "topography": "5.1",
+    "topic": "Infertilidade",
     "module": "Ginecologia e Obstetrícia",
     "text": "Casal com infertilidade há 3 anos. Ela, 34 anos de idade é nuligesta, com ciclos menstruais regulares. Ele, 36 anos, com dois filhos de outro casamento. Quais exames devem fazer parte da investigação inicial.\n\nI. Dosagem de progesterona no 21º dia do ciclo.\nII. Espermograma\nIII. Histerosalpingografia\nIV. Laparoscopia",
     "options": [
@@ -1344,6 +1457,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-63",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 44 anos, eumenorreica, assintomática, realizou mamografia e ultrassom de mamas que identificaram cistos simples bilaterais menores que 5 mm e calcificações redondas isoladas bilaterais. Exame físico normal. Realizou mamoplastia redutora (cirurgia estética) cujo resultado patológico identificou, em mama direita, neoplasia lobular in situ grau 3, com a margem cirúrgica lateral coincidente. Dentre as alternativas abaixo, a melhor conduta é:",
     "options": [
@@ -1366,6 +1480,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-64",
+    "topography": "5.2",
+    "topic": "Pré-natal",
     "module": "Ginecologia e Obstetrícia",
     "text": "Tercigesta, 35 anos de idade, faz ultrassonografia morfológica do primeiro trimestre que mostra translucência nucal aumentada, ausência de osso nasal e alteração do ducto venoso. É CORRETO afirmar que:",
     "options": [
@@ -1388,6 +1504,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-65",
+    "topography": "5.2",
+    "topic": "Placenta prévia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante com 28 semanas, G3P2AO (2 cesáreas prévias), com diagnóstico de placenta anterior de inserção baixa, chega à emergência com sangramento vermelho vivo em moderada quantidade na ausência de contrações uterinas. Encontra-se estável hemodinamicamente. Defina a melhor conduta:",
     "options": [
@@ -1410,6 +1528,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-66",
+    "topography": "12",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 76 anos, apresenta incontinência urinária iniciada há três meses. Portadora de diabetes há 15 anos e hipertensão. Teve três partos normais e menopausa aos 51 anos. Apresenta ao exame físico IMC de 32,4 kg/m² e prolapso genital. O fator que sugere tratar-se de incontinência funcional ou transitória é:",
     "options": [
@@ -1432,6 +1552,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-67",
+    "topography": "5.1",
+    "topic": "Vaginose bacteriana",
     "module": "Ginecologia e Obstetrícia",
     "text": "Na vaginose bacteriana, a alternativa medicamentosa ao tratamento com metronidazol é o (a):",
     "options": [
@@ -1454,6 +1576,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-68",
+    "topography": "5.2",
+    "topic": "Descolamento prematuro de placenta",
     "module": "Ginecologia e Obstetrícia",
     "text": "Com relação ao descolamento prematuro de placenta, é possível dizer que:\n\nI. São fatores de risco: uso de cocaína e mutação dos genes para fator V de Leiden.\nII. A via de parto indicada é sempre a cesariana, para evitar coagulopatia, que se instala em menos de 2 horas.\nIII. Os casos com hemorragia oculta têm maior risco de apresentar Útero de Couvelaire.\nIV. A hidratação deve ser agressiva e exclusivamente com cristalóides em virtude do risco de choque hipovolêmico precoce.",
     "options": [
@@ -1479,6 +1603,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-69",
+    "topography": "5.2",
+    "topic": "Restrição de crescimento fetal",
     "module": "Ginecologia e Obstetrícia",
     "text": "O estudo da vitalidade fetal ganhou grande impulso com advento da dopplervelocimetria. Nesse exame, avalia-se a velocidade de fluxo nas artérias umbilicais fetais (AUMB), na artéria cerebral média fetal (ACM) e no ducto venoso (DV). Diante da redução progressiva da oxigenação fetal, em qual sequência esses parâmetros se alteram?",
     "options": [
@@ -1501,6 +1627,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-70",
+    "topography": "5.1",
+    "topic": "Câncer de endométrio",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher, 65 anos de idade, hipertensa, obesa e diabética, refere sangramento vaginal há 7 meses. Identificou-se espessamento endometrial = 9 mm à ultrassonografia. O resultado da biópsia do endométrio evidenciou adenocarcinoma endometrioide G1. Qual a conduta a seguir?",
     "options": [
@@ -1522,6 +1650,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-71",
+    "topography": "5.2",
+    "topic": "Gravidez ectópica",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente com 18 anos de idade relata atraso menstrual de sete semanas e queixa-se de dor hipogástrica com sangramento vaginal discreto, estando hemodinamicamente estável. A dosagem de beta-hCG foi de 700 mIU/ml e o ultrassom pélvico endovaginal não detectou a presença de saco gestacional intrauterino e nem massas anexiais. Assinale a alternativa que contém a próxima etapa indicada na conduta desta paciente:",
     "options": [
@@ -1544,6 +1674,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-72",
+    "topography": "5.2",
+    "topic": "Infecções na gestação",
     "module": "Ginecologia e Obstetrícia",
     "text": "Gestante de 25 anos na 10ª semana apresenta IgG e IgM positivas para toxoplasmose, com avidez da IgG alta. A melhor conduta nesse caso é:",
     "options": [
@@ -1566,6 +1698,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-73",
+    "topography": "4.2",
+    "topic": "Incontinência urinária",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 58 anos, G5P4nA1, sexualmente ativa, última menstruação aos 51 anos, sem doenças prévias, não faz uso de terapia hormonal. Paciente relata perda de urina aos esforços há três anos, com impacto na sua qualidade de vida. Sem outras queixas urinárias e com hábito intestinal regular. Ao exame clínico, apresenta prolapso de parede vaginal anterior estádio 1 pela classificação do POP-Q hipermobilidade uretral. Com relação ao tratamento indicado, assinale a alternativa ERRADA:",
     "options": [
@@ -1587,6 +1721,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-74",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Nuligesta de 32 anos veio à consulta por desejar engravidar. Relatou apresentar ciclos menstruais regulares e usar regularmente anticoncepcional oral. Ao toque vaginal, o útero estava aumentado de volume (compatível com 12 semanas). A ultrassonografia pélvica transvaginal revelou 3 miomas no útero: um intramural de 2 cm de diâmetro, outro subseroso de 3 cm e o terceiro submucoso de 0,8 cm. A conduta mais adequada é:",
     "options": [
@@ -1608,6 +1744,7 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-75",
+    "topography": "5.1",
     "module": "Ginecologia e Obstetrícia",
     "text": "Qual das características a seguir não é típica do eczema areolar?",
     "options": [
@@ -1629,6 +1766,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-76",
+    "topography": "5.2",
+    "topic": "Trabalho de parto",
     "module": "Ginecologia e Obstetrícia",
     "text": "A utilidade do índice de Bíshop é:",
     "options": [
@@ -1650,6 +1789,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-77",
+    "topography": "5.1",
+    "topic": "Mioma uterino",
     "module": "Ginecologia e Obstetrícia",
     "text": "Mulher de 42 anos, multípara, com diagnóstico de mioma uterino submucoso de 5 cm. Relata sangramento mestrual abundante e anemia ferropriva (Hb: 8,5 g/dL). Deseja preservar a fertilidade. Qual é a melhor opção terapêutica para essa paciente?",
     "options": [
@@ -1672,6 +1813,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-78",
+    "topography": "5.2",
+    "topic": "Rotura prematura de membranas",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primigesta, 24 anos, com 37 semanas gestacionais. Realizou pré-natal no posto de saúde sem intercorrências. Procura a maternidade por perda líquida vaginal há 2 horas, em episódio único. Nega febre, sangramento ou dores abdominais. Sinais vitais normais. Altura uterina: 34 cm. Atividade uterina ausente. Exame especular: conteúdo claro no fundo de saco em pequena quantidade. Testes auxiliares: pH de 7,5. Padrão microscópico de cristalização com ramificações secundárias. Índice de líquido amniótico: 2 cm. Toque vaginal: colo dilatado 2 cm, variedade de posição sacrotransversa esquerda, apresentação alta e móvel. Cardiotocografia: feto ativo e reativo. Qual é a melhor orientação para esta paciente?",
     "options": [
@@ -1694,6 +1837,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-79",
+    "topography": "5.1",
+    "topic": "Síndrome dos ovários policísticos",
     "module": "Ginecologia e Obstetrícia",
     "text": "Paciente de 30 anos, portadora de Síndrome dos Ovários Policísticos (SOP), deseja engravidar. Está em uso de Anticoncepcional Combinado (ACO) e espironolactona. Quanto às recomendações pré gestacionais apropriadas a essa paciente, assinale a alternativa correta:",
     "options": [
@@ -1716,6 +1861,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-80",
+    "topography": "5.2",
+    "topic": "Pré-eclâmpsia",
     "module": "Ginecologia e Obstetrícia",
     "text": "Primípara, 20 anos, 36 semanas de gestação, procurou atendimento em emergência de maternidade terciária com queixa de cefaléia occipital, epigastralgia, náuseas, escotomas e turvação visual. Ao exame, apresenta pressão arterial de 160 x 100 mmHg, pulso 90 bpm, ausculta cardiopulmonar sem alterações, dinâmica uterina ausente e batimentos cardiofetais = 140 bpm. Cardiotocografia Categoria 1. Traços de proteína na avaliação da urina por fita. Hematócrito, Hemoglobina, Plaquetas, Creatinina, Bilirrubinas Totais, Transaminase oxalacética e Desidrogenase Láctica dentro dos níveis da normalidade. Diante deste quadro clínico, qual a melhor conduta?",
     "options": [
@@ -1738,6 +1885,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-81",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Tradicionalmente, as estatísticas de mortalidade segundo causas de morte são produzidas atribuindo-se ao óbito uma só causa, chamada causa básica. No Atestado de Óbito esta causa básica é descrita em qual linha do campo n°49 - Causas da Morte?",
     "options": [
@@ -1760,6 +1909,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-82",
+    "topography": "15",
+    "topic": "Vigilância epidemiológica",
     "module": "Saúde Coletiva",
     "text": "A vigilância epidemiológica é uma atividade normatizada pelo Ministério da Saúde, que visa ao controle de algumas doenças prioritárias. Sua tarefa consiste essencialmente em:",
     "options": [
@@ -1781,6 +1932,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-83",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "Homem, 47a, assalariado com carteira de trabalho. Procura atendimento médico em Unidade Básica de Saúde por dor no ombro direito há um ano, com piora há seis meses. História ocupacional: operador industrial há 20 anos, seu trabalho consiste em retirar 1200 peças (de 2 a 8 Kg) por turno, de um carrinho abaixo da cintura e colocá-las em uma máquina brunidora acima dos ombros. Exame físico: arco doloroso de Simmonds positivo a 90°; teste de Jobe positivo à direita. PARA A ABERTURA DE CAT VOCÊ DEVE:",
     "options": [
@@ -1803,6 +1956,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-84",
+    "topography": "15",
+    "topic": "Saúde do trabalhador",
     "module": "Saúde Coletiva",
     "text": "A doença ocupacional relacionado ao mesotelioma é:",
     "options": [
@@ -1825,6 +1980,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-85",
+    "topography": "15",
+    "topic": "Atenção Primária",
     "module": "Saúde Coletiva",
     "text": "Homem, 62 anos, morador da cidade de São Gonçalo, obeso, diabético e hipertenso compareceu à unidade básica de saúde para rastreio do câncer de próstata e para imunização e atualização do cartão de vacina. Tais procedimentos correspondem, respectivamente, a qual nível de prevenção?",
     "options": [
@@ -1847,6 +2004,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-86",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "O Conselho de Saúde é órgão colegiado, deliberativo e permanente do Sistema Único de Saúde (SUS) em cada esfera de governo. Sua composição, organização e competência são fixadas pela Lei N° 8.142/90. Qual das alternativas abaixo representa atribuição deste Conselho?",
     "options": [
@@ -1869,6 +2028,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-87",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Desde a implantação do Sistema Único de Saúde (SUS) no Brasil, foram criados Conselhos de Saúde e realizadas diversas Conferências de Saúde, ampliando o controle social sobre as políticas de saúde no país. Sobre essa participação popular no SUS e prevista em lei, assinale a alternativa CORRETA.",
     "options": [
@@ -1891,6 +2052,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-88",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "De acordo com o Decreto 7.508 de 2011, o espaço geográfico contínuo constituído por agrupamentos de municípios limítrofes, delimitado a partir de identidades culturais, econômicas e sociais e de redes de comunicação e infraestrutura de transportes compartilhados, com a finalidade de integrar a organização, o planejamento e a execução de ações e serviços de saúde\" refere-se à(ao):",
     "options": [
@@ -1913,6 +2076,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-89",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Considere as assertivas a seguir sobre as Conferências de Saúde do sistema único, em cada esfera de governo:\n\nI - Avaliam a situação de saúde;\nII- Propõem diretrizes para a formulação da política de saúde\nIII- Possuem caráter permanente e deliberativo.\n\nQuais delas estão de acordo com a legislação vigente?",
     "options": [
@@ -1934,6 +2099,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-90",
+    "topography": "15",
+    "topic": "SUS",
     "module": "Saúde Coletiva",
     "text": "Lei que dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outras providências.",
     "options": [
@@ -1955,6 +2122,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-91",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Um estudo de coorte investigou uma possível associação entre tabagismo na gestação e baixo peso ao nascer. Foram seguidas 1.000 gestantes tabagistas e 1.000 gestantes não tabagistas. A pesagem do recém nascido evidenciou baixo peso em 100 filhos de mães fumantes e 10 filhos de não fumantes. O risco relativo nesta coorte foi de:",
     "options": [
@@ -1977,6 +2146,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-92",
+    "topography": "15",
+    "topic": "Bioestatística",
     "module": "Saúde Coletiva",
     "text": "Medidas de tendência central são muito utilizadas e estudos epidemiológicos visam identificar um valor representativo em torno do qual se agrupam os valores observados em uma amostra. Nesse âmbito, a medida que NÃO sofre interferência de valores extremos é:",
     "options": [
@@ -2001,6 +2172,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-93",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Assinale a alternativa que contém uma vantagem do estudo de coorte.",
     "options": [
@@ -2023,6 +2196,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-94",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Qual é o valor do NNT (Número Necessário para Tratar) para um estudo que apresenta uma Redução Absoluta do Risco = 0,30?",
     "options": [
@@ -2045,6 +2220,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-95",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Foi realizado um estudo que consistiu na revisão de histórias clínicas de 240 pacientes com diagnóstico de meningite bacteriana aguda, admitidos em hospital terciário. A taxa de letalidade foi de 20%. Após a análise multivariada, concluiu-se que rebaixamento do nível de consciência foi a única variável associada ao óbito durante a internação. O desenho do estudo é:",
     "options": [
@@ -2066,6 +2243,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-96",
+    "topography": "15",
+    "topic": "Estudos epidemiológicos",
     "module": "Saúde Coletiva",
     "text": "Qual das alternativas abaixo descreve melhor a hierarquia das evidências, considerando a sequência do menor para o maior nível de evidência?",
     "options": [
@@ -2091,6 +2270,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-97",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O indicador que expressa a razão entre nascidos vivos e população é:",
     "options": [
@@ -2112,6 +2293,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-98",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "O índice de envelhecimento populacional é calculado pela razão entre o:",
     "options": [
@@ -2133,6 +2316,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-99",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Dentre os grandes grupos de causas de mortalidade, o que responde pelo maior número de anos potenciais de vida perdidos é o seguinte:",
     "options": [
@@ -2155,6 +2340,8 @@ export const SILVESTRE_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "silvestre2026-100",
+    "topography": "15",
+    "topic": "Epidemiologia",
     "module": "Saúde Coletiva",
     "text": "Um estudo, aliando o nível de saúde de uma população, escolheu cinco grupos etários para estudar a mortalidade proporcional (os óbitos infantis; pré-escolares; escolares e adolescentes; adultos jovens; adultos de meia-idade e velhos) e criar a Curva de Nelson Moraes para o período estudado. Obteve como resultado uma curva em forma de \"Jota\" invertido, o que indica um nível sanitário:",
     "options": [
