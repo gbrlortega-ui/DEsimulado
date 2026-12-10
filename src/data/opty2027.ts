@@ -1,6 +1,6 @@
 import { Question } from '../types';
 
-// OPTY 2027 — prova de residência médica (DF). 100 questões, 4 alternativas.
+// OPTY 2027 — prova de residência médica (DF). 100 questões, 4 alternativas (3 anuladas: 49, 58, 85).
 // Gabarito conferido no gabarito comentado do AjudaMédico; explicações com texto próprio.
 export const OPTY_2027_QUESTIONS: Question[] = [
   {
@@ -982,7 +982,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
       "pancreatite grave",
       "PCR"
     ],
-    "alert": "Observação: pela classificação de Atlanta revisada, pancreatite grave exige falência orgânica persistente por mais de 48 h, o que o enunciado não descreve. A banca usou os marcadores prognósticos (PCR, ureia) para considerar o quadro grave."
+    "alert": "Questão anulada pela banca (motivo não divulgado). Provável causa: pela classificação de Atlanta revisada, pancreatite grave exige falência orgânica persistente por mais de 48 horas, o que o enunciado não descreve. A alternativa B era a do gabarito preliminar e segue como melhor resposta técnica.",
+    "annulled": true
   },
   {
     "id": "opty2027-50",
@@ -1163,7 +1164,9 @@ export const OPTY_2027_QUESTIONS: Question[] = [
       "cirurgia bariátrica",
       "obesidade",
       "indicações cirúrgicas"
-    ]
+    ],
+    "alert": "Questão anulada pela banca (motivo não divulgado). Provável causa: a Resolução CFM nº 2.429/2025 revogou as resoluções de 2015 e 2017 e ampliou as indicações de cirurgia bariátrica. A alternativa D reproduz os critérios clássicos e era a do gabarito preliminar.",
+    "annulled": true
   },
   {
     "id": "opty2027-59",
@@ -1692,7 +1695,7 @@ export const OPTY_2027_QUESTIONS: Question[] = [
     "options": [
       "(A) 1-V, 2-V, 3-F.",
       "(B) 1-F, 2-V, 3-F.",
-      "(C) 1-V, 2-F, 3-F.",
+      "(C) 1-V, 3-F, 3-F.",
       "(D) 1-V, 2-F, 3-V."
     ],
     "correctAnswer": 2,
@@ -1704,7 +1707,8 @@ export const OPTY_2027_QUESTIONS: Question[] = [
       "modelo de Dahlgren e Whitehead",
       "iniquidade"
     ],
-    "alert": "No caderno, a alternativa C saiu com erro de digitação (\"1-V, 3-F, 3-F\"); aqui foi corrigida para \"1-V, 2-F, 3-F\", que é a sequência considerada correta."
+    "alert": "Questão anulada pela banca (motivo não divulgado). Provável causa: erro de digitação na alternativa C, impressa como \"1-V, 3-F, 3-F\" — a sequência correta (1-V, 2-F, 3-F) não aparece exatamente em nenhuma alternativa. A alternativa C era a do gabarito preliminar.",
+    "annulled": true
   },
   {
     "id": "opty2027-86",
