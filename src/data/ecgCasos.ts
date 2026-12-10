@@ -42,7 +42,7 @@ export const CASO_ETAPAS: CasoEtapa[] = [
   },
   {
     id: 'ritmo', label: 'Ritmo', pergunta: 'Qual é o ritmo de base (o que comanda os átrios)?',
-    opcoes: ['Sinusal', 'Fibrilação atrial', 'Flutter atrial', 'Taquicardia supraventricular', 'Ritmo juncional'],
+    opcoes: ['Sinusal', 'Fibrilação atrial', 'Flutter atrial', 'Taquicardia supraventricular', 'Ritmo atrial ectópico', 'Ritmo juncional'],
     baloes: [
       { lead: 'RITMO', text: 'Há P antes de cada QRS? Os RR são iguais?' },
       { lead: 'II', text: 'Sinusal: P positiva em D2' },
@@ -50,7 +50,7 @@ export const CASO_ETAPAS: CasoEtapa[] = [
       { lead: 'AVF', text: 'Linha de base reta ou em serrilhado (ondas F)? Veja D2, D3 e aVF' },
       { lead: 'V1', text: 'Ondas f (tremor irregular) aparecem bem em V1' },
     ],
-    dica: 'P positiva em D1, D2 e aVF e negativa em aVR = sinusal. Sem P e RR irregular = FA. Serrilhado regular = flutter.',
+    dica: 'P positiva em D1, D2 e aVF e negativa em aVR = sinusal. P negativa em D2, D3 e aVF, com PR normal = atrial ectópico. Sem P e RR irregular = FA. Serrilhado regular = flutter.',
   },
   {
     id: 'fc', label: 'FC', pergunta: 'Qual é a frequência ventricular?',
@@ -60,22 +60,22 @@ export const CASO_ETAPAS: CasoEtapa[] = [
   },
   {
     id: 'eixo', label: 'Eixo', pergunta: 'Como está o eixo do QRS no plano frontal?',
-    opcoes: ['Normal (−30° a +90°)', 'Desvio à esquerda (além de −30°)', 'Desvio à direita (além de +90°)'],
+    opcoes: ['Normal (−30° a +90°)', 'Desvio à esquerda (além de −30°)', 'Desvio à direita (além de +90°)', 'Desvio extremo (entre −90° e ±180°)'],
     baloes: [
       { lead: 'I', text: 'QRS mais positivo ou mais negativo?' },
       { lead: 'AVF', text: 'QRS mais positivo ou mais negativo?' },
       { lead: 'II', text: 'Se aVF é negativo, D2 decide: positivo = até −30°' },
     ],
-    dica: 'D1 + e aVF + = normal. D1 + e aVF − : olhe D2 (positivo = normal; negativo = desvio à esquerda). D2 isoelétrico ≈ −30°. D1 − e aVF + = desvio à direita.',
+    dica: 'D1 + e aVF + = normal. D1 + e aVF − : olhe D2 (positivo = normal; negativo = desvio à esquerda). D2 isoelétrico ≈ −30°. D1 − e aVF + = desvio à direita. D1 − e aVF − = desvio extremo.',
   },
   {
     id: 'p', label: 'Onda P', pergunta: 'Como está a onda P?',
-    opcoes: ['Normal', 'Ausente ou trocada por ondas f/F', 'Alta e apiculada (sobrecarga atrial direita)', 'Larga e bífida (sobrecarga atrial esquerda)'],
+    opcoes: ['Normal', 'Ausente ou trocada por ondas f/F', 'Alta e apiculada (sobrecarga atrial direita)', 'Larga e bífida em D2 ou negativa e profunda em V1 (sobrecarga atrial esquerda)', 'Negativa em D2, D3 e aVF (origem ectópica)'],
     baloes: [
       { lead: 'II', text: 'Altura até 2,5 mm e duração até 110 ms' },
       { lead: 'V1', text: 'Componente negativo final largo = átrio esquerdo' },
     ],
-    dica: 'Meça a P em D2 (normal: até 2,5 mm e até 110 ms): alta (> 2,5 mm) e apiculada = átrio direito; larga (≥ 120 ms) e entalhada = átrio esquerdo.',
+    dica: 'Meça a P em D2 (normal: até 2,5 mm e até 110 ms): alta (> 2,5 mm) e apiculada = átrio direito; larga (≥ 120 ms) e entalhada = átrio esquerdo. Em V1, componente negativo final de 1 mm × 40 ms ou mais (índice de Morris) também aponta para o átrio esquerdo.',
   },
   {
     id: 'pr', label: 'PR', pergunta: 'Como está o PR e a condução AV?',
@@ -179,6 +179,27 @@ export function baloesDaEtapa(caso: CasoEcg, etapa: CasoEtapa): Balao[] {
   return caso.baloes?.[etapa.id] ?? etapa.baloes;
 }
 
+/** Explicação da etapa: a do caso ou, na falta dela, uma feita com as medidas do traçado. */
+export function explicacaoDaEtapa(caso: CasoEcg, id: CasoEtapaId): string {
+  if (caso.porque[id]) return caso.porque[id]!;
+  const m = caso.medidas;
+  const eixo = `${m.eixo > 0 ? '+' : m.eixo < 0 ? '−' : ''}${Math.abs(m.eixo)}°`;
+  const limite = caso.paciente.startsWith('Mulher') ? 470 : 450;
+  switch (id) {
+    case 'tecnica': return 'Calibração padrão, D1 positivo e aVR negativo e linha de base estável o bastante para todas as medidas.';
+    case 'ritmo': return 'P positiva em D2 e negativa em aVR, uma antes de cada QRS, com PR constante.';
+    case 'fc': return `FC ≈ ${m.fc} bpm, medida no D2 longo.`;
+    case 'eixo': return `Eixo ≈ ${eixo}, pela polaridade do QRS em D1, aVF e D2.`;
+    case 'p': return m.pr ? 'Em D2, a P é positiva, com até 2,5 mm de altura e duração normal.' : 'Não há onda P organizada antes dos QRS.';
+    case 'pr': return m.pr ? `PR ≈ ${m.pr} ms, igual em todos os batimentos, e toda P conduz.` : 'Sem onda P definida, não há PR para medir.';
+    case 'qrs': return `QRS de ${m.qrs} ms, sem bloqueio de ramo, onda Q patológica ou critério de voltagem.`;
+    case 'st': return 'O ponto J fica praticamente na linha de base em todas as paredes.';
+    case 't': return 'T positiva nas derivações de QRS positivo e negativa em aVR, de altura normal.';
+    case 'qtc': return `QTc ≈ ${m.qtc} ms (limite de ${limite} ms para ${limite === 470 ? 'mulher' : 'homem'}).`;
+    default: return '';
+  }
+}
+
 const N = 'Normal';
 const INF = 'Inferior (D2, D3, aVF)';
 const ANT = 'Anterior (V1 a V4)';
@@ -187,6 +208,10 @@ const POST = 'Posterior (infra de V1 a V3 = espelho)';
 const SUPRA = 'Supradesnivelamento de ST';
 const Q_PAT = 'Onda Q patológica';
 const S = 'Sinusal';
+const P_SAD = 'Alta e apiculada (sobrecarga atrial direita)';
+const P_SAE = 'Larga e bífida em D2 ou negativa e profunda em V1 (sobrecarga atrial esquerda)';
+const P_ECT = 'Negativa em D2, D3 e aVF (origem ectópica)';
+const SVE = 'Sobrecarga de VE';
 const FC_N = '50 a 99 bpm';
 const EIXO_N = 'Normal (−30° a +90°)';
 const EIXO_E = 'Desvio à esquerda (além de −30°)';
@@ -243,6 +268,7 @@ export const CASOS_ECG: CasoEcg[] = [
       ritmo: 'P positiva em D1, D2 e aVF e negativa em aVR. O RR varia um pouco com a respiração (arritmia sinusal), o que é normal no jovem.',
       eixo: 'D1 e aVF positivos: eixo normal (≈ +78°).',
       t: 'T positiva em D2 e nas precordiais, assimétrica, e negativa em aVR: normal.',
+      qrs: 'QRS de 96 ms, sem bloqueio nem Q patológica. A S de V2 é funda (≈ 25 mm), mas critério de voltagem isolado não vale em jovem: é variação normal.',
     },
     medidas: { fc: 65, pr: 182, qrs: 96, qtc: 398, eixo: 78 },
     laudo: 'Ritmo sinusal com arritmia sinusal respiratória, FC ≈ 65 bpm. Eixo ≈ +78°. Onda P normal, PR 182 ms. QRS 96 ms com progressão de R normal. ST e T sem alterações. QTc ≈ 398 ms.',
@@ -261,12 +287,13 @@ export const CASOS_ECG: CasoEcg[] = [
   },
   {
     n: 3, arquivo: 'caso-03', ptbxl: 13015, paciente: 'Homem, 87 anos', titulo: 'Bloqueio de ramo direito',
-    gabarito: { tecnica: [TEC_ART], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: ['Bloqueio de ramo direito'], st: [ST_N, ST_SEC], t: [T_SEC, N], qtc: [N] },
+    gabarito: { tecnica: [TEC_ART], ritmo: [S], fc: [FC_N], eixo: [EIXO_N, EIXO_E], p: [N], pr: [PR_N], qrs: ['Bloqueio de ramo direito'], st: [ST_N, ST_SEC], t: [T_SEC, N], qtc: [N] },
     porque: {
       tecnica: 'A linha de base desce no fim de V6 (oscilação). Os batimentos anteriores permitem a análise.',
       qrs: 'QRS de 162 ms com rsR’ (orelha de coelho) em V1–V2 e S larga e empastada em D1 e V6.',
       st: 'Terminado o QRS largo, o ST volta à linha de base. Não confunda a S empastada de D1 e V6 com infra.',
       t: 'A T fica oposta ao fim do QRS: positiva em D1 e V6, onde há S larga, e achatada em V1, onde o QRS termina positivo. É alteração secundária ao bloqueio.',
+      eixo: 'No BRD, avalie o eixo pela primeira metade do QRS, antes da S empastada: ali D1 e D2 são positivos (≈ −24°, normal). Com o QRS inteiro, D2 fica negativo; por isso o desvio à esquerda também é aceito.',
     },
     baloes: {
       st: B_ST_SEC,
@@ -295,7 +322,7 @@ export const CASOS_ECG: CasoEcg[] = [
       t: [{ lead: 'II', text: 'T positiva, assimétrica e na direção do QRS?' }, { lead: 'V3', text: 'Quantos mm de altura?' }, { lead: 'V4', text: 'Base larga ou estreita (em tenda)?' }],
     },
     medidas: { fc: 31, pr: 352, qrs: 106, qtc: 392, eixo: 19 },
-    laudo: 'Bradicardia sinusal acentuada, FC ≈ 31 bpm. Eixo ≈ +19°. PR 352 ms, constante, com condução 1:1. QRS 106 ms, com aumento de voltagem nas precordiais. ST e T sem alterações. QTc ≈ 392 ms.',
+    laudo: 'Bradicardia sinusal acentuada, FC ≈ 31 bpm. Eixo ≈ +19°. PR 352 ms, constante, com condução 1:1. QRS 106 ms, com aumento de voltagem nas precordiais. ST sem desnivelamento. T alta, de base larga, de V2 a V5. QTc ≈ 392 ms.',
     conclusao: 'Bradicardia sinusal acentuada, BAV de 1º grau e sobrecarga ventricular esquerda (critério de voltagem). Correlacionar com sintomas e medicações.',
   },
   {
@@ -330,9 +357,10 @@ export const CASOS_ECG: CasoEcg[] = [
     n: 6, arquivo: 'caso-06', ptbxl: 12941, paciente: 'Homem, 61 anos', titulo: 'Infarto inferior antigo (área inativa)',
     gabarito: { tecnica: [TEC_OK], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: ['Onda Q patológica'], st: [ST_N], t: [T_INV], qtc: [N] },
     porque: {
-      qrs: 'Q larga em D3 e aVF: área inativa na parede inferior.',
+      qrs: 'Q larga em D3 e aVF: área inativa na parede inferior. Repare também na R já dominante em V2 com T positiva, que sugere extensão à parede posterior.',
       st: 'Sem supra nem infra: o infarto inferior é antigo, não agudo.',
       t: 'T negativa em D2, D3 e aVF, três derivações contíguas, na mesma parede das ondas Q.',
+      eixo: 'D1 positivo e aVF quase isoelétrico: eixo ≈ 0°, normal.',
     },
     baloes: {
       qrs: B_QRS_INF,
@@ -344,15 +372,16 @@ export const CASOS_ECG: CasoEcg[] = [
   },
   {
     n: 7, arquivo: 'caso-07', ptbxl: 449, paciente: 'Mulher, 63 anos', titulo: 'Flutter atrial com condução 2:1',
-    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: ['Flutter atrial'], fc: ['100 bpm ou mais'], eixo: [EIXO_N], p: [P_AUS], pr: [SEM_P], qrs: [N], st: [ST_N], t: ['Encoberta pelas ondas F', N], qtc: [N, 'Curto'] },
+    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: ['Flutter atrial'], fc: ['100 bpm ou mais'], eixo: [EIXO_N], p: [P_AUS], pr: [SEM_P], qrs: [N, SVE], st: [ST_N], t: ['Encoberta pelas ondas F', N], qtc: [N, 'Curto'] },
     porque: {
       ritmo: 'Ondas F em serrilhado em D2, D3 e aVF, sem linha de base entre elas, e RR regular.',
       fc: '≈ 175 bpm, regular: com QRS estreito nessa faixa, procure uma onda F escondida no QRS ou na T (condução 2:1).',
       qtc: 'Na taquicardia com ondas F, o QT é difícil de medir; não é o foco deste caso.',
       t: 'As ondas F se somam à T e impedem avaliá-la com segurança. Reavalie depois da reversão.',
+      qrs: 'QRS estreito (72 ms), sem bloqueio. A voltagem preenche critério de sobrecarga de VE (Cornell ≈ 28 mm, acima de 20 na mulher); por isso ela também é aceita, mas o foco aqui é o ritmo. Confirme após a reversão.',
     },
     medidas: { fc: 175, qrs: 72, qtc: 339, eixo: -15 },
-    laudo: 'Flutter atrial com condução AV 2:1, FC ventricular ≈ 175 bpm, regular. Ondas F em serrilhado nas derivações inferiores. Eixo ≈ −15°. QRS estreito (72 ms).',
+    laudo: 'Flutter atrial com condução AV 2:1, FC ventricular ≈ 175 bpm, regular. Ondas F em serrilhado nas derivações inferiores. Eixo ≈ −15°. QRS estreito (72 ms), com critério de voltagem para sobrecarga de VE.',
     conclusao: 'Flutter atrial com condução 2:1. Avaliar estabilidade, controle de frequência e anticoagulação.',
   },
   {
@@ -360,41 +389,47 @@ export const CASOS_ECG: CasoEcg[] = [
     gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: [S], fc: [FC_N], eixo: [EIXO_E], p: [N], pr: [PR_N], qrs: ['Bloqueio divisional anterossuperior'], st: [ST_N], t: [N], qtc: [N] },
     porque: {
       eixo: 'D1 positivo, aVF negativo e D2 também negativo: eixo além de −30° (≈ −53°).',
-      qrs: 'qR em D1 e aVL, rS em D2, D3 e aVF, com QRS estreito (90 ms) e eixo além de −45°.',
+      qrs: 'R em D1 e aVL (com q mínima) e rS em D2, D3 e aVF, com QRS estreito (90 ms) e eixo além de −45°.',
     },
     medidas: { fc: 71, pr: 164, qrs: 90, qtc: 416, eixo: -53 },
-    laudo: 'Ritmo sinusal, FC ≈ 71 bpm. Eixo desviado para a esquerda (≈ −53°). PR 164 ms. QRS 90 ms, com qR em D1 e aVL e rS em D2, D3 e aVF. ST e T sem alterações. QTc ≈ 416 ms.',
+    laudo: 'Ritmo sinusal, FC ≈ 71 bpm. Eixo desviado para a esquerda (≈ −53°). PR 164 ms. QRS 90 ms, com R dominante em D1 e aVL e rS em D2, D3 e aVF. ST e T sem alterações. QTc ≈ 416 ms.',
     conclusao: 'Bloqueio divisional anterossuperior esquerdo.',
   },
   {
     n: 9, arquivo: 'caso-09', ptbxl: 611, paciente: 'Homem, 63 anos', titulo: 'Bradicardia sinusal',
-    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: [S], fc: ['Menor que 50 bpm'], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: [N], st: [ST_N], t: [N], qtc: [N] },
-    porque: { fc: 'Cerca de 7 quadrados grandes entre dois R: 300 ÷ 7 ≈ 41 bpm.' },
+    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: [S], fc: ['Menor que 50 bpm'], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: [N, SVE], st: [ST_N], t: [N], qtc: [N] },
+    porque: {
+      fc: 'Cerca de 7 quadrados grandes entre dois R: 300 ÷ 7 ≈ 41 bpm.',
+      qrs: 'QRS de 102 ms, sem bloqueio nem Q patológica. O Sokolow-Lyon fica bem no limite (S de V1 ≈ 11 mm + R de V5 ≈ 24 mm = 35 mm); por isso sobrecarga de VE também é aceita.',
+    },
     medidas: { fc: 41, pr: 182, qrs: 102, qtc: 384, eixo: 23 },
-    laudo: 'Ritmo sinusal, FC ≈ 41 bpm. Eixo ≈ +23°. Onda P normal, PR 182 ms. QRS 102 ms. ST e T sem alterações. QTc ≈ 384 ms.',
-    conclusao: 'Bradicardia sinusal. Restante do traçado normal.',
+    laudo: 'Ritmo sinusal, FC ≈ 41 bpm. Eixo ≈ +23°. Onda P normal, PR 182 ms. QRS 102 ms, com voltagem no limite do Sokolow-Lyon. ST e T sem alterações. QTc ≈ 384 ms.',
+    conclusao: 'Bradicardia sinusal. Voltagem no limite superior; restante do traçado normal.',
   },
   {
-    n: 10, arquivo: 'caso-10', ptbxl: 279, paciente: 'Homem, mais de 89 anos', titulo: 'Bloqueio de ramo esquerdo e taquicardia sinusal',
-    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: [S], fc: ['100 bpm ou mais'], eixo: [EIXO_E], p: [N], pr: [PR_N], qrs: ['Bloqueio de ramo esquerdo'], st: [ST_SEC], t: [T_SEC], qtc: [N, 'Longo'] },
+    n: 10, arquivo: 'caso-10', ptbxl: 279, paciente: 'Homem, mais de 89 anos', titulo: 'Bloqueio de ramo esquerdo com taquicardia de provável origem atrial ectópica',
+    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: ['Ritmo atrial ectópico', S], fc: ['100 bpm ou mais'], eixo: [EIXO_E], p: [P_ECT, N], pr: [PR_N], qrs: ['Bloqueio de ramo esquerdo'], st: [ST_SEC], t: [T_SEC], qtc: [N, 'Longo'] },
     porque: {
       eixo: 'D1 positivo, aVF e D2 negativos: ≈ −39°.',
-      qrs: 'QRS de 160 ms, R larga e entalhada em D1, aVL e V6, sem q septal, e QS profundo em V1–V3.',
+      qrs: 'QRS de 160 ms, R larga e entalhada em D1, aVL e V6, sem q septal, e rS ou QS profundo em V1–V3.',
       st: 'ST oposto ao QRS: elevado em V1–V3, onde o QRS é negativo, e deprimido em D1, aVL e V6, onde é positivo. É o esperado no BRE.',
       qtc: 'Com QRS largo, o QTc superestima a repolarização; não é o achado principal.',
       t: 'T também oposta ao QRS: positiva em V1–V3 e negativa em D1, aVL e V6.',
+      ritmo: 'Há uma P antes de cada QRS, mas ela é negativa em D2, D3 e aVF e positiva em aVR: o estímulo não parece nascer no nó sinusal. Como a P é pequena e se mistura ao fim da T, sinusal também é aceito. Flutter com condução 2:1 entra no diferencial.',
+      p: 'Pequena deflexão negativa (≈ 1 mm) em D2, D3 e aVF, logo antes do QRS, com P positiva em aVR.',
     },
     baloes: {
+      p: [{ lead: 'II', text: 'P positiva ou negativa antes do QRS?' }, { lead: 'AVF', text: 'E aqui, para onde aponta a P?' }, { lead: 'AVR', text: 'A P sinusal é negativa aqui' }, { lead: 'V1', text: 'Componente negativo final largo = átrio esquerdo' }],
       st: B_ST_SEC,
       t: B_T_SEC,
     },
     medidas: { fc: 115, pr: 168, qrs: 160, qtc: 461, eixo: -39 },
-    laudo: 'Taquicardia sinusal, FC ≈ 115 bpm. Eixo desviado para a esquerda (≈ −39°). PR 168 ms. QRS 160 ms com morfologia de bloqueio de ramo esquerdo. Alteração de repolarização secundária.',
-    conclusao: 'Bloqueio completo de ramo esquerdo e taquicardia sinusal. BRE novo, com dor torácica, pede critérios de Sgarbossa modificados e contexto clínico.',
+    laudo: 'Taquicardia regular, FC ≈ 115 bpm, com P negativa em D2, D3 e aVF e positiva em aVR antes de cada QRS (provável ritmo atrial ectópico). Eixo desviado para a esquerda (≈ −39°). PR 168 ms. QRS 160 ms com morfologia de bloqueio de ramo esquerdo. Alteração de repolarização secundária.',
+    conclusao: 'Bloqueio completo de ramo esquerdo, com taquicardia de provável origem atrial ectópica (diferencial: taquicardia sinusal com P de baixa voltagem e flutter 2:1). BRE novo, com dor torácica, pede critérios de Sgarbossa modificados e contexto clínico.',
   },
   {
     n: 11, arquivo: 'caso-11', ptbxl: 10505, paciente: 'Mulher, 25 anos', titulo: 'BAV de 2º grau Mobitz I (Wenckebach 3:2)',
-    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: [S], fc: [FC_N, 'Menor que 50 bpm'], eixo: [EIXO_N], p: [N], pr: ['Algumas P não conduzem (BAV 2º grau)'], qrs: [N], st: [ST_N], t: [N], qtc: [N, 'Longo'] },
+    gabarito: { tecnica: [TEC_OK, TEC_ART], ritmo: [S], fc: [FC_N, 'Menor que 50 bpm'], eixo: [EIXO_N], p: [P_SAD, N], pr: ['Algumas P não conduzem (BAV 2º grau)'], qrs: [N], st: [ST_N], t: [N], qtc: [N, 'Longo'] },
     porque: {
       ritmo: 'As P são sinusais e regulares (uma a cada ≈ 0,8 s, ≈ 76 bpm): o problema é a condução, não a origem.',
       fc: 'Os QRS vêm em pares (RR de 0,92 s e 1,48 s, alternando): FC ventricular média ≈ 52 bpm.',
@@ -402,19 +437,21 @@ export const CASOS_ECG: CasoEcg[] = [
       qrs: 'QRS estreito (82 ms), como é típico no Mobitz I (bloqueio no nó AV).',
       qtc: 'Com RR alternando, o QTc automático (≈ 537 ms) é pouco confiável; não é o foco deste caso.',
       t: 'T positiva em D2 e nas laterais. A T negativa isolada em V1 é normal.',
+      p: 'A P de D2 chega a ≈ 3 mm, acima do limite de 2,5 mm, e é pontiaguda: critério de sobrecarga atrial direita. O valor é limítrofe, então normal também é aceito.',
     },
     medidas: { fc: 52, fa: 76, qrs: 82, qtc: 537, eixo: 59 },
-    laudo: 'Ritmo sinusal, FC atrial ≈ 76 bpm. Condução AV 3:2 com prolongamento progressivo do PR (≈ 160 → 320 ms) até uma onda P bloqueada, gerando batimentos agrupados em pares; FC ventricular média ≈ 52 bpm. Eixo ≈ +59°. QRS estreito (82 ms). ST e T sem alterações.',
+    laudo: 'Ritmo sinusal, FC atrial ≈ 76 bpm. P de ≈ 3 mm em D2 (limítrofe para sobrecarga atrial direita). Condução AV 3:2 com prolongamento progressivo do PR (≈ 160 → 320 ms) até uma onda P bloqueada, gerando batimentos agrupados em pares; FC ventricular média ≈ 52 bpm. Eixo ≈ +59°. QRS estreito (82 ms). ST e T sem alterações.',
     conclusao: 'Bloqueio atrioventricular de 2º grau Mobitz I (Wenckebach), condução 3:2. Batimentos agrupados em pares são uma pista clássica de Wenckebach.',
   },
   {
     n: 12, arquivo: 'caso-12', ptbxl: 4199, paciente: 'Homem, 85 anos', titulo: 'Sobrecarga ventricular esquerda',
-    gabarito: { tecnica: [TEC_ART], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: ['Sobrecarga de VE'], st: [ST_N, ST_SEC, 'Infradesnivelamento de ST'], t: [T_SEC, T_INV], qtc: [N] },
+    gabarito: { tecnica: [TEC_ART], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [P_SAE, N], pr: [PR_N], qrs: ['Sobrecarga de VE'], st: [ST_N, ST_SEC, 'Infradesnivelamento de ST'], t: [T_SEC, T_INV], qtc: [N] },
     porque: {
       tecnica: 'Há tremor fino na linha de base das derivações dos membros, sem impedir a análise.',
       qrs: 'Voltagem muito aumentada no meio do precórdio: R de ≈ 35 mm em V3 e ≈ 26 mm em V4, S de ≈ 22 mm em V2 e V3. A S mais funda + S de V4 soma ≈ 34 mm (Peguero-Lo Presti, positivo a partir de 28 mm no homem). O Sokolow-Lyon com a S de V1 não fecha (≈ 24 mm): um critério negativo não exclui sobrecarga.',
       st: 'Só infra discreto (≈ 0,5 mm) em V5 e V6.',
       t: 'T negativa em aVL e, menos, em D1, derivações de QRS positivo: na sobrecarga de VE, é mais provável ser secundária (strain). Compare com ECG anterior.',
+      p: 'Em D2 a P é normal (≈ 2,2 mm), mas em V1 o componente final é negativo, ≈ 1 mm × 70 ms ou mais: índice de Morris positivo. Combina com a sobrecarga de VE.',
     },
     baloes: {
       qrs: [
@@ -427,48 +464,53 @@ export const CASOS_ECG: CasoEcg[] = [
       t: [{ lead: 'I', text: 'T positiva ou negativa?' }, { lead: 'AVL', text: 'T na direção do QRS ou oposta?' }, { lead: 'V3', text: 'Altura, largura e simetria' }, { lead: 'V5', text: 'Acompanha o QRS ou aponta para o lado oposto?' }],
     },
     medidas: { fc: 77, pr: 148, qrs: 94, qtc: 439, eixo: 32 },
-    laudo: 'Ritmo sinusal, FC ≈ 77 bpm. Eixo ≈ +32°. PR 148 ms. QRS 94 ms, com aumento importante de voltagem nas precordiais (S profunda em V2–V3, R alta em V3–V4). T negativa em aVL e, menos, em D1. QTc ≈ 439 ms.',
-    conclusao: 'Sobrecarga ventricular esquerda (critério de voltagem).',
+    laudo: 'Ritmo sinusal, FC ≈ 77 bpm. Eixo ≈ +32°. P com índice de Morris positivo em V1. PR 148 ms. QRS 94 ms, com aumento importante de voltagem nas precordiais (S profunda em V2–V3, R alta em V3–V4). T negativa em aVL e, menos, em D1. QTc ≈ 439 ms.',
+    conclusao: 'Sobrecarga ventricular esquerda (critério de voltagem) e sinal de sobrecarga atrial esquerda.',
   },
   {
     n: 13, arquivo: 'caso-13', ptbxl: 7889, paciente: 'Mulher, 74 anos', titulo: 'Taquicardia supraventricular',
-    gabarito: { tecnica: [TEC_ART], ritmo: ['Taquicardia supraventricular'], fc: ['100 bpm ou mais'], eixo: [EIXO_N], p: [P_AUS], pr: [SEM_P], qrs: [N], st: ['Infradesnivelamento de ST', ST_N], t: [N, 'Achatada'], qtc: [N] },
+    gabarito: { tecnica: [TEC_ART], ritmo: ['Taquicardia supraventricular'], fc: ['100 bpm ou mais'], eixo: [EIXO_N], p: [P_AUS], pr: [SEM_P], qrs: [N, SVE], st: ['Infradesnivelamento de ST', ST_N], t: [N, 'Achatada'], qtc: [N] },
     porque: {
       tecnica: 'A linha de base dá um salto no começo de D2, D3 e D2 longo. O resto do traçado é legível.',
       ritmo: 'Taquicardia regular de QRS estreito a ≈ 160 bpm, sem P sinusal antes do QRS e sem serrilhado.',
-      st: 'Há infra de ST em algumas derivações, comum durante a taquicardia; reavalie após a reversão.',
+      st: 'Infra de ST de ≈ 1 mm em D1, aVL, V5 e V6, comum durante a taquicardia; reavalie após a reversão.',
       t: 'T positiva e bem visível nas precordiais; nos membros ela é baixa, e a frequência alta dificulta a leitura.',
+      qrs: 'QRS estreito (82 ms), sem bloqueio. A voltagem passa de leve os critérios para mulher (Cornell ≈ 21 mm, Peguero ≈ 25 mm); por isso sobrecarga de VE também é aceita.',
     },
     baloes: {
       st: [B_ST_V2, B_ST_AVF, { lead: 'I', text: 'ST na linha de base ou abaixo?' }, { lead: 'V6', text: 'ST na linha de base ou abaixo?' }],
       tecnica: [{ lead: 'RITMO', text: 'A linha de base é estável? Há tremor, salto ou oscilação?' }, { lead: 'I', text: 'P e QRS positivos? Há tremor na linha de base?' }, { lead: 'AVR', text: 'P e QRS deveriam ser negativos aqui' }, { lead: 'III', text: 'A linha de base fica no mesmo nível, sem tremor?' }],
     },
     medidas: { fc: 160, qrs: 82, qtc: 393, eixo: -12 },
-    laudo: 'Taquicardia regular de QRS estreito (82 ms), FC ≈ 160 bpm, sem onda P sinusal visível. Eixo ≈ −12°. Infradesnivelamento de ST em algumas derivações durante a taquicardia.',
+    laudo: 'Taquicardia regular de QRS estreito (82 ms), FC ≈ 160 bpm, sem onda P sinusal visível. Eixo ≈ −12°. Infradesnivelamento de ST de ≈ 1 mm em D1, aVL, V5 e V6.',
     conclusao: 'Taquicardia supraventricular (provável reentrada AV). Se estável, manobra vagal e adenosina; se instável, cardioversão.',
   },
   {
     n: 14, arquivo: 'caso-14', ptbxl: 8032, paciente: 'Homem, 59 anos', titulo: 'QT longo',
-    gabarito: { tecnica: [TEC_ART], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: [N, 'Onda Q patológica'], st: [ST_N], t: [N, 'Achatada'], qtc: ['Longo'] },
+    gabarito: { tecnica: [TEC_ART], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [P_SAE, N], pr: [PR_N], qrs: [N, 'Onda Q patológica'], st: [ST_N], t: [N, 'Achatada'], qtc: ['Longo'] },
     porque: {
       tecnica: 'Tremor muscular em D1, D3 e aVL. Use D2 e as precordiais para medir o QT.',
       qtc: 'QT de ≈ 500 ms com FC de 79 bpm: QTc ≈ 548 ms (Fridericia), bem acima de 500.',
       t: 'T positiva, baixa e de base muito larga. O que chama atenção é onde ela termina: veja o QTc.',
+      p: 'Em D2 a P é normal, mas em V1 o componente final é negativo, ≈ 1 mm × 60 ms: índice de Morris positivo, discreto. Normal também é aceito.',
+      qrs: 'QRS de 98 ms, sem bloqueio. A Q/QS isolada em D3 pode ser normal.',
     },
     baloes: {
       tecnica: [{ lead: 'RITMO', text: 'A linha de base é estável? Há tremor, salto ou oscilação?' }, { lead: 'I', text: 'P e QRS positivos? Há tremor na linha de base?' }, { lead: 'AVR', text: 'P e QRS deveriam ser negativos aqui' }, { lead: 'AVL', text: 'A linha de base fica no mesmo nível, sem tremor?' }],
     },
     medidas: { fc: 79, pr: 154, qrs: 98, qtc: 548, eixo: -9 },
-    laudo: 'Ritmo sinusal, FC ≈ 79 bpm. Eixo ≈ −9°. PR 154 ms. QRS 98 ms. Onda T alargada e QT prolongado (QT ≈ 500 ms; QTc ≈ 548 ms).',
+    laudo: 'Ritmo sinusal, FC ≈ 79 bpm. Eixo ≈ −9°. P com índice de Morris discretamente positivo em V1. PR 154 ms. QRS 98 ms. Onda T alargada e QT prolongado (QT ≈ 500 ms; QTc ≈ 548 ms).',
     conclusao: 'Intervalo QT prolongado (QTc acima de 500 ms). Revisar medicações e eletrólitos (potássio, magnésio, cálcio).',
   },
   {
     n: 15, arquivo: 'caso-15', ptbxl: 6785, paciente: 'Homem, 51 anos', titulo: 'Isquemia anterior em evolução e infarto inferior antigo',
-    gabarito: { tecnica: [TEC_OK], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: ['Onda Q patológica'], st: [SUPRA, ST_N], t: [T_INV], parede: [ANT], qtc: [N, 'Longo'] },
+    gabarito: { tecnica: [TEC_OK], ritmo: [S], fc: [FC_N], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: [Q_PAT, SVE], st: [SUPRA, ST_N], t: [T_INV], parede: [ANT], qtc: [N, 'Longo'] },
     porque: {
-      qrs: 'Q em D3 e aVF: área inativa inferior.',
+      qrs: 'Q em D3 e aVF: área inativa inferior. A voltagem fica no limite de sobrecarga de VE (Cornell ≈ 28 mm, Peguero ≈ 29 mm); marcar também é aceito.',
       st: 'Supra discreto em V1–V3 (≈ 1 a 1,5 mm), abaixo do corte de 2 mm em V2–V3 para homens a partir de 40 anos. Por isso "sem desnivelamento significativo" também é aceito.',
       t: 'T negativa e simétrica em V2–V4, com final profundo depois de um ST levemente elevado: isquemia anterior em evolução (lembra o padrão de Wellens).',
+      parede: 'A T negativa e o supra discreto estão em V2–V4: parede anterior (descendente anterior). Na inferior há Q antiga, sem alteração aguda.',
+      qtc: 'QTc ≈ 454 ms, no limite para homem (450 ms): as duas respostas são aceitas.',
     },
     baloes: {
       qrs: B_QRS_INF,
@@ -481,9 +523,9 @@ export const CASOS_ECG: CasoEcg[] = [
   },
   {
     n: 16, arquivo: 'caso-16', ptbxl: 532, paciente: 'Mulher, 73 anos', titulo: 'IAM com supra de ST de parede inferior',
-    gabarito: { tecnica: [TEC_OK], ritmo: [S], fc: [FC_N], eixo: [EIXO_E, EIXO_N], p: [N], pr: [PR_N], qrs: [Q_PAT, 'Bloqueio divisional anterossuperior'], st: [SUPRA], t: [T_FUS, T_INV], parede: [INF], qtc: [N] },
+    gabarito: { tecnica: [TEC_OK], ritmo: [S], fc: [FC_N], eixo: [EIXO_E], p: [N], pr: [PR_N], qrs: [Q_PAT, 'Bloqueio divisional anterossuperior'], st: [SUPRA], t: [T_FUS, T_INV], parede: [INF], qtc: [N] },
     porque: {
-      eixo: 'Eixo ≈ −66°: D2, D3 e aVF são negativos, mas aqui por causa das ondas Q/QS da área inferior, não por BDAS.',
+      eixo: 'Eixo ≈ −66°: D1 positivo, D2 e aVF negativos. Aqui o desvio vem das ondas Q/QS da área inferior, não necessariamente de BDAS.',
       qrs: 'QS em D3 e aVF e Q em D2: necrose inferior já estabelecida.',
       st: 'ST elevado e convexo em D2, D3 e aVF (≈ 2 a 2,5 mm), com infra em aVL e discreto infra de V2 a V6.',
       parede: 'Supra em D2, D3 e aVF = parede inferior. O infra em aVL é a imagem em espelho, que reforça que o supra é isquêmico. D3 maior que D2 aponta para a coronária direita.',
@@ -504,7 +546,7 @@ export const CASOS_ECG: CasoEcg[] = [
     porque: {
       tecnica: 'Tremor em D1 e aVL e oscilação da linha de base em V4, sem esconder o supra.',
       qrs: 'QRS de 112 ms, ainda sem Q bem formada: o supra domina o traçado (fase hiperaguda).',
-      st: 'Supra enorme e convexo de V1 a V4 (chega a ≈ 22 mm em V3, em "lápide"), e supra de ≈ 4 mm em D2, D3 e aVF. Infra em aVR e aVL.',
+      st: 'Supra enorme e convexo de V1 a V4 (chega a ≈ 22 mm em V3, em "lápide"), e supra de ≈ 4 mm em D2, D3 e aVF. Em V5 ainda há ≈ 2 mm. Infra em aVR e aVL.',
       parede: 'Supra de V1 a V4 = parede anterior; supra também em D2, D3 e aVF = inferior. As duas juntas costumam ser uma descendente anterior longa, que dá a volta na ponta do coração.',
       t: 'De V1 a V4, QRS, ST e T se fundem em uma onda única e enorme (T hiperaguda dentro do supra).',
     },
@@ -546,8 +588,8 @@ export const CASOS_ECG: CasoEcg[] = [
     gabarito: { tecnica: [TEC_ART, TEC_OK], ritmo: [S], fc: [FC_N, 'Menor que 50 bpm'], eixo: [EIXO_N], p: [N], pr: [PR_N], qrs: [N], st: [SUPRA, 'Infradesnivelamento de ST'], t: [T_FUS, N], parede: [INF, LAT, POST], qtc: ['Longo'] },
     porque: {
       fc: 'FC ≈ 51 bpm, no limite da bradicardia (comum no IAM inferior, por reflexo vagal).',
-      st: 'Há os dois: supra em D2, D3, aVF, V5 e V6 e infra de V1 a V3 (≈ 2 a 3 mm).',
-      parede: 'Supra em D2, D3 e aVF = inferior; em V5 e V6 = lateral. O infra de V1 a V3 é o supra da parede posterior visto de frente (espelho). Juntas, costumam ser uma coronária direita dominante ou a circunflexa.',
+      st: 'Há os dois: supra em D2, D3, aVF, V5 e V6 e infra de V1 a V3 (≈ 1,5 a 4 mm). D1 e aVL também têm infra: é o espelho da parede inferior.',
+      parede: 'Supra em D2, D3 e aVF = inferior; em V5 e V6 = lateral baixa. O infra de V1 a V3 é o supra da parede posterior visto de frente (espelho). Juntas, costumam ser uma coronária direita dominante ou a circunflexa.',
       qtc: 'QTc ≈ 544 ms: longo.',
       t: 'Nas derivações com supra (D2, D3, aVF, V5 e V6), a T sai direto do ST elevado, sem separação nítida.',
     },
@@ -556,7 +598,7 @@ export const CASOS_ECG: CasoEcg[] = [
       t: [{ lead: 'II', text: 'Consegue separar o ST da T?' }, { lead: 'AVF', text: 'E aqui?' }, { lead: 'V2', text: 'A T acompanha o infra de ST?' }, { lead: 'V6', text: 'Onde termina o ST e começa a T?' }],
     },
     medidas: { fc: 51, pr: 160, qrs: 90, qtc: 544, eixo: 0 },
-    laudo: 'Ritmo sinusal, FC ≈ 51 bpm. Eixo ≈ 0°. PR 160 ms. QRS 90 ms. Supradesnivelamento de ST em D2, D3, aVF, V5 e V6. Infradesnivelamento de ST de V1 a V3. QTc ≈ 544 ms.',
+    laudo: 'Ritmo sinusal, FC ≈ 51 bpm. Eixo ≈ 0°. PR 160 ms. QRS 90 ms. Supradesnivelamento de ST em D2, D3, aVF, V5 e V6. Infradesnivelamento de ST de V1 a V3 e, recíproco, em D1 e aVL. QTc ≈ 544 ms.',
     conclusao: 'IAM com supra de ST inferolateral com extensão posterior (infra de V1 a V3 = espelho). Reperfusão imediata; derivações V7–V9 confirmam a parede posterior. QT longo.',
   },
 ];

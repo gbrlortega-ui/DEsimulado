@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, ChevronLeft, Eye, EyeOff, Maximize2, Minimize2, RotateCcw, Shuffle, X } from 'lucide-react';
 import { Brand } from './Brand';
 import { FloatingHeader, PageGlow, headerLink } from './PageChrome';
-import { CASOS_CREDITO, CASOS_ECG, CASO_ETAPAS, baloesDaEtapa, etapasDoCaso, type CasoEcg, type CasoLead } from '../data/ecgCasos';
+import { CASOS_CREDITO, CASOS_ECG, CASO_ETAPAS, baloesDaEtapa, etapasDoCaso, explicacaoDaEtapa, type CasoEcg, type CasoLead } from '../data/ecgCasos';
 import { cn } from '../lib/utils';
 
 interface EcgCasosProps {
@@ -49,12 +49,14 @@ function caminho(v: number[], x0: number, base: number) {
  * Posição do balão dentro da célula: o ponto que cobre menos traçado. Como conta amostras (tempo),
  * prefere cobrir um pico de R a cobrir o ST, a T ou a linha de base. `acima` = balão acima da linha.
  */
-function posicaoBalao(lead: CasoLead, text: string, sinal: Sinal | null) {
+function posicaoBalao(lead: CasoLead, text: string, sinal: Sinal | null, largura: number) {
   const r = celula(lead);
   const longo = lead === 'RITMO';
   const letras = text.length + NOME[lead].length + 2;
-  const w = Math.min(longo ? 660 : 352, 40 + letras * 11);
-  const h = 26 + 27 * Math.ceil((letras * 11) / (w - 36));
+  // Tamanho estimado em px (fonte de 12 a 13 px) e convertido para unidades do papel.
+  const u = W / largura;
+  const w = Math.min(longo ? 448 : Math.min(240, largura * 0.22), 27 + letras * 7.5) * u;
+  const h = (17 + 18 * Math.ceil((letras * 7.5) / (w / u - 24))) * u;
   const base = r.y + r.h * 0.55;
   let melhor = { x: r.x + r.w / 2, y: base + 22, acima: false };
   if (!sinal) return melhor;
@@ -63,7 +65,7 @@ function posicaoBalao(lead: CasoLead, text: string, sinal: Sinal | null) {
   for (let x = r.x + w / 2 + 8; x <= r.x + r.w - w / 2 - 8; x += 12) {
     for (let y = r.y + 10; y <= r.y + r.h - h - 4; y += 8) {
       // Não cobre o nome da derivação.
-      if (x - w / 2 < r.x + 80 && y < r.y + 48) continue;
+      if (x - w / 2 < r.x + 80 && y < r.y + 48 && w < r.w - 100) continue;
       let custo = Math.abs(x - r.x - r.w / 2) / 100;
       const i0 = Math.max(0, Math.floor(x - w / 2 - r.x - 4));
       const i1 = Math.min(v.length - 1, Math.ceil(x + w / 2 - r.x + 4));
@@ -128,11 +130,20 @@ const Papel: React.FC<{
     out.push({ lead: 'RITMO', d: caminho(sinal.RITMO, MARGEM, LINHA * 3.55) });
     return out;
   }, [sinal]);
-  const posicoes = useMemo(() => baloes.map((b) => posicaoBalao(b.lead, b.text, sinal)), [baloes, sinal]);
+  const papel = useRef<HTMLDivElement>(null);
+  const [largura, setLargura] = useState(1400);
+  useEffect(() => {
+    const el = papel.current;
+    if (!el) return;
+    const obs = new ResizeObserver(() => el.clientWidth && setLargura(el.clientWidth));
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+  const posicoes = useMemo(() => baloes.map((b) => posicaoBalao(b.lead, b.text, sinal, largura)), [baloes, sinal, largura]);
   const algumaAcesa = acesas.length > 0;
 
   return (
-    <div className="relative">
+    <div ref={papel} className="relative">
       <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img" aria-label="ECG de 12 derivações com D2 longo">
         <defs>
           <pattern id="mm" width={8} height={8} patternUnits="userSpaceOnUse" x={MARGEM}>
@@ -178,9 +189,9 @@ const Papel: React.FC<{
           <div
             key={`${b.lead}-${b.text}`}
             className="ecg-balao absolute z-10 w-max pointer-events-none"
-            style={{ left: `${(pos.x / W) * 100}%`, top: `${(pos.y / H) * 100}%`, animationDelay: `${i * 0.18}s, ${0.6 + i * 0.18}s` }}
+            style={{ left: `${(pos.x / W) * 100}%`, top: `${(pos.y / H) * 100}%`, maxWidth: b.lead === 'RITMO' ? '28rem' : 'min(15rem, 22%)', animationDelay: `${i * 0.18}s, ${0.6 + i * 0.18}s` }}
           >
-            <div className={cn('relative rounded-2xl bg-ink/90 backdrop-blur-sm px-3 py-2 text-[12px] sm:text-[13px] font-semibold leading-snug text-white shadow-[0_12px_30px_-10px_oklch(20%_0.05_200/0.6)]', b.lead === 'RITMO' ? 'max-w-[28rem]' : 'max-w-[15rem]')}>
+            <div className="relative rounded-2xl bg-ink/90 backdrop-blur-sm px-3 py-2 text-[12px] sm:text-[13px] font-semibold leading-snug text-white shadow-[0_12px_30px_-10px_oklch(20%_0.05_200/0.6)]">
               <span className={cn('absolute left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-ink/90', pos.acima ? '-bottom-1.5' : '-top-1.5')} />
               <span className="text-lime">{NOME[b.lead]}:</span> {b.text}
             </div>
@@ -472,7 +483,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
         {/* O traçado ocupa a largura toda; no celular, rola para o lado. */}
         <section className={cn('mt-3 bg-white border-y border-line', !cheia && 'sm:mx-6 sm:border sm:rounded-[1.25rem] max-w-[1400px] xl:mx-auto overflow-hidden')}>
           <div className="overflow-x-auto">
-            <div className="min-w-[920px]">
+            <div className="min-w-[1180px]">
               {erro ? (
                 <p className="p-10 text-center text-accent-coral">Não foi possível carregar o traçado. Verifique a conexão e abra o caso de novo.</p>
               ) : (
@@ -528,7 +539,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
                   <p className={cn('font-bold', certo ? 'text-primary-ink' : 'text-accent-coral')}>
                     {certo ? 'Certo!' : `Resposta: ${cur.exata ? (caso.gabarito[cur.id] ?? []).join(' + ') : (caso.gabarito[cur.id] ?? [])[0]}`}
                   </p>
-                  {caso.porque[cur.id] && <p className="mt-1 text-sm leading-relaxed text-ink">{caso.porque[cur.id]}</p>}
+                  <p className="mt-1 text-sm leading-relaxed text-ink">{explicacaoDaEtapa(caso, cur.id)}</p>
                   {!guiado && <p className="mt-1 text-sm text-ink-2">Os balões no traçado mostram onde olhar.</p>}
                 </div>
               )}
@@ -635,7 +646,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
                         </p>
                         <p className={cn(mostrar && !ok && 'line-through text-muted')}>{r?.join(', ') ?? 'sem resposta'}</p>
                         {entregue && !ok && <p className="text-primary-ink font-semibold">{(caso.gabarito[e.id] ?? []).join(e.exata ? ' + ' : ' ou ')}</p>}
-                        {entregue && !ok && caso.porque[e.id] && <p className="mt-0.5 text-ink-2 leading-relaxed">{caso.porque[e.id]}</p>}
+                        {entregue && !ok && <p className="mt-0.5 text-ink-2 leading-relaxed">{explicacaoDaEtapa(caso, e.id)}</p>}
                       </li>
                     );
                   })}
