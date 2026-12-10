@@ -50,6 +50,7 @@ import { SILVESTRE_2026_QUESTIONS } from './silvestre2026';
 import { VIDA_2026_QUESTIONS } from './vida2026';
 import { HABM_2026_QUESTIONS } from './habm2026';
 import { HUSE_2026_QUESTIONS } from './huse2026';
+import { PSUGO_2025_QUESTIONS } from './psugo2025';
 import { IAMSPE_2025_QUESTIONS } from './iamspe2025';
 import { IAMSPE_2026_QUESTIONS } from './iamspe2026';
 import { ICCI_2026_QUESTIONS } from './icci2026';
@@ -125,4 +126,5 @@ export const QUESTIONS: Question[] = [
   ...ISCMSP_2025_QUESTIONS,
   ...ISCMSP_2026_QUESTIONS,
   ...MACKENZIE_2026_QUESTIONS,
+  ...PSUGO_2025_QUESTIONS,
 ];
