@@ -52,6 +52,7 @@ import { HABM_2026_QUESTIONS } from './habm2026';
 import { HUSE_2026_QUESTIONS } from './huse2026';
 import { PSUGO_2025_QUESTIONS } from './psugo2025';
 import { OPTY_2027_QUESTIONS } from './opty2027';
+import { PSUMG_2025_QUESTIONS } from './psumg2025';
 import { IAMSPE_2025_QUESTIONS } from './iamspe2025';
 import { IAMSPE_2026_QUESTIONS } from './iamspe2026';
 import { ICCI_2026_QUESTIONS } from './icci2026';
@@ -129,4 +130,5 @@ export const QUESTIONS: Question[] = [
   ...MACKENZIE_2026_QUESTIONS,
   ...PSUGO_2025_QUESTIONS,
   ...OPTY_2027_QUESTIONS,
+  ...PSUMG_2025_QUESTIONS,
 ];

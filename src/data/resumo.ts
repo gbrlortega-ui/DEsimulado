@@ -2,14 +2,14 @@
 // O build e o servidor local regeneram este arquivo sozinhos; o `npm run validate` acusa se ficar desatualizado.
 import type { Question } from '../types';
 
-export const TOTAL_QUESTIONS = 5894;
+export const TOTAL_QUESTIONS = 5969;
 
 export const COUNT_BY_AREA: Record<string, number> = {
-  "Pediatria": 1140,
-  "Clínica Médica": 1269,
-  "Cirurgia": 1101,
-  "Ginecologia e Obstetrícia": 1158,
-  "Saúde Coletiva": 1058,
+  "Pediatria": 1157,
+  "Clínica Médica": 1285,
+  "Cirurgia": 1116,
+  "Ginecologia e Obstetrícia": 1173,
+  "Saúde Coletiva": 1070,
   "Ciências Básicas": 168
 };
 
@@ -177,6 +177,12 @@ export const EDITIONS: ExamEdition[] = [
     "kind": "Residência",
     "year": 2025,
     "count": 100
+  },
+  {
+    "label": "PSU-MG 2025",
+    "kind": "Residência",
+    "year": 2025,
+    "count": 75
   },
   {
     "label": "REVALIDA 2025/1",
@@ -555,6 +561,13 @@ export const SOURCES: ExamSource[] = [
     "kind": "Residência",
     "years": "2025",
     "count": 100
+  },
+  {
+    "key": "PSU-MG",
+    "label": "PSU-MG",
+    "kind": "Residência",
+    "years": "2025",
+    "count": 75
   },
   {
     "key": "REVALIDA",
@@ -977,7 +990,12 @@ export const COUNT_BY_AREA_SOURCE: Record<string, number> = {
   "Cirurgia|OPTY": 20,
   "Saúde Coletiva|OPTY": 19,
   "Pediatria|OPTY": 20,
-  "Ginecologia e Obstetrícia|OPTY": 21
+  "Ginecologia e Obstetrícia|OPTY": 21,
+  "Clínica Médica|PSU-MG": 16,
+  "Cirurgia|PSU-MG": 15,
+  "Pediatria|PSU-MG": 17,
+  "Ginecologia e Obstetrícia|PSU-MG": 15,
+  "Saúde Coletiva|PSU-MG": 12
 };
 
 /** Questões por especialidade ou região da topografia ("1.1", "8"). */
