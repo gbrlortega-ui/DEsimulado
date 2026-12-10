@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, ChevronLeft, Eye, EyeOff, Maximize2, Minimize2, RotateCcw, Shuffle, X } from 'lucide-react';
 import { Brand } from './Brand';
 import { FloatingHeader, PageGlow, headerLink } from './PageChrome';
-import { CASOS_CREDITO, CASOS_ECG, CASO_ETAPAS, etapasDoCaso, type CasoEcg, type CasoLead } from '../data/ecgCasos';
+import { CASOS_CREDITO, CASOS_ECG, CASO_ETAPAS, baloesDaEtapa, etapasDoCaso, type CasoEcg, type CasoLead } from '../data/ecgCasos';
 import { cn } from '../lib/utils';
 
 interface EcgCasosProps {
@@ -45,6 +45,41 @@ function caminho(v: number[], x0: number, base: number) {
   return d;
 }
 
+/**
+ * Posição do balão dentro da célula: o ponto que cobre menos traçado. Como conta amostras (tempo),
+ * prefere cobrir um pico de R a cobrir o ST, a T ou a linha de base. `acima` = balão acima da linha.
+ */
+function posicaoBalao(lead: CasoLead, text: string, sinal: Sinal | null) {
+  const r = celula(lead);
+  const longo = lead === 'RITMO';
+  const letras = text.length + NOME[lead].length + 2;
+  const w = Math.min(longo ? 660 : 352, 40 + letras * 11);
+  const h = 26 + 27 * Math.ceil((letras * 11) / (w - 36));
+  const base = r.y + r.h * 0.55;
+  let melhor = { x: r.x + r.w / 2, y: base + 22, acima: false };
+  if (!sinal) return melhor;
+  const v = sinal[lead];
+  let menor = Infinity;
+  for (let x = r.x + w / 2 + 8; x <= r.x + r.w - w / 2 - 8; x += 12) {
+    for (let y = r.y + 10; y <= r.y + r.h - h - 4; y += 8) {
+      // Não cobre o nome da derivação.
+      if (x - w / 2 < r.x + 80 && y < r.y + 48) continue;
+      let custo = Math.abs(x - r.x - r.w / 2) / 100;
+      const i0 = Math.max(0, Math.floor(x - w / 2 - r.x - 4));
+      const i1 = Math.min(v.length - 1, Math.ceil(x + w / 2 - r.x + 4));
+      for (let i = i0; i <= i1; i++) {
+        const t = base + v[i];
+        if (t > y - 6 && t < y + h + 6) custo += 1;
+      }
+      if (custo < menor) {
+        menor = custo;
+        melhor = { x, y, acima: y + h / 2 < base };
+      }
+    }
+  }
+  return melhor;
+}
+
 const calibracao = (y: number) => `M4 ${y}H12V${y - 80}H36V${y}H44`;
 
 function lerFeitos(): Record<number, number> {
@@ -53,6 +88,13 @@ function lerFeitos(): Record<number, number> {
   } catch {
     return {};
   }
+}
+
+/** Número da etapa: a Parede é um desdobramento da anterior (9b), para a sequência ter sempre 11 etapas. */
+function numeroEtapa(etapas: { id: string }[], i: number) {
+  const p = etapas.findIndex((e) => e.id === 'parede');
+  if (p < 0 || i < p) return `${i + 1}`;
+  return i === p ? `${p}b` : `${i}`;
 }
 
 const igual = (a: string[], b: string[]) => a.length === b.length && a.every((x) => b.includes(x));
@@ -86,6 +128,7 @@ const Papel: React.FC<{
     out.push({ lead: 'RITMO', d: caminho(sinal.RITMO, MARGEM, LINHA * 3.55) });
     return out;
   }, [sinal]);
+  const posicoes = useMemo(() => baloes.map((b) => posicaoBalao(b.lead, b.text, sinal)), [baloes, sinal]);
   const algumaAcesa = acesas.length > 0;
 
   return (
@@ -130,16 +173,15 @@ const Papel: React.FC<{
           })}
       </svg>
       {baloes.map((b, i) => {
-        const r = celula(b.lead);
-        const cx = b.lead === 'RITMO' ? r.x + r.w * 0.5 : r.x + r.w * 0.5;
+        const pos = posicoes[i];
         return (
           <div
             key={`${b.lead}-${b.text}`}
-            className="ecg-balao absolute z-10 pointer-events-none"
-            style={{ left: `${(cx / W) * 100}%`, top: `${((r.y + r.h * 0.64) / H) * 100}%`, animationDelay: `${i * 0.18}s, ${0.6 + i * 0.18}s` }}
+            className="ecg-balao absolute z-10 w-max pointer-events-none"
+            style={{ left: `${(pos.x / W) * 100}%`, top: `${(pos.y / H) * 100}%`, animationDelay: `${i * 0.18}s, ${0.6 + i * 0.18}s` }}
           >
-            <div className="relative max-w-[15rem] rounded-2xl bg-ink/90 backdrop-blur-sm px-3 py-2 text-[12px] sm:text-[13px] font-semibold leading-snug text-white shadow-[0_12px_30px_-10px_oklch(20%_0.05_200/0.6)]">
-              <span className="absolute -top-1.5 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-ink/90" />
+            <div className={cn('relative rounded-2xl bg-ink/90 backdrop-blur-sm px-3 py-2 text-[12px] sm:text-[13px] font-semibold leading-snug text-white shadow-[0_12px_30px_-10px_oklch(20%_0.05_200/0.6)]', b.lead === 'RITMO' ? 'max-w-[28rem]' : 'max-w-[15rem]')}>
+              <span className={cn('absolute left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-ink/90', pos.acima ? '-bottom-1.5' : '-top-1.5')} />
               <span className="text-lime">{NOME[b.lead]}:</span> {b.text}
             </div>
           </div>
@@ -209,13 +251,14 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
 
   const ETAPAS = caso ? etapasDoCaso(caso) : CASO_ETAPAS;
   const N_ETAPAS = ETAPAS.length;
+  const TOTAL = numeroEtapa(ETAPAS, N_ETAPAS);
   const isLaudo = etapa === N_ETAPAS;
   const cur = ETAPAS[Math.min(etapa, N_ETAPAS - 1)];
   const minha = resp[cur.id] ?? [];
   const conferida = !!verif[cur.id];
   const mostrarBaloes = !isLaudo && (guiado || conferida);
-  const baloes = mostrarBaloes ? cur.baloes : [];
-  const acesas = mostrarBaloes ? cur.baloes.map((b) => b.lead) : [];
+  const baloes = caso && mostrarBaloes ? baloesDaEtapa(caso, cur) : [];
+  const acesas = baloes.map((b) => b.lead);
 
   const marcar = (op: string) => {
     if (conferida) return;
@@ -272,7 +315,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
             Casos <span className="text-gradient">reais</span> de ECG
           </h1>
           <p className="mt-3 text-lg text-ink-2 leading-relaxed max-w-2xl">
-            Analise ECGs de pacientes etapa por etapa (ritmo, FC, eixo, P, PR, QRS, ST-T, QTc e, nos infartos, a parede acometida), escreva o seu laudo e só
+            Analise ECGs de pacientes em 11 passos (técnica, ritmo, FC, eixo, P, PR, QRS, ST, T, QTc e laudo; nos infartos, também a parede acometida). Escreva o seu laudo e só
             depois veja o laudo verdadeiro, com a correção de cada etapa.
           </p>
 
@@ -375,7 +418,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
             <div>
               <p className="text-sm text-muted">Caso {caso.n} · {caso.paciente}</p>
               <h1 className={cn('mt-0.5 font-extrabold tracking-[-0.03em]', cheia ? 'text-xl' : 'text-2xl sm:text-3xl')}>
-                {isLaudo ? (entregue ? caso.titulo : 'Seu laudo') : `${etapa + 1}. ${cur.label}: ${cur.pergunta}`}
+                {isLaudo ? (entregue ? caso.titulo : 'Seu laudo') : `${numeroEtapa(ETAPAS, etapa)}. ${cur.label}: ${cur.pergunta}`}
               </h1>
             </div>
             <div className="flex items-center gap-2">
@@ -418,7 +461,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
                       : 'bg-white text-ink-2 border-line hover:border-ink/20'
                   )}
                 >
-                  {ok === true && !ativo ? <Check size={13} strokeWidth={3} /> : ok === false && !ativo ? <X size={13} strokeWidth={3} /> : <span className="font-bold tabular-nums">{i + 1}</span>}
+                  {ok === true && !ativo ? <Check size={13} strokeWidth={3} /> : ok === false && !ativo ? <X size={13} strokeWidth={3} /> : <span className="font-bold tabular-nums">{numeroEtapa(ETAPAS, i)}</span>}
                   {label}
                 </button>
               );
@@ -444,7 +487,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
           {!isLaudo ? (
             <section className="rounded-[1.5rem] bg-white border border-line p-5 sm:p-6">
               <p className="text-xs font-bold tracking-wider text-primary-ink">
-                ETAPA {etapa + 1} DE {N_ETAPAS + 1} · {cur.label.toUpperCase()}
+                ETAPA {numeroEtapa(ETAPAS, etapa)} DE {TOTAL} · {cur.label.toUpperCase()}
                 {cur.multipla && ' · MARQUE TUDO O QUE HOUVER'}
               </p>
               <div role="group" aria-label={cur.pergunta} className="mt-3 flex flex-wrap gap-2">
@@ -517,7 +560,7 @@ export const EcgCasos: React.FC<EcgCasosProps> = ({ onBack, onHome }) => {
           ) : (
             <div className="grid lg:grid-cols-12 gap-4 items-start">
               <section className="lg:col-span-7 rounded-[1.5rem] bg-white border border-line p-5 sm:p-6">
-                <p className="text-xs font-bold tracking-wider text-primary-ink">ETAPA {N_ETAPAS + 1} DE {N_ETAPAS + 1} · LAUDO</p>
+                <p className="text-xs font-bold tracking-wider text-primary-ink">ETAPA {TOTAL} DE {TOTAL} · LAUDO</p>
                 <label htmlFor="caso-laudo" className="block mt-2 font-heading text-2xl font-extrabold">Escreva o seu laudo</label>
                 <p className="mt-1 text-sm text-ink-2">Descreva os achados na ordem da análise e termine com a conclusão.</p>
                 <textarea

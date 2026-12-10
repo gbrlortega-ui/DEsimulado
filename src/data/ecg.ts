@@ -1,5 +1,5 @@
 /**
- * Guia de ECG (aba "ECG"): um ECG normal analisado em 9 etapas + laudo.
+ * Guia de ECG (aba "ECG"): um ECG normal analisado em 10 etapas + laudo (11).
  * Traçados gerados por código (não são exames reais). Fica fora do banco de questões.
  */
 
@@ -92,12 +92,12 @@ export const ECG_STEPS: EcgStep[] = [
           { where: 'Cálculo', text: 'Frequência ≈ 75 bpm', leads: ['strip'], waves: { qrs: 1 }, exp: 'Sim', why: '300 / 4 = 75 bpm, ou 1500 / 20 = 75 bpm.' },
           { where: 'D2 longo', text: 'Frequência atrial diferente da ventricular', leads: ['strip'], waves: { p: 1, qrs: 1 }, exp: 'Não', why: 'Uma P para cada QRS: átrios e ventrículos a 75 bpm.' }
         ],
-        note: 'Frequência entre 50 e 100 bpm, igual em átrios e ventrículos.',
+        note: 'Frequência entre 50 e 99 bpm, igual em átrios e ventrículos.',
         conclusion: 'Frequência cardíaca de 75 bpm.',
         alts: [
           { key: 'brady', short: 'Bradicardia', title: 'Bradicardia sinusal (< 50 bpm)', where: 'D2 longo', look: 'P sinusal antes de cada QRS, com RR longo.', means: 'tônus vagal, atletas, betabloqueador, hipotireoidismo ou doença do nó sinusal.', o: { P: [0.15, 1.45, 2.75] } },
-          { key: 'tachy', short: 'Taquicardia', title: 'Taquicardia sinusal (> 100 bpm)', where: 'D2 longo', look: 'P sinusal antes de cada QRS, com RR curto; a P pode encostar na T anterior.', means: 'resposta a dor, febre, hipovolemia, anemia ou TEP. Trate a causa.', o: { P: [0.1, 0.6, 1.1, 1.6, 2.1, 2.6], ta: 0.25, qt: 0.24 } },
-          { key: 'tsv', short: 'Taquiarritmia', title: 'Taquiarritmia: FC > 100 sem P sinusal', where: 'D2 longo e V1', look: 'QRS estreito e RR regular a ≈ 180 bpm, sem P visível antes do QRS.', means: 'taquicardia supraventricular (reentrada nodal ou por via acessória). RR irregular: pense em FA; 150 bpm regular: flutter 2:1; QRS largo: trate como TV até prova em contrário. Instável: cardioversão.', o: { pa: 0, Q: [0.15, 0.48, 0.81, 1.14, 1.47, 1.8, 2.13, 2.46, 2.79], qt: 0.19, ta: 0.25, tw: 0.04 } },
+          { key: 'tachy', short: 'Taquicardia', title: 'Taquicardia sinusal (≥ 100 bpm)', where: 'D2 longo', look: 'P sinusal antes de cada QRS, com RR curto; a P pode encostar na T anterior.', means: 'resposta a dor, febre, hipovolemia, anemia ou TEP. Trate a causa.', o: { P: [0.1, 0.6, 1.1, 1.6, 2.1, 2.6], ta: 0.25, qt: 0.24 } },
+          { key: 'tsv', short: 'Taquiarritmia', title: 'Taquiarritmia: FC ≥ 100 sem P sinusal', where: 'D2 longo e V1', look: 'QRS estreito e RR regular a ≈ 180 bpm, sem P visível antes do QRS.', means: 'taquicardia supraventricular (reentrada nodal ou por via acessória). RR irregular: pense em FA; 150 bpm regular: flutter 2:1; QRS largo: trate como TV até prova em contrário. Instável: cardioversão.', o: { pa: 0, Q: [0.15, 0.48, 0.81, 1.14, 1.47, 1.8, 2.13, 2.46, 2.79], qt: 0.19, ta: 0.25, tw: 0.04 } },
           { key: 'diss', short: 'FA ≠ FV', title: 'Frequência atrial (FA) diferente da ventricular (FV)', where: 'D2 longo', look: 'conte P e QRS separadamente: aqui há duas P para cada QRS (FA 100 bpm, FV 50 bpm).', means: 'mais P que QRS: bloqueio AV (2:1, avançado ou total). Mais QRS que P: dissociação por ritmo juncional ou ventricular acelerado, ou TV. Aqui FA e FV são frequências, não fibrilação atrial e ventricular.', o: { P: [0.1, 0.7, 1.3, 1.9, 2.5], Q: [0.28, 1.48, 2.68] } }
         ] },
       { n: 4, short: 'Eixo', upper: 'EIXO ELÉTRICO', label: 'Eixo', q: 'Para onde aponta o eixo do QRS?', intro: 'Olhe a polaridade predominante do QRS em D1 e aVF. Se D1 for positivo e aVF negativo, D2 decide: D2 positivo ainda é normal (0° a −30°); D2 negativo é desvio à esquerda. Normal no adulto: −30° a +90°.', leads: ['D1', 'aVF', 'D2'], waves: { qrs: 1 }, tags: { D1: 'QRS +', aVF: 'QRS +', D2: 'QRS +' },
@@ -113,9 +113,9 @@ export const ECG_STEPS: EcgStep[] = [
           { key: 'axisN', short: '0° a −30°', title: 'D1 +, aVF −, D2 +', where: 'D1, aVF e D2', look: 'aVF negativo, mas D2 positivo.', means: 'eixo ainda normal. Por isso só D1 e aVF não bastam para chamar de desvio.', o: { trio: [[0.9, 0.1], [0.2, 0.6], [0.7, 0.2]] } },
           { key: 'axisR', short: 'Desvio à direita', title: 'D1 −, aVF +', where: 'D1 e aVF', look: 'QRS negativo em D1 e positivo em aVF.', means: 'eixo além de +90°: sobrecarga de VD, TEP, DPOC, IAM lateral, troca de eletrodos ou BDPI (este só depois de excluir as outras causas).', o: { trio: [[0.15, 0.8], [0.9, 0.1], [0.8, 0.15]] } }
         ] },
-      { n: 5, short: 'Onda P', upper: 'ONDA P', label: 'Onda P', q: 'A onda P tem duração, amplitude e forma normais?', intro: 'Em D2: duração menor que 120 ms (3 quadradinhos) e amplitude até 2,5 mm. Em V1 a P pode ser bifásica, mas o componente negativo não deve ser largo e profundo.', leads: ['D2', 'V1'], waves: { p: 1 }, tags: { D2: '< 120 ms · < 2,5 mm', V1: 'bifásica?' },
+      { n: 5, short: 'Onda P', upper: 'ONDA P', label: 'Onda P', q: 'A onda P tem duração, amplitude e forma normais?', intro: 'Em D2: duração até 110 ms (quase 3 quadradinhos) e amplitude até 2,5 mm. Em V1 a P pode ser bifásica, mas o componente negativo não deve ser largo e profundo.', leads: ['D2', 'V1'], waves: { p: 1 }, tags: { D2: '≤ 110 ms · ≤ 2,5 mm', V1: 'bifásica?' },
         crit: [
-          { where: 'D2', text: 'Duração da P menor que 120 ms', leads: ['D2'], waves: { p: 1 }, exp: 'Sim', why: 'A P ocupa cerca de 2 quadradinhos (≈ 90 ms).' },
+          { where: 'D2', text: 'Duração da P até 110 ms', leads: ['D2'], waves: { p: 1 }, exp: 'Sim', why: 'A P ocupa cerca de 2 quadradinhos (≈ 90 ms).' },
           { where: 'D2', text: 'Amplitude da P até 2,5 mm', leads: ['D2'], waves: { p: 1 }, exp: 'Sim', why: 'A P tem ≈ 1,5 mm de altura.' },
           { where: 'V1', text: 'Componente negativo da P em V1 largo e profundo', leads: ['V1'], waves: { p: 1 }, exp: 'Não', why: 'Sem índice de Morris: não há sinal de sobrecarga atrial esquerda.' }
         ],
@@ -123,7 +123,7 @@ export const ECG_STEPS: EcgStep[] = [
         conclusion: 'Ondas P de morfologia, duração e amplitude normais.',
         alts: [
           { key: 'pm', short: 'Sobrecarga esquerda', title: 'P larga e bífida em D2', where: 'D2 e V1', look: 'P ≥ 120 ms com entalhe (dois picos) em D2 e, em V1, componente negativo final ≥ 1 mm × 40 ms (índice de Morris).', means: 'sobrecarga atrial esquerda: estenose mitral, hipertensão, insuficiência cardíaca.', o: { bifid: 1 } },
-          { key: 'pp', short: 'Sobrecarga direita', title: 'P alta e apiculada em D2', where: 'D2, D3 e aVF', look: 'P ≥ 2,5 mm, pontiaguda, em D2, D3 e aVF, com duração normal.', means: 'sobrecarga atrial direita: DPOC, hipertensão pulmonar, cardiopatias congênitas.', o: { pa: 0.32, pw: 0.03 } }
+          { key: 'pp', short: 'Sobrecarga direita', title: 'P alta e apiculada em D2', where: 'D2, D3 e aVF', look: 'P > 2,5 mm, pontiaguda, em D2, D3 e aVF, com duração normal.', means: 'sobrecarga atrial direita: DPOC, hipertensão pulmonar, cardiopatias congênitas.', o: { pa: 0.32, pw: 0.03 } }
         ] },
       { n: 6, short: 'PR', upper: 'INTERVALO PR', label: 'PR', q: 'A condução dos átrios aos ventrículos está normal?', intro: 'Meça do início da P ao início do QRS. Normal: 120–200 ms (3 a 5 quadradinhos) e constante. Compare vários PR seguidos no D2 longo: o comportamento do PR define o tipo de bloqueio.', leads: ['strip', 'D2'], waves: { p: 1, qrs: 1 }, tags: { strip: 'compare os PR', D2: 'PR' },
         crit: [
@@ -157,22 +157,34 @@ export const ECG_STEPS: EcgStep[] = [
           { key: 'bdas', short: 'BDASE', title: 'Bloqueio divisional anterossuperior esquerdo', where: 'D1, aVL, D2, D3 e aVF', look: 'qR em D1 e aVL, rS em D2, D3 e aVF com S de D3 maior que S de D2; eixo além de −45°; QRS < 120 ms.', means: 'bloqueio da divisão anterossuperior do ramo esquerdo, o divisional mais comum: hipertensão, doença coronária, doença de Chagas (em que costuma vir com BRD).', o: { trio: [[0.8, 0, 0.3], [0.2, 0.6], [0.15, 0.9]], trioLabels: 'D1 · D2 · D3' } },
           { key: 'bdpi', short: 'BDPIE', title: 'Bloqueio divisional posteroinferior esquerdo', where: 'D1, aVL, D2, D3 e aVF', look: 'rS em D1 e aVL, qR em D2, D3 e aVF com R de D3 maior que R de D2; eixo além de +90°; QRS < 120 ms.', means: 'bloqueio da divisão posteroinferior, raro. É diagnóstico de exclusão: afaste antes sobrecarga de VD, biotipo longilíneo e IAM lateral.', o: { trio: [[0.15, 0.6], [0.7, 0, 0.1], [0.9, 0, 0.15]], trioLabels: 'D1 · D2 · D3' } }
         ] },
-      { n: 8, short: 'ST e T', upper: 'SEGMENTO ST E ONDA T', label: 'ST-T', q: 'Há sinal de isquemia ou de lesão?', intro: 'Meça o ST no ponto J (fim do QRS). Supra relevante: ≥ 1 mm em duas derivações contíguas, exceto V2–V3 (homens ≥ 40 anos ≥ 2 mm; < 40 anos ≥ 2,5 mm; mulheres ≥ 1,5 mm). Procure imagem recíproca e a parede envolvida.', leads: ALL, waves: { st: 1, t: 1 }, tags: {},
+      { n: 8, short: 'ST', upper: 'SEGMENTO ST', label: 'Segmento ST', q: 'Há supra ou infradesnivelamento do ST?', intro: 'Meça o ST no ponto J (fim do QRS), comparando com o segmento PR. Supra relevante: ≥ 1 mm em duas derivações contíguas, exceto V2–V3 (homens ≥ 40 anos ≥ 2 mm; < 40 anos ≥ 2,5 mm; mulheres ≥ 1,5 mm). Paredes: inferior (D2, D3, aVF), septal (V1–V2), anterior (V3–V4) e lateral (D1, aVL, V5–V6). Procure também a imagem recíproca.', leads: ALL, waves: { st: 1 }, tags: {},
         crit: [
           { where: 'Todas', text: 'Supra de ST ≥ 1 mm em duas derivações contíguas', leads: ALL, waves: { st: 1 }, exp: 'Não', why: 'O ST está na linha de base no ponto J em todas as derivações.' },
-          { where: 'Todas', text: 'Infra de ST horizontal ou descendente', leads: ALL, waves: { st: 1 }, exp: 'Não', why: 'Não há infra.' },
-          { where: 'Todas', text: 'Ondas T concordantes com o QRS', leads: ['D1', 'D2', 'aVR', 'V4', 'V5', 'V6'], waves: { t: 1 }, exp: 'Sim', why: 'T positiva onde o QRS é positivo e negativa em aVR. T negativa isolada em V1 também é normal.' }
+          { where: 'Todas', text: 'Infra de ST horizontal ou descendente', leads: ALL, waves: { st: 1 }, exp: 'Não', why: 'Não há infra.' }
         ],
-        note: 'ST isoelétrico e T concordante em todas as derivações.',
-        conclusion: 'Segmento ST e ondas T sem alterações.',
+        note: 'ST isoelétrico em todas as derivações.',
+        conclusion: 'Segmento ST sem desnivelamentos.',
         alts: [
           { key: 'ste', short: 'Supra de ST', title: 'Supra de ST em derivações contíguas', where: 'parede: inferior D2/D3/aVF, lateral D1/aVL/V5/V6, anterior V1–V4', look: 'ST elevado a partir do ponto J, ≥ 1 mm em duas derivações contíguas (em V2–V3: ≥ 2 mm em homens ≥ 40 anos, ≥ 2,5 mm em homens < 40 e ≥ 1,5 mm em mulheres), com infra recíproco na parede oposta. Pode ser côncavo ou convexo; o convexo é mais suspeito.', means: 'oclusão coronariana aguda até prova em contrário: reperfusão imediata. Se suspeitar de parede posterior, faça V7–V9; se inferior, V3R–V4R.', o: { st: 0.45 } },
           { key: 'std', short: 'Infra de ST', title: 'Infra de ST horizontal ou descendente', where: 'qualquer parede', look: 'ST ≥ 0,5 mm abaixo da linha de base (segmento PR), horizontal ou descendente, em duas derivações contíguas.', means: 'isquemia subendocárdica, imagem recíproca de um supra ou efeito de digital e de HVE. Infra em V1–V3 com R alta pode ser IAM posterior: faça V7–V9.', o: { st: -0.22, ta: 0.15 } },
-          { key: 'wel', short: 'Wellens', title: 'T bifásica ou profunda em V2–V3', where: 'V2 e V3', look: 'T bifásica (positiva e depois negativa) ou profunda e simétrica, com ST isoelétrico ou < 1 mm, sem Q e com R preservada, muitas vezes já sem dor.', means: 'síndrome de Wellens: estenose crítica da DA proximal. Não faça teste de esforço.', o: { wellens: 1 } },
-          { key: 'dw', short: 'De Winter', title: 'Infra ascendente com T alta em V1–V6', where: 'V1 a V6', look: 'infra do ponto J de 1–3 mm, com ST ascendente e T alta e simétrica em V1–V6; às vezes supra discreto em aVR.', means: 'padrão de De Winter: oclusão aguda da DA proximal sem supra. Trate como IAM com supra (reperfusão imediata).', o: { st: -0.2, ta: 0.75, tw: 0.06 } },
-          { key: 'pt', short: 'T apiculada', title: 'T alta, estreita e pontiaguda', where: 'precordiais', look: 'T em tenda, de base estreita.', means: 'hipercalemia: dose o potássio. Com K mais alto surgem P achatada, QRS largo e ritmo sinusoidal. T alta de base larga nos primeiros minutos de um IAM é a T hiperaguda.', o: { ta: 0.8, tw: 0.04 } }
+          { key: 'dw', short: 'De Winter', title: 'Infra ascendente com T alta em V1–V6', where: 'V1 a V6', look: 'infra do ponto J de 1–3 mm, com ST ascendente e T alta e simétrica em V1–V6; às vezes supra discreto em aVR.', means: 'padrão de De Winter: oclusão aguda da DA proximal sem supra. Trate como IAM com supra (reperfusão imediata).', o: { st: -0.2, ta: 0.75, tw: 0.06 } }
         ] },
-      { n: 9, short: 'QTc', upper: 'INTERVALO QTc E ONDA U', label: 'QTc', q: 'O QT corrigido está normal?', intro: 'Meça do início do QRS ao fim da onda T e corrija pela frequência. A regra de o QT ser menor que metade do RR é só uma triagem e falha em frequências extremas: calcule o QTc.', leads: ['strip', 'D2', 'V5'], waves: { qrs: 1, st: 1, t: 1 }, tags: { strip: 'QT = QRS → fim da T' },
+      { n: 9, short: 'Onda T', upper: 'ONDA T', label: 'Onda T', q: 'A onda T tem direção, altura e forma normais?', intro: 'A T normal é assimétrica (sobe devagar e desce rápido) e acompanha a direção do QRS. É sempre negativa em aVR e pode ser negativa em V1 e em D3 sem significar doença. Avalie direção, altura e simetria, sempre em derivações contíguas.', leads: ['D2', 'aVR', 'V3', 'V5'], waves: { t: 1 }, tags: { D2: 'T +', aVR: 'T −', V3: 'altura?', V5: 'T +' },
+        crit: [
+          { where: 'Todas', text: 'Ondas T concordantes com o QRS', leads: ['D1', 'D2', 'aVR', 'V4', 'V5', 'V6'], waves: { t: 1 }, exp: 'Sim', why: 'T positiva onde o QRS é positivo e negativa em aVR. T negativa isolada em V1 também é normal.' },
+          { where: 'Todas', text: 'T negativa em duas derivações contíguas, fora de aVR e V1', leads: ['D1', 'D2', 'aVF', 'V2', 'V3', 'V4', 'V5', 'V6'], waves: { t: 1 }, exp: 'Não', why: 'A T é positiva nas paredes inferior, anterior e lateral.' },
+          { where: 'V2 a V4', text: 'T alta, estreita e apiculada', leads: ['V2', 'V3', 'V4'], waves: { t: 1 }, exp: 'Não', why: 'A T tem menos de 4 mm, com base larga.' }
+        ],
+        note: 'T positiva onde o QRS é positivo, de altura normal.',
+        conclusion: 'Ondas T de direção, amplitude e morfologia normais.',
+        alts: [
+          { key: 'tinv', short: 'T invertida', title: 'T negativa e simétrica', where: 'derivações contíguas de uma parede', look: 'T negativa, de ramos simétricos, em duas ou mais derivações contíguas.', means: 'isquemia ou infarto em evolução. Se a T negativa for assimétrica e oposta a um QRS de alta voltagem ou largo, pense em alteração secundária (strain da HVE, bloqueio de ramo).', o: { ta: -0.35 } },
+          { key: 'wel', short: 'Wellens', title: 'T bifásica ou profunda em V2–V3', where: 'V2 e V3', look: 'T bifásica (positiva e depois negativa) ou profunda e simétrica, com ST isoelétrico ou < 1 mm, sem Q e com R preservada, muitas vezes já sem dor.', means: 'síndrome de Wellens: estenose crítica da DA proximal. Não faça teste de esforço.', o: { wellens: 1 } },
+          { key: 'pt', short: 'T apiculada', title: 'T alta, estreita e pontiaguda', where: 'precordiais', look: 'T em tenda, de base estreita.', means: 'hipercalemia: dose o potássio. Com K mais alto surgem P achatada, QRS largo e ritmo sinusoidal. T alta de base larga nos primeiros minutos de um IAM é a T hiperaguda.', o: { ta: 0.8, tw: 0.04 } },
+          { key: 'hiper', short: 'T hiperaguda', title: 'T alta de base larga', where: 'derivações de uma mesma parede', look: 'T alta, larga e volumosa, desproporcional ao QRS, às vezes com o ST começando a subir.', means: 'primeiros minutos de uma oclusão coronariana: repita o ECG em poucos minutos e procure supra.', o: { ta: 0.85, tw: 0.11 } },
+          { key: 'flat', short: 'T achatada', title: 'T quase sem altura', where: 'derivações com R alta', look: 'T com menos de 10% da altura da R, quase na linha de base.', means: 'hipocalemia (procure onda U), isquemia ou alteração inespecífica. Interprete com a clínica e os eletrólitos.', o: { ta: 0.05 } }
+        ] },
+      { n: 10, short: 'QTc', upper: 'INTERVALO QTc E ONDA U', label: 'QTc', q: 'O QT corrigido está normal?', intro: 'Meça do início do QRS ao fim da onda T e corrija pela frequência. A regra de o QT ser menor que metade do RR é só uma triagem e falha em frequências extremas: calcule o QTc.', leads: ['strip', 'D2', 'V5'], waves: { qrs: 1, st: 1, t: 1 }, tags: { strip: 'QT = QRS → fim da T' },
         crit: [
           { where: 'D2 longo', text: 'QT medido ≈ 380 ms', leads: ['strip'], waves: { qrs: 1, st: 1, t: 1 }, exp: 'Sim', why: 'Do início do QRS ao fim da T são ≈ 9,5 quadradinhos (≈ 380 ms). Confira com o compasso.' },
           { where: 'Cálculo', text: 'QTc pela fórmula de Fridericia ≥ 470 ms', leads: ['strip'], waves: { qrs: 1, st: 1, t: 1 }, exp: 'Não', why: 'RR = 0,80 s; Fridericia = 380 / ∛0,80 ≈ 409 ms. Bazett ≈ 425 ms.' },

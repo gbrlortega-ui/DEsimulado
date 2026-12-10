@@ -195,7 +195,7 @@ export const EcgGuide: React.FC<EcgGuideProps> = ({ onHome }) => {
                 Guia de <span className="text-gradient">ECG</span>
               </h1>
               <p className="mt-4 text-lg text-ink-2 leading-relaxed max-w-xl">
-                Analise um ECG normal do começo ao fim, na ordem: técnica, ritmo, frequência, eixo, P, PR, QRS, ST/T e
+                Analise um ECG normal do começo ao fim, na ordem: técnica, ritmo, frequência, eixo, P, PR, QRS, ST, T e
                 QTc. Em cada etapa, abas de alerta mostram como cada alteração apareceria no traçado e o que ela
                 representa. No final, você escreve o laudo.
               </p>
@@ -233,14 +233,14 @@ export const EcgGuide: React.FC<EcgGuideProps> = ({ onHome }) => {
 
             <aside className="lg:col-span-5 rounded-[1.75rem] bg-ink text-white p-6 sm:p-8 flex flex-col gap-4">
               <p className="text-xs font-bold uppercase tracking-wider text-white/60">O que você vai fazer</p>
-              <p className="font-heading text-2xl font-bold">9 etapas de análise e o laudo final</p>
+              <p className="font-heading text-2xl font-bold">11 etapas: 10 de análise e o laudo final</p>
               <ol className="grid grid-cols-2 gap-2 text-sm">
                 {ECG_STEPS.map((s) => (
                   <li key={s.n} className="rounded-xl bg-white/10 px-3 py-2">
                     <span className="font-semibold tabular-nums">{s.n}</span> · {s.label}
                   </li>
                 ))}
-                <li className="rounded-xl bg-primary px-3 py-2 font-semibold">10 · Laudo</li>
+                <li className="rounded-xl bg-primary px-3 py-2 font-semibold">{TOTAL_STEPS} · Laudo</li>
               </ol>
               <div className="ecg-paper rounded-xl overflow-hidden mt-1">
                 <svg viewBox="0 0 300 80" aria-hidden className="block w-full">
@@ -523,7 +523,7 @@ export const EcgGuide: React.FC<EcgGuideProps> = ({ onHome }) => {
                     </>
                   )}
 
-                  {cur.n === 9 && (
+                  {cur.short === 'QTc' && (
                     <div className="mt-5 rounded-[1.1rem] border border-dashed border-line-2 p-4">
                       <p className="font-semibold">Calculadora de QTc</p>
                       <div className="mt-3 flex flex-wrap gap-3">
