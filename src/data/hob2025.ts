@@ -160,6 +160,8 @@ export const HOB_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hob2025-8",
+    "topography": "6.1",
+    "topic": "Osteoporose",
     "module": "Clínica Médica",
     "text": "A Densidade Mineral Óssea (DMO) é um indicador crucial da saúde óssea e é avaliada por meio de métodos como a Densitometria. A opção que descreve corretamente a interpretação do Z-score em relação à DMO é:",
     "options": [

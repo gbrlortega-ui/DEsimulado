@@ -124,6 +124,8 @@ export const VIV_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "viv2026-6",
+    "topography": "3.2",
+    "topic": "Peritonite bacteriana espontânea",
     "module": "Clínica Médica",
     "text": "Paciente cirrótico com ascite volumosa apresenta febre, dor abdominal difusa e confusão mental. A paracentese diagnóstica revela líquido ascítico com 600 polimorfonucleares/mm³. A conduta terapêutica imediata é:",
     "options": [

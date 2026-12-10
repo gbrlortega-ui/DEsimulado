@@ -240,6 +240,8 @@ export const HECIHIFA_2026_QUESTIONS: Question[] = [
   },
   {
     "id": "hecihifa2026-11",
+    "topography": "1.5",
+    "topic": "Hipertireoidismo",
     "module": "Clínica Médica",
     "text": "Uma mulher de 45 anos de idade procura atendimento por palpitações, intolerância ao calor e perda de 5 kg nos últimos 2 meses, apesar de apetite aumentado. Ao exame físico: frequência cardíaca de 116 bpm, tremor fino de extremidades, bócio difuso e exoftalmia discreta. Os exames laboratoriais mostram TSH suprimido e T4 livre elevado.\n\nNesse caso, o diagnóstico MAIS provável é de:",
     "options": [

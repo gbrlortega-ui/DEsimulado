@@ -2274,6 +2274,8 @@ export const AMRIGS_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "amrigs2025-96",
+    "topography": "15",
+    "topic": "Testes diagnósticos",
     "module": "Saúde Coletiva",
     "text": "Um paciente é suspeito de ter uma infecção bacteriana grave. Dois testes rápidos, aplicados em paralelo, mostraram-se contraditórios: o primeiro deu positivo, e o segundo deu negativo. Como interpretar esse resultado?",
     "options": [

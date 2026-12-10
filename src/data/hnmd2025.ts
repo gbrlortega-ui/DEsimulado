@@ -967,6 +967,8 @@ export const HNMD_2025_QUESTIONS: Question[] = [
   },
   {
     "id": "hnmd2025-42",
+    "topography": "13",
+    "topic": "Esquizofrenia",
     "module": "Clínica Médica",
     "text": "Uma paciente com 48 anos de idade, diagnosticada com esquizofrenia há 20 anos, faz uso de haloperidol 15 mg/dia desde o diagnóstico. Há cerca de 1 ano, iniciou movimentos repetitivos involuntários em lábios, língua e membros superiores. Sobre esse caso clínico, é correto afirmar que provavelmente trata-se de:",
     "options": [
