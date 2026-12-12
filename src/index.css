@@ -131,31 +131,3 @@
   to { opacity: 1; }
 }
 
-/* Papel milimetrado do ECG (aba ECG): quadradinho de 1 mm e quadrado grande de 5 mm */
-.ecg-paper {
-  background-color: #fff8f9;
-  background-image:
-    linear-gradient(#f3c9d1 1px, transparent 1px),
-    linear-gradient(90deg, #f3c9d1 1px, transparent 1px),
-    linear-gradient(#fbe6ea 1px, transparent 1px),
-    linear-gradient(90deg, #fbe6ea 1px, transparent 1px);
-  background-size: 25px 25px, 25px 25px, 5px 5px, 5px 5px;
-}
-
-/* Balões de dica dos casos reais de ECG: sobem até a derivação e ficam flutuando. */
-.ecg-balao {
-  transform: translateX(-50%);
-  opacity: 0;
-  animation: balao-sobe 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) forwards, balao-flutua 3s ease-in-out infinite;
-}
-@keyframes balao-sobe {
-  from { opacity: 0; transform: translate(-50%, 16px) scale(0.9); }
-  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
-}
-@keyframes balao-flutua {
-  0%, 100% { translate: 0 0; }
-  50% { translate: 0 -4px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .ecg-balao { animation: balao-sobe 0.01s forwards; }
-}
